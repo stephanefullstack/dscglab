@@ -1,0 +1,1544 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sujet complet n° 23</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Sujet complet</p><p>3 heures</p><p>40 points</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Sujet d'entraînement n° 23</h1><p class="cas">dossier 1, ALCYRANE Traversées, compagnie maritime familiale desservant des îles : démarche de schéma directeur et portefeuille de projets, comité et tableau de bord du schéma directeur, processus d'embarquement et exigences, réseau des tâches et chemin critique, risques et plan qualité, contrat de maintenance applicative et gouvernance de la relation avec l'ESN, dispositif de gestion des savoir-faire des équipages ; dossier 2, ALCYRANE Traversées : modèle conceptuel et logique des traversées et des réservations, données transmises au Département par API et format ouvert, analyse des retards et approche prédictive de l'affluence, cycle de vie et demandes de données des passagers, registre partagé du fret, données de consommation au service de l'éco-navigation ; dossier 3, ALCYRANE Traversées : coûts et retour sur investissement de la plateforme, synthèse de l'audit de la chaîne des recettes et fiabilisation, cartographie des risques des navires connectés, architecture de confiance et rôles à bord, cycle de vie des terminaux et inclusion des habitants des îles.</p><p>Durée de l'épreuve : 3 heures – Coefficient : 1</p>
+<p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026.</p>
+<p><strong>Document et matériel autorisés</strong> : Aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Le sujet se présente sous la forme de 3 dossiers indépendants :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dossier</th>
+<th>Intitulé</th>
+<th style="text-align: right;">Points</th>
+<th>Durée conseillée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DOSSIER 1</td>
+<td>CONSTRUIRE LE SCHÉMA DIRECTEUR ET CONDUIRE LE PROJET DE PLATEFORME DE RÉSERVATION ET D'EMBARQUEMENT</td>
+<td style="text-align: right;">14 points</td>
+<td>1 h 03</td>
+</tr>
+<tr class="even">
+<td>DOSSIER 2</td>
+<td>ORGANISER ET EXPLOITER LES DONNÉES DES TRAVERSÉES, DU FRET ET DES NAVIRES</td>
+<td style="text-align: right;">13 points</td>
+<td>58 min</td>
+</tr>
+<tr class="odd">
+<td>DOSSIER 3</td>
+<td>PILOTER, AUDITER ET SÉCURISER LE SYSTÈME D'INFORMATION, À TERRE COMME À BORD</td>
+<td style="text-align: right;">13 points</td>
+<td>59 min</td>
+</tr>
+</tbody>
+</table>
+<p>Le sujet comporte 19 annexes, dont 1 communes aux dossiers.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dossier</th>
+<th>Annexe</th>
+<th>Intitulé</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tous les dossiers</td>
+<td>Annexe 1.1</td>
+<td>Présentation d'ALCYRANE Traversées et chiffres clés</td>
+</tr>
+<tr class="even">
+<td>DOSSIER 1</td>
+<td>Annexe 1.2</td>
+<td>Six projets pour « Cap 2031 » (note de M. Arnaud TESSELIN, responsable de la DSI, novembre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.3</td>
+<td>L'embarquement aujourd'hui (récit de Mme Sandrine COURVELLE, cheffe d'escale de Port-Salvert, octobre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 1.4</td>
+<td>Le projet ÉTRAVE (note de cadrage et planning proposés par QUINTRELLE Intégration, novembre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.5</td>
+<td>Le contrat de maintenance de la plateforme (points saillants du projet de contrat de QUINTRELLE Intégration, novembre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 1.6</td>
+<td>Les savoir-faire des équipages (note de M. Patrice LOUVERGNE, directeur de l'armement, et témoignages de deux chefs mécaniciens, novembre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.7</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+<tr class="even">
+<td>DOSSIER 2</td>
+<td>Annexe 2.1</td>
+<td>Les traversées et les réservations (note de M. Arnaud TESSELIN, responsable de la DSI, novembre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 2.2</td>
+<td>Les données attendues par le Département (note de Mme Nadège FOURCAILLE, directrice de l'exploitation, et extrait d'un courrier du Département, octobre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.3</td>
+<td>Les retards au départ en 2026 (tableaux de la direction de l'exploitation, octobre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 2.4</td>
+<td>Les données des passagers (note de Mme Agnès PERCHERAN, déléguée à la protection des données, et deux demandes reçues, novembre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.5</td>
+<td>Un registre partagé pour le fret des îles (proposition de M. Thierry VAUCHERAND, directeur du port de Port-Salvert, et données de la compagnie, octobre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 2.6</td>
+<td>Les données de consommation des navires (note de Mme Céline TARDENNE, cheffe mécanicienne du transbordeur <em>Ville-de-Sablonne</em>, novembre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.7</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+<tr class="odd">
+<td>DOSSIER 3</td>
+<td>Annexe 3.1</td>
+<td>Ce que coûtera la plateforme ÉTRAVE (argumentaire de QUINTRELLE Intégration et note de M. Damien VIGNARDON, contrôleur de gestion, novembre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 3.2</td>
+<td>L'audit de la chaîne des recettes (constats de Mme Laurence PRADELIOT, responsable de l'audit interne, mission de septembre à novembre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 3.3</td>
+<td>Les navires connectés (note de M. Patrice LOUVERGNE, directeur de l'armement, et de M. Arnaud TESSELIN, responsable de la DSI, novembre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 3.4</td>
+<td>Les terminaux et les habitants des îles (constats de Mme Nadège FOURCAILLE, directrice de l'exploitation, novembre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 3.5</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en décembre 2027. ALCYRANE Traversées est une société anonyme familiale, créée en 1958 à Port-Salvert, port fictif de la côte atlantique, et détenue par les trois branches de la famille LANDREVIC. Elle relie le continent à trois îles, Quérel, Sablonne et Morlenne, avec neuf navires : quatre transbordeurs pour les passagers et les véhicules, trois vedettes rapides et deux caboteurs de fret. Depuis 2022, elle dessert Quérel et Sablonne toute l'année dans le cadre d'une délégation de service public du Département, conclue jusqu'en 2031 ; la ligne de Morlenne, ouverte d'avril à septembre, est exploitée à ses risques. En 2026, la compagnie a transporté 1,9 million de passagers, 210 000 véhicules et 140 000 tonnes de fret, pour un chiffre d'affaires de 78 M€. Elle emploie 560 salariés, dont 380 navigants. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « Cap 2031 », adopté en juin 2027 par le conseil d'administration, fixe quatre objectifs. Le premier est de préparer le renouvellement de la délégation en 2031 en mesurant la qualité du service : ponctualité, fiabilité des réservations, accueil des habitants des îles. Le deuxième est de mieux remplir les navires hors saison et de fluidifier l'embarquement en été. Le troisième est de réduire de 15 % la consommation de carburant par traversée d'ici 2031. Le quatrième est de sécuriser les navires connectés et les données, et de capitaliser les savoir-faire des équipages, alors que près d'un tiers des officiers mécaniciens partiront à la retraite d'ici 2031. Le système d'information s'est construit par couches depuis 2009 : réservation, embarquement, recettes et maintenance des navires communiquent mal.</p>
+<p>Vous êtes directeur (directrice) de l'organisation et des systèmes d'information d'ALCYRANE Traversées depuis septembre 2027, dans un poste créé par le plan. Vous dirigez la direction des systèmes d'information et vous rendez compte à la présidente-directrice générale, Mme Clémence LANDREVIC. Elle vous demande trois travaux : construire le schéma directeur du système d'information et conduire le projet de nouvelle plateforme de réservation et d'embarquement (dossier 1) ; organiser et exploiter les données des traversées, du fret et des navires (dossier 2) ; piloter, auditer et sécuriser le système d'information, à terre comme à bord (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-dalcyrane-traversées-et-chiffres-clés">ANNEXE 1.1 – Présentation d'ALCYRANE Traversées et chiffres clés</h3>
+<p>ALCYRANE Traversées est une société anonyme à conseil d'administration, créée en 1958 par Joseph LANDREVIC et détenue à 100 % par les trois branches de la famille LANDREVIC. Son siège est à Port-Salvert, port fictif de la côte atlantique. Elle relie le continent à trois îles fictives : Quérel (5 200 habitants permanents), Sablonne (1 900 habitants permanents) et Morlenne, inhabitée l'hiver et ouverte aux visiteurs d'avril à septembre. Depuis 2022, les lignes de Quérel et de Sablonne et la ligne entre les deux îles sont exploitées dans le cadre d'une délégation de service public du Département, conclue jusqu'en 2031 : le Département fixe les tarifs des habitants des îles, accordés sur présentation d'une carte de résident, et verse à la compagnie une contribution forfaitaire. L'exercice coïncide avec l'année civile : l'exercice 2026 est le dernier exercice clos.</p>
+<p><strong>Les lignes, les navires et les ports</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Élément</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lignes</td>
+<td>Port-Salvert – Quérel et Port-Salvert – Sablonne, toute l'année (délégation de service public) ; Quérel – Sablonne, ligne entre les îles, toute l'année (délégation de service public) ; Port-Salvert – Morlenne, d'avril à septembre, exploitée aux risques de la compagnie</td>
+</tr>
+<tr class="even">
+<td>Navires</td>
+<td>neuf navires : quatre transbordeurs (passagers et véhicules), trois vedettes rapides (passagers), deux caboteurs de fret</td>
+</tr>
+<tr class="odd">
+<td>Ports</td>
+<td>quatre ports d'escale, chacun avec un guichet : Port-Salvert, Quérel, Sablonne, Morlenne</td>
+</tr>
+</tbody>
+</table>
+<p><strong>La gouvernance</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance</th>
+<th>Composition et rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conseil d'administration</td>
+<td>six membres : quatre membres de la famille LANDREVIC et deux administrateurs indépendants ; il a adopté le plan « Cap 2031 » en juin 2027</td>
+</tr>
+<tr class="even">
+<td>Présidente-directrice générale</td>
+<td>Mme Clémence LANDREVIC, troisième génération de la famille, en fonction depuis 2019</td>
+</tr>
+<tr class="odd">
+<td>Comité de direction</td>
+<td>la présidente-directrice générale et les directeurs (directrices) de l'armement, de l'exploitation, commercial et marketing, administratif et financier, des ressources humaines, et de l'organisation et des systèmes d'information</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'activité en 2026</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Passagers transportés</td>
+<td>1,9 million, dont près de la moitié de juin à septembre</td>
+</tr>
+<tr class="even">
+<td>Véhicules transportés</td>
+<td>210 000</td>
+</tr>
+<tr class="odd">
+<td>Fret transporté</td>
+<td>140 000 tonnes</td>
+</tr>
+<tr class="even">
+<td>Départs</td>
+<td>environ 16 000 par an, sur les quatre lignes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le chiffre d'affaires 2026 (78 M€)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Nature</th>
+<th>Montant</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Passagers</td>
+<td>46 M€</td>
+</tr>
+<tr class="even">
+<td>Véhicules</td>
+<td>16 M€</td>
+</tr>
+<tr class="odd">
+<td>Fret</td>
+<td>9 M€</td>
+</tr>
+<tr class="even">
+<td>Contribution forfaitaire du Département</td>
+<td>4 M€</td>
+</tr>
+<tr class="odd">
+<td>Services à bord et divers</td>
+<td>3 M€</td>
+</tr>
+</tbody>
+</table>
+<p>Le carburant a coûté 15 M€ en 2026, et le résultat est légèrement positif. Les dépenses du système d'information se sont élevées à 2,3 M€.</p>
+<p><strong>L'effectif (560 salariés)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Activité</th>
+<th>Effectif</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Navigants</td>
+<td>380, dont 120 saisonniers d'avril à septembre</td>
+</tr>
+<tr class="even">
+<td>Ports, billetterie et embarquement</td>
+<td>95</td>
+</tr>
+<tr class="odd">
+<td>Atelier de maintenance à terre</td>
+<td>35</td>
+</tr>
+<tr class="even">
+<td>Siège</td>
+<td>50, dont la direction des systèmes d'information (DSI) : 12 personnes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li><strong>Réservation et billetterie</strong> : progiciel de 2009, d'un petit éditeur régional, installé sur les serveurs du siège et maintenu en régie par une entreprise de services du numérique (ESN) régionale ; site de réservation de 2016, relié au progiciel par un transfert de nuit ; guichets dans les quatre ports.</li>
+<li><strong>Embarquement</strong> : billets papier ou à code, lus par des terminaux portables qui fonctionnent sans connexion ; listes de passagers imprimées.</li>
+<li><strong>À bord</strong> : caisses du bar et des billets vendus à bord des vedettes ; wifi des passagers sur les quatre transbordeurs ; systèmes de bord fournis par les constructeurs (navigation, surveillance des moteurs), dont la DSI n'a pas la charge.</li>
+<li><strong>Maintenance des navires</strong> : logiciel de gestion de la maintenance assistée par ordinateur (GMAO) ancien, complété par des tableurs.</li>
+<li><strong>Gestion</strong> : progiciel comptable et de paie ; messagerie et bureautique en ligne ; tableurs pour les rapports au Département.</li>
+<li><strong>Parc</strong> : 140 postes de travail, 90 terminaux d'embarquement, des bornes et des tablettes, 60 téléphones.</li>
+<li><strong>Connexion des navires</strong> : réseau mobile près des côtes, intermittente au large.</li>
+<li><strong>Projet décidé en octobre 2027</strong> : la plateforme ÉTRAVE, plateforme unique de réservation, de billetterie et d'embarquement, service en ligne sur abonnement, paramétrée et intégrée par l'ESN QUINTRELLE Intégration.</li>
+</ul>
+<p><strong>Organigramme simplifié (décembre 2027)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Rattachement</th>
+<th>Fonction</th>
+<th>Titulaire</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>—</td>
+<td>conseil d'administration</td>
+<td>présidente : Mme Clémence LANDREVIC</td>
+</tr>
+<tr class="even">
+<td>Conseil d'administration</td>
+<td>présidence et direction générale</td>
+<td>Mme Clémence LANDREVIC, présidente-directrice générale</td>
+</tr>
+<tr class="odd">
+<td>Présidente-directrice générale</td>
+<td>direction de l'armement : navires, équipages, maintenance</td>
+<td>M. Patrice LOUVERGNE ; sous son autorité, les capitaines des neuf navires et l'atelier de maintenance à terre</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>direction de l'exploitation : ports, billetterie, embarquement</td>
+<td>Mme Nadège FOURCAILLE ; sous son autorité, les chefs (cheffes) d'escale des quatre ports</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>direction commerciale et marketing</td>
+<td>M. Olivier SAMBREVAL</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>direction administrative et financière</td>
+<td>Mme Corinne BALMONTE</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>direction des ressources humaines</td>
+<td>M. Julien SERRAVAL</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>direction de l'organisation et des systèmes d'information</td>
+<td>vous ; sous votre autorité, la DSI (12 personnes), dirigée par M. Arnaud TESSELIN, responsable de la DSI</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-1--construire-le-schéma-directeur-et-conduire-le-projet-de-plateforme-de-réservation-et-dembarquement-14-points">DOSSIER 1 – CONSTRUIRE LE SCHÉMA DIRECTEUR ET CONDUIRE LE PROJET DE PLATEFORME DE RÉSERVATION ET D'EMBARQUEMENT (14 points)</h2>
+<h3 id="annexe-12--six-projets-pour--cap-2031--note-de-m-arnaud-tesselin-responsable-de-la-dsi-novembre-2027">ANNEXE 1.2 – Six projets pour « Cap 2031 » (note de M. Arnaud TESSELIN, responsable de la DSI, novembre 2027)</h3>
+<p><strong>A. Le constat</strong></p>
+<ul>
+<li>ALCYRANE Traversées n'a jamais eu de schéma directeur du système d'information. Chaque projet a été lancé à la demande d'une direction, qui l'a souvent présenté directement à la présidente-directrice générale : le site de réservation en 2016 pour la direction commerciale, le wifi des transbordeurs en 2024 pour la même direction, les tableurs des rapports au Département pour la direction de l'exploitation.</li>
+<li>Aucune instance n'arbitre entre les demandes : la DSI les traite dans l'ordre d'arrivée, ou dans l'ordre de l'insistance des directions. La direction de l'armement, qui gère les systèmes de bord avec les constructeurs, ne participe à aucune réunion sur le système d'information.</li>
+<li>Aucun indicateur ne mesure l'avancement des projets ni ce qu'ils apportent à la compagnie.</li>
+<li>La DSI compte 12 personnes : le responsable, 4 personnes pour le support des postes et des terminaux, 4 pour les applications, 2 pour les infrastructures et les réseaux, 1 pour les projets. La moitié de son temps va à l'exploitation et au support. Elle peut consacrer aux projets environ 800 jours de travail par an.</li>
+<li>L'expérience montre qu'au-delà de deux grands projets (400 jours de travail ou plus) menés en même temps, accompagnés d'un seul autre projet de moins de 200 jours, les projets se gênent : ce sont les mêmes personnes qui les conduisent.</li>
+</ul>
+<p><strong>B. Les six projets candidats</strong></p>
+<p>Les coûts sont des ordres de grandeur, hors charge de travail de la DSI.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Projet</th>
+<th>Contenu</th>
+<th>Direction demandeuse</th>
+<th>Durée</th>
+<th>Charge de la DSI (jours de travail)</th>
+<th>Coût (k€)</th>
+<th>Dépendances et remarques</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P1 – Plateforme ÉTRAVE</td>
+<td>plateforme unique de réservation, de billetterie et d'embarquement, en ligne sur abonnement ; elle remplace le progiciel de 2009</td>
+<td>exploitation ; commerciale et marketing</td>
+<td>janvier à juin 2028, puis stabilisation jusqu'en décembre 2028</td>
+<td>500, dont 350 avant la bascule</td>
+<td>décidée en octobre 2027 : non repris ici</td>
+<td>à placer dans le calendrier ; mise en service visée avant l'été 2028 (annexe 1.4)</td>
+</tr>
+<tr class="even">
+<td>P2 – Remplacement de la GMAO</td>
+<td>nouveau logiciel de maintenance des navires : plans de maintenance, interventions, pièces détachées, historique par équipement ; fin des tableurs</td>
+<td>armement</td>
+<td>18 mois</td>
+<td>400</td>
+<td>600</td>
+<td>l'éditeur de la GMAO actuelle a annoncé la fin de son support à la fin de 2029</td>
+</tr>
+<tr class="odd">
+<td>P3 – Capteurs de consommation de carburant et données de navigation</td>
+<td>capteurs sur les neuf navires ; données transmises à terre à chaque escale</td>
+<td>armement ; administrative et financière</td>
+<td>12 mois, pose pendant les arrêts techniques d'hiver</td>
+<td>150</td>
+<td>400</td>
+<td>pose avec les constructeurs des systèmes de bord ; aujourd'hui, la consommation n'est connue que par les pleins de chaque navire</td>
+</tr>
+<tr class="even">
+<td>P4 – Wifi des passagers sur les vedettes</td>
+<td>accès à internet pour les passagers des trois vedettes rapides</td>
+<td>commerciale et marketing</td>
+<td>6 mois</td>
+<td>40</td>
+<td>150</td>
+<td>traversées de 20 à 35 minutes ; connexion intermittente au large</td>
+</tr>
+<tr class="odd">
+<td>P5 – Application mobile de billets et d'information des voyageurs</td>
+<td>billets sur téléphone, information en temps réel sur les départs</td>
+<td>commerciale et marketing</td>
+<td>9 mois</td>
+<td>350</td>
+<td>250</td>
+<td>utilise les réservations et les billets de la plateforme : suppose ÉTRAVE en service et stabilisée</td>
+</tr>
+<tr class="even">
+<td>P6 – Outil d'IA de prévision de l'affluence</td>
+<td>outil d'apprentissage automatique qui prévoit l'affluence de chaque départ à partir de l'historique des réservations et des embarquements, pour ajuster l'offre et les tarifs</td>
+<td>commerciale et marketing ; exploitation</td>
+<td>9 mois</td>
+<td>250</td>
+<td>200</td>
+<td>suppose au moins deux saisons de données fiables ; le directeur commercial voudrait le lancer dès 2028 « pour remplir les navires hors saison »</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. La grille d'arbitrage proposée par la DSI</strong></p>
+<p>Chaque critère est noté de 1 à 3 ; une note élevée est toujours favorable au projet.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Note 1</th>
+<th>Note 2</th>
+<th>Note 3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contribution à « Cap 2031 »</td>
+<td>indirecte</td>
+<td>sert un objectif du plan</td>
+<td>indispensable à un objectif du plan</td>
+</tr>
+<tr class="even">
+<td>Valeur pour les passagers et le Département</td>
+<td>faible</td>
+<td>visible</td>
+<td>forte et attendue</td>
+</tr>
+<tr class="odd">
+<td>Risque (technique, organisationnel, dépendances)</td>
+<td>élevé</td>
+<td>moyen</td>
+<td>faible</td>
+</tr>
+<tr class="even">
+<td>Urgence</td>
+<td>peut attendre 2030</td>
+<td>à engager avant 2030</td>
+<td>à engager en 2028</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Projet</th>
+<th>Contribution</th>
+<th>Valeur</th>
+<th>Risque</th>
+<th>Urgence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P1 – Plateforme ÉTRAVE</td>
+<td>3</td>
+<td>3</td>
+<td>2</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>P2 – Remplacement de la GMAO</td>
+<td>3</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>P3 – Capteurs de consommation</td>
+<td>3</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>P4 – Wifi des vedettes</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>P5 – Application mobile</td>
+<td>2</td>
+<td>3</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>P6 – Outil d'IA de prévision</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<h3 id="annexe-13--lembarquement-aujourdhui-récit-de-mme-sandrine-courvelle-cheffe-descale-de-port-salvert-octobre-2027">ANNEXE 1.3 – L'embarquement aujourd'hui (récit de Mme Sandrine COURVELLE, cheffe d'escale de Port-Salvert, octobre 2027)</h3>
+<p><strong>A. Un départ un samedi d'août</strong></p>
+<p>« Prenons le samedi 14 août 2027, départ de 9 h 30 pour Quérel sur le transbordeur <em>Ville-de-Quérel</em>. À la pointe du matin, nous devons embarquer 1 200 passagers et 180 véhicules en 40 minutes, sur deux départs rapprochés.</p>
+<ul>
+<li><strong>La réservation.</strong> La plupart des passagers ont réservé sur le site ; les autres au guichet, où l'agent imprime le billet. Le site n'envoie ses réservations au progiciel que la nuit : un passager qui a réservé la veille au soir n'apparaît nulle part le matin. Il nous montre son courriel, et nous le croyons.</li>
+<li><strong>Les résidents.</strong> Pour le tarif des habitants des îles, l'agent regarde la carte de résident et applique le tarif à la main. Nous ne savons pas si la carte est encore valable : le fichier des cartes est tenu dans le progiciel, et personne ne retire les cartes des habitants partis.</li>
+<li><strong>Les véhicules.</strong> Les voitures attendent en file sur le terre-plein. Un agent vérifie le billet de chaque véhicule à la fenêtre, puis colle un carton de couleur sur le pare-brise selon la catégorie.</li>
+<li><strong>Le contrôle.</strong> À la passerelle, six agents lisent les billets avec des terminaux portables. Les terminaux sont chargés à 6 h avec la liste du jour, puis travaillent sans connexion : tout ce qui a été vendu après 6 h est refusé comme « inconnu », et l'agent vérifie à la main.</li>
+<li><strong>La liste.</strong> À la fin, je rapproche la liste imprimée des billets lus, ligne par ligne : quinze minutes par départ. Les passagers sans réservation, achetés au dernier moment au guichet, sont ajoutés au crayon.</li>
+<li><strong>Le comptage.</strong> Je transmets par radio au capitaine le nombre de passagers et de véhicules à bord, compté à la main. Le capitaine veut ce chiffre avant d'appareiller : s'il manque, il attend.</li>
+</ul>
+<p>Le lendemain, le guichet ressaisit dans le progiciel les ventes faites à bord des vedettes la veille, environ 300 billets par jour en été, à partir des tickets de caisse. Jusque-là, personne ne sait exactement combien de passagers ont voyagé. À Quérel, la connexion est intermittente sur le quai, et elle disparaît au large. »</p>
+<p><strong>B. Ce qu'attendent les directions (comité de direction du 4 octobre 2027)</strong></p>
+<ul>
+<li><strong>Mme Nadège FOURCAILLE, directrice de l'exploitation</strong> : « Je veux tenir les 40 minutes d'embarquement en août sans rapprocher de liste à la main, avec un comptage exact, dans les quatre ports, y compris à Quérel quand la connexion tombe. »</li>
+<li><strong>M. Olivier SAMBREVAL, directeur commercial et marketing</strong> : « Je veux voir les places vendues sur tous les canaux au moment où elles le sont, pour ajuster les tarifs hors saison et ne plus vendre deux fois la même place de véhicule. »</li>
+<li><strong>M. Patrice LOUVERGNE, directeur de l'armement</strong> : « Mes capitaines veulent connaître le nombre exact de personnes et de véhicules à bord avant d'appareiller, sans dépendre d'un appel radio. »</li>
+</ul>
+<h3 id="annexe-14--le-projet-étrave-note-de-cadrage-et-planning-proposés-par-quintrelle-intégration-novembre-2027">ANNEXE 1.4 – Le projet ÉTRAVE (note de cadrage et planning proposés par QUINTRELLE Intégration, novembre 2027)</h3>
+<p><strong>A. Le cadrage</strong></p>
+<ul>
+<li><strong>Objet</strong> : remplacer le progiciel de 2009, le transfert de nuit du site et les listes imprimées par une plateforme unique, en ligne sur abonnement, qui gère les réservations, la billetterie dans les quatre ports et à bord, et le contrôle à l'embarquement, avec un mode hors connexion pour les terminaux.</li>
+<li><strong>Rôles</strong> : la directrice de l'exploitation est maître d'ouvrage ; la DSI pilote le projet avec QUINTRELLE Intégration, intégrateur au forfait.</li>
+<li><strong>Démarrage</strong> : lundi 3 janvier 2028. <strong>Gel des changements</strong> : du jeudi 15 juin au vendredi 15 septembre 2028, la direction de l'exploitation interdit toute mise en service touchant la billetterie ou l'embarquement.</li>
+<li><strong>Équipe de recette</strong> : une seule équipe, composée d'agents d'escale référents et de deux personnes de la DSI. Elle conduit la recette puis l'essai sur la ligne entre les îles : l'essai ne commence qu'à la fin de la recette.</li>
+<li><strong>Aucun plan qualité</strong> n'est encore rédigé. QUINTRELLE Intégration propose de conduire la recette « sur ses propres jeux d'essai, dans ses locaux », puis de basculer les quatre ports le même jour.</li>
+</ul>
+<p><strong>B. Les tâches</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Tâche</th>
+<th>Contenu</th>
+<th>Durée (semaines)</th>
+<th>Antériorités</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>Cadrage et conception détaillée</td>
+<td>4</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>Paramétrage de la plateforme (lignes, tarifs, catégories, droits des agents)</td>
+<td>9</td>
+<td>A</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>Reprise des données (clients, cartes de résident, réservations à venir)</td>
+<td>6</td>
+<td>A</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>Interfaces avec la comptabilité et avec le site de réservation</td>
+<td>11</td>
+<td>A</td>
+</tr>
+<tr class="odd">
+<td>E</td>
+<td>Équipement des quatre ports (terminaux remplacés, bornes, couverture du réseau sur les quais)</td>
+<td>6</td>
+<td>A</td>
+</tr>
+<tr class="even">
+<td>F</td>
+<td>Recette</td>
+<td>4</td>
+<td>B, C, D</td>
+</tr>
+<tr class="odd">
+<td>G</td>
+<td>Essai sur la ligne entre Quérel et Sablonne</td>
+<td>3</td>
+<td>E, F</td>
+</tr>
+<tr class="even">
+<td>H</td>
+<td>Formation des agents des ports et des agents de bord</td>
+<td>2</td>
+<td>F</td>
+</tr>
+<tr class="odd">
+<td>I</td>
+<td>Bascule des quatre ports et arrêt du progiciel de 2009</td>
+<td>3</td>
+<td>G, H</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conventions de calcul.</strong> Les dates sont exprimées en semaines écoulées depuis le démarrage (date 0 : lundi 3 janvier 2028). Une tâche commence dès que toutes ses antériorités sont achevées ; une tâche de d semaines commencée à la date t s'achève à la date t + d. La semaine n est la n-ième semaine du projet : la semaine 1 commence le lundi 3 janvier 2028 ; la semaine 23 va du lundi 5 au vendredi 9 juin 2028 ; la semaine 24, du lundi 12 au vendredi 16 juin, contient le premier jour du gel. Pour être mise en service avant le gel, la bascule doit donc être achevée à la date 23 au plus tard (fin de la semaine 23).</p>
+<p><strong>C. Les points de vigilance</strong></p>
+<ul>
+<li><strong>Le progiciel de 2009</strong> doit être arrêté à la bascule : son éditeur régional ne le fait plus évoluer, et seule l'ESN régionale qui le maintient en régie en connaît les traitements.</li>
+<li><strong>Les données des résidents</strong> sont mal tenues : le progiciel compte 9 400 cartes de résident actives pour 7 100 habitants permanents à Quérel et à Sablonne (doublons, cartes des habitants partis, adresses anciennes).</li>
+<li><strong>Le Département</strong> a annoncé de nouvelles catégories tarifaires pour 2029 et souhaite recevoir chaque mois des statistiques de fréquentation par ligne.</li>
+<li><strong>Les terminaux</strong> : 40 des 90 terminaux d'embarquement ne peuvent pas lire les nouveaux billets ; ils sont remplacés dans la tâche E.</li>
+<li><strong>Les accès des agents</strong> : dans chaque port, les agents des guichets partagent un même identifiant ; les saisonniers reçoivent cet identifiant en avril et le gardent après leur départ. La plateforme contiendra les données de 400 000 clients, dont les habitants des îles.</li>
+</ul>
+<p><strong>D. Deux pistes évoquées pour tenir la date</strong></p>
+<ul>
+<li><strong>Piste 1 (QUINTRELLE Intégration)</strong> : renforcer son équipe de paramétrage ; la tâche B passerait de 9 à 7 semaines, moyennant un supplément de prix.</li>
+<li><strong>Piste 2 (DSI)</strong> : avant le gel, ne réaliser que l'interface avec le site de réservation (7 semaines au lieu de 11 pour la tâche D) ; l'interface avec la comptabilité (4 semaines) serait réalisée après le gel. Pendant l'été 2028, les ventes de la plateforme seraient transmises à la comptabilité par un fichier quotidien, contrôlé par la direction administrative et financière.</li>
+</ul>
+<h3 id="annexe-15--le-contrat-de-maintenance-de-la-plateforme-points-saillants-du-projet-de-contrat-de-quintrelle-intégration-novembre-2027">ANNEXE 1.5 – Le contrat de maintenance de la plateforme (points saillants du projet de contrat de QUINTRELLE Intégration, novembre 2027)</h3>
+<p><strong>A. Le projet de contrat</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Thème</th>
+<th>Ce que prévoit le projet de contrat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Objet et durée</td>
+<td>maintenance applicative de la plateforme ÉTRAVE à partir de la bascule, pour trois ans : correction des anomalies du paramétrage et des interfaces, évolutions demandées par la compagnie, assistance aux agents de la compagnie, relation avec l'éditeur de la plateforme ; redevance annuelle forfaitaire</td>
+</tr>
+<tr class="even">
+<td>Niveaux de service</td>
+<td>identiques toute l'année : service ouvert les jours ouvrés, de 9 h à 18 h ; prise en charge d'une anomalie bloquante en quatre heures ouvrées ; correction « dans les meilleurs délais » ; aucun engagement de délai de rétablissement ; les niveaux sont mesurés par un rapport trimestriel de l'ESN</td>
+</tr>
+<tr class="odd">
+<td>Responsabilité et pénalités</td>
+<td>responsabilité de l'ESN limitée au montant d'un mois de redevance ; pénalités de retard plafonnées à 2 % de la redevance annuelle ; pertes de recettes de la compagnie exclues</td>
+</tr>
+<tr class="even">
+<td>Confidentialité</td>
+<td>« Les parties s'engagent à garder confidentielles les informations échangées dans le cadre du contrat. »</td>
+</tr>
+<tr class="odd">
+<td>Données</td>
+<td>pour l'assistance et les corrections, les équipes de l'ESN accèdent aux données de la plateforme (nom, adresse, courriel, téléphone et réservations des clients ; numéro de carte de résident des habitants des îles ; immatriculation des véhicules), depuis son centre de services ou depuis celui de ses partenaires ; aucune clause ne porte sur le traitement de ces données personnelles</td>
+</tr>
+<tr class="even">
+<td>Suivi</td>
+<td>aucune instance de suivi, aucun indicateur ; « un point annuel peut être organisé à la demande de l'une des parties »</td>
+</tr>
+<tr class="odd">
+<td>Audit</td>
+<td>aucune clause</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Les positions des directions</strong></p>
+<ul>
+<li><strong>Mme Nadège FOURCAILLE, directrice de l'exploitation</strong> : « En été, nos départs s'échelonnent de 6 h à 22 h, sept jours sur sept. Si les terminaux ne lisent plus les billets un samedi à 7 h, ce sont 1 200 passagers sur le quai : je ne peux pas attendre lundi 9 h. »</li>
+<li><strong>Mme Corinne BALMONTE, directrice administrative et financière</strong> : « Une assistance de 6 h à 22 h toute l'année coûterait cher pour rien : l'hiver, les départs sont deux fois moins nombreux. Et une pénalité plafonnée à 2 % de la redevance n'incite personne à se presser. »</li>
+</ul>
+<h3 id="annexe-16--les-savoir-faire-des-équipages-note-de-m-patrice-louvergne-directeur-de-larmement-et-témoignages-de-deux-chefs-mécaniciens-novembre-2027">ANNEXE 1.6 – Les savoir-faire des équipages (note de M. Patrice LOUVERGNE, directeur de l'armement, et témoignages de deux chefs mécaniciens, novembre 2027)</h3>
+<p><strong>A. La note du directeur de l'armement</strong></p>
+<ul>
+<li>La compagnie compte 24 officiers mécaniciens ; 8 d'entre eux partiront à la retraite d'ici 2031, dont les chefs mécaniciens des deux plus anciens transbordeurs.</li>
+<li>Chaque navire a deux équipages, qui se relaient par semaine : 18 équipages pour neuf navires. Les saisonniers renforcent les équipages d'avril à septembre.</li>
+<li>À bord, les procédures des moteurs et des installations sont des classeurs papier, en partie périmés. Les constructeurs fournissent leurs manuels, en anglais pour la plupart.</li>
+<li>La GMAO enregistre les interventions (date, équipement, pièces, durée), mais pas la façon dont une panne a été diagnostiquée et réparée.</li>
+<li>La connexion est intermittente au large ; à quai, à Port-Salvert, le réseau mobile et le wifi du port sont disponibles.</li>
+<li>L'atelier de maintenance à terre (35 personnes) prépare les arrêts techniques d'hiver ; il échange avec les bords surtout par téléphone.</li>
+</ul>
+<p><strong>B. Témoignage de M. Roland FAVERGEAT, chef mécanicien du transbordeur <em>Ville-de-Quérel</em>, 34 ans de métier</strong></p>
+<p>« Ce que je sais, je l'ai appris d'un ancien, en salle des machines, et je l'ai noté dans mes carnets. Il y en a douze, à mon nom. Les pannes qui reviennent, je les règle de mémoire : le bruit, l'odeur, la température, je sais ce que ça veut dire sur ce moteur-là. Quand l'autre équipage a un souci, il m'appelle chez moi. Quand je partirai, en 2029, les carnets partiront avec moi : ils sont écrits pour moi. »</p>
+<p><strong>C. Témoignage de M. Kévin MALAPERT, chef mécanicien du transbordeur <em>Pointe-de-Sablonne</em>, 9 ans de métier</strong></p>
+<p>« L'an dernier, nous avons eu sur un groupe électrogène une panne que le <em>Ville-de-Quérel</em> avait eue trois ans plus tôt. Personne ne le savait chez nous : nous avons perdu une demi-journée, et j'ai fini par appeler Roland. Entre bords, tout passe par le téléphone. Les marins se parlent, ils n'écrivent pas : en mer, on n'a pas le temps de remplir des écrans, et on se méfie des outils "du bureau", qui demandent un réseau qu'on n'a pas au large. Si on nous impose un logiciel de plus, il restera vide. »</p>
+<h3 id="annexe-17--repères-au-31122026">ANNEXE 1.7 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Schéma directeur et portefeuille de projets</td>
+<td>notions de cours</td>
+<td>le schéma directeur planifie l'évolution du système d'information sur trois à cinq ans, à partir de la stratégie : diagnostic, orientations, cible, plan d'actions, pilotage ; le portefeuille de projets est arbitré selon la valeur, le risque et le coût</td>
+</tr>
+<tr class="even">
+<td>Comités du système d'information</td>
+<td>notions de cours</td>
+<td>comité stratégique du système d'information, comité d'arbitrage du portefeuille, comité de pilotage d'un projet, comités de la relation avec un prestataire</td>
+</tr>
+<tr class="odd">
+<td>Processus métier</td>
+<td>notion de cours</td>
+<td>enchaînement d'activités réalisées par plusieurs acteurs, déclenché par un événement et qui produit un résultat pour un client du processus</td>
+</tr>
+<tr class="even">
+<td>Réseau des tâches</td>
+<td>notions de cours</td>
+<td>dates au plus tôt et au plus tard, marge totale (date au plus tard moins date au plus tôt), chemin critique : suite de tâches sans marge, dont tout retard retarde la fin du projet</td>
+</tr>
+<tr class="odd">
+<td>Cahier des charges, risques et plan qualité</td>
+<td>notions de cours</td>
+<td>exigences fonctionnelles et techniques vérifiables ; risques de maintenance, d'évolutivité et de sécurité ; plan qualité : exigences, organisation, contrôles et critères d'acceptation ; recette et procès-verbal</td>
+</tr>
+<tr class="even">
+<td>Niveaux de service et clauses d'un contrat de prestation</td>
+<td>notions de cours</td>
+<td>engagement de service mesurable (horaires, délais de prise en charge et de rétablissement), pénalités, responsabilité, confidentialité, audit</td>
+</tr>
+<tr class="odd">
+<td>Protection des données personnelles</td>
+<td>Règlement (UE) 2016/679 du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel (RGPD), applicable depuis le 25 mai 2018</td>
+<td>lorsqu'un prestataire traite des données personnelles pour le compte d'une organisation, un contrat fixe ses obligations : traitement sur instructions, confidentialité, sécurité, recours à d'autres sous-traitants, sort des données en fin de contrat</td>
+</tr>
+<tr class="even">
+<td>Gestion des connaissances</td>
+<td>notions de cours</td>
+<td>identifier, capter, stocker, diffuser, mettre à jour les savoirs ; outils : gestion électronique des documents (GED), wiki, forum, base de connaissances, communauté de pratique</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Le plan « Cap 2031 » attend beaucoup du système d'information : une qualité de service mesurée, un embarquement fluide, des navires qui consomment moins, des savoir-faire qui ne partent pas avec leurs détenteurs. Or la compagnie n'a ni schéma directeur ni instance d'arbitrage, l'embarquement repose sur des listes imprimées et des comptages à la main, le projet ÉTRAVE doit être mis en service avant le gel de l'été, son contrat de maintenance est rédigé par l'ESN, et le savoir des mécaniciens tient dans des carnets personnels. Mme LANDREVIC vous demande de construire le schéma directeur et sa gouvernance, d'analyser l'embarquement et d'en tirer les exigences de la plateforme, de planifier et de sécuriser le projet ÉTRAVE et sa maintenance, puis de proposer un dispositif de gestion des savoir-faire des équipages. Vous mobiliserez pour cela les annexes 1.1 à 1.7 ainsi que vos connaissances professionnelles.</p>
+<p><strong>1.1 – Le schéma directeur et le portefeuille de projets (3 points)</strong></p>
+<p>a) Présentez les étapes d'une démarche de schéma directeur du système d'information, en précisant pour chacune ce qu'elle produirait chez ALCYRANE Traversées.</p>
+<p>b) Classez, à partir de la grille de l'annexe 1.2, les six projets candidats, puis répartissez-les en deux vagues, 2028-2029 et 2030-2031, en justifiant chaque choix par un objectif de « Cap 2031 », une dépendance ou la capacité de la DSI. Appréciez en particulier la place de l'outil d'IA de prévision de l'affluence. Aucun chiffrage supplémentaire n'est demandé.</p>
+<p><strong>1.2 – La gouvernance du schéma directeur et son tableau de bord (2 points)</strong></p>
+<p>a) Proposez la gouvernance du schéma directeur : composition, rôle et fréquence du comité qui le pilote, en montrant comment il associe les directions métiers, dont la direction de l'armement.</p>
+<p>b) Proposez trois indicateurs du tableau de bord du schéma directeur, dont un de durabilité, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe.</p>
+<p><strong>1.3 – Le processus d'embarquement et les exigences de la plateforme (1,5 point)</strong></p>
+<p>a) Après avoir défini un processus métier, relevez, à partir de l'annexe 1.3, trois faiblesses du processus d'embarquement actuel, avec leurs effets, puis montrez comment la plateforme ÉTRAVE peut le rationaliser.</p>
+<p>b) Traduisez les attentes de l'annexe 1.3 en quatre exigences du cahier des charges de la plateforme, deux fonctionnelles et deux techniques, chacune mesurable. Aucune architecture technique détaillée n'est demandée.</p>
+<p><strong>1.4 – Le réseau des tâches du projet ÉTRAVE (2 points)</strong></p>
+<p>Établissez, à partir de l'annexe 1.4, le réseau des tâches du projet : dates au plus tôt et au plus tard, marges totales et chemin critique. Indiquez si la bascule peut être achevée avant le gel du 15 juin 2028, puis proposez, à partir des pistes de l'annexe 1.4 D, le moyen de tenir cette date, avec ses conséquences.</p>
+<p><strong>1.5 – Les risques et le plan qualité du projet ÉTRAVE (1,5 point)</strong></p>
+<p>a) Identifiez trois risques du projet, un risque de maintenance, un risque d'évolutivité et un risque de sécurité, chacun appuyé sur un fait de l'annexe 1.4 et assorti d'une mesure.</p>
+<p>b) Proposez trois dispositions du plan qualité adaptées à une mise en service juste avant la saison, et indiquez comment leur application sera contrôlée.</p>
+<p><strong>1.6 – Le contrat de maintenance de la plateforme et la relation avec QUINTRELLE Intégration (2 points)</strong></p>
+<p>a) Appréciez, à partir de l'annexe 1.5, le projet de contrat de maintenance au regard des besoins de la compagnie sur quatre points : les niveaux de service, la responsabilité et les pénalités, la confidentialité, et le traitement des données des passagers et des résidents par l'ESN. Proposez pour chacun la modification à obtenir. Aucune rédaction juridique des clauses ni aucune procédure de choix d'un prestataire n'est attendue.</p>
+<p>b) Proposez la gouvernance de la relation avec QUINTRELLE Intégration : les instances de suivi, trois indicateurs de suivi, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe, et une clause d'audit.</p>
+<p><strong>1.7 – Les savoir-faire des équipages (2 points)</strong></p>
+<p>a) Proposez, à partir de l'annexe 1.6, l'architecture fonctionnelle d'un dispositif de gestion des savoir-faire techniques des équipages, en montrant comment il s'intègre à la GED, à un wiki, à un forum entre navires et à la GMAO, et comment il reste consultable à bord sans connexion.</p>
+<p>b) Proposez trois leviers d'appropriation de ce dispositif adaptés à des marins. La gestion des compétences n'est pas à traiter.</p>
+<hr />
+<h2 id="dossier-2--organiser-et-exploiter-les-données-des-traversées-du-fret-et-des-navires-13-points">DOSSIER 2 – ORGANISER ET EXPLOITER LES DONNÉES DES TRAVERSÉES, DU FRET ET DES NAVIRES (13 points)</h2>
+<h3 id="annexe-21--les-traversées-et-les-réservations-note-de-m-arnaud-tesselin-responsable-de-la-dsi-novembre-2027">ANNEXE 2.1 – Les traversées et les réservations (note de M. Arnaud TESSELIN, responsable de la DSI, novembre 2027)</h3>
+<p><strong>A. Pourquoi modéliser ces données maintenant</strong></p>
+<ul>
+<li>Les données des traversées et des réservations sont dispersées : les réservations sont dans le progiciel de 2009, les heures de départ dans les journaux de bord et dans un tableur de la direction de l'exploitation, les capacités des navires dans un tableur de la direction de l'armement.</li>
+<li>Le progiciel enregistre une réservation comme une ligne unique : une seule catégorie de passagers et un seul véhicule par réservation. Une famille de deux adultes et deux enfants, avec une voiture et une caravane, doit faire deux réservations, et les guichets contournent la règle en notant le reste dans un commentaire.</li>
+<li>Les cartes de résident sont saisies dans une table à part, sans lien avec le client qui réserve : le guichet ne peut pas vérifier qu'une réservation au tarif des résidents a été faite par un titulaire d'une carte valable.</li>
+<li>La plateforme ÉTRAVE reprendra ces données en 2028. La DSI veut disposer d'un modèle des données validé par les directions métiers avant la reprise.</li>
+</ul>
+<p><strong>B. Les règles de gestion</strong></p>
+<ul>
+<li><strong>RG1</strong> – Une ligne est identifiée par un code ; on connaît son port de départ, son port d'arrivée, la durée prévue de la traversée et son régime d'exploitation (délégation de service public ou aux risques de la compagnie). Les ports ne sont décrits que par leur nom.</li>
+<li><strong>RG2</strong> – Un navire est identifié par un code ; on connaît son nom, son type (transbordeur, vedette rapide, caboteur de fret), sa capacité en passagers et sa capacité en véhicules.</li>
+<li><strong>RG3</strong> – Une traversée est le départ d'un navire sur une ligne à une date et à une heure prévues ; elle est identifiée par un numéro et on enregistre son heure réelle de départ. Une traversée est assurée par un seul navire, sur une seule ligne. Un navire peut n'assurer aucune traversée de passagers (caboteurs de fret, navire en arrêt technique) ; une ligne saisonnière peut n'avoir encore aucune traversée programmée.</li>
+<li><strong>RG4</strong> – Un client est identifié par un numéro ; on connaît son nom, son prénom, son adresse, sa commune, son courriel et son téléphone. Un client peut être titulaire d'une carte de résident, dont on connaît le numéro et la date de fin de validité.</li>
+<li><strong>RG5</strong> – Une réservation est identifiée par un numéro ; on connaît sa date et son canal (site ou guichet). Elle est faite par un seul client et porte sur une seule traversée : un aller-retour donne lieu à deux réservations. Un client a fait au moins une réservation ; une traversée peut n'avoir encore aucune réservation.</li>
+<li><strong>RG6</strong> – Une catégorie tarifaire est identifiée par un code ; on connaît son libellé (résident, adulte, enfant…) et le justificatif exigé, le cas échéant. Une réservation comprend des passagers d'une ou de plusieurs catégories ; pour chaque catégorie, on connaît le nombre de passagers. Une catégorie peut n'avoir encore aucune réservation, par exemple quand le Département en crée une nouvelle.</li>
+<li><strong>RG7</strong> – Un véhicule est identifié par son immatriculation ; on connaît son type (voiture, camping-car, utilitaire, deux-roues, caravane) et sa longueur. Une réservation comprend, le cas échéant, un ou plusieurs véhicules ; un même véhicule peut figurer dans plusieurs réservations, du même client ou de clients différents.</li>
+</ul>
+<p>Les tarifs, qui dépendent de la ligne, de la saison et de la catégorie, les paiements et l'embarquement ne sont pas à modéliser.</p>
+<h3 id="annexe-22--les-données-attendues-par-le-département-note-de-mme-nadège-fourcaille-directrice-de-lexploitation-et-extrait-dun-courrier-du-département-octobre-2027">ANNEXE 2.2 – Les données attendues par le Département (note de Mme Nadège FOURCAILLE, directrice de l'exploitation, et extrait d'un courrier du Département, octobre 2027)</h3>
+<p><strong>A. La note de la directrice de l'exploitation</strong></p>
+<ul>
+<li><strong>Ce que nous envoyons.</strong> Chaque mois, mon assistante envoie au Département, par courriel, quatre tableurs : la fréquentation par ligne et par mois (passagers et véhicules), la ponctualité par ligne, les réservations des résidents par île et les incidents (départs annulés, avaries, passagers débarqués pour malaise). Elle les prépare à la main, en deux jours, à partir de plusieurs sources ; chaque tableur a sa propre présentation, qui a changé trois fois depuis 2022.</li>
+<li><strong>Trois sources, trois chiffres.</strong> Pour la ligne Port-Salvert – Quérel en juillet 2026 :</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Passagers de juillet 2026</th>
+<th>Ce qui est compté</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Progiciel de réservation et de billetterie</td>
+<td>110 000</td>
+<td>billets vendus dans le mois, à la date de la vente ; un aller-retour compte pour un billet</td>
+</tr>
+<tr class="even">
+<td>Listes d'embarquement</td>
+<td>125 000</td>
+<td>passagers embarqués, à la date du voyage ; un aller-retour compte pour deux passages</td>
+</tr>
+<tr class="odd">
+<td>Rapport transmis au Département</td>
+<td>118 000</td>
+<td>chiffre du progiciel, augmenté des billets vendus à bord des vedettes, ressaisis le lendemain à partir des tickets des caisses à bord</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Trois définitions du retard.</strong> La direction de l'exploitation compte en retard, depuis mai 2026, tout départ parti plus de 10 minutes après l'heure prévue (15 minutes auparavant) ; la direction de l'armement retient l'heure à laquelle les amarres sont larguées, et un seuil de 15 minutes ; le rapport mensuel au Département a gardé le seuil de 15 minutes et l'heure de fermeture de la rampe des véhicules. Pour la ligne Port-Salvert – Quérel en juillet 2026, la ponctualité est de 75 %, 82 % ou 85 % selon la définition.</li>
+<li><strong>Les départs annulés</strong> ne figurent dans aucun calcul de ponctualité : un départ annulé n'est ni à l'heure ni en retard.</li>
+<li><strong>Le Département s'interroge</strong> : en 2027, il a relevé dans nos rapports trois chiffres différents pour la fréquentation d'un même mois, et nous demande de les expliquer.</li>
+</ul>
+<p><strong>B. Extrait du courrier du service des mobilités du Département (septembre 2027)</strong></p>
+<p>« À compter du 1er juillet 2028, le Département souhaite ne plus recevoir de tableurs par courriel. Il demande :</p>
+<ul>
+<li>un accès à vos données de fréquentation, de ponctualité, de réservations des résidents et d'incidents par une interface de programmation (API), qui lui permette de les interroger à tout moment, au jour le jour, sans intervention de vos services ;</li>
+<li>un fichier mensuel de ces mêmes données dans un format ouvert, documenté, que le Département publiera sur son portail de données ouvertes ;</li>
+<li>des définitions écrites de chaque donnée transmise, identiques d'un mois à l'autre ;</li>
+<li>aucune donnée nominative : les réservations des résidents sont transmises en nombres, par île et par mois. »</li>
+</ul>
+<p>La plateforme ÉTRAVE doit être mise en service en 2028 ; son éditeur indique qu'elle « dispose d'API ».</p>
+<h3 id="annexe-23--les-retards-au-départ-en-2026-tableaux-de-la-direction-de-lexploitation-octobre-2027">ANNEXE 2.3 – Les retards au départ en 2026 (tableaux de la direction de l'exploitation, octobre 2027)</h3>
+<p>Conventions : depuis mai 2026, un départ est <strong>en retard</strong> s'il part plus de 10 minutes après l'heure prévue publiée (voir E pour les mois précédents). Hiver : janvier à mars, novembre et décembre ; intersaison : avril, mai et octobre ; été : juin à septembre. Chiffres arrondis.</p>
+<p><strong>A. Départs et retards par ligne</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Ligne</th>
+<th>Navires</th>
+<th>Départs</th>
+<th>Retards de plus de 10 minutes</th>
+<th>Part des départs en retard</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Port-Salvert – Quérel</td>
+<td>transbordeurs, vedettes</td>
+<td>6 000</td>
+<td>1 500</td>
+<td>25 %</td>
+</tr>
+<tr class="even">
+<td>Port-Salvert – Sablonne</td>
+<td>transbordeurs, vedettes</td>
+<td>4 000</td>
+<td>400</td>
+<td>10 %</td>
+</tr>
+<tr class="odd">
+<td>Quérel – Sablonne</td>
+<td>vedettes</td>
+<td>4 000</td>
+<td>200</td>
+<td>5 %</td>
+</tr>
+<tr class="even">
+<td>Port-Salvert – Morlenne (avril à septembre)</td>
+<td>vedettes</td>
+<td>2 000</td>
+<td>300</td>
+<td>15 %</td>
+</tr>
+<tr class="odd">
+<td><strong>Ensemble</strong></td>
+<td></td>
+<td><strong>16 000</strong></td>
+<td><strong>2 400</strong></td>
+<td><strong>15 %</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Départs et retards par période</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Période</th>
+<th>Départs</th>
+<th>Retards de plus de 10 minutes</th>
+<th>Part des départs en retard</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hiver</td>
+<td>4 000</td>
+<td>400</td>
+<td>10 %</td>
+</tr>
+<tr class="even">
+<td>Intersaison</td>
+<td>4 000</td>
+<td>200</td>
+<td>5 %</td>
+</tr>
+<tr class="odd">
+<td>Été</td>
+<td>8 000</td>
+<td>1 800</td>
+<td>22,5 %</td>
+</tr>
+<tr class="even">
+<td><strong>Ensemble</strong></td>
+<td><strong>16 000</strong></td>
+<td><strong>2 400</strong></td>
+<td><strong>15 %</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Causes des retards (part des retards de chaque période)</strong></p>
+<p>La cause est choisie par le capitaine dans une liste de quatre rubriques, sans obligation de la renseigner ; une seule cause par retard.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Cause</th>
+<th>Hiver</th>
+<th>Intersaison</th>
+<th>Été</th>
+<th>Ensemble de l'année</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Embarquement des véhicules</td>
+<td>10 %</td>
+<td>20 %</td>
+<td>55 %</td>
+<td>environ 45 %</td>
+</tr>
+<tr class="even">
+<td>Météo et marée</td>
+<td>60 %</td>
+<td>40 %</td>
+<td>10 %</td>
+<td>environ 20 %</td>
+</tr>
+<tr class="odd">
+<td>Attente d'une correspondance (train ou car à Port-Salvert, vedette entre les îles)</td>
+<td>10 %</td>
+<td>20 %</td>
+<td>15 %</td>
+<td>environ 15 %</td>
+</tr>
+<tr class="even">
+<td>Avarie</td>
+<td>10 %</td>
+<td>10 %</td>
+<td>10 %</td>
+<td>10 %</td>
+</tr>
+<tr class="odd">
+<td>Cause non renseignée</td>
+<td>10 %</td>
+<td>10 %</td>
+<td>10 %</td>
+<td>10 %</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. L'embarquement des véhicules en été (transbordeurs, ligne Port-Salvert – Quérel)</strong></p>
+<p>Le temps prévu pour l'embarquement est de 40 minutes avant l'heure de départ.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Véhicules embarqués</th>
+<th>Durée moyenne d'embarquement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>moins de 60</td>
+<td>25 min</td>
+</tr>
+<tr class="even">
+<td>de 60 à 120</td>
+<td>35 min</td>
+</tr>
+<tr class="odd">
+<td>plus de 120</td>
+<td>55 min</td>
+</tr>
+</tbody>
+</table>
+<p>Les samedis représentent environ 15 % des départs de l'été et 40 % de ses retards.</p>
+<p><strong>E. Comment ces chiffres sont produits, et ce que l'on en sait</strong></p>
+<ul>
+<li><strong>L'heure réelle de départ</strong> est notée à la main par l'équipage dans le journal de bord, puis recopiée chaque semaine dans un tableur par l'assistante de la direction de l'exploitation. Les heures sont souvent arrondies aux cinq minutes, et environ 5 % des départs n'ont pas d'heure réelle : ils sont comptés à l'heure.</li>
+<li><strong>La définition du retard a changé en mai 2026</strong> : jusqu'en avril, un départ n'était compté en retard qu'au-delà de 15 minutes. Les mois de janvier à avril 2026 n'ont pas été recalculés.</li>
+<li><strong>Les départs annulés ne figurent pas dans les tableaux</strong> : environ 300 en 2026, dont 240 l'hiver pour la météo.</li>
+<li><strong>L'affluence à quai n'est pas mesurée</strong> : on connaît les véhicules embarqués, mais pas le nombre de véhicules arrivés au port ni leur heure d'arrivée.</li>
+<li>Les tableaux sont présentés une fois par an au comité de direction, sans commentaire.</li>
+</ul>
+<p><strong>F. Une affirmation et une proposition (comité de direction du 8 novembre 2027)</strong></p>
+<ul>
+<li><strong>M. Patrice LOUVERGNE, directeur de l'armement</strong> : « Nos retards viennent de la météo, on n'y peut rien. »</li>
+<li><strong>Mme Nadège FOURCAILLE, directrice de l'exploitation</strong> : « Je voudrais prévoir, quelques jours à l'avance, l'affluence de chaque départ des samedis d'été, à partir des réservations, du calendrier des vacances scolaires et des prévisions météo, pour renforcer les équipes à quai et ouvrir l'embarquement plus tôt quand il le faut. Aujourd'hui, je renforce au jugé. »</li>
+</ul>
+<h3 id="annexe-24--les-données-des-passagers-note-de-mme-agnès-percheran-déléguée-à-la-protection-des-données-et-deux-demandes-reçues-novembre-2027">ANNEXE 2.4 – Les données des passagers (note de Mme Agnès PERCHERAN, déléguée à la protection des données, et deux demandes reçues, novembre 2027)</h3>
+<p><strong>A. La note de la déléguée à la protection des données</strong></p>
+<ul>
+<li><strong>Ce que nous collectons.</strong> À la réservation : nom, prénom, adresse, commune, courriel et téléphone du client, nombre de passagers par catégorie, immatriculation des véhicules. Pour la carte de résident : une copie d'un justificatif de domicile, conservée sur papier dans les guichets et numérisée dans le progiciel depuis 2019. À l'embarquement : la liste des passagers à bord de chaque départ, imprimée et rangée dans des cartons au siège.</li>
+<li><strong>Combien de temps.</strong> Aucune durée de conservation n'est fixée. Le progiciel contient les données d'environ 400 000 clients, dont les premières réservations remontent à 2009 ; les listes de passagers à bord sont conservées depuis 2009 ; aucune donnée n'a jamais été supprimée, même celles des clients qui n'ont plus voyagé depuis dix ans ou des habitants partis des îles.</li>
+<li><strong>Où elles sont.</strong> Outre le progiciel, chaque port tient ses propres tableurs (clients habitués, résidents, réclamations), copiés sur des clés USB pour être échangés entre guichets ; le site de réservation garde une copie des réservations ; le Département reçoit des tableaux sans nom.</li>
+<li><strong>Ce que l'on en fait.</strong> Les données servent à vendre les billets, à embarquer les passagers et à établir les rapports au Département. Depuis 2024, la direction commerciale et marketing envoie aussi une lettre d'information à tous les clients dont elle a l'adresse électronique.</li>
+</ul>
+<p><strong>B. Première demande : l'office de tourisme de l'île de Quérel (courriel de Mme Laure OURSELLE, directrice, octobre 2027)</strong></p>
+<p>« Pour mieux connaître nos visiteurs et préparer la saison 2028, pourriez-vous nous transmettre le fichier de vos clients non résidents qui sont venus à Quérel en 2026 et en 2027 : nom, adresse, commune d'origine, courriel, dates de séjour ? Nous leur enverrions un questionnaire de satisfaction et notre programme d'animations. »</p>
+<p><strong>C. Seconde demande : l'offre de VENDRALIS Audiences (société de marketing fictive, courrier de novembre 2027)</strong></p>
+<p>« Nous vous proposons de racheter votre fichier de clients (nom, adresse, courriel, téléphone, historique de voyages, véhicules) pour 80 k€. Nous le revendrions, par segments, à des loueurs de vacances, à des concessionnaires automobiles et à des assureurs. »</p>
+<p><strong>D. Extraits du comité de direction du 8 novembre 2027</strong></p>
+<ul>
+<li><strong>M. Olivier SAMBREVAL, directeur commercial et marketing</strong> : « L'office de tourisme est un partenaire : l'aider, c'est remplir nos navires. Quant aux 80 k€, c'est de l'argent facile. »</li>
+<li><strong>Mme Corinne BALMONTE, directrice administrative et financière</strong> : « 80 k€, c'est moins de deux millièmes de nos recettes passagers. »</li>
+<li><strong>Mme Agnès PERCHERAN, déléguée à la protection des données</strong> : « Nos clients nous ont donné leurs coordonnées pour voyager, pas pour recevoir des offres de concessionnaires. Et beaucoup d'habitants des îles sont dans ce fichier. »</li>
+</ul>
+<h3 id="annexe-25--un-registre-partagé-pour-le-fret-des-îles-proposition-de-m-thierry-vaucherand-directeur-du-port-de-port-salvert-et-données-de-la-compagnie-octobre-2027">ANNEXE 2.5 – Un registre partagé pour le fret des îles (proposition de M. Thierry VAUCHERAND, directeur du port de Port-Salvert, et données de la compagnie, octobre 2027)</h3>
+<p><strong>A. Le fret aujourd'hui</strong></p>
+<ul>
+<li>En 2026, la compagnie a transporté environ 60 000 envois (palettes, colis, matériaux, produits frais) vers les îles, sur ses deux caboteurs et à bord des transbordeurs, dans des camions.</li>
+<li>Un envoi passe par quatre mains : le transporteur routier qui le prend en charge sur le continent, le port de Port-Salvert qui le stocke sur le terre-plein, la compagnie qui l'embarque, et le commerçant ou l'artisan de l'île qui le reçoit. Chacun tient ses propres documents : un bordereau papier en trois exemplaires, signé à chaque étape, et les tableurs de chacun.</li>
+<li>En 2026, environ 900 envois ont fait l'objet d'un litige, soit 1,5 % des envois : 300 envois perdus ou retrouvés après plusieurs jours, 450 livraisons contestées (« nous n'avons jamais reçu la palette », « elle est arrivée abîmée »), 150 erreurs de documents. La compagnie a versé environ 200 k€ de dédommagements ; chaque litige demande en moyenne deux heures de recherche dans les bordereaux et les tableurs des quatre acteurs.</li>
+</ul>
+<p><strong>B. La proposition du port</strong></p>
+<p>« Nous proposons de créer un registre distribué à permission, partagé entre la compagnie, le port, les 25 transporteurs routiers qui desservent les îles et les quelque 150 commerçants et artisans destinataires. Chaque étape d'un envoi — prise en charge, dépôt sur le terre-plein, embarquement, débarquement, livraison — y serait inscrite par l'acteur concerné, avec l'heure et une photo ; plus personne ne pourrait modifier après coup ce qui a été inscrit. Les nœuds seraient tenus par le port, la compagnie et deux transporteurs. Les commerçants consulteraient leurs envois et confirmeraient la réception sur un téléphone. »</p>
+<p><strong>C. Les coûts pour la compagnie et l'alternative</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Solution</th>
+<th>Mise en place</th>
+<th>Chaque année ensuite</th>
+<th>Total sur cinq ans</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Registre distribué à permission (part de la compagnie)</td>
+<td>120 k€</td>
+<td>40 k€</td>
+<td>280 k€</td>
+</tr>
+<tr class="even">
+<td>Base de données partagée, hébergée et administrée par le port, accessible aux mêmes acteurs avec des droits par profil, et dont toute modification est conservée dans un journal</td>
+<td>60 k€</td>
+<td>15 k€</td>
+<td>120 k€</td>
+</tr>
+</tbody>
+</table>
+<p>Chaque transporteur paierait en outre 3 k€ par an pour le registre, et 1 k€ par an pour la base partagée ; l'accès serait gratuit pour les commerçants.</p>
+<p><strong>D. L'adhésion des acteurs (enquête du port, septembre 2027)</strong></p>
+<ul>
+<li>8 transporteurs sur 25 se disent favorables. Les trois plus grands, qui assurent environ 60 % des tonnes, hésitent : « Nous ne voulons pas que nos concurrents voient nos volumes et nos clients. »</li>
+<li>Les commerçants interrogés veulent surtout « savoir où est la palette » et « ne plus se disputer sur la signature du bordereau ».</li>
+<li>Un transporteur fait remarquer : « Le port est déjà l'arbitre de nos litiges sur le terre-plein ; nous lui faisons confiance. »</li>
+<li>Une partie des envois est déposée sur le terre-plein la nuit, sans agent du port présent.</li>
+</ul>
+<h3 id="annexe-26--les-données-de-consommation-des-navires-note-de-mme-céline-tardenne-cheffe-mécanicienne-du-transbordeur-ville-de-sablonne-novembre-2027">ANNEXE 2.6 – Les données de consommation des navires (note de Mme Céline TARDENNE, cheffe mécanicienne du transbordeur <em>Ville-de-Sablonne</em>, novembre 2027)</h3>
+<ul>
+<li><strong>Ce qui a été essayé.</strong> De mai à septembre 2027, deux transbordeurs, le <em>Ville-de-Sablonne</em> et le <em>Pointe-de-Sablonne</em>, ont été équipés à titre d'essai de capteurs de débit de carburant prêtés par le constructeur des moteurs, qui les a repris à la fin de l'essai. Depuis, la consommation de chaque navire n'est de nouveau connue que par les pleins.</li>
+<li><strong>Ce que l'on a observé</strong> (traversée Port-Salvert – Quérel d'environ 50 minutes, ordres de grandeur) :</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>Consommation par traversée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vitesse de 14 nœuds, mer calme, charge moyenne</td>
+<td>environ 400 litres</td>
+</tr>
+<tr class="even">
+<td>Vitesse de 12 nœuds, mêmes conditions (traversée plus longue d'environ 8 minutes)</td>
+<td>environ 300 litres</td>
+</tr>
+<tr class="odd">
+<td>Pleine charge (été)</td>
+<td>environ 10 % de plus</td>
+</tr>
+<tr class="even">
+<td>Mer forte</td>
+<td>environ 30 % de plus</td>
+</tr>
+<tr class="odd">
+<td>Départ en retard de 15 minutes, rattrapé en partie en mer</td>
+<td>environ 20 % de plus</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Les capitaines.</strong> Pendant l'essai, sur le même navire, la même ligne et dans des conditions proches, la consommation par traversée va d'environ 300 à 400 litres selon le capitaine : certains accélèrent et freinent plus que d'autres, certains rattrapent systématiquement le retard pris à quai. Aucun capitaine ne connaît sa propre consommation.</li>
+<li><strong>Mon idée.</strong> Un tableau de bord d'éco-navigation à la passerelle, qui montrerait en direct au capitaine sa consommation et la vitesse la plus économe compatible avec l'horaire ; puis des bilans pour l'armement et le comité de direction.</li>
+<li><strong>Les données.</strong> Pendant l'essai, chaque capteur envoyait au siège, chaque seconde, par le réseau mobile, une cinquantaine de mesures (débit, vitesse, régime des moteurs, position, vent…), soit environ 2 Go par navire et par jour ; quand la connexion tombait au large, les envois étaient répétés à l'approche des côtes. Tout est encore stocké sur les serveurs du siège, sans durée de conservation, sur des disques achetés en 2027 pour l'essai. Personne n'a consulté les mesures à la seconde : le constructeur en a tiré, une fois par mois, des moyennes par traversée. Pour les capteurs définitifs, il propose le même réglage.</li>
+<li><strong>Une crainte.</strong> « Si l'on dit aux capitaines qu'ils consomment moins, la direction ajoutera des départs ou demandera d'aller plus vite pour rattraper les retards. »</li>
+</ul>
+<h3 id="annexe-27--repères-au-31122026">ANNEXE 2.7 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Interopérabilité</td>
+<td>notions de cours</td>
+<td>capacité de systèmes différents à échanger des données et à les utiliser sans intervention manuelle, sur les plans technique, syntaxique (formats), sémantique (même sens des données) et organisationnel (responsabilités, règles d'échange) ; une interface de programmation (API) donne un accès programmé et documenté aux données d'un système ; un format ouvert a une spécification publique, utilisable sans dépendre d'un éditeur</td>
+</tr>
+<tr class="even">
+<td>Chaîne de traitement des données et analyse</td>
+<td>notions de cours</td>
+<td>collecte, nettoyage, structuration, analyse, restitution ; l'analyse descriptive dit ce qui s'est passé, l'analyse prédictive estime ce qui se passera à partir de l'historique et de facteurs explicatifs, avec une marge d'erreur</td>
+</tr>
+<tr class="odd">
+<td>Cycle de vie des données</td>
+<td>notions de cours</td>
+<td>création, stockage, usage, archivage, suppression ; à chaque donnée, une durée d'utilité, une durée de conservation et un sort final</td>
+</tr>
+<tr class="even">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>les données à caractère personnel sont collectées pour des finalités déterminées, explicites et légitimes et ne sont pas traitées ensuite d'une manière incompatible avec ces finalités ; elles sont limitées à ce qui est nécessaire (minimisation), conservées pendant une durée limitée et protégées contre la perte et l'accès non autorisé ; le délégué à la protection des données conseille l'organisation et contrôle le respect du règlement ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="odd">
+<td>Registres distribués</td>
+<td>ISO 22739:2024, <em>Chaînes de blocs et technologies de registres distribués – Vocabulaire</em> (2e édition)</td>
+<td>norme de vocabulaire : elle définit les termes du domaine (registre distribué, bloc, nœud, consensus, contrat intelligent, jeton…) ; ce n'est ni une norme d'exigences ni une solution</td>
+</tr>
+<tr class="even">
+<td>Numérique responsable</td>
+<td>notions de cours</td>
+<td>le numérique peut réduire l'empreinte d'une activité (« IT for green »), mais il a sa propre empreinte : fabrication des équipements, réseaux, stockage et traitement des données ; un gain d'efficacité peut accroître l'usage total (effet rebond) ; la sobriété interroge d'abord le besoin</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire-1">Travail à faire</h3>
+<p>Le plan « Cap 2031 » repose sur des données fiables : la ponctualité et la fréquentation que la compagnie doit montrer au Département, l'embarquement de l'été, la consommation de carburant des navires. Or les données des traversées et des réservations sont mal structurées, trois sources donnent trois chiffres, les retards sont mal mesurés et attribués à la météo, les données des passagers ne sont jamais supprimées et suscitent des demandes, le port propose un registre partagé pour le fret, et un essai de capteurs de consommation a produit des données que personne n'a exploitées. Mme LANDREVIC vous demande d'organiser les données des traversées et des réservations, de préparer la transmission des données au Département, d'analyser les retards, d'éclairer les décisions sur les données des passagers et sur le registre du fret, et de proposer l'exploitation des données de consommation. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.7 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – Les données des traversées et des réservations (2,5 points)</strong></p>
+<p>À partir des règles de gestion de l'annexe 2.1 B, établissez le modèle conceptuel des données des traversées et des réservations, puis traduisez-le en modèle logique, en énonçant les règles de passage que vous appliquez. Aucune requête n'est attendue.</p>
+<p><strong>2.2 – Les données transmises au Département (1,5 point)</strong></p>
+<p>a) Après avoir défini l'interopérabilité, montrez, à partir de l'annexe 2.2, ce qu'apportent une interface de programmation (API) et un format ouvert pour transmettre les données au Département, et ce qu'ils ne règlent pas. Le fonctionnement technique des échanges n'est pas à détailler.</p>
+<p>b) Proposez deux mesures qui assurent la cohérence des données entre les sources, dont une définition commune du retard, écrite de façon précise.</p>
+<p><strong>2.3 – L'analyse des retards au départ (3 points)</strong></p>
+<p>a) Décrivez la chaîne de traitement des données qui produit les tableaux des retards, de la collecte à la restitution, en montrant à chaque étape une limite de l'annexe 2.3 E qu'elle doit traiter.</p>
+<p>b) Formulez trois constats argumentés tirés de l'annexe 2.3, puis appréciez l'affirmation de M. LOUVERGNE. Aucun calcul statistique n'est attendu.</p>
+<p>c) Après avoir distingué l'analyse descriptive et l'analyse prédictive, expliquez ce qu'une prévision de l'affluence des samedis d'été apporterait à la directrice de l'exploitation et à quelles conditions. Aucun développement d'algorithme n'est attendu.</p>
+<p>d) Indiquez la représentation visuelle la plus adaptée pour montrer au comité de direction les causes des retards selon la période, et formulez en cinq lignes au plus le diagnostic que vous lui présenteriez.</p>
+<p><strong>2.4 – Les données des passagers (1,5 point)</strong></p>
+<p>a) Décrivez, à partir de l'annexe 2.4, le cycle de vie des données des passagers, de la réservation à la suppression, et relevez deux défaillances.</p>
+<p>b) Appréciez les deux demandes reçues au regard des principes du RGPD rappelés dans l'annexe 2.7 et de la valeur de ces données pour la compagnie, puis proposez une réponse à chacune. Aucune analyse juridique et aucun calcul de valeur ne sont attendus.</p>
+<p><strong>2.5 – Un registre partagé pour le fret des îles (2 points)</strong></p>
+<p>a) Expliquez le fonctionnement d'un registre distribué à permission, puis situez la proposition du port dans la typologie des applications de la chaîne de blocs.</p>
+<p>b) Appréciez, à partir de l'annexe 2.5, la valeur ajoutée, les coûts et les limites du registre face à la base de données partagée hébergée par le port, puis donnez votre recommandation. Aucun développement, aucun contrat intelligent et aucun jeton ne sont attendus.</p>
+<p><strong>2.6 – Les données de consommation des navires (2,5 points)</strong></p>
+<p>a) Montrez, à partir de l'annexe 2.6, comment les données de consommation peuvent servir l'objectif de réduction de 15 % de la consommation par traversée : proposez trois usages, de la passerelle au comité de direction, et décrivez la restitution visuelle destinée aux capitaines.</p>
+<p>b) Appréciez ce dispositif comme levier d'une transition numérique responsable : les gains attendus, l'effet rebond possible, l'empreinte propre des données (fréquence des envois, stockage), puis proposez deux mesures pour la limiter. Aucun calcul d'empreinte n'est attendu.</p>
+<hr />
+<h2 id="dossier-3--piloter-auditer-et-sécuriser-le-système-dinformation-à-terre-comme-à-bord-13-points">DOSSIER 3 – PILOTER, AUDITER ET SÉCURISER LE SYSTÈME D'INFORMATION, À TERRE COMME À BORD (13 points)</h2>
+<h3 id="annexe-31--ce-que-coûtera-la-plateforme-étrave-argumentaire-de-quintrelle-intégration-et-note-de-m-damien-vignardon-contrôleur-de-gestion-novembre-2027">ANNEXE 3.1 – Ce que coûtera la plateforme ÉTRAVE (argumentaire de QUINTRELLE Intégration et note de M. Damien VIGNARDON, contrôleur de gestion, novembre 2027)</h3>
+<p><strong>A. L'argumentaire de QUINTRELLE Intégration (extrait, octobre 2027)</strong></p>
+<p>« Avec ÉTRAVE, ALCYRANE Traversées rentabilise son investissement en deux ans. »</p>
+<table>
+<thead>
+<tr class="header">
+<th>Poste</th>
+<th>Montant (k€)</th>
+<th>Précision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>Coûts</em></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Abonnement à la plateforme ÉTRAVE, versé à son éditeur</td>
+<td>300 par an</td>
+<td>dû dès la signature, en janvier 2028</td>
+</tr>
+<tr class="odd">
+<td>Intégration au forfait par QUINTRELLE Intégration (paramétrage, interfaces, bascule)</td>
+<td>400</td>
+<td>une fois</td>
+</tr>
+<tr class="even">
+<td>40 terminaux d'embarquement, qui remplacent ceux qui ne lisent pas les nouveaux billets, et 10 bornes de vente supplémentaires</td>
+<td>100</td>
+<td>une fois</td>
+</tr>
+<tr class="odd">
+<td><em>Gains annoncés</em></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Cinq agents de guichet en moins, grâce à la vente en ligne et aux bornes (50 k€ par agent, charges comprises)</td>
+<td>250 par an</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Ventes supplémentaires hors saison, grâce à des tarifs ajustés au remplissage de chaque départ</td>
+<td>200 par an</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Fin de la maintenance du progiciel de 2009</td>
+<td>100 par an</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Calcul de l'ESN : « Investissement : 400 + 100 = 500 k€. Gain net : 550 − 300 = 250 k€ par an. L'investissement est remboursé en deux ans. »</p>
+<p><strong>B. La note de M. VIGNARDON à Mme Corinne BALMONTE, directrice administrative et financière</strong></p>
+<p><em>Ce que l'argumentaire ne compte pas</em></p>
+<ul>
+<li>L'abonnement court dès janvier 2028, alors que la plateforme ne sera pas en service avant juin : au moins six mois d'abonnement, soit au moins 150 k€, sans aucun gain.</li>
+<li>Le progiciel de 2009 reste maintenu jusqu'à la bascule : six mois de plus, soit 50 k€.</li>
+<li>La formation : 120 agents des ports et de bord, deux jours chacun, remplacés pendant ce temps : environ 60 k€.</li>
+<li>La reprise et le nettoyage des données des clients et des cartes de résident, hors du forfait : environ 50 k€.</li>
+<li>Le temps de la DSI : environ 500 jours de travail en 2028, soit environ 200 k€.</li>
+<li>Les terminaux et les bornes sont renouvelés tous les trois ans (annexe 3.4) : l'argumentaire ne compte leur achat qu'une fois.</li>
+<li>Personne n'a estimé le temps perdu par les agents et les passagers pendant les premières semaines.</li>
+</ul>
+<p><em>Ce que je pense des gains</em></p>
+<ul>
+<li>Les agents de guichet sont aussi, l'été, agents d'embarquement : les cinq postes ne disparaîtront ni en juillet ni en août. Aucun départ n'est prévu ; supprimer cinq postes supposerait de fermer des guichets.</li>
+<li>Hors saison, les deux tiers des billets sont vendus au tarif des habitants des îles, fixé par le Département. L'ESN ne dit pas d'où viennent les 200 k€ ; ils supposent une offre commerciale qui n'existe pas encore, et ce sont des recettes, pas une marge.</li>
+<li>La fin de la maintenance du progiciel est un gain certain, mais à partir de la bascule seulement.</li>
+</ul>
+<p><em>Comment nous suivons aujourd'hui les dépenses du système d'information</em></p>
+<ul>
+<li>Le budget du système d'information (2,3 M€ en 2026) est tenu par la direction administrative et financière <strong>par nature</strong> de dépense : matériel, logiciels et abonnements, prestations, télécommunications. Les salaires des 12 personnes de la DSI sont compris dans la masse salariale du siège.</li>
+<li>Aucune dépense n'est rattachée à un projet, et le temps de la DSI n'est pas relevé. La DSI découvre son budget en mars, une fois l'exercice commencé.</li>
+<li>Personne ne saura dire, en 2029, ce qu'ÉTRAVE aura coûté ni ce qu'elle aura rapporté.</li>
+</ul>
+<p>Mme BALMONTE : « Je veux un chiffre que le conseil d'administration puisse croire, et quelqu'un qui en réponde. »</p>
+<h3 id="annexe-32--laudit-de-la-chaîne-des-recettes-constats-de-mme-laurence-pradeliot-responsable-de-laudit-interne-mission-de-septembre-à-novembre-2027">ANNEXE 3.2 – L'audit de la chaîne des recettes (constats de Mme Laurence PRADELIOT, responsable de l'audit interne, mission de septembre à novembre 2027)</h3>
+<p><strong>A. La mission</strong></p>
+<ul>
+<li><strong>Demande</strong> : la présidente-directrice générale a demandé cet audit en août 2027, après des écarts de caisse constatés à bord des vedettes.</li>
+<li><strong>Périmètre</strong> : de la vente d'un billet (sur le site, aux guichets des quatre ports, à bord des vedettes) jusqu'aux recettes enregistrées en comptabilité et déclarées chaque mois au Département.</li>
+<li><strong>Méthode</strong> : entretiens, observation au guichet de Port-Salvert et à bord de deux vedettes, examen des ventes de juillet à octobre 2027, sondage de 200 billets vendus au tarif des habitants des îles.</li>
+<li><strong>Les canaux de vente</strong> : en 2026, les recettes des billets (passagers et véhicules, 62 M€) se répartissent ainsi : site de réservation 50 %, guichets 45 %, ventes à bord des vedettes 5 %.</li>
+</ul>
+<p><strong>B. Les constats, dans l'ordre de la mission</strong></p>
+<ol type="1">
+<li><strong>Les ventes à bord des vedettes</strong> sont faites sur une caisse autonome, en espèces ou par carte. Le soir, les tickets de caisse sont rapportés au guichet de Port-Salvert, qui ressaisit les ventes dans le progiciel le lendemain. Les espèces sont déposées à la banque deux fois par semaine. Les caisses n'identifient pas le vendeur.</li>
+<li><strong>En juillet et en août 2027</strong>, les ventes à bord ressaisies dépassent les encaissements (espèces déposées et paiements par carte) de 20 k€ en juillet et de 30 k€ en août. Personne n'a su expliquer ces écarts.</li>
+<li><strong>Les paiements par carte</strong> des trois canaux sont rapprochés des ventes une fois par mois, à la main, par la direction administrative et financière ; les différences de moins de 500 € ne sont pas recherchées.</li>
+<li><strong>Le tarif des habitants des îles</strong> : au guichet, l'agent regarde la carte de résident et choisit le tarif dans une liste ; le progiciel n'exige pas le numéro de la carte. Sur les 200 billets du sondage d'octobre 2027, 30 ne portent aucun numéro de carte et 12 portent le numéro d'une carte expirée ou inconnue. À bord des vedettes, le tarif est accordé sur simple déclaration.</li>
+<li><strong>Les recettes déclarées au Département</strong> : chaque mois, en plus de ses tableaux d'activité, la direction de l'exploitation déclare au Département les recettes de chaque ligne. Elle extrait du progiciel les ventes par ligne, les recopie dans un tableur de quatorze onglets, corrige « les lignes qui semblent fausses » et envoie le résultat. Les recettes déclarées pour 2026 diffèrent de 0,4 M€ des ventes enregistrées en comptabilité ; la différence n'est pas expliquée.</li>
+<li><strong>Le transfert vers la comptabilité</strong> : chaque mois, une personne de la direction administrative et financière extrait un fichier du progiciel, le corrige à la main dans un tableur (codes de lignes, ventes rejetées), puis le charge dans le progiciel comptable. Aucun total ne permet de vérifier que tout a été transféré ; les corrections ne laissent aucune trace.</li>
+<li><strong>Les annulations de billets</strong> : 40 comptes du progiciel peuvent annuler un billet et le rembourser, en espèces au guichet ou sur la carte du client.</li>
+</ol>
+<table>
+<thead>
+<tr class="header">
+<th>Titulaires des comptes qui peuvent annuler et rembourser</th>
+<th>Comptes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Identifiants partagés des guichets des quatre ports, connus de tous les agents, saisonniers compris</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>Chefs (cheffes) d'escale</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>Agents du service des réservations par téléphone</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td>Personnes de la DSI</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>Techniciens de l'ESN régionale qui maintient le progiciel</td>
+<td>6</td>
+</tr>
+<tr class="even">
+<td>Saisonniers des quais de 2026 et de 2027, partis en septembre, dont les comptes sont restés actifs</td>
+<td>14</td>
+</tr>
+</tbody>
+</table>
+<p>Le progiciel enregistre l'annulation et le compte utilisé, sans motif ; avec un identifiant partagé, on ne sait pas qui a annulé. De janvier à octobre, les annulations remboursées sont passées de 1 200 en 2025 à 2 400 en 2027. Personne ne les examine.</p>
+<p><strong>C. Les réactions et la demande</strong></p>
+<ul>
+<li><strong>Mme Corinne BALMONTE, directrice administrative et financière</strong> : « Les écarts de caisse sont des erreurs de saisie de l'été, pas des vols. Nos comptes sont justes : ce sont les tableaux de l'exploitation qui sont faux. »</li>
+<li><strong>Mme Clémence LANDREVIC, présidente-directrice générale</strong> : « Le conseil d'administration du 20 janvier 2028 veut savoir si nos recettes sont sous contrôle. Un administrateur indépendant m'a demandé si le chiffre que nous déclarons au Département était fiable : en 2031, nous serons jugés aussi sur nos chiffres. Je veux une synthèse d'une page, pas le rapport. »</li>
+</ul>
+<h3 id="annexe-33--les-navires-connectés-note-de-m-patrice-louvergne-directeur-de-larmement-et-de-m-arnaud-tesselin-responsable-de-la-dsi-novembre-2027">ANNEXE 3.3 – Les navires connectés (note de M. Patrice LOUVERGNE, directeur de l'armement, et de M. Arnaud TESSELIN, responsable de la DSI, novembre 2027)</h3>
+<p><strong>A. Ce qui est connecté à bord d'un transbordeur</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Équipement</th>
+<th>Fourni et maintenu par</th>
+<th>Usage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Systèmes de navigation de la passerelle (radar, cartes électroniques, pilote automatique)</td>
+<td>constructeur des équipements de passerelle</td>
+<td>conduite du navire</td>
+</tr>
+<tr class="even">
+<td>Surveillance des moteurs et des installations (alarmes, températures, pressions)</td>
+<td>constructeur du navire et motoriste</td>
+<td>salle des machines et passerelle</td>
+</tr>
+<tr class="odd">
+<td>Ordinateur de passerelle</td>
+<td>constructeur des équipements de passerelle</td>
+<td>mise à jour des cartes électroniques, manuels des équipements</td>
+</tr>
+<tr class="even">
+<td>Ordinateur du capitaine</td>
+<td>DSI</td>
+<td>messagerie, listes des passagers reçues par courriel avant chaque départ, documents de bord, tableurs</td>
+</tr>
+<tr class="odd">
+<td>Caisses du bar et terminaux d'embarquement portables</td>
+<td>DSI</td>
+<td>ventes à bord, contrôle des billets</td>
+</tr>
+<tr class="even">
+<td>Wifi des passagers (depuis 2024)</td>
+<td>prestataire choisi par la direction commerciale et marketing</td>
+<td>accès des passagers à internet</td>
+</tr>
+<tr class="odd">
+<td>Capteurs de consommation de carburant (essayés en 2027 sur deux transbordeurs, puis retirés ; installation envisagée sur les neuf navires)</td>
+<td>motoriste</td>
+<td>mesure de la consommation</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Les constats</strong></p>
+<ul>
+<li><strong>Un seul réseau à bord.</strong> Sur chacun des quatre transbordeurs, tous ces équipements, wifi des passagers compris, sont reliés au même réseau du bord, qui sort vers la terre par un seul boîtier de connexion au réseau mobile. En 2026, un technicien de l'ESN, venu dépanner une caisse, a remarqué que l'ordinateur du capitaine était visible depuis le wifi des passagers. En août 2027, un samedi, le wifi des passagers du <em>Ville-de-Quérel</em>, saturé, a bloqué les caisses du bar pendant une heure.</li>
+<li><strong>Des mots de passe partagés.</strong> L'ordinateur du capitaine et l'ordinateur de passerelle s'ouvrent avec un compte commun, « passerelle », dont le mot de passe est le même sur les quatre transbordeurs et n'a pas changé depuis 2022 : il est connu des 18 équipages, saisonniers compris. Les terminaux d'embarquement et les tablettes n'ont aucun code ; deux ont été perdus en 2027, avec la liste des passagers du jour.</li>
+<li><strong>Des mises à jour par clé USB.</strong> Les cartes électroniques et les logiciels des constructeurs sont mis à jour par clé USB, apportée par le technicien du constructeur ou préparée par un officier sur son ordinateur personnel. Les prises USB des ordinateurs de bord servent aussi à recharger les téléphones des équipages.</li>
+<li><strong>L'incident de mars 2027.</strong> L'ordinateur de passerelle du <em>Pointe-de-Sablonne</em> a été infecté par un logiciel malveillant, introduit par une clé de mise à jour des cartes. Le radar et le pilote automatique n'ont pas été touchés, et le navire a continué de naviguer avec ses autres moyens, sans conséquence sur la navigation. Le constructeur a mis trois jours à réinstaller l'ordinateur. On ignore d'où venait la clé et si le logiciel malveillant a atteint d'autres équipements du réseau du bord.</li>
+<li><strong>Les liaisons avec la terre.</strong> La connexion passe par le réseau mobile près des côtes et devient intermittente au large. Les listes des passagers sont envoyées au capitaine par courriel, sans chiffrement. À partir de l'été 2028, la plateforme ÉTRAVE synchronisera les terminaux et les caisses avec la terre à chaque escale.</li>
+<li><strong>Les constructeurs.</strong> Leurs contrats ne disent rien des mises à jour de sécurité. Le motoriste prévient que ses équipements « ne sont pas conçus pour être reliés à un réseau partagé ».</li>
+<li><strong>Personne n'est responsable.</strong> M. TESSELIN : « La DSI n'a pas la charge des navires : les systèmes de bord sont ceux des constructeurs, et nos 12 personnes travaillent à terre. » M. LOUVERGNE : « Mes capitaines sont des marins, pas des informaticiens : tout ce qui a un écran relève de la DSI. » Les capitaines appellent tantôt la DSI, tantôt le constructeur. Il n'existe ni responsable de la sécurité des systèmes d'information (RSSI) ni politique de sécurité, et la sécurité n'a jamais été abordée au comité de direction. Mme LANDREVIC envisage de créer un poste de RSSI en 2028 ; M. LOUVERGNE propose de le placer sous l'autorité du responsable de la DSI.</li>
+<li><strong>Une offre.</strong> Un partenaire de QUINTRELLE Intégration propose « le Zero Trust clés en main pour les navires » : un boîtier à installer sur chaque transbordeur, « qui rend le navire sûr dès sa mise en service ».</li>
+</ul>
+<p><strong>C. L'échelle d'évaluation des risques retenue par le comité de direction</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Niveau</th>
+<th>Probabilité</th>
+<th>Gravité</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>faible : moins d'une fois en cinq ans</td>
+<td>limitée : gêne pour l'équipage ou les passagers, sans retard de départ ni atteinte à des données</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>moyenne : au moins une fois en cinq ans</td>
+<td>sérieuse : départs retardés, recettes perdues, données personnelles exposées</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>forte : au moins une fois par an, ou déjà survenu dans l'année</td>
+<td>grave : sécurité du navire ou des passagers en jeu, navire immobilisé plusieurs jours, desserte des îles interrompue</td>
+</tr>
+</tbody>
+</table>
+<p>La criticité est le produit de la probabilité et de la gravité, de 1 à 9 : 6 ou plus, risque prioritaire ; 3 ou 4, risque à traiter ; 1 ou 2, risque à surveiller.</p>
+<h3 id="annexe-34--les-terminaux-et-les-habitants-des-îles-constats-de-mme-nadège-fourcaille-directrice-de-lexploitation-novembre-2027">ANNEXE 3.4 – Les terminaux et les habitants des îles (constats de Mme Nadège FOURCAILLE, directrice de l'exploitation, novembre 2027)</h3>
+<p><strong>A. Les terminaux, les bornes et les tablettes</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Appareils</th>
+<th>Nombre</th>
+<th>Modèles</th>
+<th>Usage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Terminaux d'embarquement portables</td>
+<td>90</td>
+<td>trois modèles, de deux fournisseurs</td>
+<td>lecture des billets à la passerelle et à bord</td>
+</tr>
+<tr class="even">
+<td>Bornes de vente dans les ports</td>
+<td>12</td>
+<td>un modèle</td>
+<td>vente de billets par carte bancaire</td>
+</tr>
+<tr class="odd">
+<td>Tablettes</td>
+<td>18</td>
+<td>un modèle, d'un troisième fournisseur</td>
+<td>chefs (cheffes) d'escale et agents de bord</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>120</strong></td>
+<td><strong>cinq modèles</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Le renouvellement</strong> : les appareils sont renouvelés par lots tous les trois ans, à la date prévue par le contrat d'achat, quel que soit leur état. Aucune donnée ne dit combien de temps ils fonctionneraient encore.</li>
+<li><strong>Les batteries</strong> ne sont presque jamais changées : en été, un terminal de plus de deux ans tient quatre heures au lieu de dix, et les agents en changent en cours de journée.</li>
+<li><strong>Les pièces de rechange</strong> : chaque port garde ses propres appareils de rechange, chargeurs et batteries, qui ne servent pas d'un modèle à l'autre.</li>
+<li><strong>Les appareils remplacés</strong> sont stockés dans un local du siège : 70 appareils, dont les données (listes de passagers, identifiants) n'ont pas été effacées. L'inventaire n'est pas tenu : 8 appareils sont introuvables. Les 40 terminaux remplacés en 2028 pour ÉTRAVE (annexe 3.1) s'y ajouteront.</li>
+<li><strong>Les achats</strong> ne comportent aucun critère de durée de vie, de réparabilité ou de reprise.</li>
+</ul>
+<p><strong>B. Les habitants des îles</strong></p>
+<ul>
+<li>Quérel compte 5 200 habitants permanents et Sablonne 1 900. À Sablonne, un habitant sur trois a plus de 65 ans, et le réseau mobile ne couvre que le bourg.</li>
+<li>Hors saison, 70 % des billets des habitants des îles sont achetés au guichet, souvent le jour même du départ.</li>
+<li>Pour obtenir l'économie d'agents annoncée par QUINTRELLE Intégration (annexe 3.1), la direction envisage de fermer d'octobre à mars les guichets de Quérel et de Sablonne et de les remplacer par des bornes de paiement par carte.</li>
+<li><strong>M. Yves CALMARÈDE, président de l'association des habitants de Sablonne</strong> (courrier d'octobre 2027) : « Une borne ne répond pas aux questions. Ma voisine a 82 ans : elle n'a ni téléphone portable ni carte bancaire, et elle va sur le continent pour se soigner. L'hiver, le bateau est notre seule route. »</li>
+<li><strong>Le Département</strong>, par un courrier de novembre 2027, demande à la compagnie de maintenir un accès au service pour tous les habitants des îles, y compris ceux qui n'utilisent pas internet, et de lui présenter les mesures prévues.</li>
+<li>Le plan « Cap 2031 » retient l'accueil des habitants des îles parmi les critères de la qualité du service. Aucune instance de la compagnie ne traite des effets du numérique sur les habitants ni sur l'environnement.</li>
+</ul>
+<h3 id="annexe-35--repères-au-31122026">ANNEXE 3.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+<th>Statut au 31/12/2026</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Protection des données personnelles</td>
+<td>Règlement (UE) 2016/679 du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel (RGPD)</td>
+<td>Les données personnelles sont limitées à ce qui est nécessaire, conservées pendant une durée limitée et protégées par des mesures de sécurité appropriées ; une violation de données qui présente un risque pour les personnes est notifiée à l'autorité de contrôle dans les 72 heures. Aucune analyse juridique n'est attendue.</td>
+<td>Applicable depuis le 25/05/2018</td>
+</tr>
+<tr class="even">
+<td>Sécurité de l'information</td>
+<td>ISO/IEC 27001:2022, <em>Systèmes de management de la sécurité de l'information — Exigences</em></td>
+<td>Norme d'exigences d'un système de management de la sécurité de l'information fondé sur l'appréciation et le traitement des risques ; son annexe A énumère 93 mesures, organisationnelles, liées aux personnes, physiques et technologiques.</td>
+<td>En vigueur</td>
+</tr>
+<tr class="odd">
+<td>Architecture de confiance</td>
+<td><em>Le modèle Zero Trust</em>, avis scientifique et technique de l'ANSSI (2021)</td>
+<td>Aucune confiance n'est accordée par défaut à un utilisateur, à un équipement ou à un réseau : chaque accès est vérifié. La démarche est progressive et complète la défense en profondeur.</td>
+<td>Publié en 2021</td>
+</tr>
+<tr class="even">
+<td>Cybersécurité des produits</td>
+<td>Règlement (UE) 2024/2847 du 23 octobre 2024 (Cyber Resilience Act)</td>
+<td>Exigences de cybersécurité pour les produits comportant des éléments numériques, à la charge des fabricants : sécurité dès la conception, gestion des vulnérabilités, mises à jour de sécurité.</td>
+<td>Signalement des vulnérabilités activement exploitées et des incidents graves par les fabricants depuis le 11/09/2026 ; application générale à partir du 11/12/2027</td>
+</tr>
+<tr class="odd">
+<td>Écoconception</td>
+<td>Référentiel général d'écoconception de services numériques (RGESN), version 2 (2024), publié par l'Arcep et l'Arcom en lien avec l'ADEME</td>
+<td>Critères d'écoconception regroupés par thèmes ; il prévoit notamment qu'un service reste utilisable sur des équipements anciens.</td>
+<td>Publié le 17/05/2024</td>
+</tr>
+<tr class="even">
+<td>Empreinte du numérique</td>
+<td>Loi n° 2021-1485 du 15 novembre 2021 visant à réduire l'empreinte environnementale du numérique en France (REEN)</td>
+<td>Sensibilisation au numérique responsable ; limitation du renouvellement des terminaux ; écoconception des services numériques ; centres de données et réseaux moins énergivores.</td>
+<td>En vigueur</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire-2">Travail à faire</h3>
+<p>Le plan « Cap 2031 » demande à la compagnie de prouver la qualité de son service, de sécuriser ses navires connectés et de garder la confiance des habitants des îles. Or le retour sur investissement de la plateforme ÉTRAVE repose sur un argumentaire de l'ESN que personne n'a contrôlé ; l'audit interne a trouvé une chaîne des recettes fragile, jusqu'au chiffre déclaré au Département ; les navires ont connu un premier incident informatique sans que personne en soit responsable ; et l'économie promise aux guichets inquiète les habitants des îles. Mme LANDREVIC vous demande de reprendre en main les coûts de la plateforme, de présenter l'audit des recettes au conseil d'administration et de fiabiliser cette chaîne, de sécuriser les navires connectés, puis de gérer durablement les terminaux sans fermer le service à ceux qui en dépendent. Vous mobiliserez pour cela les annexes 1.1 et 3.1 à 3.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>3.1 – Les coûts et le retour sur investissement de la plateforme ÉTRAVE (2 points)</strong></p>
+<p>a) Après avoir distingué les coûts directs, indirects et cachés d'un projet de système d'information, classez les coûts de la plateforme ÉTRAVE à partir de l'annexe 3.1. Appréciez ensuite le retour sur investissement « en deux ans » annoncé par QUINTRELLE Intégration : relevez deux gains surestimés, puis les coûts que l'argumentaire oublie, et indiquez, en sommes rondes, ce qu'ils changent au coût de départ et au délai de récupération. Aucun calcul actualisé n'est attendu.</p>
+<p>b) Indiquez comment le contrôle de gestion du système d'information devrait suivre ce projet : le centre de responsabilité, le suivi par projet plutôt que par nature, et deux indicateurs à produire pour la direction générale, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucune analyse d'écarts n'est attendue.</p>
+<p><strong>3.2 – La synthèse de l'audit de la chaîne des recettes (2 points)</strong></p>
+<p>Rédigez, à l'attention du conseil d'administration, la synthèse de l'audit de la chaîne des recettes (20 lignes au maximum) : une appréciation d'ensemble ; trois constats, regroupés à partir des notes de l'annexe 3.2 B et hiérarchisés, chacun avec son risque ; trois recommandations, chacune avec son responsable et son échéance. La synthèse répond à l'objection de Mme BALMONTE. La démarche de l'audit n'est pas demandée, et aucune règle comptable n'est à mobiliser.</p>
+<p><strong>3.3 – La fiabilisation du système d'information des recettes (1,5 point)</strong></p>
+<p>Après avoir défini la piste d'audit, proposez trois contrôles qui fiabilisent le système d'information comptable et décisionnel des recettes, du terminal de vente au chiffre déclaré au Département : un contrôle automatique à la saisie, un rapprochement et une piste d'audit. Pour chacun, précisez le constat de l'annexe 3.2 auquel il répond, s'il est préventif ou détectif, et qui l'exerce. Aucune écriture et aucun audit légal ne sont attendus.</p>
+<p><strong>3.4 – Les risques des navires connectés (2,5 points)</strong></p>
+<p>a) Établissez, à partir de l'annexe 3.3, la cartographie des risques des navires connectés : quatre risques de natures différentes — une cybermenace, une défaillance opérationnelle, un risque réglementaire et un risque métier —, chacun formulé comme un événement redouté, appuyé sur un fait de l'annexe et évalué avec l'échelle de l'annexe 3.3 C.</p>
+<p>b) Après avoir présenté les options de traitement d'un risque, retenez pour chacun des quatre risques une option, justifiée, et la mesure qui la met en œuvre. Aucun essai technique et aucun paramétrage d'équipement ne sont attendus.</p>
+<p><strong>3.5 – L'architecture de confiance d'un transbordeur et les rôles dans la sécurité des navires (3 points)</strong></p>
+<p>a) Après avoir montré en quoi le Zero Trust est un principe d'architecture et non un produit, proposez, à partir de l'annexe 3.3, l'architecture de confiance d'un transbordeur et de ses liaisons avec la terre : cloisonnement des réseaux du navire, authentification des équipages, chiffrement des terminaux et des liaisons. Appréciez au passage l'offre du partenaire de QUINTRELLE Intégration. Aucun paramétrage et aucune expertise technique des réseaux ne sont attendus.</p>
+<p>b) Répartissez les rôles et les responsabilités dans la sécurité des navires entre la direction générale, le capitaine, un officier référent à bord, la DSI, un RSSI, QUINTRELLE Intégration et les constructeurs, puis donnez votre avis sur le rattachement du RSSI proposé par M. LOUVERGNE.</p>
+<p><strong>3.6 – Les terminaux et l'accès des habitants des îles au service (2 points)</strong></p>
+<p>a) Proposez, à partir de l'annexe 3.4, trois bonnes pratiques de gestion du cycle de vie des terminaux, des bornes et des tablettes, de l'achat à la fin de vie, chacune appuyée sur un constat. Aucun calcul d'empreinte n'est attendu.</p>
+<p>b) Après avoir montré ce qu'apporte une gouvernance du système d'information orientée vers la RSE, proposez deux mesures qui garantissent l'accès des habitants des îles au service, puis montrez comment l'inclusion s'intègre à cette gouvernance, avec un indicateur précisé par sa formule, sa source, sa fréquence, sa cible et son axe. La délégation de service public n'est pas à analyser sur le plan du droit.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

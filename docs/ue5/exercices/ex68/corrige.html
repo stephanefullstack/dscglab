@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Organiser et exploiter les données des traversées, du fret et des navires : ALCYRANE Traversées : modèle conceptuel et logique des traversées et des réservations, données transmises au Département par API et format ouvert, analyse des retards et approche prédictive de l'affluence, cycle de vie et demandes de données des passagers, registre partagé du fret, données de consommation au service de l'éco-navigation</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser et exploiter les données des traversées, du fret et des navires</h1><p class="cas">ALCYRANE Traversées : modèle conceptuel et logique des traversées et des réservations, données transmises au Département par API et format ouvert, analyse des retards et approche prédictive de l'affluence, cycle de vie et demandes de données des passagers, registre partagé du fret, données de consommation au service de l'éco-navigation</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1 à 4, modèle conceptuel, cardinalités et règles de passage ; § 7, interopérabilité ; § 8.1, rôles ; § 8.4, cycle de vie ; § 8.6, valeur des données), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 2, méthodes d'analyse ; § 3, indicateurs ; § 5, représentations et biais), F11 registres distribués (§ 1, fonctionnement ; § 2, usages, grille d'opportunité et limites ; § 3.4, ISO 22739), F14 numérique responsable (§ 1, empreinte et effet rebond ; § 3, Green IT, IT for green et sobriété), F15 RGPD opérationnel (délégué à la protection des données), glossaire, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les données des traversées et des réservations</td>
+<td><code>2.1.b</code> Modélisation des données (modèles conceptuels, logiques et physiques)</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.2 Les données transmises au Département</td>
+<td><code>2.1.d</code> Normes et standards d'interopérabilité (XML, API, formats ouverts) ; <code>2.1.a</code> Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>2.3 L'analyse des retards au départ</td>
+<td><code>2.2.b</code> Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution ; <code>2.2.c</code> Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model ; <code>2.2.e</code> Représentation visuelle des résultats et formulation de diagnostics argumentés</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>2.4 Les données des passagers</td>
+<td><code>2.3.b</code> Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression ; <code>2.3.e</code> Aspects réglementaires (RGPD, archivage légal) et monétisation des données</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>2.5 Un registre partagé pour le fret des îles</td>
+<td><code>3.3.b</code> Fonctionnement des technologies de registres distribués (DLT) ; <code>3.3.c</code> Typologie des applications : traçabilité, certification, finance décentralisée, NFT ; <code>3.3.e</code> Analyse de la valeur ajoutée, des coûts et des limites d'un projet blockchain</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>2.6 Les données de consommation des navires</td>
+<td><code>2.2.a</code> Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation ; <code>4.3.f</code> Stratégies de transition numérique responsable (cloud éthique, datacenters verts, réduction de l'empreinte carbone)</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Organiser et exploiter les données des traversées, du fret et des navires</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (modèle conceptuel et règles de passage, interopérabilité, API et format ouvert, chaîne de traitement, analyses descriptive et prédictive, choix d'une représentation, cycle de vie des données, principes du RGPD, registre distribué à permission et typologie des applications, IT for green, effet rebond et sobriété) environ 3,5 points (les items 2.1-1 et 2.1-4, et la moitié des items 2.2 a-1, 2.3 a-1, 2.3 c, 2.4 a, 2.5 a-1, 2.5 a-2, 2.6 b-1, qui mêlent définition et application) ; analyse des annexes et recommandations environ 9,5 points, soit plus de 70 %. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, soit 58 minutes.</p>
+<hr />
+<h3 id="21--les-données-des-traversées-et-des-réservations-25-points">2.1 – Les données des traversées et des réservations (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.b</code> « Modélisation des données (modèles conceptuels, logiques et physiques) », modèle conceptuel et modèle logique faits à la main à partir de règles de gestion écrites (sept entités, quatre associations hiérarchiques, deux associations plusieurs à plusieurs dont une porteuse d'un attribut, des cardinalités minimales nulles à lire dans le texte). Aucune requête ; modèle physique seulement nommé ; ni tarif, ni paiement, ni embarquement dans le modèle.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (constats de la DSI ; règles de gestion RG1 à RG7) ; annexe 1.1 (quatre lignes, neuf navires de trois types, quatre ports, carte de résident, plateforme ÉTRAVE).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Sept entités, avec leur identifiant et des attributs élémentaires tirés de RG1 à RG7, sans attribut répété ; heure réelle portée par la traversée, capacités par le navire, carte de résident en attributs du client, ports en attributs de la ligne (ou entité justifiée)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Associations desservir, assurer, effectuer et porter sur, avec leurs cardinalités lues dans les deux sens, dont les cardinalités minimales nulles de RG3 et RG5</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Associations plusieurs à plusieurs comprendre (nombre de passagers, attribut d'association) et transporter, avec leurs cardinalités</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Règles de passage énoncées</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Modèle logique de neuf tables : clés primaires, clés étrangères (#), tables Composition et Transport à clé composée</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Le modèle conceptuel</strong> (0,5 pt pour les entités, 0,5 pt pour les associations hiérarchiques, 0,5 pt pour les associations plusieurs à plusieurs) représente les objets de gestion (entités), leurs propriétés et leurs liens (associations), avec des cardinalités qui traduisent les règles de gestion, indépendamment de toute technique (F07 § 1 et 2). Les identifiants sont soulignés.</p>
+<p>Entités et attributs :</p>
+<ul>
+<li><strong>Ligne</strong> (<u>code_ligne</u>, port_depart, port_arrivee, duree_prevue, regime) (RG1) ;</li>
+<li><strong>Navire</strong> (<u>code_navire</u>, nom_navire, type_navire, capacite_passagers, capacite_vehicules) (RG2) ;</li>
+<li><strong>Traversée</strong> (<u>num_traversee</u>, date_traversee, heure_prevue, heure_reelle) (RG3) ;</li>
+<li><strong>Client</strong> (<u>num_client</u>, nom_client, prenom_client, adresse, commune, courriel, telephone, num_carte_resident, fin_validite_carte) (RG4) ;</li>
+<li><strong>Réservation</strong> (<u>num_reservation</u>, date_reservation, canal) (RG5) ;</li>
+<li><strong>Catégorie</strong> (<u>code_categorie</u>, libelle_categorie, justificatif) (RG6) ;</li>
+<li><strong>Véhicule</strong> (<u>immatriculation</u>, type_vehicule, longueur) (RG7).</li>
+</ul>
+<p>Quatre choix font la qualité du modèle :</p>
+<ul>
+<li>l'<strong>heure réelle de départ</strong> appartient à la traversée, et non à la ligne : c'est elle qui permettra de mesurer la ponctualité de chaque départ ; les <strong>capacités</strong> appartiennent au navire, et non à la traversée ;</li>
+<li>les <strong>ports</strong> restent des attributs de la ligne, puisque RG1 ne leur donne que leur nom ; port_depart et port_arrivee ont des noms distincts ;</li>
+<li>la <strong>carte de résident</strong> est portée par le client, par deux attributs facultatifs : c'est ce qui permettra au guichet de vérifier qu'une réservation au tarif des résidents est faite par un titulaire d'une carte valable, ce que la table à part du progiciel ne permet pas (annexe 2.1 A) ;</li>
+<li>le <strong>véhicule</strong> est identifié par son immatriculation : il existe indépendamment des réservations et peut revenir d'une réservation à l'autre.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Association</th>
+<th>Entités et cardinalités</th>
+<th>Lecture (règle de gestion)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>desservir</td>
+<td>Traversée <strong>1,1</strong> — Ligne <strong>0,n</strong></td>
+<td>une traversée se fait sur une seule ligne ; une ligne saisonnière peut n'avoir encore aucune traversée (RG3)</td>
+</tr>
+<tr class="even">
+<td>assurer</td>
+<td>Traversée <strong>1,1</strong> — Navire <strong>0,n</strong></td>
+<td>une traversée est assurée par un seul navire ; un caboteur de fret ou un navire en arrêt technique peut n'en assurer aucune (RG3)</td>
+</tr>
+<tr class="odd">
+<td>effectuer</td>
+<td>Réservation <strong>1,1</strong> — Client <strong>1,n</strong></td>
+<td>une réservation est faite par un seul client ; un client a fait au moins une réservation (RG5)</td>
+</tr>
+<tr class="even">
+<td>porter_sur</td>
+<td>Réservation <strong>1,1</strong> — Traversée <strong>0,n</strong></td>
+<td>une réservation porte sur une seule traversée (un aller-retour fait deux réservations) ; une traversée peut n'avoir encore aucune réservation (RG5)</td>
+</tr>
+<tr class="odd">
+<td>comprendre (nb_passagers)</td>
+<td>Réservation <strong>1,n</strong> — Catégorie <strong>0,n</strong></td>
+<td>une réservation comprend des passagers d'au moins une catégorie ; une catégorie nouvelle peut n'avoir encore aucune réservation ; le nombre de passagers dépend du couple réservation-catégorie (RG6)</td>
+</tr>
+<tr class="even">
+<td>transporter</td>
+<td>Réservation <strong>0,n</strong> — Véhicule <strong>1,n</strong></td>
+<td>une réservation comprend zéro, un ou plusieurs véhicules ; un véhicule figure dans au moins une réservation, et peut-être dans plusieurs (RG7)</td>
+</tr>
+</tbody>
+</table>
+<p>L'association <strong>comprendre</strong> répond au premier défaut du progiciel (une seule catégorie par réservation) : une famille de deux adultes et deux enfants fait une seule réservation, avec deux lignes de composition. L'association <strong>transporter</strong> répond au second (un seul véhicule par réservation) : une voiture et sa caravane tiennent dans la même réservation.</p>
+<p><strong>Le modèle logique</strong> (0,5 pt pour les règles, 0,5 pt pour les tables) s'obtient par les règles de passage (F07 § 4) :</p>
+<ol type="1">
+<li>chaque entité devient une table, dont l'identifiant devient la clé primaire et dont les attributs deviennent des colonnes ;</li>
+<li>pour une association binaire dont une patte a une cardinalité maximale 1 (desservir, assurer, effectuer, porter_sur), l'identifiant de l'entité du côté n migre comme clé étrangère dans la table de l'entité du côté 1 ; elle est toujours renseignée, la cardinalité étant 1,1 ;</li>
+<li>une association dont toutes les pattes ont une cardinalité maximale n (comprendre, transporter) devient une table dont la clé primaire est composée des identifiants des entités reliées, chacun clé étrangère ; ses attributs deviennent des colonnes de cette table.</li>
+</ol>
+<ul>
+<li>Ligne (<u>code_ligne</u>, port_depart, port_arrivee, duree_prevue, regime)</li>
+<li>Navire (<u>code_navire</u>, nom_navire, type_navire, capacite_passagers, capacite_vehicules)</li>
+<li>Traversee (<u>num_traversee</u>, date_traversee, heure_prevue, heure_reelle, #code_ligne, #code_navire)</li>
+<li>Client (<u>num_client</u>, nom_client, prenom_client, adresse, commune, courriel, telephone, num_carte_resident, fin_validite_carte)</li>
+<li>Reservation (<u>num_reservation</u>, date_reservation, canal, #num_client, #num_traversee)</li>
+<li>Categorie (<u>code_categorie</u>, libelle_categorie, justificatif)</li>
+<li>Vehicule (<u>immatriculation</u>, type_vehicule, longueur)</li>
+<li>Composition (<u>#num_reservation, #code_categorie</u>, nb_passagers)</li>
+<li>Transport (<u>#num_reservation, #immatriculation</u>)</li>
+</ul>
+<p>Les cardinalités minimales 1 (un client a au moins une réservation, une réservation comprend au moins une catégorie) ne se traduisent pas par une clé : elles se contrôlent à la saisie. Les colonnes de la carte de résident restent vides pour les clients qui n'en ont pas. Le modèle physique (types, index sur les clés étrangères, contrôle que le total des passagers et des véhicules d'une traversée ne dépasse pas les capacités du navire) se déduirait du modèle logique ; il n'est pas demandé.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Port traité en entité (Port, avec son code et son nom), reliée deux fois à la ligne (partir de, arriver à : Ligne 1,1 — Port 0,n ou 1,n), si les deux clés étrangères de la ligne portent des noms distincts ; huit entités et dix tables.</li>
+<li>Carte de résident traitée en entité (CarteResident, reliée au client par une association Client 0,1 — Carte 1,1), avec une justification (historique des cartes, île de résidence) ; huit entités.</li>
+<li>Cardinalité 1,n pour la ligne dans desservir, ou pour le navire dans assurer, si le candidat la justifie par une hypothèse explicite.</li>
+<li>Notation Merise ou « pattes de corbeau », si elle est lisible (<code>JUR-T10</code>).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Modèle conceptuel et modèle logique confondus</em> (<code>ET-23</code>) — clés étrangères dans le modèle conceptuel, ou table d'association oubliée pour comprendre ou transporter.</li>
+<li><em>Nombre de passagers placé dans la réservation ou dans la catégorie</em> — il ne peut alors prendre qu'une valeur, alors qu'il dépend du couple réservation-catégorie : c'est reproduire le défaut du progiciel.</li>
+<li><em>Heure réelle ou capacité mal placée</em> — heure réelle dans la ligne, capacité dans la traversée.</li>
+<li><em>Véhicule relié à la réservation par une association un à plusieurs</em> — un même véhicule ne pourrait figurer que dans une seule réservation, ce qui contredit RG7.</li>
+<li><em>Tarifs, paiements ou embarquement modélisés</em> (<code>JUR-T07</code>) — exclus par l'annexe 2.1 ; requêtes écrites : aucune n'est demandée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle conceptuel, cardinalités, règles de passage, modèle logique</td>
+<td>définitions et méthode</td>
+<td>F07 § 1 à 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--les-données-transmises-au-département-15-point">2.2 – Les données transmises au Département (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.d</code> « Normes et standards d'interopérabilité (XML, API, formats ouverts) », rôle d'une API et d'un format ouvert sans détail des échanges techniques ; <code>2.1.a</code> « Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes ». Limites : interopérabilité traitée sur les plans technique et organisationnel ; aucune analyse juridique de la délégation de service public ; les demandes du Département sont des faits donnés par l'annexe.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (tableurs mensuels, trois sources et trois chiffres, trois définitions du retard, courrier du Département) ; annexe 2.3 (définition du retard changée en mai 2026, heures notées à la main) ; annexe 2.7 (interopérabilité, API, format ouvert) ; annexe 1.1 (tableurs pour les rapports au Département, caisses à bord, plateforme ÉTRAVE).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Interopérabilité définie avec ses niveaux ; apports de l'API appliqués à la demande du Département</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Apports du format ouvert ; ce que ni l'API ni le format ne règlent (sens des données, qualité, responsabilités), illustré par les trois chiffres et les trois définitions</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b</td>
+<td>Deux mesures de cohérence, dont une définition commune du retard écrite précisément (événement, heure de référence, seuil, annulations, source, propriétaire, version)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.2 a) – API et format ouvert</em></p>
+<p><strong>L'interopérabilité</strong> (0,5 pt avec les apports de l'API) est la capacité de systèmes différents à échanger des données et à les utiliser sans intervention manuelle. Elle se joue à plusieurs niveaux : technique (accès), syntaxique (format), sémantique (même sens des données) et organisationnel (responsabilités, règles d'échange) (F07 § 7 ; annexe 2.7). Aujourd'hui, l'échange avec le Département n'est interopérable à aucun niveau : quatre tableurs préparés à la main en deux jours, dont la présentation a changé trois fois.</p>
+<p><strong>Une interface de programmation (API)</strong> donne au système du Département un accès programmé et documenté aux données de la compagnie. Elle lui apporterait :</p>
+<ul>
+<li>des données <strong>au jour le jour</strong>, interrogées à tout moment, sans ressaisie ni courriel, ce que le Département demande ;</li>
+<li>un <strong>contrat d'interface</strong> stable et versionné : chaque donnée a un nom, un type et une description, et une évolution ne casse pas l'usage du Département ;</li>
+<li>des <strong>droits d'accès</strong> limités à ce qui est prévu (des nombres par île et par mois, aucune donnée nominative) et la trace des consultations ;</li>
+<li>pour la compagnie, la fin des deux jours de préparation à la main et des erreurs de copie.</li>
+</ul>
+<p><strong>Un format ouvert</strong> (0,5 pt avec ce qu'ils ne règlent pas) a une spécification publique, utilisable sans dépendre d'un éditeur (par exemple CSV ou JSON, cités sans détail) : le fichier mensuel serait réutilisable par le portail de données ouvertes du Département et par tout lecteur, durable et indépendant des outils de la compagnie, d'ÉTRAVE comme de ses successeurs.</p>
+<p><strong>Ce qu'ils ne règlent pas</strong> : l'API et le format ouvert transportent les données, ils ne leur donnent pas un sens commun. Transmis par une API, les trois chiffres de juillet 2026 (110 000, 118 000 et 125 000 passagers) resteraient trois chiffres, et la ponctualité resterait de 75 %, 82 % ou 85 % selon la définition. Il faut aussi :</p>
+<ul>
+<li>l'interopérabilité <strong>sémantique</strong> : une définition écrite de chaque donnée, que le Département demande lui-même ;</li>
+<li>la <strong>qualité</strong> à la source : une API qui diffuse des heures notées à la main diffuse leurs erreurs plus vite ;</li>
+<li>l'interopérabilité <strong>organisationnelle</strong> : qui publie, qui valide avant diffusion, comment une donnée corrigée est signalée, qui répond au Département ;</li>
+<li>une vérification : « ÉTRAVE dispose d'API » ne veut pas dire qu'elle expose ces données-là, agrégées et sans nom ; l'API attendue par le Département est à spécifier.</li>
+</ul>
+<p><em>2.2 b) – Deux mesures de cohérence</em></p>
+<p><strong>1. Une définition commune du retard</strong> (0,5 pt avec la seconde mesure), écrite, validée par les directions de l'exploitation et de l'armement, datée et transmise au Département :</p>
+<blockquote>
+<p>Un départ est en retard lorsque l'heure de largage des amarres, enregistrée automatiquement par un système, et non notée à la main, est postérieure de plus de 10 minutes à l'heure de départ publiée dans l'horaire en vigueur. Les départs annulés ne sont ni à l'heure ni en retard : ils sont comptés à part, avec leur cause. Le taux de ponctualité rapporte les départs à l'heure aux départs programmés non annulés. Toute modification de la définition donne une nouvelle version, et les séries passées sont recalculées.</p>
+</blockquote>
+<p>Elle tranche les trois points qui divisent aujourd'hui les directions : l'événement (largage des amarres, et non fermeture de la rampe), le seuil (10 minutes, celui de l'exploitation depuis mai 2026) et la source (heure enregistrée, et non recopiée). Elle traite aussi les annulations, absentes de tout calcul.</p>
+<p><strong>2. Une source de référence par donnée, et un rapprochement des sources</strong>, parmi les formulations possibles :</p>
+<ul>
+<li>la fréquentation est celle des <strong>passagers embarqués, à la date du voyage</strong>, un aller-retour comptant pour deux passages ; le progiciel reste la source des ventes, et non de la fréquentation ; les billets vendus à bord sont intégrés le jour même, et non ressaisis le lendemain ;</li>
+<li>un <strong>rapprochement mensuel</strong> automatique des ventes, des embarquements et des ventes à bord, avec un seuil d'écart au-delà duquel la direction de l'exploitation, propriétaire de la donnée, explique l'écart avant diffusion ;</li>
+<li>une <strong>fiche de définition</strong> pour chaque donnée transmise (ce qui est compté, unité, période, source, propriétaire), que le Département a demandée.</li>
+</ul>
+<p>Un indicateur peut suivre la ponctualité ainsi définie (valorisé, non exigé) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Taux de ponctualité au départ par ligne</td>
+<td>départs partis au plus 10 minutes après l'heure prévue publiée (heure de largage des amarres enregistrée automatiquement) / départs programmés non annulés × 100, les départs annulés étant suivis à part</td>
+<td>heures de départ enregistrées par la plateforme ou par le navire, horaires publiés</td>
+<td>quotidienne pour l'API du Département, mensuelle pour le comité de direction</td>
+<td>au moins 90 % sur chaque ligne en 2029, contre 75 % sur Port-Salvert – Quérel en juillet 2026</td>
+<td>client</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre seuil ou autre événement de référence (fermeture de la rampe), si la définition est unique, écrite, partagée par les directions et transmise au Département, et si elle traite les annulations.</li>
+<li>Seconde mesure différente (propriétaire de chaque donnée transmise, contrôles de cohérence avant diffusion, catalogue des données échangées), si elle est reliée aux écarts de l'annexe 2.2.</li>
+<li>XML cité comme format ouvert ; données ouvertes évoquées comme une réutilisation par des tiers.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Interopérabilité seulement technique</em> (<code>ET-36</code>) — « il suffit d'une API » : les trois chiffres resteraient trois chiffres.</li>
+<li><em>Détail technique des échanges</em> (<code>JUR-T07</code>) — méthodes d'appel, authentification, structure des messages : non demandés.</li>
+<li><em>Définition du retard vague</em> — « un départ en retard est un départ qui ne part pas à l'heure » : sans événement, seuil, source ni traitement des annulations, elle ne règle rien.</li>
+<li><em>Obligation légale prêtée à la demande du Département</em> — l'annexe décrit une demande ; aucune analyse de la délégation de service public n'est attendue.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Interopérabilité (niveaux technique, syntaxique, sémantique, organisationnel), API, format ouvert</td>
+<td>définitions</td>
+<td>F07 § 7 ; annexe 2.7</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Indicateur à cinq champs</td>
+<td>méthode</td>
+<td>F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--lanalyse-des-retards-au-départ-3-points">2.3 – L'analyse des retards au départ (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.b</code> « Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution » ; <code>2.2.c</code> « Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model » ; <code>2.2.e</code> « Représentation visuelle des résultats et formulation de diagnostics argumentés ». Limites : aucun calcul statistique, aucun développement d'algorithme, aucun outil décisionnel à choisir ; lecture critique des biais, reliée au plan « Cap 2031 ».</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (départs et retards par ligne, par période et par cause ; durée d'embarquement ; samedis ; production des chiffres et limites ; affirmation de M. LOUVERGNE et proposition de Mme FOURCAILLE) ; annexe 2.6 (retard rattrapé en mer) ; annexe 2.7 (chaîne de traitement, analyses) ; annexe 1.1 (16 000 départs, objectifs du plan).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Chaîne de traitement définie ; collecte et nettoyage, chacun avec une limite de l'annexe 2.3 E (heure notée à la main, heures manquantes comptées à l'heure)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Structuration, analyse et restitution, chacune avec une limite (définition changée en mai 2026, annulations absentes, affluence à quai non mesurée, présentation annuelle sans commentaire)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Trois constats argumentés, appuyés sur des parts lues dans l'annexe, avec leur portée</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Affirmation appréciée : vraie l'hiver, fausse sur l'année ; causes maîtrisables ; biais de la mesure</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c</td>
+<td>Analyses descriptive et prédictive distinguées ; apports de la prévision des samedis d'été et conditions</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>d</td>
+<td>Représentation choisie et justifiée ; diagnostic en cinq lignes au plus</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>La question est dense pour 3 points : une réponse brève, qui contient les éléments du barème, obtient tous les points.</p>
+<p><em>2.3 a) – La chaîne de traitement des retards</em></p>
+<p><strong>La chaîne de traitement des données</strong> (0,5 pt avec la collecte et le nettoyage) est la suite des étapes par lesquelles des données brutes deviennent une information utile à la décision : collecte, nettoyage, structuration, analyse, restitution (F08 § 1). Une donnée mal collectée ou mal définie ne se rattrape pas à l'analyse. Pour les retards :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Ce que fera la chaîne</th>
+<th>Limite traitée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Collecte</strong></td>
+<td>heure de largage des amarres enregistrée automatiquement (par un système à bord ou par l'équipage sur un terminal, au moment même), cause choisie dans une liste à la passerelle, nombre de véhicules embarqués relié au départ</td>
+<td>heure notée à la main dans le journal de bord, recopiée chaque semaine, arrondie aux cinq minutes</td>
+</tr>
+<tr class="even">
+<td><strong>Nettoyage</strong></td>
+<td>contrôles à l'entrée : heure manquante signalée comme « inconnue », et non comptée à l'heure ; heure réelle incohérente (avant l'heure prévue de plus d'une minute, ou très tardive) vérifiée ; cause obligatoire ; journal des corrections</td>
+<td>environ 5 % des départs sans heure réelle, comptés à l'heure ; 10 % de causes non renseignées</td>
+</tr>
+<tr class="odd">
+<td><strong>Structuration</strong></td>
+<td>définition écrite et datée du retard (question 2.2) ; recalcul de janvier à avril 2026 au seuil de 10 minutes ; départs annulés enregistrés comme des événements, avec leur cause ; chaque départ rattaché à sa ligne, sa date, son jour, sa période et son nombre de véhicules</td>
+<td>définition changée en mai 2026 sans recalcul ; environ 300 départs annulés absents des tableaux</td>
+</tr>
+<tr class="even">
+<td><strong>Analyse</strong></td>
+<td>taux de retard par ligne, période, jour, cause et tranche de véhicules ; mesure de l'affluence à quai (heure d'arrivée et nombre de véhicules à l'entrée du terre-plein) pour relier retards et affluence</td>
+<td>l'affluence à quai n'est pas mesurée : on ne sait pas si l'embarquement est lent ou si les véhicules arrivent tard</td>
+</tr>
+<tr class="odd">
+<td><strong>Restitution et décision</strong></td>
+<td>tableau de bord mensuel de la ponctualité, saisonnier, commenté, annoté des ruptures de définition, présenté au comité de direction et transmis au Département</td>
+<td>tableaux présentés une fois par an, sans commentaire : ils laissent place aux affirmations</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conclusion</strong> (0,5 pt avec la structuration, l'analyse et la restitution) : les tableaux de 2026 sous-estiment les retards (heures manquantes comptées à l'heure, seuil de 15 minutes jusqu'en avril) et ignorent les annulations, qui dégradent le service sans entrer dans le taux ; ils ne permettent pas d'en expliquer la première cause. La chaîne doit être corrigée à la source, une fois pour toutes, plutôt que dans le tableur de l'assistante ; la direction de l'exploitation en est propriétaire, avec l'armement pour les heures et les causes.</p>
+<p><em>2.3 b) – Trois constats et l'affirmation de M. LOUVERGNE</em></p>
+<p><strong>Trois constats</strong> parmi les suivants (0,5 pt : le fait chiffré, son interprétation et sa portée) :</p>
+<ol type="1">
+<li><strong>Les retards se concentrent sur une ligne et une saison.</strong> 15 % des départs sont partis en retard en 2026, mais 25 % sur Port-Salvert – Quérel, qui fait près des deux tiers des retards (1 500 sur 2 400), contre 5 % entre Quérel et Sablonne, ligne des seules vedettes. L'été, 22,5 % des départs partent en retard : trois retards sur quatre (1 800 sur 2 400). La ponctualité, que le plan veut mesurer pour le renouvellement de 2031, se joue sur la ligne principale en été.</li>
+<li><strong>La première cause est l'embarquement des véhicules, et elle est prévisible.</strong> Elle explique environ 45 % des retards de l'année et 55 % des retards de l'été. Au-delà de 120 véhicules, l'embarquement dure 55 minutes pour 40 prévues : un départ très chargé part presque mécaniquement en retard d'un quart d'heure. Les samedis font 40 % des retards de l'été pour 15 % de ses départs : les jours de grande affluence sont connus à l'avance. La ligne sans véhicules (Quérel – Sablonne) est la plus ponctuelle.</li>
+<li><strong>Les chiffres sous-estiment les retards et leur lecture est fragile.</strong> Les départs sans heure réelle (environ 5 %) sont comptés à l'heure ; janvier à avril sont comptés au seuil de 15 minutes ; 10 % des causes ne sont pas renseignées, et la cause est choisie par le seul capitaine. Les vrais taux de retard sont plus élevés, surtout de janvier à avril ; et les 300 annulations, dont 240 l'hiver pour la météo, échappent à toute mesure de la qualité du service.</li>
+<li><strong>Les retards ont un coût caché</strong> : un départ en retard de 15 minutes, rattrapé en partie en mer, consomme environ 20 % de carburant de plus (annexe 2.6) ; la ponctualité et l'objectif de − 15 % de carburant sont liés.</li>
+</ol>
+<p><strong>L'affirmation de M. LOUVERGNE</strong> (0,5 pt) n'est vraie qu'en partie :</p>
+<ul>
+<li>elle est fondée <strong>l'hiver</strong> : la météo et la marée expliquent 60 % des retards d'hiver, et 240 des 300 annulations, absentes du tableau, sont dues à la météo l'hiver ; avec le seuil de 15 minutes de janvier à avril, le poids de l'hiver est même sous-estimé ;</li>
+<li>elle est fausse <strong>sur l'année</strong> : la météo n'explique qu'environ 20 % des retards (environ 500 sur 2 400), et seulement 10 % l'été, quand se produisent les trois quarts des retards ; l'embarquement des véhicules pèse plus du double ;</li>
+<li>« on n'y peut rien » est faux : l'embarquement, les correspondances (environ 15 %) et une partie des avaries relèvent de l'organisation de la compagnie (équipes à quai, ouverture plus tôt de l'embarquement, horaires coordonnés avec les trains et les cars, maintenance) ; même la météo s'anticipe en partie (horaires adaptés aux marées, information des passagers) ;</li>
+<li>la mesure elle-même porte un <strong>biais</strong> : la cause est choisie par le capitaine, qui relève de l'armement, dans une liste où une seule cause est possible ; un retard dû à un embarquement lent un jour de vent peut être classé en météo. C'est un biais de confirmation possible, que la saisie de plusieurs causes et le croisement avec le nombre de véhicules permettraient de contrôler (<code>ET-26</code>).</li>
+</ul>
+<p>Conclusion : la météo explique l'hiver et les annulations ; l'été, les retards viennent surtout de l'embarquement des véhicules les jours de forte affluence, sur lequel la compagnie peut agir.</p>
+<p><em>2.3 c) – Analyse descriptive et prévision de l'affluence</em></p>
+<p><strong>L'analyse descriptive</strong> dit ce qui s'est passé : nombres, parts, évolutions ; les tableaux de l'annexe 2.3 en relèvent. <strong>L'analyse prédictive</strong> estime ce qui se passera, à partir de l'historique et de facteurs explicatifs, avec une marge d'erreur (F08 § 2 ; annexe 2.7) : ici, le nombre de véhicules et de passagers attendus à chaque départ d'un samedi d'été, quelques jours à l'avance, à partir des réservations déjà enregistrées, du calendrier des vacances et des prévisions météo. L'une s'appuie sur l'autre : la prévision apprend sur l'historique, et en hérite les défauts.</p>
+<p><strong>Apports</strong> (0,5 pt avec les conditions), parmi : passer d'un renfort « au jugé » à un renfort décidé à l'avance, départ par départ (agents à quai, ouverture plus tôt de l'embarquement au-delà de 120 véhicules attendus) ; prévenir les passagers d'arriver plus tôt ; répartir les véhicules entre deux départs rapprochés ; vérifier ensuite l'effet des renforts sur les retards des samedis.</p>
+<p><strong>Conditions</strong>, parmi :</p>
+<ul>
+<li>des <strong>données fiables</strong> : heures de départ enregistrées automatiquement, définition stable du retard (l'historique comparable ne commence qu'en mai 2026), annulations enregistrées ;</li>
+<li><strong>mesurer l'affluence à quai</strong>, qui manque aujourd'hui : sans les arrivées de véhicules, on ne peut ni apprendre ni vérifier la prévision ;</li>
+<li>des <strong>réservations à jour</strong> : avec le transfert de nuit du site, les réservations de la veille au soir manquent ; les réservations de dernière minute et les passagers sans réservation doivent être estimés ;</li>
+<li>un <strong>historique suffisant</strong>, sur plusieurs saisons, et des données externes datées (calendrier des vacances, prévisions météo) ;</li>
+<li><strong>mesurer l'erreur</strong> de prévision chaque samedi, en comparant prévu et réel, et garder une décision humaine : la directrice de l'exploitation et les chefs d'escale décident du renfort ;</li>
+<li>s'en tenir à des <strong>données agrégées</strong> (nombres de véhicules et de passagers par départ) : aucune donnée personnelle n'est nécessaire (minimisation, annexe 2.7).</li>
+</ul>
+<p>Une méthode simple (moyenne des samedis comparables, corrigée des réservations) peut suffire au départ ; le choix d'un outil n'est pas demandé.</p>
+<p><em>2.3 d) – La représentation et le diagnostic</em></p>
+<p><strong>La représentation</strong> (0,5 pt avec le diagnostic) : des <strong>barres empilées à 100 %</strong>, une barre par période (hiver, intersaison, été), découpée par cause, avec des couleurs distinctes et une légende, et le nombre de retards de chaque période écrit au-dessus de la barre (400, 200, 1 800). Elles montrent d'un coup d'œil que la météo domine l'hiver et l'embarquement l'été, et l'étiquette rappelle que l'été pèse quatre fois plus que l'hiver. À éviter : un secteur par période, de la 3D, des parts sans le volume.</p>
+<p><strong>Le diagnostic</strong> (cinq lignes au plus) :</p>
+<!-- note -->
+
+<p>En 2026, 15 % des départs sont partis en retard, 25 % sur Port-Salvert – Quérel, trois retards sur quatre en été. La météo explique l'hiver, mais environ 20 % des retards de l'année ; la première cause, environ 45 %, est l'embarquement des véhicules : 55 minutes pour 40 prévues au-delà de 120 véhicules. Les samedis font 40 % des retards de l'été. Ces retards sont prévisibles : mieux mesurer et renforcer le quai ces jours-là.</p>
+<!-- /note -->
+
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres étapes (stockage distinct de la structuration, décision en étape propre), si chacune porte une limite de l'annexe.</li>
+<li>Constats différents (correspondances, avaries, part des causes non renseignées), s'ils sont chiffrés et interprétés ; ordres de grandeur arrondis (« un quart », « deux tiers »).</li>
+<li>Appréciation plus ou moins sévère de l'affirmation, si elle distingue l'hiver et l'été et s'appuie sur les parts de l'annexe.</li>
+<li>Barres empilées en nombre de retards par période, ou barres groupées par cause et par période, si le choix est justifié.</li>
+<li>Analyse exploratoire évoquée (recherche des départs les plus exposés), si elle reste distinguée de la prévision.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Chiffres lus sans leurs limites</em> (<code>JUR-D06</code>) — taux de 2026 pris tels quels, sans les heures manquantes comptées à l'heure ni le seuil de 15 minutes jusqu'en avril.</li>
+<li><em>Corrélation présentée comme causalité, ou affirmation acceptée sans examen</em> (<code>ET-26</code>) — « la météo est la cause » sans regarder la saison ni le biais de déclaration.</li>
+<li><em>Parts d'une période additionnées comme des parts de l'année</em> — les 60 % de météo de l'hiver ne valent pas pour l'année.</li>
+<li><em>Chaîne réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>) — « il suffit d'un logiciel de tableaux de bord ».</li>
+<li><em>Calcul statistique ou algorithme</em> (<code>JUR-T07</code>) — modèle à construire, variables à programmer : hors attente.</li>
+<li><em>Processus d'embarquement redessiné en détail</em> (<code>JUR-T07</code>) — la question demande un diagnostic, non la refonte de l'embarquement.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne de traitement et chaîne décisionnelle (collecte, nettoyage, structuration, analyse, restitution)</td>
+<td>définitions et méthode</td>
+<td>F08 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Analyses descriptive, exploratoire, prédictive</td>
+<td>définitions</td>
+<td>F08 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Choix d'une représentation, corrélation et causalité, biais de confirmation</td>
+<td>méthode</td>
+<td>F08 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2016/679 (RGPD) : minimisation, en principe</td>
+<td>principe donné en annexe 2.7</td>
+<td><code>rgpd</code> / F15</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--les-données-des-passagers-15-point">2.4 – Les données des passagers (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.b</code> « Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression » ; <code>2.3.e</code> « Aspects réglementaires (RGPD, archivage légal) et monétisation des données », le délégué à la protection des données et la monétisation abordée de façon critique. Limites : RGPD en principe, sans bases légales, droits des personnes ni qualification des parties (UE 1) ; aucun calcul de valeur ; aucun droit maritime.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (données collectées, durées, copies, usages, demandes de l'office de tourisme et de VENDRALIS Audiences, comité de direction) ; annexe 2.7 (cycle de vie, principes du RGPD) ; annexe 1.1 (recettes passagers de 46 M€, habitants des îles, carte de résident, plan « Cap 2031 »).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a</td>
+<td>Cycle de vie décrit étape par étape avec les faits de l'annexe 2.4 ; deux défaillances relevées et expliquées</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Demande de l'office de tourisme appréciée (finalité, minimisation, intérêt du partenariat) ; réponse : statistiques agrégées, pas de fichier nominatif</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Offre de VENDRALIS Audiences appréciée (finalité incompatible, confiance des clients et des habitants, valeur d'usage contre 80 k€) ; refus motivé</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.4 a) – Le cycle de vie des données des passagers</em></p>
+<p><strong>Le cycle de vie des données</strong> (0,5 pt avec les défaillances) va de leur création à leur suppression : création, stockage, usage, archivage, suppression ; à chaque donnée correspondent une durée d'utilité, une durée de conservation et un sort final (F07 § 8.4 ; annexe 2.7). Pour les passagers :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Chez ALCYRANE Traversées</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Création</td>
+<td>à la réservation (identité, coordonnées, commune, catégories, immatriculations), à la demande de carte de résident (justificatif de domicile), à l'embarquement (liste des passagers à bord)</td>
+</tr>
+<tr class="even">
+<td>Stockage</td>
+<td>progiciel, copie du site de réservation, tableurs des quatre ports copiés sur des clés USB, justificatifs papier dans les guichets et numérisés depuis 2019, listes imprimées dans des cartons au siège</td>
+</tr>
+<tr class="odd">
+<td>Usage</td>
+<td>vente, embarquement, rapports au Département (sans nom), lettre d'information de la direction commerciale depuis 2024</td>
+</tr>
+<tr class="even">
+<td>Archivage</td>
+<td>aucun : les listes de 2009 ne sont pas archivées, elles sont seulement gardées</td>
+</tr>
+<tr class="odd">
+<td>Suppression</td>
+<td>aucune, depuis 2009</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Deux défaillances</strong> parmi :</p>
+<ul>
+<li><strong>aucune durée de conservation, aucune suppression</strong> : environ 400 000 clients depuis 2009, dont des clients qui ne voyagent plus depuis dix ans et des habitants partis des îles ; c'est contraire à la conservation limitée (annexe 2.7), cela accroît le volume exposé en cas de perte, et cela fausse les données utiles (cartes de résident d'habitants partis, coordonnées périmées) ;</li>
+<li><strong>des copies non maîtrisées</strong> : tableurs des ports, clés USB, copie du site ; aucune suppression ne peut être garantie partout, les versions divergent, et une clé perdue expose les données ;</li>
+<li><strong>des données conservées au-delà du besoin</strong> : justificatifs de domicile gardés après la délivrance de la carte, listes de passagers gardées depuis 2009 sans usage défini ;</li>
+<li><strong>un usage nouveau sans examen</strong> : la lettre d'information envoyée à tous les clients depuis 2024 utilise les coordonnées pour une finalité autre que le voyage.</li>
+</ul>
+<p>Le remède tient en une règle de gestion des données : pour chaque catégorie de données, une finalité, une durée de conservation fixée par la compagnie avec la déléguée à la protection des données, un propriétaire et une purge programmée ; un seul lieu de stockage, sans copies locales. La reprise des données dans ÉTRAVE est l'occasion de ne pas reprendre ce qui n'a plus d'utilité.</p>
+<p><em>2.4 b) – Les deux demandes</em></p>
+<p><strong>La demande de l'office de tourisme</strong> (0,5 pt) a un intérêt réel : un partenaire de l'île, qui peut aider à remplir les navires hors saison (deuxième objectif du plan). Mais les clients ont donné leurs coordonnées pour voyager, non pour recevoir des courriels d'un tiers ; transmettre noms, adresses, courriels et dates de séjour irait au-delà de la finalité de la collecte et au-delà de ce qui est nécessaire au besoin exprimé (minimisation, annexe 2.7). Ce besoin, « mieux connaître nos visiteurs », se satisfait de <strong>statistiques agrégées</strong> : nombre de visiteurs par commune ou par département d'origine, par mois, sans aucun nom. Réponse : accepter de fournir ces statistiques ; pour le questionnaire, le diffuser à ses propres clients, en leur proposant de le remplir s'ils le souhaitent, ou ne transmettre que les coordonnées des clients qui l'auraient expressément accepté, après avis de la déléguée à la protection des données.</p>
+<p><strong>L'offre de VENDRALIS Audiences</strong> (0,5 pt) doit être refusée :</p>
+<ul>
+<li>la <strong>finalité</strong> est sans rapport avec le voyage : revendre à des loueurs, des concessionnaires et des assureurs l'historique des voyages et les véhicules des clients est un usage incompatible avec ce que les clients pouvaient attendre ; la déléguée à la protection des données le rappelle ;</li>
+<li>la <strong>confiance</strong> : beaucoup d'habitants des îles, qui n'ont pas d'autre moyen de rejoindre le continent, sont dans ce fichier ; un délégataire du service public qui vend leurs données s'exposerait à un écho dans la presse et à une perte de confiance du Département avant le renouvellement de 2031 ;</li>
+<li>la <strong>valeur</strong> : 80 k€, c'est moins de deux millièmes des 46 M€ de recettes passagers ; la valeur de ces données est dans leur usage par la compagnie (connaître ses clients, remplir les navires hors saison, mesurer la qualité du service), et une fois vendues, elles échappent à tout contrôle et sont revendues par segments ; un fichier de dix-huit ans, jamais nettoyé, vaut d'ailleurs moins qu'il n'y paraît (F07 § 8.6) ;</li>
+<li>l'argument de M. SAMBREVAL (« de l'argent facile ») ignore ces risques : la monétisation doit s'apprécier de façon critique (programme).</li>
+</ul>
+<p>Conclusion : refuser la vente ; valoriser les données en interne, après les avoir nettoyées et dotées de durées de conservation.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Cycle de vie présenté en sept étapes (collecte, stockage, traitement, partage, archivage, destruction…), s'il est appliqué aux faits.</li>
+<li>Défaillances différentes (justificatifs papier dans les guichets, absence de propriétaire des données), si elles sont tirées de l'annexe.</li>
+<li>Refus pur et simple de la demande de l'office de tourisme, s'il est motivé et s'il propose une autre forme d'aide.</li>
+<li>Mention du registre des traitements ou de la protection des données dès la conception, en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Stockage et archivage confondus</em> — les cartons de listes de 2009 ne sont pas un archivage : rien ne fixe leur durée ni leur sort final.</li>
+<li><em>Analyse juridique du RGPD</em> (<code>JUR-T07</code>) — bases légales, droits des personnes, sanctions : non attendus ; la question porte sur les principes et sur la décision.</li>
+<li><em>Monétisation acceptée sans regard critique</em> — « 80 k€ sont toujours bons à prendre ».</li>
+<li><em>Valeur des données calculée</em> — aucun calcul de valeur n'est demandé.</li>
+<li><em>Délégué à la protection des données présenté comme responsable du traitement</em> (<code>ET-29</code>) — il conseille et contrôle ; la compagnie décide.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cycle de vie des données, durées de conservation, purge</td>
+<td>définitions</td>
+<td>F07 § 8.4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Valeur et monétisation des données (approche critique)</td>
+<td>méthode</td>
+<td>F07 § 8.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD) : finalités déterminées, traitement ultérieur compatible, minimisation, conservation limitée, sécurité, délégué à la protection des données, en principe</td>
+<td>principe donné en annexe 2.7</td>
+<td><code>rgpd</code> / F15</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="25--un-registre-partagé-pour-le-fret-des-îles-2-points">2.5 – Un registre partagé pour le fret des îles (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.3 – Appréhender les usages et les enjeux des technologies de la blockchain et des cryptoactifs : <code>3.3.b</code> « Fonctionnement des technologies de registres distribués (DLT) » ; <code>3.3.c</code> « Typologie des applications : traçabilité, certification, finance décentralisée, NFT » ; <code>3.3.e</code> « Analyse de la valeur ajoutée, des coûts et des limites d'un projet blockchain », avec l'alternative centralisée et les effets énergétiques. Limites : ni développement ni contrat intelligent ; aucun jeton ni cryptoactif ; aucun traitement comptable ou fiscal.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.5 (fret, litiges, proposition du port, coûts, adhésion des acteurs) ; annexe 2.7 (ISO 22739) ; annexe 1.1 (140 000 tonnes de fret, deux caboteurs, chiffre d'affaires du fret de 9 M€).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Registre distribué à permission expliqué (registre répliqué entre nœuds identifiés, signatures, consensus, blocs chaînés, droits de lecture), distingué d'une base de données partagée</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Proposition située dans la typologie : traçabilité des envois et certification de la livraison, horodatée ; ni finance décentralisée ni jeton non fongible</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Valeur ajoutée, coûts et limites appréciés à partir de l'annexe 2.5 (litiges, 280 k€ contre 120 k€, adhésion, concurrence, données saisies, gouvernance, énergie), face à la base partagée</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Recommandation motivée, assortie de conditions</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.5 a) – Fonctionnement et typologie</em></p>
+<p><strong>Un registre distribué</strong> (0,5 pt) est un registre d'opérations répliqué entre plusieurs participants (nœuds), mis à jour selon une règle de <strong>consensus</strong>, sans administrateur central unique ; dans une chaîne de blocs, les opérations sont regroupées en blocs chaînés par des empreintes, si bien que toute modification d'une inscription passée se voit (inaltérabilité pratique, et non absolue). Chaque participant signe ses inscriptions avec sa clé privée. Un registre <strong>à permission</strong> n'admet que des participants identifiés, ici les membres du groupement : seuls le port, la compagnie et deux transporteurs tiendraient un nœud et valideraient les inscriptions, les autres acteurs inscrivant ou consultant selon leurs droits. Le consensus entre quelques nœuds identifiés est économe en énergie, à la différence de la preuve de travail des chaînes publiques (F11 § 1 ; vocabulaire de l'ISO 22739:2024, annexe 2.7). Ce n'est pas une base de données partagée : dans la base hébergée par le port, le port administre les données et peut techniquement les modifier, même si un journal en garde la trace (<code>ET-08</code>).</p>
+<p><strong>Dans la typologie</strong> (0,5 pt), la proposition relève :</p>
+<ul>
+<li>de la <strong>traçabilité</strong> : suivre chaque envoi, de la prise en charge à la livraison, entre quatre types d'acteurs qui tiennent aujourd'hui chacun leurs documents ;</li>
+<li>et de la <strong>certification</strong> : une preuve horodatée, signée et non modifiable de chaque étape, en particulier de la livraison, au cœur des 450 livraisons contestées.</li>
+</ul>
+<p>Elle ne relève ni de la finance décentralisée ni des jetons non fongibles : aucun actif numérique n'est créé ni échangé.</p>
+<p><em>2.5 b) – Valeur ajoutée, coûts, limites et recommandation</em></p>
+<p><strong>Valeur ajoutée, coûts et limites</strong> (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Registre distribué à permission</th>
+<th>Base partagée hébergée par le port</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Valeur ajoutée</td>
+<td>une version unique et partagée de chaque envoi ; bordereaux papier supprimés ; preuve de livraison qu'aucun acteur seul ne peut modifier, utile contre les 900 litiges (1,5 % des envois), les 200 k€ de dédommagements et les deux heures de recherche par litige</td>
+<td>les mêmes apports de suivi et de dématérialisation ; la preuve repose sur la confiance dans le port et sur son journal des modifications</td>
+</tr>
+<tr class="even">
+<td>Coûts pour la compagnie</td>
+<td>280 k€ sur cinq ans</td>
+<td>120 k€ sur cinq ans</td>
+</tr>
+<tr class="odd">
+<td>Coûts pour les autres</td>
+<td>3 k€ par an et par transporteur : un frein pour les petits</td>
+<td>1 k€ par an et par transporteur</td>
+</tr>
+<tr class="even">
+<td>Confiance entre acteurs</td>
+<td>utile si les acteurs ne se font pas confiance et refusent un tiers</td>
+<td>le port est déjà l'arbitre accepté des litiges sur le terre-plein (« nous lui faisons confiance »)</td>
+</tr>
+<tr class="odd">
+<td>Adhésion</td>
+<td>8 transporteurs favorables sur 25 ; les trois plus grands (environ 60 % des tonnes) hésitent ; un registre partiel ne trace qu'une partie des envois</td>
+<td>même enjeu, mais coût d'entrée plus faible et droits par profil plus simples à expliquer</td>
+</tr>
+<tr class="even">
+<td>Confidentialité</td>
+<td>les nœuds voient les inscriptions ; cloisonner les volumes et les clients de chaque transporteur complique le dispositif</td>
+<td>droits par profil : chaque transporteur ne voit que ses envois</td>
+</tr>
+</tbody>
+</table>
+<p>Limites communes, que le registre ne lève pas :</p>
+<ul>
+<li><strong>la donnée saisie n'est pas garantie</strong> (problème de l'« oracle ») : le registre prouve qu'une étape a été inscrite, non que la palette était là ou intacte ; les dépôts de nuit, sans agent du port, restent invérifiables ; c'est la photo, le scan et la confirmation du commerçant qui feront la preuve ;</li>
+<li><strong>la gouvernance du groupement</strong> : qui admet un participant, qui paie, qui fait évoluer les règles, qui arbitre ;</li>
+<li><strong>les données personnelles</strong> (chauffeurs, commerçants) ne doivent pas être inscrites en clair dans un registre inaltérable, puisqu'elles ont une durée de conservation limitée ;</li>
+<li><strong>l'intégration</strong> avec les outils de chaque acteur et l'appropriation par des commerçants équipés d'un téléphone.</li>
+</ul>
+<p><strong>Recommandation</strong> (0,5 pt) : retenir la <strong>base de données partagée hébergée par le port</strong>. Les critères qui justifieraient un registre distribué ne sont pas réunis : les acteurs reconnaissent un tiers de confiance, le port ; l'adhésion est incertaine ; le registre coûte plus du double sur cinq ans et pèse sur les petits transporteurs. Conditions :</p>
+<ul>
+<li>une convention entre les participants : droits par profil (chaque transporteur ne voit que ses envois), journal des modifications non modifiable et consultable par les parties, horodatage de chaque étape, export des données et réversibilité si la compagnie en sort ;</li>
+<li>à chaque étape, un scan et une photo ; à la livraison, une confirmation du commerçant sur son téléphone ; pour les dépôts de nuit, une zone de dépôt équipée d'un scan ;</li>
+<li>un démarrage avec les transporteurs volontaires et les commerçants, puis un suivi des litiges (900 en 2026) pour vérifier le gain ;</li>
+<li>réexaminer le registre distribué si la confiance dans le port faiblissait ou si d'autres ports, sans tiers commun, rejoignaient le dispositif.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Recommandation d'un essai limité du registre (une ligne, les transporteurs volontaires), si le candidat traite l'adhésion, le coût et l'existence d'un tiers de confiance, et fixe un critère de décision.</li>
+<li>Proposition classée en traçabilité seulement, si la preuve de livraison est expliquée.</li>
+<li>Consensus nommé (tolérance aux pannes byzantines, preuve d'autorité) ou non, si son économie d'énergie est expliquée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Chaîne de blocs confondue avec une base de données distribuée</em> (<code>ET-08</code>) — ou présentée comme garante de la vérité des données saisies.</li>
+<li><em>Opportunités sans risques</em> (<code>ET-19</code>) — « transparence et confiance » sans l'adhésion des transporteurs, la concurrence entre eux ni le coût.</li>
+<li><em>Développement, contrat intelligent ou jeton décrit</em> (<code>JUR-T07</code>) — hors attente.</li>
+<li><em>ISO 22739 présentée comme une norme d'exigences ou certifiable</em> (<code>ET-01</code>) — c'est un vocabulaire.</li>
+<li><em>Énergie oubliée ou exagérée</em> — un registre à permission n'utilise pas la preuve de travail.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Registres distribués : fonctionnement, typologie, grille d'opportunité, limites (oracle, gouvernance, énergie, données personnelles)</td>
+<td>définitions et méthode</td>
+<td>F11 § 1 et 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ISO 22739:2024, vocabulaire des chaînes de blocs et des registres distribués</td>
+<td>termes du domaine</td>
+<td><code>iso_22739_2024</code> / F11 § 3.4</td>
+<td>en vigueur (2e édition, 2024)</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD) : conservation limitée, en principe</td>
+<td>principe donné en annexe 2.7</td>
+<td><code>rgpd</code> / F15</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="26--les-données-de-consommation-des-navires-25-points">2.6 – Les données de consommation des navires (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.a</code> « Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation ».</li>
+<li>§4.3 – Intégrer les enjeux de durabilité et de sobriété numérique dans le management des SI : <code>4.3.f</code> « Stratégies de transition numérique responsable (cloud éthique, datacenters verts, réduction de l'empreinte carbone) ». Limites : aucun calcul d'empreinte, aucun chiffre de l'étude ADEME-Arcep, aucun cadre de durabilité appliqué à la compagnie ; la sécurité des capteurs et des navires connectés n'est pas l'objet de la question.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.6 (capteurs, consommations, écarts entre capitaines, idée de tableau de bord, données envoyées et stockées, crainte d'effet rebond) ; annexe 2.3 (retards au départ) ; annexe 2.7 (numérique responsable, effet rebond, sobriété) ; annexe 1.1 (carburant de 15 M€, objectif de − 15 % par traversée d'ici 2031, connexion intermittente au large).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Deux usages des données de consommation (passerelle, armement), chacun relié à un fait de l'annexe 2.6</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Troisième usage (comité de direction) ; lien avec la chaîne de valeur des données et avec les retards</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Restitution visuelle destinée aux capitaines, simple, comparée à une référence, non punitive</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Dispositif situé comme « IT for green » : gains attendus ; effet rebond possible, appliqué au cas</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Empreinte propre des données (fréquence, volume, réseau, stockage sans durée) et deux mesures pour la limiter, sobriété distinguée de la seule économie d'énergie</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.6 a) – Trois usages et la restitution pour les capitaines</em></p>
+<p>Les données des capteurs n'ont de valeur que si elles passent par toute la chaîne : collecte, mise en qualité, analyse, restitution, puis décision et action (F08 § 1). Pendant l'essai, la chaîne s'est arrêtée à la collecte : personne n'a consulté les mesures, et aucun capitaine ne connaît sa consommation. Les annexes montrent pourtant des leviers à la hauteur de l'objectif de − 15 % : − 25 % en passant de 14 à 12 nœuds, pour environ 8 minutes de traversée en plus ; un écart d'un tiers entre capitaines (de 300 à 400 litres) ; + 20 % quand un retard est rattrapé en partie en mer.</p>
+<p><strong>Trois usages</strong>, de la passerelle au comité de direction (0,5 pt pour deux usages, 0,5 pt pour le troisième et les liens) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Niveau</th>
+<th>Usage</th>
+<th>Décision éclairée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Passerelle</strong> (capitaine, en direct)</td>
+<td>consommation instantanée et vitesse la plus économe compatible avec l'horaire</td>
+<td>adapter la vitesse pendant la traversée, éviter les accélérations inutiles</td>
+</tr>
+<tr class="even">
+<td><strong>Armement</strong> (après chaque traversée, chaque semaine)</td>
+<td>consommation par traversée, comparée à une référence de la ligne et corrigée de la charge et de la météo ; comparaison des pratiques entre équipages ; dérive de consommation d'un navire dans le temps</td>
+<td>partage des bonnes pratiques entre capitaines, formation à l'éco-navigation, alerte de maintenance quand un navire consomme plus à conditions égales</td>
+</tr>
+<tr class="odd">
+<td><strong>Comité de direction</strong> (chaque mois)</td>
+<td>trajectoire de la consommation par traversée vers l'objectif de − 15 %, par ligne et par navire ; part de la surconsommation due aux retards rattrapés</td>
+<td>horaires et vitesses commerciales qui laissent une marge à la vitesse économe ; lien avec la ponctualité : réduire les retards d'embarquement (question 2.3) réduit aussi la consommation</td>
+</tr>
+</tbody>
+</table>
+<p>Ces usages relient deux objectifs du plan, la ponctualité et le carburant, qui sont aujourd'hui suivis par deux directions différentes : c'est l'intérêt d'une exploitation transversale des données.</p>
+<p><strong>La restitution pour les capitaines</strong> (0,5 pt) doit être lisible d'un coup d'œil, en mer, et utile à la conduite du navire :</p>
+<ul>
+<li>à la passerelle, une <strong>jauge</strong> de la consommation instantanée, avec une zone verte autour de la vitesse économe et l'heure d'arrivée prévue à cette vitesse : le capitaine voit s'il peut ralentir sans retard ;</li>
+<li>après chaque traversée, une <strong>barre</strong> de la consommation de la traversée face à la référence de la ligne, corrigée de la charge et de la mer ; chaque semaine, une courbe de ses traversées ;</li>
+<li>une comparaison entre équipages présentée pour progresser ensemble, sans classement nominatif affiché, pour éviter le rejet par les marins ; peu d'informations, sans saisie demandée à l'équipage.</li>
+</ul>
+<p>Deux indicateurs peuvent suivre le dispositif (valorisé, non exigé) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Consommation moyenne par traversée, par ligne et par navire</td>
+<td>litres de carburant mesurés par les capteurs / traversées assurées, comparés à la consommation de référence de la ligne (mer calme, charge moyenne)</td>
+<td>capteurs de débit de carburant, moyennes calculées à bord par traversée</td>
+<td>après chaque traversée pour le capitaine ; mensuelle pour l'armement et le comité de direction</td>
+<td>− 15 % par traversée d'ici 2031 par rapport à 2027 (par exemple de 400 à 340 litres sur Port-Salvert – Quérel)</td>
+<td>environnement</td>
+</tr>
+<tr class="even">
+<td>Part des traversées conduites à la vitesse économe</td>
+<td>traversées dont la vitesse moyenne n'a pas dépassé la vitesse économe compatible avec l'horaire / traversées assurées × 100</td>
+<td>capteurs (vitesse, débit) et horaires publiés</td>
+<td>hebdomadaire, par équipage</td>
+<td>au moins 80 % des traversées en 2029</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p><em>2.6 b) – Un levier de transition numérique responsable</em></p>
+<p><strong>Les gains attendus</strong> (0,5 pt avec l'effet rebond) : le dispositif relève de l'« IT for green », l'usage du numérique pour réduire l'empreinte d'une activité, à distinguer du « Green IT », qui réduit l'empreinte du numérique lui-même (F14 § 3 ; annexe 2.7). Le carburant est le premier poste d'impact de la compagnie (15 M€ en 2026) ; quelques pour cent de consommation en moins pèsent bien plus que l'empreinte des capteurs et des serveurs. Les leviers mis en évidence (vitesse, conduite, retards) peuvent contribuer à une part importante de l'objectif de − 15 %.</p>
+<p><strong>L'effet rebond</strong> : un gain d'efficacité peut accroître l'usage total (annexe 2.7). Ici, la crainte de la cheffe mécanicienne est fondée : le carburant économisé pourrait servir à ajouter des départs ou à aller plus vite pour rattraper les retards, ce qui annulerait le gain. Le comité de direction doit donc suivre la consommation totale et non seulement la consommation par traversée, et décider explicitement de l'usage des économies.</p>
+<p><strong>L'empreinte propre des données</strong> (0,5 pt avec les mesures) : le réglage proposé pour les capteurs définitifs, celui de l'essai, prévoit une cinquantaine de mesures par seconde et par navire, soit environ 2 Go par navire et par jour, envoyées par le réseau mobile et répétées quand la connexion tombe au large ; les données de l'essai sont encore stockées sans durée de conservation sur des disques achetés pour l'occasion, alors que personne n'a utilisé les mesures à la seconde. À l'échelle de neuf navires et de plusieurs années, ce volume, les envois répétés et le stockage (fabrication des disques, énergie des serveurs) deviennent une empreinte sans utilité.</p>
+<p><strong>Deux mesures</strong> parmi :</p>
+<ul>
+<li><strong>calculer à bord et envoyer moins</strong> : agréger les mesures à bord (par minute pour la passerelle, par traversée pour l'armement) et ne transmettre que les agrégats, à quai ou près des côtes, quand la connexion est bonne, plutôt que chaque seconde au large par le réseau mobile ;</li>
+<li><strong>fixer une durée de conservation</strong> : le détail quelques semaines, pour analyser un incident ou une dérive, puis les seuls agrégats par traversée jusqu'en 2031, pour mesurer l'objectif ; purge programmée (cycle de vie, F07 § 8.4) ;</li>
+<li><strong>ne mesurer que ce qui sert une décision</strong> : revoir avec l'armement la cinquantaine de mesures et leur fréquence, avant toute extension aux autres navires ; c'est la sobriété, qui interroge le besoin avant l'efficacité (<code>ET-12</code>) ;</li>
+<li><strong>réutiliser les équipements existants</strong> (écrans de passerelle, serveurs du siège) plutôt qu'en acheter, et allonger leur durée de vie.</li>
+</ul>
+<p>Conclusion : le dispositif est un bon levier de transition numérique responsable s'il reste au service de la décision, s'il est sobre dans ses données et si le comité de direction se protège de l'effet rebond.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Usages différents (horaires construits à partir de la vitesse économe, choix du navire selon la charge, maintenance des carènes), s'ils sont reliés à l'annexe et à un niveau de décision.</li>
+<li>Restitution sous une autre forme lisible (indicateur coloré, puce avec ligne cible), si elle est justifiée pour des capitaines en mer.</li>
+<li>Autres effets rebond (multiplication des capteurs et des écrans, données envoyées en continu parce qu'elles « ne coûtent rien »), s'ils sont expliqués.</li>
+<li>Mesures sur l'hébergement (serveurs mutualisés, énergie bas carbone), si elles s'ajoutent à une mesure sur le volume des données.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Sobriété confondue avec la seule économie d'énergie</em> (<code>ET-12</code>) — « des serveurs plus efficaces » sans interroger le volume et la fréquence des mesures.</li>
+<li><em>Empreinte du numérique limitée à l'électricité</em> (<code>ET-38</code>) — la fabrication des disques et des capteurs compte aussi.</li>
+<li><em>Effet rebond ignoré</em> (<code>ET-19</code>) — gains annoncés sans dire ce que deviendront les économies.</li>
+<li><em>Tableau de bord punitif ou surchargé</em> — classement nominatif des capitaines, dizaines de mesures à la passerelle : le dispositif serait rejeté.</li>
+<li><em>Calcul d'empreinte ou chiffre non sourcé</em> (<code>JUR-T07</code>) — aucun calcul ni chiffre de l'étude ADEME-Arcep n'est attendu.</li>
+<li><em>Sécurité des capteurs analysée</em> — hors du champ de la question.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne de valeur des données, restitution, indicateur à cinq champs, choix d'une représentation</td>
+<td>définitions et méthode</td>
+<td>F08 § 1, 3 et 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Green IT, IT for green, sobriété, effet rebond, empreinte des données</td>
+<td>définitions</td>
+<td>F14 § 1 et 3 ; annexe 2.7</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Cycle de vie des données, durée de conservation, purge</td>
+<td>méthode</td>
+<td>F07 § 8.4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
