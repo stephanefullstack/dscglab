@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Organiser et exploiter les données de fabrication, de qualité et des clients : SOLMÉRAC Industries : modèle conceptuel et logique de la traçabilité des pièces, qualité des données techniques, analyse exploratoire des rebuts et outil décisionnel, valeur, souveraineté et gouvernance des programmes et des données des clients, registre consortial des certificats et cadres réglementaires</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser et exploiter les données de fabrication, de qualité et des clients</h1><p class="cas">SOLMÉRAC Industries : modèle conceptuel et logique de la traçabilité des pièces, qualité des données techniques, analyse exploratoire des rebuts et outil décisionnel, valeur, souveraineté et gouvernance des programmes et des données des clients, registre consortial des certificats et cadres réglementaires</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1 à 4, modèle conceptuel, cardinalités et règles de passage ; § 8.1, rôles ; § 8.3, qualité ; § 8.4, cycle de vie ; § 8.5, souveraineté ; § 8.6, valeur des données), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 2, méthodes d'analyse ; § 3, indicateurs ; § 5, représentations et biais ; § 6, outils décisionnels), F03 architecture et informatique en nuage (§ 5.3, réversibilité, souveraineté, SecNumCloud), F11 registres distribués et crypto-actifs (§ 1, fonctionnement ; § 2, usages, grille d'opportunité et limites ; § 3.1, MiCA ; § 3.4, ISO 22739), fiche commune <code>commun/fiches/sapin2_lcbft_mica.md</code> (§ 3, champ de MiCA et jetons de monnaie électronique), glossaire, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 La traçabilité des pièces</td>
+<td><code>2.1.b</code> Modélisation des données (modèles conceptuels, logiques et physiques)</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.2 La qualité des données techniques</td>
+<td><code>2.1.e</code> Gouvernance de la donnée : qualité, cycle de vie, dictionnaire de données</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>2.3 L'analyse des rebuts de 2026</td>
+<td><code>2.2.c</code> Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model ; <code>2.2.d</code> Outils décisionnels : Excel avancé, Power BI, Tableau, etc. ; <code>2.2.e</code> Représentation visuelle des résultats et formulation de diagnostics argumentés</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.4 Programmes, données des clients et hébergement</td>
+<td><code>2.3.f</code> Notions de valeur, de patrimoine immatériel et de risque lié aux actifs numériques ; <code>2.3.d</code> Enjeux du Big Data, cloud computing, datacenters et souveraineté numérique ; <code>2.3.a</code> Mettre en place une gouvernance stratégique de la donnée intégrant les enjeux de qualité, de conformité, de sécurité, de valorisation et de cycle de vie des actifs numériques</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>2.5 Le registre des certificats d'AVERNYS</td>
+<td><code>3.3.a</code> Évaluer les opportunités, les risques et le cadre réglementaire associés à la mise en œuvre de solutions fondées sur la blockchain et les cryptoactifs dans les organisations ; <code>3.3.d</code> Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), NEP, normes ISO</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 2 – Organiser et exploiter les données de fabrication, de qualité et des clients</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (modèle conceptuel et règles de passage, dimensions de la qualité et rôles de la gouvernance, analyses descriptive et exploratoire, outils décisionnels en libre-service, choix d'une représentation, valeur d'usage et valeur d'échange des données, souveraineté numérique et SecNumCloud, registre distribué à permission, vocabulaire de l'ISO 22739, champ de MiCA) environ 2,75 points (les items 2.1-1 et 2.1-4, et la moitié des items 2.2-1, 2.3 a, 2.3 c-1, 2.4 a-1, 2.4 b-1, 2.5 b-1 et 2.5 b-2, qui mêlent définition et application) ; analyse des annexes et recommandations environ 10,25 points, soit près de 80 %. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, soit 58 minutes.</p>
+<hr />
+<h3 id="21--la-traçabilité-des-pièces-25-points">2.1 – La traçabilité des pièces (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.b</code> « Modélisation des données (modèles conceptuels, logiques et physiques) », modèle conceptuel et modèle logique faits à la main à partir de règles de gestion écrites (huit entités, six associations hiérarchiques, une association plusieurs à plusieurs porteuse d'un attribut, des cardinalités minimales nulles à lire dans le texte), puis usage du modèle pour répondre à une demande de traçabilité. Aucune requête ; modèle physique seulement nommé ; ni fournisseur, ni usine, ni client, ni gamme théorique dans le modèle.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (lot de titane suspect, neuf jours de recherche, demande d'AVERNYS, sources actuelles ; règles de gestion RG1 à RG8) ; annexe 1.1 (quatre usines, MES à Valcor seulement, trois progiciels de gestion, projet FRAISURE) ; annexe 2.3 D (lot enregistré sur la fiche de rebut à Valcor seulement).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Huit entités, avec leur identifiant et des attributs élémentaires tirés de RG1 à RG8, sans attribut répété ; indice de plan en vigueur dans la référence et indice appliqué dans l'ordre, usine en attribut de l'ordre, fournisseur en attribut du lot, version du programme dans l'opération</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Six associations hiérarchiques (porter sur, appartenir, subir, réaliser sur la machine, contrôler, ouvrir), avec leurs cardinalités lues dans les deux sens, dont les cardinalités minimales nulles</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Association plusieurs à plusieurs consommer, porteuse de la quantité consommée, avec ses cardinalités</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Règles de passage énoncées ; modèle logique de neuf tables : clés primaires, clés étrangères (#), table Consommation à clé composée</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b</td>
+<td>Chemin de la demande d'AVERNYS dans le modèle (lot, consommation, ordre, pièces expédiées) et chemin inverse ; une limite (pièces d'un ordre qui a consommé plusieurs lots) ; une condition (saisie à la source dans les quatre usines, numérotation commune des lots, base unique)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.1 a) – Le modèle conceptuel et le modèle logique</em></p>
+<p><strong>Le modèle conceptuel</strong> (0,5 pt pour les entités, 0,5 pt pour les associations hiérarchiques, 0,5 pt pour l'association plusieurs à plusieurs) représente les objets de gestion (entités), leurs propriétés et leurs liens (associations), avec des cardinalités qui traduisent les règles de gestion, indépendamment de toute technique (F07 § 1 et 2). Les identifiants sont soulignés.</p>
+<p>Entités et attributs :</p>
+<ul>
+<li><strong>Référence</strong> (<u>code_reference</u>, designation, famille, indice_plan_vigueur) (RG1) ;</li>
+<li><strong>Ordre de fabrication</strong> (<u>num_of</u>, date_lancement, quantite_a_fabriquer, usine, indice_plan_applique) (RG2) ;</li>
+<li><strong>Pièce</strong> (<u>num_serie</u>, date_fin_fabrication, date_expedition) (RG3) ;</li>
+<li><strong>Lot de matière</strong> (<u>num_lot</u>, num_coulee, nuance, fournisseur, ref_certificat_matiere) (RG4) ;</li>
+<li><strong>Machine</strong> (<u>num_machine</u>, designation_machine, nb_axes) (RG5) ;</li>
+<li><strong>Opération</strong> (<u>num_operation</u>, libelle_operation, date_heure_operation, version_programme) (RG6) ;</li>
+<li><strong>Contrôle</strong> (<u>num_controle</u>, caracteristique, valeur_mesuree, resultat, date_controle) (RG7) ;</li>
+<li><strong>Non-conformité</strong> (<u>num_nc</u>, date_ouverture, cause, decision) (RG8).</li>
+</ul>
+<p>Quatre choix font la qualité du modèle :</p>
+<ul>
+<li>l'<strong>indice de plan</strong> apparaît deux fois, sous deux noms et avec deux sens : l'indice en vigueur appartient à la référence, l'indice appliqué au lancement appartient à l'ordre ; c'est ce second attribut qui dira, pour une pièce livrée, selon quel plan elle a été faite ;</li>
+<li>la <strong>version du programme</strong> appartient à l'opération, et non à la machine ni à la référence : elle permet de retrouver les pièces usinées avec un programme périmé (annexe 2.2) ;</li>
+<li>l'<strong>usine</strong> et le <strong>fournisseur</strong> restent des attributs, de l'ordre et du lot, puisque l'annexe exclut de les modéliser ;</li>
+<li>la <strong>quantité consommée</strong> n'appartient ni à l'ordre ni au lot : elle dépend du couple ordre-lot, c'est un attribut d'association.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Association</th>
+<th>Entités et cardinalités</th>
+<th>Lecture (règle de gestion)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>porter_sur</td>
+<td>Ordre <strong>1,1</strong> — Référence <strong>0,n</strong></td>
+<td>un ordre porte sur une seule référence ; une nouvelle référence peut n'avoir encore aucun ordre (RG2)</td>
+</tr>
+<tr class="even">
+<td>appartenir</td>
+<td>Pièce <strong>1,1</strong> — Ordre <strong>0,n</strong></td>
+<td>une pièce appartient à un seul ordre ; un ordre qui vient d'être lancé peut n'avoir encore aucune pièce (RG3)</td>
+</tr>
+<tr class="odd">
+<td>consommer (quantite_consommee)</td>
+<td>Ordre <strong>1,n</strong> — Lot <strong>0,n</strong></td>
+<td>un ordre consomme au moins un lot ; un lot peut servir à plusieurs ordres, ou à aucun s'il est en stock ; la quantité dépend du couple ordre-lot (RG4)</td>
+</tr>
+<tr class="even">
+<td>subir</td>
+<td>Opération <strong>1,1</strong> — Pièce <strong>1,n</strong></td>
+<td>une opération est réalisée sur une seule pièce ; toute pièce a subi au moins une opération (RG6)</td>
+</tr>
+<tr class="odd">
+<td>realiser_sur</td>
+<td>Opération <strong>1,1</strong> — Machine <strong>0,n</strong></td>
+<td>une opération est réalisée sur une seule machine ; une machine nouvellement installée peut n'en avoir réalisé aucune (RG6)</td>
+</tr>
+<tr class="even">
+<td>controler</td>
+<td>Contrôle <strong>1,1</strong> — Pièce <strong>0,n</strong></td>
+<td>un contrôle porte sur une seule pièce ; une pièce en cours peut n'avoir encore subi aucun contrôle (RG7)</td>
+</tr>
+<tr class="odd">
+<td>ouvrir_sur</td>
+<td>Non-conformité <strong>1,1</strong> — Pièce <strong>0,n</strong></td>
+<td>une non-conformité est ouverte sur une seule pièce ; la plupart des pièces n'en ont aucune (RG8)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le modèle logique</strong> (0,5 pt pour les règles et les tables) s'obtient par les règles de passage (F07 § 4) :</p>
+<ol type="1">
+<li>chaque entité devient une table, dont l'identifiant devient la clé primaire et dont les attributs deviennent des colonnes ;</li>
+<li>pour une association binaire dont une patte a une cardinalité maximale 1 (porter_sur, appartenir, subir, realiser_sur, controler, ouvrir_sur), l'identifiant de l'entité du côté n migre comme clé étrangère dans la table de l'entité du côté 1 ; elle est toujours renseignée, la cardinalité étant 1,1 ;</li>
+<li>une association dont toutes les pattes ont une cardinalité maximale n (consommer) devient une table dont la clé primaire est composée des identifiants des entités reliées, chacun clé étrangère ; son attribut devient une colonne de cette table.</li>
+</ol>
+<ul>
+<li>Reference (<u>code_reference</u>, designation, famille, indice_plan_vigueur)</li>
+<li>OrdreFabrication (<u>num_of</u>, date_lancement, quantite_a_fabriquer, usine, indice_plan_applique, #code_reference)</li>
+<li>Piece (<u>num_serie</u>, date_fin_fabrication, date_expedition, #num_of)</li>
+<li>LotMatiere (<u>num_lot</u>, num_coulee, nuance, fournisseur, ref_certificat_matiere)</li>
+<li>Consommation (<u>#num_of, #num_lot</u>, quantite_consommee)</li>
+<li>Machine (<u>num_machine</u>, designation_machine, nb_axes)</li>
+<li>Operation (<u>num_operation</u>, libelle_operation, date_heure_operation, version_programme, #num_serie, #num_machine)</li>
+<li>Controle (<u>num_controle</u>, caracteristique, valeur_mesuree, resultat, date_controle, #num_serie)</li>
+<li>NonConformite (<u>num_nc</u>, date_ouverture, cause, decision, #num_serie)</li>
+</ul>
+<p>Les cardinalités minimales 1 (un ordre consomme au moins un lot, une pièce a subi au moins une opération) ne se traduisent pas par une clé : elles se contrôlent à la saisie. La date d'expédition reste vide tant que la pièce n'est pas livrée. Le modèle physique (types, index sur les clés étrangères, dont #num_lot dans Consommation pour accélérer la recherche) se déduirait du modèle logique ; il n'est pas demandé.</p>
+<p><em>2.1 b) – La réponse à la demande d'AVERNYS</em></p>
+<p><strong>Le chemin</strong> (0,5 pt avec la limite et la condition) : à partir du lot suspect, la table Consommation donne les ordres de fabrication qui l'ont consommé ; la table Piece donne les pièces de ces ordres (#num_of) ; celles dont la date d'expédition est renseignée sont les pièces livrées. Le chemin inverse part du numéro de série d'une pièce livrée, remonte à son ordre, puis aux lots consommés par cet ordre, avec leur numéro de coulée, leur fournisseur et leur certificat matière. Le même modèle répond à d'autres questions de traçabilité : pièces usinées avec une version périmée d'un programme (Operation), pièces d'un lot qui ont déjà eu une non-conformité.</p>
+<p><strong>La limite</strong> : le lien entre pièce et lot passe par l'ordre. Si un ordre a consommé deux lots, toutes ses pièces sont suspectes, même celles qui ont été usinées dans le lot sain : la réponse est sûre, mais plus large que nécessaire, et AVERNYS devra peut-être immobiliser plus de pièces. Deux remèdes possibles : une règle d'atelier (un seul lot par ordre) ou une association directe entre la pièce et le lot, à ajouter si le coût d'un rappel trop large le justifie.</p>
+<p><strong>Une condition</strong> parmi :</p>
+<ul>
+<li>les données doivent être <strong>saisies à la source dans les quatre usines</strong>, au moment de la fabrication, et non recopiées des dossiers papier : aujourd'hui, seul le MES de Valcor enregistre le lot (annexes 2.1 A et 2.3 D) ; le MES groupe en sera la source au fil de son déploiement ;</li>
+<li>une <strong>numérotation commune des lots</strong> de matière et des références dans les quatre usines et les trois progiciels de gestion, sans quoi la recherche s'arrête aux frontières de chaque usine ;</li>
+<li>une <strong>base unique</strong>, ou au moins consolidée chaque jour, plutôt que quatre jeux de tableurs : c'est elle qui fait passer de neuf jours à moins d'une heure ;</li>
+<li>la <strong>reprise des historiques</strong> des pièces encore en service chez les clients, au moins pour les lots récents.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Usine traitée en entité (Usine, reliée à l'ordre, et éventuellement à la machine), si l'attribut usine n'est plus répété ; neuf entités et dix tables.</li>
+<li>Fournisseur traité en entité reliée au lot, avec une justification (suivi des producteurs de métal mis en cause).</li>
+<li>Association directe entre la pièce et le lot proposée dès le modèle conceptuel, si elle est justifiée par la limite décrite en b).</li>
+<li>Indice de plan appliqué porté par la pièce plutôt que par l'ordre, avec une justification.</li>
+<li>Notation Merise ou « pattes de corbeau », si elle est lisible (<code>JUR-T10</code>).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Modèle conceptuel et modèle logique confondus</em> (<code>ET-23</code>) — clés étrangères dans le modèle conceptuel, ou table d'association oubliée pour consommer.</li>
+<li><em>Quantité consommée placée dans l'ordre ou dans le lot</em> — elle ne peut alors prendre qu'une valeur, alors qu'elle dépend du couple ordre-lot.</li>
+<li><em>Lot relié à l'ordre par une association un à plusieurs</em> — un lot ne pourrait servir qu'à un seul ordre, ce qui contredit RG4.</li>
+<li><em>Version du programme placée dans la machine ou dans la référence</em> — on ne saurait plus avec quel programme chaque pièce a été usinée.</li>
+<li><em>Requête écrite, fournisseurs, clients ou gammes modélisés</em> (<code>JUR-T07</code>) — aucune requête n'est demandée et l'annexe exclut ces objets.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle conceptuel, cardinalités, règles de passage, modèle logique</td>
+<td>définitions et méthode</td>
+<td>F07 § 1 à 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--la-qualité-des-données-techniques-15-point">2.2 – La qualité des données techniques (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.e</code> « Gouvernance de la donnée : qualité, cycle de vie, dictionnaire de données », dimensions de la qualité, propriétaire et intendant, version de référence d'une donnée de référence, cycle de vie appliqué à des données techniques. Limites : aucun paramétrage de progiciel ni d'outil de gestion des programmes ; l'échange des indices avec les portails des clients n'est traité que comme une règle de gouvernance, sans analyse de l'interopérabilité.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (indices de plan, 60 000 fichiers de programmes dont environ 15 000 utiles, versions multiples, aucun responsable, aucune suppression, deux non-conformités de 2027) ; annexe 2.6 (dimensions de la qualité, propriétaire et intendant, donnée de référence, cycle de vie) ; annexe 1.1 (4 500 références actives, programmes sur les serveurs de chaque usine).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Premier défaut qualifié (indices de plan incohérents entre trois sources : cohérence et actualité), et règle désignant un propriétaire et une source de référence</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Deuxième défaut qualifié (versions multiples sans version validée : unicité et exactitude, conséquences en non-conformités), et règle fixant une version de référence unique, validée et liée à l'indice</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Troisième défaut qualifié (aucune suppression ni archivage : actualité, obsolescence), et règle organisant le cycle de vie avec durées et sort final</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>La qualité d'une donnée s'apprécie selon plusieurs dimensions : exactitude, complétude, unicité, cohérence entre sources, actualité (annexe 2.6 ; F07 § 8.3). Elle ne se règle pas par un outil, mais par une gouvernance : un <strong>propriétaire</strong> métier qui fixe définitions, règles et qualité attendue, des <strong>intendants</strong> qui la tiennent au quotidien, une <strong>source de référence</strong> qui fait foi, un <strong>cycle de vie</strong> (F07 § 8.1 et 8.4). Pour SOLMÉRAC Industries, les données techniques sont des données de référence : chaque pièce est usinée selon un indice de plan et avec un programme ; une erreur se transforme directement en rebut ou en réclamation.</p>
+<p><strong>1. Des indices de plan incohérents</strong> (0,5 pt) — dimensions de <strong>cohérence</strong> entre sources et d'<strong>actualité</strong> : 15 % des références de l'échantillon (30 sur 200) n'ont pas le même indice sur le portail du client, dans le progiciel et à l'atelier ; le report dépend de la vigilance du service commercial de chaque usine. Extrapolé aux 4 500 références actives, c'est de l'ordre de 700 références exposées à une fabrication selon un plan périmé. Règle de gouvernance — <strong>un propriétaire et une source de référence</strong> : la direction de la qualité est propriétaire de l'indice de plan (ou la direction commerciale et des programmes, si le candidat le justifie) ; la source qui fait foi est l'indice publié par le client ; un intendant par usine le reporte dans un délai fixé (par exemple 48 heures), et aucun ordre de fabrication n'est lancé tant que l'indice du dossier d'atelier n'est pas celui de la référence. Un contrôle mensuel des écarts mesure la règle.</p>
+<p><strong>2. Plusieurs versions d'un même programme, sans version validée</strong> (0,5 pt) — dimensions d'<strong>unicité</strong> et d'<strong>exactitude</strong> : jusqu'à cinq versions d'un programme dans des dossiers différents (« final », « final_v2 », « OK_nuit »), sans lien avec l'indice de plan, et des programmes modifiés séparément au Portugal et à Valcor pour la même pièce. Conséquence avérée : deux non-conformités en 2027, 60 pièces rebutées et une réclamation de TORSAVEN Moteurs. C'est aussi une piste pour les rebuts déclarés en « erreur de programme » (annexe 2.3 B). Règle de gouvernance — <strong>une version de référence unique</strong> : pour chaque référence et chaque opération, une seule version a le statut « validée », liée à un indice de plan, validée par un responsable désigné (le service des méthodes, propriétaire des programmes, Mme MARGUESTE), et seule mise à disposition des machines ; toute modification crée une nouvelle version, tracée (auteur, date, motif), qui remplace la précédente dans toutes les usines qui fabriquent la pièce ; l'ordre de fabrication indique la version à utiliser.</p>
+<p><strong>3. Aucun programme supprimé ni archivé depuis vingt ans</strong> (0,5 pt) — dimension d'<strong>actualité</strong> et obsolescence : environ 60 000 fichiers, dont environ 15 000 servent aux références actives, soit trois fichiers sur quatre sans usage courant ; ces fichiers périmés restent à portée de main de l'atelier et alimentent l'erreur décrite au point 2 ; ils encombrent les serveurs et compliqueront toute migration. Règle de gouvernance — <strong>un cycle de vie</strong> : création, validation, mise en service, retrait du service et <strong>archivage</strong> dès qu'un nouvel indice ou une nouvelle version les remplace ou que la référence est arrêtée (hors de portée des machines, mais consultables pour la traçabilité des pièces livrées), puis <strong>suppression</strong> au terme d'une durée de conservation fixée par la direction de la qualité selon les exigences des clients ; un inventaire initial trie les 60 000 fichiers.</p>
+<p>Un indicateur peut suivre ces règles (valorisé, non exigé) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Part des programmes des références actives dotés d'une version de référence validée et d'un propriétaire</td>
+<td>programmes des références actives ayant une seule version au statut « validée », liée à l'indice en vigueur et à un propriétaire désigné / programmes des références actives × 100</td>
+<td>inventaire des programmes, indices de plan des références</td>
+<td>mensuelle</td>
+<td>100 % fin 2028, avant le déploiement du MES groupe dans la dernière usine</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres dimensions citées (complétude des métadonnées des programmes, traçabilité), si elles sont reliées aux constats.</li>
+<li>Défaut « absence de propriétaire » présenté comme le premier défaut, avec la règle du propriétaire, puis l'incohérence des indices traitée par la règle de la version de référence : l'ordre des trois règles importe peu si chacune répond à un constat de l'annexe.</li>
+<li>Dictionnaire des données techniques ou catalogue des programmes proposé en complément.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Réponse par l'outil</em> (<code>ET-05</code>) — « il suffit d'un logiciel de gestion des programmes » : sans propriétaire ni règle de validation, l'outil reproduirait les cinq versions.</li>
+<li><em>Défaut sans dimension ou sans conséquence</em> (<code>JUR-T03</code>) — « les données sont de mauvaise qualité » sans dire en quoi, ni ce que cela coûte (non-conformités, réclamation).</li>
+<li><em>Stockage et archivage confondus</em> — garder vingt ans de fichiers sur les serveurs de l'atelier n'est pas archiver : rien ne fixe leur statut, leur durée ni leur sort final.</li>
+<li><em>Paramétrage de progiciel ou échanges techniques avec les portails détaillés</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dimensions de la qualité, propriétaire et intendant, données de référence</td>
+<td>définitions</td>
+<td>F07 § 8.1 et 8.3 ; annexe 2.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Cycle de vie et archivage</td>
+<td>définitions</td>
+<td>F07 § 8.4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Indicateur à cinq champs</td>
+<td>méthode</td>
+<td>F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--lanalyse-des-rebuts-de-2026-4-points">2.3 – L'analyse des rebuts de 2026 (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.c</code> « Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model » ; <code>2.2.d</code> « Outils décisionnels : Excel avancé, Power BI, Tableau, etc. », rôle et limites du tableur et d'un outil en libre-service, l'informatique décisionnelle comme démarche ; <code>2.2.e</code> « Représentation visuelle des résultats et formulation de diagnostics argumentés ». Limites : aucun calcul statistique, aucun algorithme, aucune approche prédictive à construire, aucun outil du marché à citer ; lecture critique des biais, reliée à l'objectif de « Cadences 2030 ».</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (taux de rebut par usine et par famille, causes déclarées, lot de titane de mars 2026, rebuts par équipe, production des chiffres, affirmation de M. SAUVETERNE, positions sur les outils) ; annexe 2.2 (programmes périmés) ; annexe 2.6 (analyses, corrélation et causalité, outils en libre-service) ; annexe 1.1 (taux de rebut de 4 %, objectif de 2 %, MES à Valcor seulement, projet FRAISURE).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a</td>
+<td>Analyses descriptive et exploratoire distinguées ; apport de l'exploratoire appliqué aux rebuts (croisements, concentrations, anomalies de mesure, pistes à vérifier)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Premier constat argumenté par croisement (titane et Brassignac, effet de la famille et effet propre de l'usine)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Deuxième constat argumenté par croisement (causes par famille, poids des causes internes, lot de mars 2026)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-3</td>
+<td>Troisième constat argumenté par croisement (nuit, absence de régleur, causes non renseignées, prudence sur l'effet de l'usine) ou fragilité de la mesure</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-4</td>
+<td>Affirmation appréciée : vraie pour un épisode, fausse pour l'ensemble ; même matière, taux doublé ; biais de déclaration</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>c-1</td>
+<td>Tableurs et outil en libre-service comparés sur des critères tirés de l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c-2</td>
+<td>Recommandation motivée et trois conditions de réussite</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>d</td>
+<td>Représentation choisie et justifiée ; diagnostic en cinq lignes au plus</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>La question est dense pour 4 points : une réponse brève, qui contient les éléments du barème, obtient tous les points.</p>
+<p><em>2.3 a) – Analyse descriptive et analyse exploratoire</em></p>
+<p><strong>L'analyse descriptive</strong> (0,5 pt avec l'application) dit ce qui s'est passé : 50 000 pièces rebutées en 2026, soit 4 % des pièces fabriquées, deux fois la cible de « Cadences 2030 ». C'est ce que reçoit aujourd'hui le comité exécutif, sans détail. <strong>L'analyse exploratoire</strong> croise les données pour repérer des concentrations, des anomalies et des pistes d'explication, qu'il faudra ensuite vérifier ; elle ne prouve pas une cause (annexe 2.6 ; F08 § 2). Appliquée aux rebuts, elle :</p>
+<ul>
+<li><strong>croise</strong> l'usine, la famille, la cause et l'équipe, pour savoir où agir : la cible de 2 % ne s'atteindra pas en demandant « moins de rebuts » partout, mais en traitant les quelques combinaisons qui concentrent les rebuts ;</li>
+<li><strong>repère les anomalies de la mesure</strong> avant de conclure : trois définitions du rebut, un quart des causes non renseignées ;</li>
+<li><strong>met à l'épreuve les affirmations</strong> (« nos rebuts viennent de la matière ») et fait naître des hypothèses (le travail de nuit sans régleur) que l'on vérifiera sur le terrain ou par un essai.</li>
+</ul>
+<p><em>2.3 b) – Trois constats et l'affirmation de M. SAUVETERNE</em></p>
+<p><strong>Trois constats</strong> parmi les suivants (0,5 pt chacun : les informations croisées, leur interprétation et leur portée) :</p>
+<ol type="1">
+<li><p><strong>Les rebuts se concentrent sur le titane et sur Brassignac, mais pas seulement pour une raison de famille.</strong> Le titane fait 20 % des pièces fabriquées (250 000 sur 1 250 000) et 40 % des rebuts ; Brassignac, environ un sixième des pièces, fait 32 % des rebuts. Le croisement du tableau A montre que Brassignac usine surtout du titane (150 000 pièces sur 200 000) : une partie de son taux de 8 % vient de sa spécialité. Mais sur le titane lui-même, Brassignac rebute 10 % des pièces, Valcor 5 %, avec le même métal acheté aux deux mêmes producteurs : à métal égal, Brassignac rebute deux fois plus que Valcor : une part importante de l'écart tient donc à l'usine, à ses méthodes ou à sa façon de compter (D : Brassignac compte les pièces retouchées). Le titane de Brassignac est le premier gisement pour atteindre 2 %.</p></li>
+<li><p><strong>Les causes internes l'emportent largement, et elles diffèrent selon la famille.</strong> En croisant les causes et les familles (B) : sur le titane, l'usure d'outil explique 35 % des rebuts, deux fois plus que le défaut matière (15 %) ; sur l'aluminium et le moteur, le réglage et l'erreur de programme pèsent ensemble 45 % des rebuts, contre 5 à 10 % pour la matière. L'usure d'outil, le réglage et les programmes relèvent de l'organisation de l'atelier : changement d'outil, présence de régleurs, versions de programmes validées (annexe 2.2). Quant au défaut matière, la moitié des rebuts de titane qui lui sont attribués vient d'un seul lot, en mars 2026, à Brassignac : un problème ponctuel, traçable, que la traçabilité des lots (question 2.1) permet d'isoler.</p></li>
+<li><p><strong>La nuit rebute deux fois plus que le matin, sans qu'on sache encore pourquoi.</strong> La nuit fait 15 % des pièces et environ 26 % des rebuts, avec un taux de 7 %, contre 3 % le matin ; 40 % des rebuts de nuit n'ont pas de cause renseignée, deux fois plus que de jour. Le croisement avec C (aucun régleur, changements de série faits par les opérateurs) donne une piste plausible. Mais seules Valcor et Brassignac travaillent de nuit : la nuit pèse plus lourd à Brassignac et dans le titane, qui rebutent déjà davantage. Avant de conclure à un effet de l'équipe, il faut comparer le jour et la nuit dans une même usine et pour une même famille : c'est une corrélation, non une causalité.</p></li>
+<li><p><strong>La mesure elle-même est fragile.</strong> Les usines ne comptent pas toutes la même chose (D) : trois définitions pour quatre usines : Brassignac surestime ses rebuts en comptant des pièces retouchées et livrées, le Portugal les sous-estime en ignorant les pièces écartées en cours d'usinage. Le classement des usines est donc incertain : le Portugal (4 %) est peut-être au-dessus, Brassignac en dessous de ce qu'affiche le tableau. Un quart des rebuts n'a pas de cause, et le lot n'est connu qu'à Valcor.</p></li>
+</ol>
+<p><strong>L'affirmation de M. SAUVETERNE</strong> (0,5 pt) n'est vraie qu'en partie :</p>
+<ul>
+<li>elle est <strong>fondée pour un épisode</strong> : un lot de titane défectueux a causé environ 1 500 rebuts en mars 2026, et la matière est une cause réelle, surtout pour le titane (15 % de ses rebuts) ;</li>
+<li>elle est <strong>fausse pour l'ensemble</strong> : le défaut matière n'est déclaré que pour environ 10 % des rebuts (de l'ordre de 5 000 pièces sur 50 000) ; même si tous les rebuts sans cause venaient de la matière, elle n'en expliquerait qu'environ un tiers ; et à matière identique, Brassignac rebute deux fois plus de titane que Valcor ;</li>
+<li>la mesure porte un <strong>biais</strong> : la cause est choisie par le chef d'équipe, qui peut être tenté d'attribuer le rebut à l'extérieur, et le défaut matière n'est confirmé par une analyse que pour un rebut sur trois ; le chiffre de 10 % est donc plutôt un maximum. Retenir l'explication qui arrange, sans examiner les données, est un biais de confirmation (<code>ET-26</code>).</li>
+</ul>
+<p>Conclusion : les rebuts viennent surtout de l'atelier (usure d'outil, réglage, programmes), dans le titane, à Brassignac et peut-être la nuit ; la matière est une cause ponctuelle, à traiter par la traçabilité des lots et le suivi des producteurs.</p>
+<p><em>2.3 c) – Tableurs ou outil de visualisation en libre-service</em></p>
+<p><strong>Comparaison</strong> (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Tableurs des ingénieurs qualité</th>
+<th>Outil de visualisation en libre-service proposé par la DSI groupe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Autonomie et réactivité</td>
+<td>totale : l'ingénieur de Brassignac modifie son graphique « en cinq minutes »</td>
+<td>conservée si les ingénieurs composent eux-mêmes leurs tableaux de bord ; perdue si chaque demande passe par la DSI</td>
+</tr>
+<tr class="even">
+<td>Définitions</td>
+<td>trois définitions du rebut ; « justes pour mon usine », mais non comparables</td>
+<td>une définition commune, appliquée aux mêmes données, si elle est fixée avant l'outil</td>
+</tr>
+<tr class="odd">
+<td>Croisements entre usines</td>
+<td>impossibles sans consolidation manuelle</td>
+<td>usines, familles, causes, équipes et lots croisés à la demande</td>
+</tr>
+<tr class="even">
+<td>Fraîcheur et effort</td>
+<td>consolidation trimestrielle en trois jours</td>
+<td>données mises à jour chaque jour, sans recopie</td>
+</tr>
+<tr class="odd">
+<td>Fiabilité et traçabilité</td>
+<td>ressaisies, formules fragiles, versions multiples, savoir concentré sur une personne</td>
+<td>données reliées aux sources (MES, progiciels), règles documentées, historique</td>
+</tr>
+<tr class="even">
+<td>Limites</td>
+<td>—</td>
+<td>dépend des données du MES groupe, disponibles usine par usine au fil du déploiement ; risque de multiplier des tableaux de bord contradictoires si les données ne sont pas gouvernées ; compétences à acquérir</td>
+</tr>
+</tbody>
+</table>
+<p>L'informatique décisionnelle est une démarche : collecte, nettoyage, structuration, analyse, restitution (F08 § 1). Le choix d'un outil ne règle ni la définition du rebut ni la saisie des causes (<code>ET-05</code>).</p>
+<p><strong>Recommandation</strong> (0,5 pt avec les conditions) : adopter l'<strong>outil en libre-service, mais encadré</strong> : la direction de la qualité et la DSI groupe préparent un jeu de données commun et certifié des rebuts (définition, causes, lots, usines, équipes) et les quelques indicateurs de référence présentés au comité exécutif ; les ingénieurs qualité composent librement leurs analyses à partir de ces données. Le tableur reste permis pour une exploration ponctuelle, à partir d'un extrait des données certifiées, jamais comme source des chiffres du groupe. Trois conditions parmi :</p>
+<ol type="1">
+<li><strong>une définition commune du rebut et une liste des causes</strong>, fixées par la direction de la qualité, propriétaire de la donnée, avant tout tableau de bord (par exemple : pièce dont la non-conformité s'est conclue par la décision « rebut », retouches exclues, quel que soit le moment de la détection) ;</li>
+<li><strong>la saisie à la source</strong>, cause et lot obligatoires sur la fiche de rebut, dans le MES groupe dès sa mise en service dans chaque usine et, d'ici là, dans un formulaire commun ;</li>
+<li><strong>l'association des ingénieurs qualité</strong> à la conception des tableaux de bord et leur <strong>formation</strong> à l'outil et à la lecture des données (corrélation et causalité), pour que l'outil soit le leur et non celui de la DSI ;</li>
+<li>une <strong>gouvernance des tableaux de bord</strong> : les indicateurs de référence sont publiés par la qualité, les analyses personnelles restent signalées comme telles ;</li>
+<li>un <strong>déploiement progressif</strong>, usine par usine, au rythme du MES groupe, avec une reprise des tableurs de 2026 recalculés selon la définition commune pour garder une base de comparaison.</li>
+</ol>
+<p>Deux indicateurs peuvent accompagner la recommandation (valorisés, non exigés) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Taux de rebut selon la définition commune, par usine et par famille</td>
+<td>pièces dont la non-conformité s'est conclue par la décision « rebut » / pièces fabriquées × 100</td>
+<td>non-conformités et pièces fabriquées enregistrées dans le MES groupe (formulaire commun d'ici là)</td>
+<td>hebdomadaire pour les usines, mensuelle pour le comité exécutif</td>
+<td>2 % en 2030, contre 4 % en 2026 (plan « Cadences 2030 »)</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td>Part des rebuts dont la cause et le lot de matière sont renseignés</td>
+<td>rebuts avec une cause de la liste et un numéro de lot / rebuts × 100</td>
+<td>fiches de rebut (MES groupe ou formulaire commun)</td>
+<td>mensuelle</td>
+<td>au moins 95 % fin 2028, contre environ 75 % de causes renseignées en 2026</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p><em>2.3 d) – La représentation et le diagnostic</em></p>
+<p><strong>La représentation</strong> (0,5 pt avec le diagnostic) : des <strong>barres groupées</strong> du taux de rebut, un groupe par usine et une barre par famille, avec une <strong>ligne horizontale à 2 %</strong> (la cible) et le taux du groupe (4 %) ; chaque barre porte son taux et, en étiquette, le nombre de pièces fabriquées, pour ne pas confondre un taux élevé sur un petit volume et un gros gisement. Elles montrent d'un coup d'œil le titane de Brassignac (10 %) et l'écart avec celui de Valcor (5 %). Une note signale que les usines ne comptent pas le rebut de la même façon. Une <strong>matrice colorée</strong> usine × famille ou un <strong>diagramme de Pareto</strong> des causes (barres triées) sont acceptables en complément. À éviter : un secteur des causes seul, de la 3D, des volumes sans taux.</p>
+<p><strong>Le diagnostic</strong> (cinq lignes au plus) :</p>
+<!-- note -->
+
+<p>En 2026, 4 % des pièces ont été rebutées, deux fois la cible de 2030. Le titane fait 20 % des pièces et 40 % des rebuts ; Brassignac en rebute 10 %, Valcor 5 %, avec le même métal. La matière n'est déclarée que pour environ 10 % des rebuts : usure d'outil, réglage et programmes pèsent plus de la moitié. La nuit, sans régleur, le taux atteint 7 %, cause à vérifier. Unifier la mesure, puis agir sur le titane et sur la nuit.</p>
+<!-- /note -->
+
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Analyse diagnostique nommée à la place d'exploratoire, si elle est distinguée de la description et appliquée aux croisements.</li>
+<li>Constats différents (part des causes non renseignées, aluminium du Portugal à 4 %, poids du moteur faible), s'ils croisent au moins deux informations et sont interprétés.</li>
+<li>Appréciation plus sévère ou plus indulgente de l'affirmation, si elle s'appuie sur les parts de l'annexe et sur le lot de mars 2026.</li>
+<li>Recommandation de garder les tableurs pendant une période de transition, si une définition commune et une source unique sont imposées et si le passage à l'outil est daté.</li>
+<li>Autre représentation (matrice colorée, Pareto, barres empilées), si son choix est justifié par le message et qu'elle montre la cible.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>) — « la nuit cause les rebuts » sans voir que Brassignac et le titane y pèsent plus lourd.</li>
+<li><em>Chiffres lus sans leurs limites</em> (<code>JUR-D06</code>) — classement des usines pris tel quel malgré trois définitions du rebut.</li>
+<li><em>Affirmation acceptée ou rejetée sans examen</em> — « la matière, c'est 10 %, donc c'est faux » sans voir l'épisode de mars 2026 ni le biais de déclaration.</li>
+<li><em>Informatique décisionnelle réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>) — recommander un logiciel sans définition commune, sans saisie à la source ni appropriation par les ingénieurs.</li>
+<li><em>Calcul statistique, algorithme ou approche prédictive</em> (<code>JUR-T07</code>) — hors attente ; outil du marché cité comme solution.</li>
+<li><em>Parts de familles additionnées comme des parts du groupe</em> — les 35 % d'usure d'outil du titane ne valent pas pour tous les rebuts.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Analyses descriptive, exploratoire, prédictive</td>
+<td>définitions</td>
+<td>F08 § 2 ; annexe 2.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Chaîne décisionnelle, outils décisionnels et libre-service</td>
+<td>définitions et méthode</td>
+<td>F08 § 1 et 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Choix d'une représentation, corrélation et causalité, biais de confirmation</td>
+<td>méthode</td>
+<td>F08 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Indicateur à cinq champs</td>
+<td>méthode</td>
+<td>F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--programmes-données-des-clients-et-hébergement-3-points">2.4 – Programmes, données des clients et hébergement (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.f</code> « Notions de valeur, de patrimoine immatériel et de risque lié aux actifs numériques » ; <code>2.3.d</code> « Enjeux du Big Data, cloud computing, datacenters et souveraineté numérique », SecNumCloud cité en principe ; <code>2.3.a</code> « Mettre en place une gouvernance stratégique de la donnée intégrant les enjeux de qualité, de conformité, de sécurité, de valorisation et de cycle de vie des actifs numériques ». Limites : aucun calcul de valeur ni traitement dans les comptes ; aucune analyse juridique ni droit de la propriété intellectuelle ; SecNumCloud en principe, sans démarche de qualification ; aucune expertise des infrastructures ; ni droits d'accès ni empreinte environnementale de l'hébergement (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (programmes, départ du régleur-programmeur, données des clients, projet d'hébergement, courrier de TORSAVEN Moteurs, offre de KESTRAVIA, positions du comité exécutif) ; annexe 2.2 (environ 15 000 programmes utiles sur 60 000, versions) ; annexe 2.6 (valeur d'usage et d'échange, risques, souveraineté, SecNumCloud) ; annexe 1.1 (70 % du chiffre d'affaires avec les deux premiers clients, hausse des cadences, programmes sur les serveurs des usines).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Patrimoine immatériel défini ; valeur d'usage et valeur d'échange des programmes et des données des clients appliquées au cas</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Risques identifiés (perte, fuite, altération, obsolescence, dépendance aux personnes) ; offre de KESTRAVIA appréciée et avis motivé</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Souveraineté numérique définie ; enjeux du projet (apports, droit applicable, dépendance, réversibilité) confrontés à l'exigence de TORSAVEN Moteurs</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Orientation recommandée et motivée (classement des données, offre qualifiée pour les données sensibles, réversibilité, tri préalable, échéance de 2029)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c-1</td>
+<td>Deux premiers principes de gouvernance, appliqués au cas</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>c-2</td>
+<td>Deux autres principes, l'ensemble couvrant qualité, conformité, sécurité, valorisation et cycle de vie</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.4 a) – Valeur et risques des programmes et des données des clients ; l'offre de KESTRAVIA</em></p>
+<p><strong>Le patrimoine immatériel</strong> (0,5 pt avec la valeur) d'une organisation regroupe ses actifs non physiques — savoir-faire, données, marques, relations — qui contribuent durablement à sa création de valeur ; une donnée a une <strong>valeur d'usage</strong> (ce qu'elle permet de produire ou de décider) et une <strong>valeur d'échange</strong> (ce qu'un tiers donnerait pour l'obtenir) (annexe 2.6 ; F07 § 8.6).</p>
+<ul>
+<li><strong>Les programmes</strong> sont le savoir-faire d'usinage du groupe, mis en fichiers. Leur <strong>valeur d'usage</strong> est directe : un programme optimisé usine une pièce de titane en deux fois moins de temps que sa première version, ce qui libère de la capacité pour suivre la hausse des cadences de 30 % en limitant les achats de machines ; leur mise au point coûte deux à trois semaines de programmeur et de machine par pièce de titane, et vingt ans de travail ne se reconstituent pas. Leur <strong>valeur d'échange</strong> est révélée par deux faits : un régleur-programmeur les copie avant de rejoindre un concurrent, un client offre un volume garanti pour les obtenir.</li>
+<li><strong>Les données techniques des clients</strong> (plans, maquettes, spécifications) n'appartiennent pas au groupe : elles lui sont confiées. Leur valeur pour SOLMÉRAC Industries tient à la confiance des clients : sans elles, pas de pièces ; si TORSAVEN Moteurs cesse de les confier, le groupe perd l'accès à ses nouvelles références, alors que les deux premiers clients font 70 % du chiffre d'affaires.</li>
+</ul>
+<p><strong>Les risques</strong> (0,5 pt avec l'offre de KESTRAVIA), parmi :</p>
+<ul>
+<li><strong>perte</strong> : aucun inventaire, sauvegardes selon des règles propres à chaque usine ;</li>
+<li><strong>fuite</strong> : copie de plusieurs centaines de programmes de titane sur une clé personnelle ; données des clients mélangées aux programmes, donc exposées aux mêmes copies ;</li>
+<li><strong>altération et obsolescence</strong> : versions multiples et programmes périmés, cause de non-conformités (annexe 2.2) ;</li>
+<li><strong>dépendance aux personnes</strong> : le savoir qui permet de comprendre et de faire évoluer un programme reste dans la tête de quelques programmeurs ;</li>
+<li><strong>perte de confiance d'un client</strong> en cas de fuite de ses données, avec des effets commerciaux bien plus lourds que le coût de la fuite elle-même.</li>
+</ul>
+<p><strong>L'offre de KESTRAVIA</strong> est une tentative de capter la valeur d'échange des programmes contre de la visibilité commerciale : 12 M€ par an pendant trois ans, pour un client qui représente environ 5 % du chiffre d'affaires. Mais :</p>
+<ul>
+<li>le volume « garanti » est inférieur à ce que KESTRAVIA achète déjà : environ 5 % de 290 M€, soit près de 15 M€ par an ; la garantie protège surtout KESTRAVIA ;</li>
+<li>KESTRAVIA pourrait confier les pièces à d'autres fournisseurs avec les programmes du groupe : il obtiendrait un second fournisseur au niveau de SOLMÉRAC Industries, sans en payer la mise au point, et le groupe perdrait sa position à la fin des trois ans ;</li>
+<li>les 40 programmes de titane sont les plus coûteux à mettre au point et les plus différenciants (« nos meilleurs programmes de titane ») ;</li>
+<li>une fois transmis, les programmes échappent au contrôle du groupe, et la garantie de volume ne dure que trois ans. Avis : <strong>refuser l'offre en l'état</strong>. Proposer une autre réponse au besoin de KESTRAVIA (sécuriser ses approvisionnements en cas de pic) : capacité de secours dans une autre usine du groupe, engagement de délai, ou, au plus, mise à disposition limitée de programmes non stratégiques, sous conditions écrites (usage borné au cas de pic, rémunération, restitution), décidée par le comité exécutif.</li>
+</ul>
+<p><em>2.4 b) – Le projet d'hébergement et la souveraineté numérique</em></p>
+<p><strong>La souveraineté numérique</strong> (0,5 pt avec les enjeux) est la maîtrise, par une organisation, de la localisation de ses données, du droit applicable à ceux qui les hébergent, y compris des lois extra-européennes qui peuvent contraindre un prestataire à communiquer des données, de sa dépendance envers un fournisseur et de sa capacité à reprendre ses données (réversibilité) (annexe 2.6 ; F07 § 8.5 ; F03 § 5.3). Le référentiel <strong>SecNumCloud</strong> (version 3.2, ANSSI) permet de qualifier des offres d'informatique en nuage, notamment au regard de leur protection contre ces lois (annexe 2.6).</p>
+<p>Les enjeux du projet :</p>
+<ul>
+<li><strong>ses apports sont réels</strong> : un stockage unique au lieu de quatre serveurs, des sauvegardes homogènes, un partage facilité entre les usines (pièces usinées au Portugal et finies à Valcor), un coût inférieur d'environ un tiers à celui des offres qualifiées ;</li>
+<li><strong>localisation n'est pas souveraineté</strong> : des centres de données en Europe ne suffisent pas ; un fournisseur dont le siège est hors de l'Union peut être contraint par une législation extérieure de communiquer les données (<code>ET-37</code>) ;</li>
+<li><strong>l'exigence de TORSAVEN Moteurs</strong> tombe précisément sur ce point : à partir du 1er janvier 2029, ses données devront être hébergées par une offre qualifiée SecNumCloud ou équivalente, à l'abri de telles législations ; l'offre envisagée n'est pas qualifiée ; la respecter conditionne l'accès aux nouvelles références d'un des deux premiers clients ;</li>
+<li><strong>les programmes</strong>, savoir-faire stratégique du groupe, seraient exposés au même risque, sans exigence d'un client pour le rappeler ;</li>
+<li><strong>la dépendance et la réversibilité</strong> : les fonctions de partage propres au fournisseur créent une adhérence ; il faut pouvoir reprendre les données et changer de prestataire ;</li>
+<li><strong>le mélange des données</strong> : programmes, données des clients et fichiers courants sont aujourd'hui sur les mêmes serveurs ; on ne peut pas choisir un hébergement sans les avoir triés et classés.</li>
+</ul>
+<p><strong>Orientation recommandée</strong> (0,5 pt), parmi les formulations motivées :</p>
+<ul>
+<li><strong>classer d'abord les données</strong> selon leur sensibilité : données techniques confiées par les clients, programmes stratégiques, données courantes ;</li>
+<li>héberger les <strong>données des clients et les programmes</strong> dans une <strong>offre qualifiée SecNumCloud</strong> (ou équivalent européen) d'un prestataire européen, avec des clauses de réversibilité ; le surcoût d'environ 50 % ne porte que sur ces données, et il est faible au regard du risque de perdre les nouvelles références de TORSAVEN Moteurs ;</li>
+<li>laisser, si l'on veut, les <strong>données courantes</strong> dans l'offre la moins chère ;</li>
+<li><strong>trier avant de migrer</strong> : environ 45 000 fichiers de programmes sans usage courant sont à archiver ou à supprimer (annexe 2.2), ce qui réduit le volume et le coût ;</li>
+<li>tenir l'<strong>échéance du 1er janvier 2029</strong> et préparer la liste des hébergeurs que TORSAVEN Moteurs demande ; vérifier aussi les exigences des autres clients.</li>
+</ul>
+<p><em>2.4 c) – Quatre principes d'une gouvernance stratégique de ces données</em></p>
+<p>Une <strong>gouvernance stratégique des données</strong> fixe, au niveau de la direction, qui décide de quoi pour les données qui comptent : qualité, conformité, sécurité, valorisation et cycle de vie (F07 § 8). Quatre principes parmi (0,5 pt pour deux principes appliqués, 0,5 pt pour deux autres, l'ensemble couvrant les cinq enjeux) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Principe</th>
+<th>Enjeu couvert</th>
+<th>Application à SOLMÉRAC Industries</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Tout actif de données est inventorié, classé et confié à un propriétaire</td>
+<td>qualité, sécurité</td>
+<td>catalogue des programmes et des données confiées par chaque client ; trois niveaux de sensibilité ; propriétaires : le service des méthodes pour les programmes, la direction commerciale et des programmes pour les données des clients ; un intendant par usine</td>
+</tr>
+<tr class="even">
+<td>2. Une seule version fait foi</td>
+<td>qualité</td>
+<td>version de référence validée et liée à l'indice de plan, seule utilisable par les machines (question 2.2) ; contrôle régulier des écarts</td>
+</tr>
+<tr class="odd">
+<td>3. Les exigences des clients et les textes applicables sont recensés et respectés par conception</td>
+<td>conformité</td>
+<td>exigences de chaque client recensées (hébergement qualifié de TORSAVEN Moteurs au 1er janvier 2029, confidentialité et usage limité de leurs données) ; hébergement choisi selon le classement ; preuves tenues à jour (liste des hébergeurs)</td>
+</tr>
+<tr class="even">
+<td>4. La protection est proportionnée à la valeur</td>
+<td>sécurité</td>
+<td>les données les plus sensibles (données des clients, programmes de titane) reçoivent la protection la plus forte, définie avec le responsable de la sécurité des systèmes d'information ; aucune copie hors des espaces prévus ; séparation des données de chaque client</td>
+</tr>
+<tr class="odd">
+<td>5. La valeur est développée en interne et ne se cède que par décision du comité exécutif</td>
+<td>valorisation</td>
+<td>meilleurs programmes partagés entre les usines (titane de Valcor et de Brassignac) ; toute transmission à un tiers, comme l'offre de KESTRAVIA, décidée au comité exécutif avec ses conditions</td>
+</tr>
+<tr class="even">
+<td>6. Chaque donnée a un cycle de vie</td>
+<td>cycle de vie</td>
+<td>création, validation, service, archivage, suppression, avec des durées fixées par la direction de la qualité ; données des clients restituées ou détruites à la fin de leur programme, selon les conditions à convenir avec chaque client</td>
+</tr>
+</tbody>
+</table>
+<p>Une instance porte ces principes : un comité des données, présidé par la direction de la transformation industrielle et numérique, avec les directions de la qualité, industrielle et commerciale et des programmes, qui arbitre et suit quelques indicateurs (illustratif).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Valeur des programmes illustrée par le coût de leur remplacement, en ordre de grandeur et sans calcul.</li>
+<li>Acceptation de l'offre de KESTRAVIA limitée aux programmes d'aluminium non stratégiques, avec des conditions précises et une décision du comité exécutif.</li>
+<li>Tout l'hébergement dans une offre qualifiée, si le candidat justifie la simplicité et le mélange actuel des données ; maintien temporaire des serveurs des usines jusqu'au choix, si l'échéance de 2029 est tenue.</li>
+<li>Principes formulés autrement (dictionnaire des données techniques, rôle d'un responsable des données), si les cinq enjeux sont couverts et appliqués au cas.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Hébergement « souverain » réduit à la localisation</em> (<code>ET-37</code>) — « les données sont en Europe, donc tout va bien ».</li>
+<li><em>Valeur des données chiffrée ou inscrite dans les comptes</em> — aucun calcul de valeur n'est demandé.</li>
+<li><em>Données des clients présentées comme la propriété du groupe</em> — elles lui sont confiées, pour un usage limité.</li>
+<li><em>Analyse juridique ou de la propriété intellectuelle</em> (<code>JUR-T07</code>) — droit d'auteur sur les programmes, secret des affaires, clauses à rédiger : non attendus.</li>
+<li><em>Exigence du client présentée comme une obligation légale</em> — c'est une condition commerciale posée par TORSAVEN Moteurs.</li>
+<li><em>Droits d'accès, authentification ou empreinte de l'hébergement détaillés</em> (<code>JUR-T07</code>) — relèvent du dossier 3.</li>
+<li><em>SecNumCloud confondu avec une norme internationale</em> (<code>ET-01</code>) — c'est un référentiel de l'ANSSI qui sert à qualifier des offres d'informatique en nuage.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Valeur d'usage et d'échange, patrimoine immatériel, risques sur les actifs de données</td>
+<td>définitions</td>
+<td>F07 § 8.6 ; annexe 2.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Souveraineté numérique, réversibilité, dépendance</td>
+<td>définitions</td>
+<td>F07 § 8.5 ; F03 § 5.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>SecNumCloud, version 3.2 (ANSSI), en principe</td>
+<td>référentiel de qualification des offres d'informatique en nuage</td>
+<td><code>secnumcloud_3_2</code> / F03 § 5.3</td>
+<td>en vigueur depuis le 08/03/2022</td>
+</tr>
+<tr class="even">
+<td>Gouvernance des données : rôles, qualité, cycle de vie</td>
+<td>méthode</td>
+<td>F07 § 8.1 à 8.4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="25--le-registre-des-certificats-davernys-2-points">2.5 – Le registre des certificats d'AVERNYS (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.3 – Appréhender les usages et les enjeux des technologies de la blockchain et des cryptoactifs : <code>3.3.a</code> « Évaluer les opportunités, les risques et le cadre réglementaire associés à la mise en œuvre de solutions fondées sur la blockchain et les cryptoactifs dans les organisations », du point de vue d'un fournisseur invité à rejoindre un registre de consortium ; <code>3.3.d</code> « Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), NEP, normes ISO », ISO 22739 comme vocabulaire et champ de MiCA en principe. Limites : ni développement ni contrat intelligent ; aucune analyse du fonctionnement technique du registre au-delà de son vocabulaire ; aucune analyse juridique ; aucune écriture, aucune fiscalité, aucun audit légal.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.5 (courrier d'AVERNYS, coûts, gouvernance du consortium, seconde phase en jetons, réactions) ; annexe 2.6 (ISO 22739, MiCA) ; annexe 2.3 (lot de titane défectueux) ; annexe 1.1 (trois progiciels de gestion, projet FRAISURE, AVERNYS, l'un des deux premiers clients avec TORSAVEN Moteurs).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Première phase : opportunités (preuve d'authenticité, certificats matière des producteurs, position chez AVERNYS) et risques (coût et raccordement de trois progiciels, charge de la DSI, gouvernance fixée par AVERNYS, sortie, oracle)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Seconde phase : opportunité (paiement à cinq jours) et risques (émetteur unique, conservation et remboursement par la même banque, frais de tenue, dépendance) ; recommandation motivée pour les deux phases</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>ISO 22739 présentée comme norme de vocabulaire ; projet décrit avec ses termes (registre distribué à permission, nœud, consensus, empreinte, jeton)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>MiCA : la première phase n'en relève pas ; jeton de monnaie électronique ; la banque en relève comme émettrice et pour la conservation, le remboursement incombant à l'émetteur ; AVERNYS et SOLMÉRAC Industries, simples utilisateurs, n'en relèvent pas, sous réserve</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.5 a) – Opportunités, risques et recommandation</em></p>
+<p><strong>Première phase : le registre des empreintes de certificats</strong> (0,5 pt).</p>
+<p>Opportunités :</p>
+<ul>
+<li><strong>prouver l'authenticité</strong> de ses certificats de conformité : une empreinte horodatée et signée par SOLMÉRAC Industries rend toute falsification visible à la réception, dans une filière où des certificats falsifiés ont imposé des rappels de pièces ;</li>
+<li><strong>sécuriser ses propres approvisionnements</strong> : les certificats matière de ses producteurs de métal seraient eux aussi vérifiables, ce qui protège le groupe contre un lot douteux, comme celui de mars 2026 (annexe 2.3) ;</li>
+<li><strong>rester bien placé chez l'un de ses deux premiers clients</strong> : les fournisseurs inscrits avant la fin de 2028 seront privilégiés pour les nouvelles références ;</li>
+<li>la <strong>confidentialité</strong> est préservée : seules les empreintes sont inscrites, les documents restent chez le groupe.</li>
+</ul>
+<p>Risques :</p>
+<ul>
+<li><strong>le coût et la charge</strong> : 20 k€ d'adhésion, 10 k€ par an, surtout trois raccordements d'environ 40 k€ chacun, soit environ 120 k€, à mener par une DSI déjà mobilisée par le projet FRAISURE ; chaque progiciel raccordé à part multiplie les liaisons ;</li>
+<li><strong>une gouvernance fixée par AVERNYS seul</strong> : règles d'admission, évolutions, tarifs ; AVERNYS et deux laboratoires tiennent les nœuds : le registre est moins partagé qu'il n'y paraît, et le fournisseur subit les décisions de son client ;</li>
+<li><strong>la sortie</strong> (Mme LESCOUBET) : que deviennent les preuves si le groupe quitte le consortium ? Les documents restent chez lui, mais la preuve d'antériorité est dans le registre ;</li>
+<li><strong>l'oracle</strong> : le registre prouve qu'un certificat n'a pas été modifié depuis son inscription, non qu'il est exact ; un certificat faux inscrit par son émetteur reste faux ;</li>
+<li>la <strong>multiplication des registres</strong>, si chaque client crée le sien.</li>
+</ul>
+<p><strong>Seconde phase : le règlement en jetons de monnaie électronique</strong> (0,5 pt avec la recommandation).</p>
+<ul>
+<li>Opportunité : être payé cinq jours après la livraison au lieu de soixante, ce qui renforce la trésorerie sans en faire ici l'analyse financière.</li>
+<li>Risques : dépendance envers un <strong>émetteur unique</strong>, la Banque ORVELIS, partenaire d'AVERNYS ; jetons <strong>conservés</strong> par cette même banque et <strong>remboursés</strong> en euros par elle seule, avec des frais de tenue qu'elle fixe ; enfermement dans l'écosystème d'AVERNYS ; raccordement supplémentaire aux outils de trésorerie ; inquiétude du directeur administratif et financier, qui ne « connaît » pas ce jeton.</li>
+</ul>
+<p><strong>Recommandation</strong> : <strong>rejoindre la première phase, sous conditions</strong> : maintien d'un accès en lecture et d'un export des empreintes du groupe en cas de sortie ; voix des fournisseurs dans la gouvernance du consortium, ou au moins visibilité sur les tarifs ; raccordement par un seul point d'entrée, le futur MES groupe ou un service commun aux trois progiciels, plutôt que trois liaisons ; calendrier compatible avec le projet FRAISURE et l'échéance de la fin de 2028. <strong>Différer la décision sur la seconde phase</strong> : l'étudier lorsqu'elle sera précisée, en exigeant le statut de l'émetteur et du service de conservation au regard de MiCA, les frais de tenue et les conditions de remboursement, et le maintien du paiement en euros pour qui le préfère.</p>
+<p><em>2.5 b) – ISO 22739 et MiCA</em></p>
+<p><strong>ISO 22739:2024</strong> (0,5 pt) est une <strong>norme de vocabulaire</strong> : elle définit les termes des chaînes de blocs et des registres distribués ; ce n'est ni une norme d'exigences, ni une certification, ni une solution (annexe 2.6 ; F11 § 3.4). Avec ses termes, le projet d'AVERNYS est :</p>
+<ul>
+<li>un <strong>registre distribué à permission</strong> : un registre partagé et synchronisé entre des participants identifiés, admis par le consortium ;</li>
+<li>dont les <strong>nœuds</strong> de validation sont tenus par AVERNYS et les deux laboratoires, qui s'accordent par un <strong>consensus</strong> sur les inscriptions ;</li>
+<li>qui enregistre des <strong>empreintes</strong> : un résumé numérique unique d'un document, qui permet de vérifier qu'il n'a pas changé sans permettre de le reconstituer ;</li>
+<li>et, dans la seconde phase, des <strong>jetons</strong> : la représentation numérique d'une valeur, ici un euro, inscrite dans le registre. Ce n'est pas une base de données partagée administrée par un seul acteur (<code>ET-08</code>) ; mais, AVERNYS tenant des nœuds de validation avec deux laboratoires seulement et fixant seul les règles, l'écart avec une base qu'il administrerait se réduit.</li>
+</ul>
+<p><strong>Le règlement MiCA</strong> (0,5 pt), applicable depuis le 30/12/2024, et depuis le 30/06/2024 pour les jetons de monnaie électronique (annexe 2.6 ; F11 § 3.1) :</p>
+<ul>
+<li>la <strong>première phase n'en relève pas</strong> : une empreinte de certificat n'est pas un crypto-actif, elle ne représente aucune valeur transférable ;</li>
+<li>la <strong>seconde phase en relève</strong> : un jeton adossé à l'euro, qui vise une valeur stable en se référant à une seule monnaie officielle, est un <strong>jeton de monnaie électronique</strong> ;</li>
+<li>la <strong>Banque ORVELIS</strong>, en tant qu'<strong>émettrice</strong>, en relève : l'émetteur doit être agréé comme établissement de crédit, ce qu'elle est, ou comme établissement de monnaie électronique, et publier un livre blanc ;</li>
+<li>la <strong>conservation des jetons pour le compte des fournisseurs</strong> est un service sur crypto-actifs : un établissement de crédit comme la Banque ORVELIS peut le fournir après notification à son autorité, les autres prestataires doivent être agréés (seuls les prestataires autorisés peuvent exercer depuis le 02/07/2026) ; le remboursement des jetons en euros incombe à l'émetteur ;</li>
+<li><strong>AVERNYS</strong>, s'il se contente de payer ses factures en jetons, n'est ni émetteur ni prestataire de services ; il en relèverait s'il émettait lui-même les jetons ou s'il les conservait ou les échangeait pour le compte de ses fournisseurs ;</li>
+<li><strong>SOLMÉRAC Industries</strong>, qui recevrait des jetons en paiement et les ferait conserver et rembourser par la banque, n'est ni émetteur ni prestataire : elle n'a pas d'agrément à demander, mais elle doit vérifier le statut de l'émetteur et du prestataire, et l'existence du livre blanc, avant d'accepter.</li>
+</ul>
+<p>Le règlement ne traite ni du registre des certificats, ni de la valeur probante des empreintes.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Recommandation de refuser la première phase pour l'instant, si le candidat la fonde sur la charge de la DSI et le coût des trois raccordements, et propose d'y revenir avec le MES groupe avant la fin de 2028.</li>
+<li>Recommandation d'un essai limité de la seconde phase sur une partie des factures, avec des conditions de sortie.</li>
+<li>Consensus nommé (preuve d'autorité, tolérance aux pannes byzantines) ou non, s'il est présenté comme l'accord des nœuds identifiés.</li>
+<li>Évocation de la grille d'opportunité (plusieurs acteurs, absence de tiers de confiance, besoin d'horodatage), si elle sert l'appréciation et non une analyse du choix technique d'AVERNYS.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Chaîne de blocs confondue avec une base de données distribuée</em> (<code>ET-08</code>) — ou présentée comme garante de la vérité des certificats.</li>
+<li><em>Opportunités sans risques</em> (<code>ET-19</code>) — « transparence et confiance » sans coût, gouvernance ni sortie.</li>
+<li><em>ISO 22739 présentée comme une norme d'exigences ou certifiable</em> (<code>ET-01</code>) — c'est un vocabulaire.</li>
+<li><em>MiCA appliqué à la première phase</em>, ou SOLMÉRAC Industries présentée comme devant être agréée.</li>
+<li><em>MiCA présenté comme fixant le traitement fiscal ou la présentation des jetons dans les comptes</em> (<code>ET-35</code>) — il n'en traite pas.</li>
+<li><em>Contrat intelligent, développement ou analyse financière du paiement à cinq jours</em> (<code>JUR-T07</code>) — hors attente.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Registres distribués : fonctionnement, usages, grille d'opportunité, limites (oracle, gouvernance du consortium)</td>
+<td>définitions et méthode</td>
+<td>F11 § 1 et 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ISO 22739:2024, vocabulaire des chaînes de blocs et des registres distribués</td>
+<td>termes du domaine</td>
+<td><code>iso_22739_2024</code> / F11 § 3.4</td>
+<td>en vigueur (2e édition, 2024)</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2023/1114 (MiCA) : jetons de monnaie électronique, émetteur agréé, prestataires de services sur crypto-actifs, en principe</td>
+<td>champ donné en annexe 2.6</td>
+<td><code>mica</code> / F11 § 3.1 ; fiche commune § 3</td>
+<td>applicable depuis le 30/12/2024 ; jetons de monnaie électronique depuis le 30/06/2024</td>
+</tr>
+</tbody>
+</table>
+<hr />
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

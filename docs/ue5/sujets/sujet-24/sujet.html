@@ -1,0 +1,1406 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sujet complet n° 24</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Sujet complet</p><p>3 heures</p><p>40 points</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Sujet d'entraînement n° 24</h1><p class="cas">dossier 1, SOLMÉRAC Industries, ETI cotée sous-traitante de l'aéronautique : impact des technologies et des exigences des donneurs d'ordre et orientations du SI, enjeux relationnels et gouvernance des projets d'IA industrielle, cartographie applicative et urbanisation cible, type de contrat avec l'ESN, méthode et jalons du projet de MES groupe ; dossier 2, SOLMÉRAC Industries : modèle conceptuel et logique de la traçabilité des pièces, qualité des données techniques, analyse exploratoire des rebuts et outil décisionnel, valeur, souveraineté et gouvernance des programmes et des données des clients, registre consortial des certificats et cadres réglementaires ; dossier 3, SOLMÉRAC Industries : coûts et performance du SI des usines et indicateurs, méthodologie et points de vigilance d'un audit des licences, risques du SI industriel et IA de détection, politique de sécurité des ateliers, identités et continuité du MES, stratégie SI responsable et mutualisation des salles informatiques.</p><p>Durée de l'épreuve : 3 heures – Coefficient : 1</p>
+<p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026.</p>
+<p><strong>Document et matériel autorisés</strong> : Aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Le sujet se présente sous la forme de 3 dossiers indépendants :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dossier</th>
+<th>Intitulé</th>
+<th style="text-align: right;">Points</th>
+<th>Durée conseillée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DOSSIER 1</td>
+<td>ALIGNER LE SYSTÈME D'INFORMATION SUR « CADENCES 2030 » ET PRÉPARER LE DÉPLOIEMENT DU MES GROUPE</td>
+<td style="text-align: right;">14 points</td>
+<td>1 h 03</td>
+</tr>
+<tr class="even">
+<td>DOSSIER 2</td>
+<td>ORGANISER ET EXPLOITER LES DONNÉES DE FABRICATION, DE QUALITÉ ET DES CLIENTS</td>
+<td style="text-align: right;">13 points</td>
+<td>58 min</td>
+</tr>
+<tr class="odd">
+<td>DOSSIER 3</td>
+<td>PILOTER, AUDITER, SÉCURISER ET RENDRE PLUS SOBRE LE SYSTÈME D'INFORMATION DU GROUPE</td>
+<td style="text-align: right;">13 points</td>
+<td>59 min</td>
+</tr>
+</tbody>
+</table>
+<p>Le sujet comporte 18 annexes, dont 1 communes aux dossiers.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dossier</th>
+<th>Annexe</th>
+<th>Intitulé</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tous les dossiers</td>
+<td>Annexe 1.1</td>
+<td>Présentation de SOLMÉRAC Industries et chiffres clés</td>
+</tr>
+<tr class="even">
+<td>DOSSIER 1</td>
+<td>Annexe 1.2</td>
+<td>Ce que changent les technologies et les clients (note de veille de la direction industrielle, octobre 2027, et écho dans la presse professionnelle)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.3</td>
+<td>Le pilote d'IA de Saint-Orbès (échanges de novembre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 1.4</td>
+<td>Les applications des quatre usines (tableau établi par la DSI groupe, octobre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.5</td>
+<td>La proposition de TREVANIS Numérique pour le projet FRAISURE (extraits, novembre 2027) et la note du directeur industriel</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 1.6</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+<tr class="odd">
+<td>DOSSIER 2</td>
+<td>Annexe 2.1</td>
+<td>La traçabilité des pièces (note de Mme Anne LESCOUBET, directrice de la qualité, octobre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.2</td>
+<td>Les données techniques (constats de Mme Inès MARGUESTE, responsable des méthodes du groupe, novembre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 2.3</td>
+<td>Les rebuts de 2026 (tableaux de la direction de la qualité, octobre 2027, et positions)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.4</td>
+<td>Programmes, données des clients et hébergement (note de Mme Claire VAUTRINEL, responsable de la DSI groupe, extrait d'un courrier de TORSAVEN Moteurs et offre de KESTRAVIA, octobre et novembre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 2.5</td>
+<td>Un registre partagé des certificats de conformité (courrier d'AVERNYS à ses fournisseurs de rang 1, octobre 2027, et réactions)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.6</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+<tr class="odd">
+<td>DOSSIER 3</td>
+<td>Annexe 3.1</td>
+<td>Le système d'information des quatre usines en chiffres (tableau de M. Fabien VERDALOUX, contrôleur de gestion, et de la DSI groupe, octobre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 3.2</td>
+<td>Les licences des logiciels (note de Mme Hélène CASTAYROL, responsable de l'audit interne, au comité d'audit, octobre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 3.3</td>
+<td>Les risques du système d'information industriel (note de M. Sébastien LOUBRANTE, responsable de la sécurité des systèmes d'information du groupe, et offre de SENTORAL Cyberdéfense, novembre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 3.4</td>
+<td>Identités, ateliers et continuité (constats de la DSI groupe, novembre 2027)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 3.5</td>
+<td>Quatre salles informatiques (note de Mme Claire VAUTRINEL, responsable de la DSI groupe, novembre 2027)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 3.6</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en novembre 2027. SOLMÉRAC Industries est une société anonyme à conseil d'administration, fondée en 1974 à Valcor, dans le Sud-Ouest, et cotée depuis 2011 sur le marché réglementé d'Euronext Paris (compartiment B). La holding de la famille ORBANEL, fondatrice, en détient 41 % ; le reste du capital est dans le public. Sous-traitant de rang 1 de l'aéronautique, le groupe usine des pièces en aluminium et en titane et assemble des sous-ensembles pour des avionneurs et des motoristes. Il exploite quatre usines : Valcor, Saint-Orbès et Brassignac en France, et une usine au nord du Portugal, détenue par la filiale SOLMÉRAC Portugal. En 2026, il a réalisé un chiffre d'affaires de 290 M€, dont 70 % avec ses deux premiers clients, et il employait 1 600 salariés. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « Cadences 2030 », adopté en mars 2027 par le conseil d'administration, fixe quatre objectifs. Le premier est de suivre la hausse des cadences annoncée par les clients, soit 30 % de pièces livrées en plus d'ici 2030, sans dégrader les délais. Le deuxième est de ramener le taux de rebut de 4 % à 2 % et de garantir la traçabilité complète de chaque pièce. Le troisième est de répondre aux exigences de cybersécurité que les donneurs d'ordre imposent désormais à leurs fournisseurs. Le quatrième est de réduire de 25 % l'énergie consommée par pièce. Le système d'information s'est construit usine par usine : trois progiciels de gestion différents, un seul système de pilotage de la production, à Valcor, et de nombreux tableurs.</p>
+<p>Vous êtes directeur (directrice) de la transformation industrielle et numérique du groupe depuis septembre 2027, membre du comité exécutif, et vous avez autorité sur la direction des systèmes d'information du groupe. Vous rendez compte au directeur général, M. Bastien ORBANEL. Il vous demande trois travaux : aligner le système d'information sur « Cadences 2030 » et préparer le déploiement du système de pilotage de la production dans les quatre usines (dossier 1) ; organiser et exploiter les données de fabrication, de qualité et des clients (dossier 2) ; piloter, auditer, sécuriser et rendre plus sobre le système d'information du groupe (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-solmérac-industries-et-chiffres-clés">ANNEXE 1.1 – Présentation de SOLMÉRAC Industries et chiffres clés</h3>
+<p>SOLMÉRAC Industries est une société anonyme à conseil d'administration, fondée en 1974 à Valcor par Henri ORBANEL et cotée depuis 2011 sur le marché réglementé d'Euronext Paris (compartiment B). La holding de la famille ORBANEL en détient 41 % ; le reste du capital est dans le public. Sous-traitant de rang 1 de l'aéronautique, le groupe usine des pièces en aluminium et en titane et assemble des sous-ensembles pour des avionneurs et des motoristes. Ses deux premiers clients sont l'avionneur AVERNYS et le motoriste TORSAVEN Moteurs ; une quinzaine d'autres clients se partagent le reste du chiffre d'affaires. Les usines de Valcor, de Saint-Orbès et de Brassignac sont situées dans le Sud-Ouest ; celle du nord du Portugal est détenue à 100 % par la filiale SOLMÉRAC Portugal. L'exercice coïncide avec l'année civile : l'exercice 2026 est le dernier exercice clos.</p>
+<p><strong>Les usines</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Usine</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Valcor</td>
+<td>siège du groupe et première usine, fondée en 1974 ; seule usine équipée d'un système de pilotage de la production (MES)</td>
+</tr>
+<tr class="even">
+<td>Saint-Orbès</td>
+<td>usine du groupe, en France</td>
+</tr>
+<tr class="odd">
+<td>Brassignac</td>
+<td>usine acquise en 2021, en France</td>
+</tr>
+<tr class="even">
+<td>Usine du nord du Portugal</td>
+<td>usine de la filiale SOLMÉRAC Portugal, détenue à 100 %</td>
+</tr>
+</tbody>
+</table>
+<p>Les usines travaillent en deux ou trois équipes ; l'usine de Valcor travaille aussi en continu le week-end.</p>
+<p><strong>La gouvernance</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance</th>
+<th>Composition et rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conseil d'administration</td>
+<td>neuf membres : trois membres de la famille ORBANEL, quatre administrateurs indépendants, deux représentants des salariés ; un comité d'audit ; la présidence du conseil est dissociée de la direction générale ; il a adopté le plan « Cadences 2030 » en mars 2027</td>
+</tr>
+<tr class="even">
+<td>Directeur général</td>
+<td>M. Bastien ORBANEL, petit-fils du fondateur</td>
+</tr>
+<tr class="odd">
+<td>Comité exécutif</td>
+<td>le directeur général et les directeurs (directrices) industriel, de la qualité, commerciale et des programmes, administratif et financier, des ressources humaines, des achats, et de la transformation industrielle et numérique</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'activité en 2026</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Produits</td>
+<td>pièces de structure (cadres, longerons, ferrures) et pièces de moteur (carters, supports), usinées en aluminium et en titane ; sous-ensembles assemblés</td>
+</tr>
+<tr class="even">
+<td>Pièces livrées</td>
+<td>environ 1,2 million</td>
+</tr>
+<tr class="odd">
+<td>Références actives</td>
+<td>4 500</td>
+</tr>
+<tr class="even">
+<td>Machines-outils à commande numérique</td>
+<td>210, dont 60 à cinq axes</td>
+</tr>
+<tr class="odd">
+<td>Taux de rebut</td>
+<td>4 % des pièces fabriquées</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le chiffre d'affaires 2026 (290 M€)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Activité</th>
+<th>Montant</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pièces de structure</td>
+<td>175 M€</td>
+</tr>
+<tr class="even">
+<td>Pièces de moteur</td>
+<td>115 M€</td>
+</tr>
+</tbody>
+</table>
+<p>Les deux premiers clients, AVERNYS et TORSAVEN Moteurs, réalisent ensemble 70 % du chiffre d'affaires. Les achats de matière (aluminium, titane) représentent environ 40 % du chiffre d'affaires et le résultat opérationnel courant environ 6 %. Les dépenses du système d'information se sont élevées à 6,4 M€, soit environ 2,2 % du chiffre d'affaires.</p>
+<p><strong>L'effectif au 31/12/2026 (1 600 salariés)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Site</th>
+<th>Effectif</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Siège, à Valcor</td>
+<td>110, dont la direction des systèmes d'information du groupe (DSI groupe) : 26 personnes</td>
+</tr>
+<tr class="even">
+<td>Usine de Valcor</td>
+<td>560</td>
+</tr>
+<tr class="odd">
+<td>Usine de Saint-Orbès</td>
+<td>410</td>
+</tr>
+<tr class="even">
+<td>Usine de Brassignac</td>
+<td>250</td>
+</tr>
+<tr class="odd">
+<td>Usine du nord du Portugal</td>
+<td>270</td>
+</tr>
+</tbody>
+</table>
+<p>S'y ajoutent environ 250 intérimaires en moyenne dans les usines.</p>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li><strong>Gestion</strong> : trois progiciels de gestion intégrés (PGI) : le PGI commun à Valcor et à Saint-Orbès, de 2012 ; celui de Brassignac, gardé depuis l'acquisition ; celui de l'usine portugaise, d'un éditeur local.</li>
+<li><strong>Production</strong> : un système de pilotage de la production (MES) à Valcor seulement ; dans les autres usines, des dossiers de fabrication papier et des tableurs.</li>
+<li><strong>Programmes de commande numérique</strong> : stockés sur les serveurs de fichiers de chaque usine.</li>
+<li><strong>Contrôle qualité</strong> : machines de mesure tridimensionnelle et tableurs des ingénieurs qualité.</li>
+<li><strong>Portails fournisseurs des clients</strong> (commandes, prévisions, certificats de conformité) : alimentés par saisie manuelle.</li>
+<li><strong>Fonctions du siège</strong> : comptabilité et consolidation ; paie ; messagerie et bureautique en ligne.</li>
+<li><strong>Infrastructures</strong> : une salle informatique dans chacune des quatre usines ; environ 1 300 postes de travail, dont 400 postes partagés en atelier.</li>
+<li><strong>Projet décidé en octobre 2027</strong> : le projet FRAISURE, déploiement d'un MES groupe dans les quatre usines, avec l'entreprise de services du numérique (ESN) TREVANIS Numérique.</li>
+</ul>
+<p><strong>Organigramme simplifié (novembre 2027)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Rattachement</th>
+<th>Fonction</th>
+<th>Titulaire</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>—</td>
+<td>conseil d'administration</td>
+<td>présidence dissociée de la direction générale</td>
+</tr>
+<tr class="even">
+<td>Conseil d'administration</td>
+<td>direction générale</td>
+<td>M. Bastien ORBANEL, directeur général</td>
+</tr>
+<tr class="odd">
+<td>Directeur général</td>
+<td>direction industrielle</td>
+<td>M. Éric SAUVETERNE ; sous son autorité, les directeurs (directrices) des quatre usines : M. Jérôme CARBONNEL (Valcor), M. Damien ROUQUETTAL (Saint-Orbès), Mme Laure PEYRAMONDE (Brassignac), M. Nuno VASCONDES (usine du nord du Portugal)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>direction de la qualité</td>
+<td>Mme Anne LESCOUBET</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>direction commerciale et des programmes</td>
+<td>Mme Valérie DUTRENAC</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>direction administrative et financière</td>
+<td>M. Olivier BRESSOLIN</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>direction des ressources humaines</td>
+<td>Mme Sandrine POUYALET</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>direction des achats</td>
+<td>M. Romain TEYSSANDRE</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>direction de la transformation industrielle et numérique</td>
+<td>vous, depuis septembre 2027 (poste créé par le plan « Cadences 2030 ») ; sous votre autorité, la DSI groupe (26 personnes), dirigée par Mme Claire VAUTRINEL, responsable de la DSI groupe</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-1--aligner-le-système-dinformation-sur--cadences-2030--et-préparer-le-déploiement-du-mes-groupe-14-points">DOSSIER 1 – ALIGNER LE SYSTÈME D'INFORMATION SUR « CADENCES 2030 » ET PRÉPARER LE DÉPLOIEMENT DU MES GROUPE (14 points)</h2>
+<h3 id="annexe-12--ce-que-changent-les-technologies-et-les-clients-note-de-veille-de-la-direction-industrielle-octobre-2027-et-écho-dans-la-presse-professionnelle">ANNEXE 1.2 – Ce que changent les technologies et les clients (note de veille de la direction industrielle, octobre 2027, et écho dans la presse professionnelle)</h3>
+<p><strong>A. Trois technologies observées chez des sous-traitants et sur les salons professionnels</strong></p>
+<p>Les gains sont ceux qu'annoncent les entreprises visitées et les fournisseurs des solutions ; ils n'ont pas été vérifiés chez SOLMÉRAC Industries.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Technologie</th>
+<th>Ce qu'elle fait</th>
+<th>Gains annoncés (ordres de grandeur)</th>
+<th>Conditions relevées</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contrôle visuel des pièces par IA</td>
+<td>des caméras photographient les pièces au poste de contrôle final ; un modèle d'apprentissage automatique, entraîné sur des images de pièces conformes et défectueuses, signale les défauts d'aspect (rayures, bavures, traces d'outil) ; le contrôleur décide</td>
+<td>défauts d'aspect non détectés divisés par deux ; temps de contrôle visuel réduit d'environ 40 %</td>
+<td>plusieurs milliers d'images étiquetées par famille de pièces ; changement de méthode de contrôle accepté par chaque client ; contrôleurs et ingénieurs qualité formés</td>
+</tr>
+<tr class="even">
+<td>Jumeau numérique des lignes d'usinage</td>
+<td>réplique numérique des machines et des flux d'un atelier, alimentée en continu par les données de production, qui permet de simuler une hausse de cadence, un changement de série ou une panne avant de décider</td>
+<td>10 à 15 % de capacité en plus sans machine nouvelle ; lancement plus rapide d'une nouvelle référence</td>
+<td>données de fabrication fiables et en temps réel, donc un MES dans chaque usine ; compétences de simulation rares ; projet de plusieurs années, adopté surtout par de grands sous-traitants</td>
+</tr>
+<tr class="odd">
+<td>Surveillance des machines par capteurs</td>
+<td>capteurs de vibration, de température et de consommation électrique sur les machines ; alertes avant une panne et suivi de l'énergie consommée, machine par machine</td>
+<td>arrêts imprévus réduits d'environ 30 % ; énergie consommée visible par machine et par pièce</td>
+<td>120 des 210 machines transmettent déjà des données, les 90 plus anciennes doivent être équipées ; réseau d'atelier ; compétences d'analyse des données ; raccordement des machines à encadrer avec la DSI groupe</td>
+</tr>
+</tbody>
+</table>
+<p>Avis de la direction industrielle : « Nous ne pourrons pas tout lancer à la fois : le projet FRAISURE mobilisera l'essentiel des forces de la DSI groupe jusqu'en 2030. »</p>
+<p><strong>B. Ce que demandent désormais les deux premiers clients (courriers reçus en 2027)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Client</th>
+<th>Exigence</th>
+<th>Échéance</th>
+<th>Pratique actuelle de SOLMÉRAC Industries</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AVERNYS (avionneur)</td>
+<td>certificat de conformité et données de contrôle (cotes mesurées) de chaque lot déposés sur son portail fournisseur dans les 24 heures qui suivent l'expédition</td>
+<td>1er juillet 2028</td>
+<td>certificats ressaisis à la main sur le portail 2 à 5 jours après l'expédition ; cotes envoyées par courriel, sur demande</td>
+</tr>
+<tr class="even">
+<td>TORSAVEN Moteurs (motoriste)</td>
+<td>prévisions de cadence partagées chaque semaine sur son portail ; capacité confirmée par le fournisseur dans les 48 heures</td>
+<td>1er janvier 2028</td>
+<td>prévisions téléchargées chaque mois dans un tableur par chaque usine ; capacité confirmée en une à deux semaines</td>
+</tr>
+<tr class="odd">
+<td>AVERNYS et TORSAVEN Moteurs</td>
+<td>évaluation annuelle de la cybersécurité de chaque fournisseur, sur questionnaire et preuves ; un fournisseur jugé insuffisant n'est plus consulté pour les nouvelles références</td>
+<td>première évaluation au premier semestre 2028</td>
+<td>aucune évaluation à ce jour</td>
+</tr>
+<tr class="even">
+<td>AVERNYS et TORSAVEN Moteurs</td>
+<td>réduction du nombre de leurs fournisseurs de rang 1 (de 40 à 25 d'ici 2030 chez AVERNYS), en retenant « ceux qui partagent leurs données en temps réel »</td>
+<td>2030</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Écho dans la presse professionnelle (brève d'une revue de la sous-traitance industrielle, fictive, septembre 2027)</strong></p>
+<p>« FORVANDE Précision, sous-traitant de taille comparable à SOLMÉRAC Industries, ouvre à ses clients un accès en temps réel à l'avancement de leurs commandes : chaque client voit l'opération en cours, le résultat des contrôles et la date d'expédition prévue. Son dirigeant indique avoir obtenu en 2027 trois nouvelles références de pièces de moteur chez TORSAVEN Moteurs, "parce que l'acheteur n'a plus besoin de nous appeler pour savoir où en est sa commande". »</p>
+<h3 id="annexe-13--le-pilote-dia-de-saint-orbès-échanges-de-novembre-2027">ANNEXE 1.3 – Le pilote d'IA de Saint-Orbès (échanges de novembre 2027)</h3>
+<p><strong>A. Courriel de Mme Claire VAUTRINEL, responsable de la DSI groupe, à la directrice (au directeur) de la transformation industrielle et numérique, 6 novembre 2027</strong></p>
+<p>« Mardi 2 novembre, le réseau de l'usine de Saint-Orbès a été coupé pendant trois heures pour une intervention prévue. Le contrôle final s'est arrêté, et nous avons découvert que quatre postes de contrôle utilisent depuis juin une solution de contrôle visuel par IA de la jeune entreprise VIZORANT. L'usine l'a souscrite en ligne, sur abonnement mensuel payé par son budget, sans la DSI groupe ni la direction des achats. Les caméras envoient environ 8 000 images de pièces par jour, dont des pièces d'AVERNYS et de TORSAVEN Moteurs, vers un hébergement dont nous ne connaissons ni le lieu ni le prestataire : les conditions d'utilisation acceptées en ligne n'en disent rien. Personne à la DSI groupe ne sait administrer cet outil. Cette semaine, les usines de Brassignac et du Portugal m'ont demandé de leur "installer la même chose". Nous découvrons les projets quand ils tombent en panne. Je ne veux pas être la DSI qui dit non, mais je ne peux pas soutenir ce que je ne connais pas. »</p>
+<p><strong>B. Réponse de M. Damien ROUQUETTAL, directeur de l'usine de Saint-Orbès, 7 novembre 2027</strong></p>
+<p>« Je n'ai rien caché : M. SAUVETERNE savait que nous testions un outil. En janvier, j'ai demandé à la DSI groupe une solution pour le contrôle visuel ; on m'a répondu d'inscrire la demande au budget de l'année suivante et d'attendre le MES. La DSI met six mois à répondre ; moi, je rends compte chaque mois de mon taux de rebut et des réclamations des clients devant le directeur industriel. Depuis juin, sur les quatre références du pilote, les défauts d'aspect non détectés signalés par les clients sont passés de 10 à 4 par trimestre. Si la DSI veut aider, qu'elle sécurise l'outil au lieu de l'arrêter. »</p>
+<p><strong>C. Ce qu'en disent les autres membres du comité exécutif (réunion du 15 novembre 2027)</strong></p>
+<ul>
+<li><strong>M. Éric SAUVETERNE, directeur industriel</strong> : « Les usines doivent pouvoir innover : ce sont leurs rebuts et leurs cadences. Mais je ne peux pas arbitrer seul entre quatre usines qui veulent chacune leur outil. »</li>
+<li><strong>Mme Anne LESCOUBET, directrice de la qualité</strong> : « Le contrôle des pièces fait partie du système qualité exigé par nos clients : tout changement de méthode de contrôle doit leur être déclaré, et accepté par eux, avant d'être appliqué à des pièces livrées. AVERNYS n'a pas été informé. Et mes ingénieurs qualité ne savent pas expliquer pourquoi l'outil rejette une pièce. »</li>
+<li><strong>M. Bastien ORBANEL, directeur général</strong> : « Je ne veux ni freiner les usines ni découvrir des projets par hasard. Les usines ont déjà huit autres idées d'IA : planification, maintenance, réponse aux demandes de prix. Je veux des règles communes pour tous les projets d'IA en production, présentées au comité exécutif de décembre. »</li>
+</ul>
+<h3 id="annexe-14--les-applications-des-quatre-usines-tableau-établi-par-la-dsi-groupe-octobre-2027">ANNEXE 1.4 – Les applications des quatre usines (tableau établi par la DSI groupe, octobre 2027)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine fonctionnel</th>
+<th>Valcor</th>
+<th>Saint-Orbès</th>
+<th>Brassignac</th>
+<th>Portugal</th>
+<th>Flux et remarques</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Commandes et prévisions des clients</td>
+<td>PGI commun</td>
+<td>PGI commun</td>
+<td>PGI de Brassignac</td>
+<td>PGI portugais</td>
+<td>commandes et prévisions relevées sur les portails des clients et ressaisies dans le PGI de chaque usine ; une même référence porte un code différent dans chaque PGI</td>
+</tr>
+<tr class="even">
+<td>Achats de matière</td>
+<td>PGI commun</td>
+<td>PGI commun</td>
+<td>PGI de Brassignac</td>
+<td>PGI portugais</td>
+<td>trois fichiers de fournisseurs et trois codifications des nuances d'aluminium et de titane</td>
+</tr>
+<tr class="odd">
+<td>Planification de la production</td>
+<td>tableur alimenté par le MES</td>
+<td>tableur</td>
+<td>tableur</td>
+<td>tableur</td>
+<td>charge des machines connue usine par usine, jamais pour le groupe</td>
+</tr>
+<tr class="even">
+<td>Fabrication et suivi des ordres</td>
+<td>MES</td>
+<td>dossiers de fabrication papier</td>
+<td>dossiers de fabrication papier</td>
+<td>dossiers papier et tableur</td>
+<td>ordres de fabrication créés dans le PGI ; à Valcor, transférés au MES par un fichier chaque nuit ; ailleurs, avancement ressaisi dans le PGI en fin de poste</td>
+</tr>
+<tr class="odd">
+<td>Programmes de commande numérique</td>
+<td>serveur de fichiers de l'usine</td>
+<td>serveur de fichiers de l'usine</td>
+<td>serveur de fichiers de l'usine</td>
+<td>serveur de fichiers de l'usine</td>
+<td>aucun lien avec le MES ni avec les ordres de fabrication</td>
+</tr>
+<tr class="even">
+<td>Contrôle qualité et non-conformités</td>
+<td>machines de mesure tridimensionnelle ; non-conformités dans le MES</td>
+<td>machines de mesure, tableurs ; pilote de contrôle visuel par IA (annexe 1.3)</td>
+<td>machines de mesure, tableurs</td>
+<td>machines de mesure, tableurs</td>
+<td>résultats des mesures recopiés dans les tableurs des ingénieurs qualité ; quatre façons de décrire une non-conformité</td>
+</tr>
+<tr class="odd">
+<td>Maintenance des machines</td>
+<td>logiciel de gestion de la maintenance (GMAO)</td>
+<td>tableur</td>
+<td>cahiers papier</td>
+<td>module du PGI portugais</td>
+<td>historique des pannes non comparable d'une usine à l'autre</td>
+</tr>
+<tr class="even">
+<td>Expéditions et certificats de conformité</td>
+<td>PGI commun ; certificat édité par le MES</td>
+<td>PGI commun ; certificat rédigé sur traitement de texte</td>
+<td>PGI de Brassignac ; certificat sur tableur</td>
+<td>PGI portugais ; certificat sur tableur</td>
+<td>certificats ressaisis à la main sur les portails des clients, 2 à 5 jours après l'expédition</td>
+</tr>
+<tr class="odd">
+<td>Comptabilité et consolidation</td>
+<td>PGI commun ; logiciel de consolidation au siège</td>
+<td>PGI commun</td>
+<td>PGI de Brassignac</td>
+<td>PGI portugais</td>
+<td>balances de Brassignac et du Portugal envoyées au siège chaque mois par fichier, puis ressaisies</td>
+</tr>
+<tr class="even">
+<td>Paie</td>
+<td>logiciel de paie du siège</td>
+<td>logiciel de paie du siège</td>
+<td>logiciel de paie du siège</td>
+<td>prestataire de paie au Portugal</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Échanges entre usines</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>pièces usinées au Portugal puis finies et assemblées à Valcor : ordres et lots échangés par courriel et tableur</td>
+</tr>
+<tr class="even">
+<td>Saisies dans les portails des clients</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>l'équivalent de six personnes à temps plein, réparties dans les quatre usines, saisit commandes, prévisions et certificats sur les portails d'AVERNYS et de TORSAVEN Moteurs ; aucune liaison automatique</td>
+</tr>
+</tbody>
+</table>
+<h3 id="annexe-15--la-proposition-de-trevanis-numérique-pour-le-projet-fraisure-extraits-novembre-2027-et-la-note-du-directeur-industriel">ANNEXE 1.5 – La proposition de TREVANIS Numérique pour le projet FRAISURE (extraits, novembre 2027) et la note du directeur industriel</h3>
+<p><strong>A. Extraits de la proposition de TREVANIS Numérique</strong></p>
+<ul>
+<li><strong>Objet</strong> : déployer le MES groupe, progiciel retenu par SOLMÉRAC Industries en octobre 2027, dans les quatre usines, et remplacer le MES actuel de Valcor.</li>
+<li><strong>Calendrier</strong> : cadrage de janvier à mars 2028 ; pilote à Saint-Orbès, mis en service en octobre 2028 ; puis une usine tous les six mois : Brassignac en avril 2029, l'usine du nord du Portugal en octobre 2029, Valcor en avril 2030.</li>
+<li><strong>Dossiers de fabrication électroniques</strong> : avant la mise en service dans une usine, chaque client valide le dossier de fabrication électronique de ses références (gammes, consignes, enregistrements des contrôles). AVERNYS compte trois mois de validation ; TORSAVEN Moteurs exige en outre une série de pièces fabriquée avec le nouveau dossier. Toute modification ultérieure d'un dossier validé doit être de nouveau soumise au client.</li>
+<li><strong>Besoins</strong> : « clairs à Valcor, qui utilise un MES depuis 2015 ; encore flous dans les trois autres usines, qui travaillent sur papier, chacune à sa façon ».</li>
+<li><strong>Méthode proposée</strong> : « tout en agile : des sprints de trois semaines, on montre l'outil aux ateliers et on ajuste ».</li>
+<li><strong>Trois options de contrat</strong> :</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Contenu</th>
+<th>Engagements</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Forfait pour tout le projet</td>
+<td>cadrage, paramétrage, reprise des données, formation et mise en service dans les quatre usines</td>
+<td>prix et calendrier fermes, établis sur un cahier des charges complet que SOLMÉRAC Industries fournit avant mars 2028 ; toute demande nouvelle donne lieu à un avenant ; support des usines non compris</td>
+</tr>
+<tr class="even">
+<td>2. Régie pour toute la durée</td>
+<td>une équipe de six consultants pendant toute la durée du projet, sous la direction de SOLMÉRAC Industries ; support des usines dans la même régie, les jours ouvrés de 8 h à 18 h</td>
+<td>facturation au temps passé</td>
+</tr>
+<tr class="odd">
+<td>3. Forfait pour le pilote, puis centre de services</td>
+<td>forfait pour le cadrage et le pilote de Saint-Orbès ; ensuite, le centre de services de TREVANIS Numérique déploie les trois autres usines et assure le support de toutes les usines, par unités d'œuvre (déploiement d'une usine, lot d'évolutions, demande de support)</td>
+<td>prix unitaires fermes pour trois ans ; niveaux de service et horaires du support à convenir</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Note de M. Éric SAUVETERNE, directeur industriel, au comité exécutif (novembre 2027)</strong></p>
+<ul>
+<li>« Nos usines travaillent en deux ou trois équipes, de 5 h à 21 h ou en continu ; Valcor tourne aussi le week-end. Un chef d'équipe bloqué la nuit par le MES ne peut pas attendre le lendemain 8 h. »</li>
+<li>« La DSI groupe ne compte que deux personnes qui connaissent un MES, toutes deux à Valcor. Si l'ESN fait tout, nous ne saurons jamais piloter notre propre outil. »</li>
+<li>« Je veux que le MES enregistre l'énergie consommée par ordre de fabrication : sans cela, nous ne suivrons jamais l'objectif de − 25 % d'énergie par pièce. Et je veux savoir, avant de généraliser, si le pilote a vraiment supprimé le papier. »</li>
+<li>« À la méthode "tout en agile" de TREVANIS Numérique, Mme LESCOUBET, directrice de la qualité, oppose une exigence : que tout soit spécifié avant de commencer, "nos clients valident un dossier figé, pas un produit qui change toutes les trois semaines". »</li>
+</ul>
+<h3 id="annexe-16--repères-au-31122026">ANNEXE 1.6 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alignement stratégique du système d'information</td>
+<td>notion de cours</td>
+<td>mise en cohérence permanente de la stratégie du système d'information avec celle de l'organisation ; elle se refait à chaque changement de stratégie, et la technologie peut aussi ouvrir des choix stratégiques nouveaux ; elle ne se réduit pas à un choix technique</td>
+</tr>
+<tr class="even">
+<td>Veille technologique et analyse d'impact</td>
+<td>notion de cours</td>
+<td>veille active : repérer une technologie, en apprécier les gains et leurs conditions, puis ses effets sur ce que l'entreprise apporte à ses clients, sur ses ressources, sur ses partenaires et sur ses revenus</td>
+</tr>
+<tr class="odd">
+<td>Gouvernance du système d'information et relations entre la DSI et les métiers</td>
+<td>notions de cours</td>
+<td>la direction évalue, oriente et surveille l'usage du système d'information ; instances (comité stratégique, comité d'arbitrage, comité de pilotage d'un projet) ; une DSI « fournisseur » répond aux demandes, une DSI « partenaire » construit les projets avec les métiers ; on parle d'informatique fantôme lorsqu'un métier met en place une solution sans la DSI</td>
+</tr>
+<tr class="even">
+<td>Intelligence artificielle</td>
+<td>notions de cours</td>
+<td>l'apprentissage automatique apprend à partir de données pour prédire, classer ou détecter ; l'IA générative produit des contenus ; gouvernance de l'IA : rôles, inventaire des usages, validation avant déploiement, contrôle humain, indicateurs, formation</td>
+</tr>
+<tr class="odd">
+<td>Règlement sur l'intelligence artificielle</td>
+<td>Règlement (UE) 2024/1689 du 13 juin 2024 établissant des règles harmonisées concernant l'intelligence artificielle (AI Act), modifié par le règlement (UE) 2026/1744 du 8 juillet 2026</td>
+<td>approche par les risques ; depuis le 2 février 2025, certaines pratiques sont interdites et les organisations qui utilisent des systèmes d'IA doivent assurer à leur personnel un niveau suffisant de maîtrise de l'IA ; application générale depuis le 2 août 2026 ; les obligations des systèmes à haut risque sont reportées par le règlement de 2026</td>
+</tr>
+<tr class="even">
+<td>Système de management de l'intelligence artificielle</td>
+<td>ISO/IEC 42001:2023</td>
+<td>norme internationale, d'application volontaire, qui cadre le management des systèmes d'intelligence artificielle d'une organisation</td>
+</tr>
+<tr class="odd">
+<td>Cartographies et urbanisation</td>
+<td>notions de cours</td>
+<td>cartographie fonctionnelle (fonctions et informations, indépendamment des logiciels) et applicative (applications et flux) ; urbanisation : découpage du système d'information en zones, quartiers et îlots faiblement couplés, référentiels uniques, échanges par une zone d'échange plutôt que par des liaisons de point à point ; interopérabilité technique, sémantique et organisationnelle</td>
+</tr>
+<tr class="even">
+<td>Contrats de prestation informatique</td>
+<td>notions de cours</td>
+<td>régie : compétences facturées au temps passé, sous la direction du client, qui porte le risque du résultat ; forfait : livrable défini, à prix et délai fixés : le prestataire s'engage sur le résultat ; centre de services : prestations récurrentes payées par unités d'œuvre, avec des niveaux de service ; infogérance : prise en charge durable de tout ou partie du système d'information</td>
+</tr>
+<tr class="odd">
+<td>Méthodes de projet</td>
+<td>notions de cours ; The Scrum Guide, novembre 2020</td>
+<td>cycle en V : spécification, conception, réalisation, puis tests et recette en miroir ; agile (Scrum) : itérations d'un mois au plus, un responsable du produit, un garant de la méthode et des développeurs, un carnet de produit priorisé ; hybride : combinaison des deux ; jalons ; cahier des charges ; analyse des risques ; plan qualité (organisation, contrôles, critères d'acceptation, recette)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>« Cadences 2030 » demande au système d'information de suivre la hausse des cadences, de garantir la traçabilité et de répondre aux donneurs d'ordre. Or les deux premiers clients exigent des données que le groupe ressaisit à la main, une usine a lancé seule un outil d'IA, chaque usine a ses propres applications, et le MES groupe doit être déployé dans quatre usines qui travaillent en équipes. M. ORBANEL vous demande d'analyser ce que les technologies et les clients changent au modèle économique du groupe et d'en tirer les orientations du système d'information, de proposer une gouvernance des projets d'IA en production, de cartographier le système d'information des usines et d'en dessiner l'urbanisation cible, puis de préparer le contrat et la méthode du projet FRAISURE. Vous mobiliserez pour cela les annexes 1.1 à 1.6 ainsi que vos connaissances professionnelles.</p>
+<p><strong>1.1 – Technologies, exigences des clients et orientations du système d'information (4 points)</strong></p>
+<p>a) Analysez, à partir de l'annexe 1.2, l'impact de deux des trois technologies observées, puis celui des exigences numériques des deux premiers clients, sur le modèle économique de SOLMÉRAC Industries : création de valeur, dépendance, position face aux concurrents.</p>
+<p>b) Après avoir défini l'alignement stratégique du système d'information, proposez trois orientations du système d'information, chacune reliée à un objectif de « Cadences 2030 » et à un risque à maîtriser. Aucun chiffrage n'est demandé.</p>
+<p><strong>1.2 – Le pilote d'IA de Saint-Orbès et la gouvernance des projets d'IA en production (3 points)</strong></p>
+<p>a) Analysez, à partir de l'annexe 1.3, les enjeux relationnels entre la DSI groupe, la direction générale, la direction industrielle et les directeurs d'usine que révèle le pilote de Saint-Orbès.</p>
+<p>b) Proposez une gouvernance des projets d'IA en production : l'instance et sa fréquence, les parties prenantes associées, trois critères de décision dont un de durabilité, et deux indicateurs de suivi, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucun classement du pilote au regard du règlement sur l'intelligence artificielle ni aucune analyse des risques de sécurité de la solution n'est demandé.</p>
+<p><strong>1.3 – La cartographie du système d'information des usines et son urbanisation (3 points)</strong></p>
+<p>a) Établissez, à partir de l'annexe 1.4, la cartographie applicative et fonctionnelle du groupe sans recopier l'annexe : regroupez les domaines fonctionnels en trois ou quatre grands ensembles et indiquez, pour chaque ensemble et chaque usine, le support utilisé (application, tableur ou papier) et les ruptures de flux (ressaisies, fichiers, courriels). Relevez ensuite trois faiblesses, avec leurs effets sur « Cadences 2030 ».</p>
+<p>b) Proposez quatre principes d'une urbanisation cible qui assure l'interopérabilité entre les usines et avec les portails des clients. Aucun détail technique des échanges ni aucun paramétrage de progiciel n'est attendu.</p>
+<p><strong>1.4 – Le contrat avec TREVANIS Numérique (2 points)</strong></p>
+<p>Présentez les types de contrats des trois options proposées par TREVANIS Numérique (annexe 1.5) et appréciez-les au regard du projet FRAISURE et du support des usines. Recommandez une option, puis indiquez comment l'intégrer à la gouvernance contractuelle du groupe. Aucune rédaction juridique des clauses ni aucune procédure de choix d'un prestataire n'est attendue.</p>
+<p><strong>1.5 – La méthode et les jalons du projet FRAISURE (2 points)</strong></p>
+<p>a) Comparez le cycle en V, une méthode agile et une méthode hybride pour le projet FRAISURE, puis recommandez-en une au regard de la validation par les clients et du déploiement usine par usine.</p>
+<p>b) Proposez quatre jalons de pilotage du projet, du cahier des charges au plan qualité, dont un qui intègre la performance durable ; pour chacun, précisez le livrable attendu et la condition de passage. Aucun planning détaillé ni aucun chiffrage du projet n'est demandé.</p>
+<hr />
+<h2 id="dossier-2--organiser-et-exploiter-les-données-de-fabrication-de-qualité-et-des-clients-13-points">DOSSIER 2 – ORGANISER ET EXPLOITER LES DONNÉES DE FABRICATION, DE QUALITÉ ET DES CLIENTS (13 points)</h2>
+<h3 id="annexe-21--la-traçabilité-des-pièces-note-de-mme-anne-lescoubet-directrice-de-la-qualité-octobre-2027">ANNEXE 2.1 – La traçabilité des pièces (note de Mme Anne LESCOUBET, directrice de la qualité, octobre 2027)</h3>
+<p><strong>A. Pourquoi modéliser ces données maintenant</strong></p>
+<ul>
+<li>En septembre 2027, AVERNYS nous a signalé un lot de titane suspect livré par un producteur de métal à plusieurs sous-traitants. Il a fallu neuf jours et quatre personnes pour retrouver, dans les dossiers de fabrication papier, les tableurs et les trois progiciels de gestion, les 340 pièces livrées issues de ce lot. Une partie de ces pièces était déjà montée sur des avions.</li>
+<li>AVERNYS nous demande désormais d'être capables de <strong>retrouver en moins d'une heure toutes les pièces livrées issues d'un même lot de matière</strong>, et, à l'inverse, le lot de matière d'une pièce livrée.</li>
+<li>Aujourd'hui, le numéro de lot de matière est noté sur le dossier de fabrication papier, sauf à Valcor, où le MES l'enregistre ; les résultats des contrôles sont dans les tableurs des ingénieurs qualité ; les non-conformités sont décrites de quatre façons différentes. Le futur MES groupe deviendra la source de ces données : la direction de la qualité veut disposer d'un modèle des données validé avant son déploiement.</li>
+</ul>
+<p><strong>B. Les règles de gestion</strong></p>
+<ul>
+<li><strong>RG1</strong> – Une référence (article) est identifiée par un code ; on connaît sa désignation, sa famille (structure aluminium, structure titane, moteur) et l'indice de plan en vigueur.</li>
+<li><strong>RG2</strong> – Un ordre de fabrication est identifié par un numéro ; on connaît sa date de lancement, la quantité à fabriquer, l'usine qui le réalise et l'indice de plan appliqué au lancement. Il porte sur une seule référence ; une nouvelle référence peut n'avoir encore fait l'objet d'aucun ordre.</li>
+<li><strong>RG3</strong> – Chaque pièce fabriquée est identifiée par son numéro de série ; on connaît sa date de fin de fabrication et, si elle a été livrée, sa date d'expédition. Elle appartient à un seul ordre de fabrication ; un ordre qui vient d'être lancé peut n'avoir encore aucune pièce.</li>
+<li><strong>RG4</strong> – Un lot de matière est identifié par un numéro interne ; on connaît son numéro de coulée, sa nuance (alliage), le nom de son fournisseur et la référence de son certificat matière. Un ordre de fabrication consomme un ou plusieurs lots ; un lot peut servir à plusieurs ordres, ou à aucun s'il est encore en stock. Pour chaque lot consommé par un ordre, on enregistre la quantité consommée.</li>
+<li><strong>RG5</strong> – Une machine est identifiée par un numéro ; on connaît sa désignation et son nombre d'axes.</li>
+<li><strong>RG6</strong> – Une opération est identifiée par un numéro ; on connaît son libellé (ébauche, finition, perçage…), sa date et son heure, et la version du programme de commande numérique utilisée. Elle est réalisée sur une seule pièce et sur une seule machine. Toute pièce a subi au moins une opération ; une machine nouvellement installée peut n'en avoir réalisé aucune.</li>
+<li><strong>RG7</strong> – Un contrôle est identifié par un numéro ; on connaît la caractéristique contrôlée (une cote, un état de surface…), la valeur mesurée, le résultat (conforme ou non conforme) et la date. Il porte sur une seule pièce ; une pièce en cours de fabrication peut n'avoir encore subi aucun contrôle.</li>
+<li><strong>RG8</strong> – Une non-conformité est identifiée par un numéro ; on connaît sa date d'ouverture, sa cause et la décision prise (retouche, rebut, dérogation accordée par le client). Elle est ouverte sur une seule pièce ; la plupart des pièces n'en ont aucune.</li>
+</ul>
+<p>Les fournisseurs, les usines, les clients, les gammes théoriques et les programmes eux-mêmes ne sont pas à modéliser.</p>
+<h3 id="annexe-22--les-données-techniques-constats-de-mme-inès-margueste-responsable-des-méthodes-du-groupe-novembre-2027">ANNEXE 2.2 – Les données techniques (constats de Mme Inès MARGUESTE, responsable des méthodes du groupe, novembre 2027)</h3>
+<p>Mme MARGUESTE est rattachée à la direction industrielle. Les données techniques sont les indices de plan des références et les programmes de commande numérique qui pilotent les machines.</p>
+<ul>
+<li><strong>Indices de plan.</strong> Sur un échantillon de 200 références actives contrôlé en octobre 2027, 30 références (15 %) n'avaient pas le même indice de plan sur le portail du client, dans le progiciel de gestion de l'usine et dans le dossier de l'atelier. Quand un client modifie un plan, il publie le nouvel indice sur son portail ; le service commercial de l'usine le reporte dans le progiciel « quand il le voit », et l'atelier garde l'ancien dossier tant qu'on ne lui en remet pas un nouveau.</li>
+<li><strong>Programmes.</strong> Les serveurs de fichiers des quatre usines contiennent environ 60 000 fichiers de programmes de commande numérique, dont environ 15 000 servent aux 4 500 références actives. Un même programme existe souvent en plusieurs versions, jusqu'à cinq, dans des dossiers différents (« final », « final_v2 », « OK_nuit »…), sans indication de la version validée ni de l'indice de plan auquel elle correspond. Les pièces usinées au Portugal puis finies à Valcor ont des programmes dans les deux usines, modifiés séparément.</li>
+<li><strong>Responsabilités.</strong> Personne n'est désigné pour valider une version, la mettre à disposition des machines ou retirer l'ancienne : chaque programmeur range ses fichiers à sa façon.</li>
+<li><strong>Conservation.</strong> Aucun programme n'a jamais été supprimé ni archivé depuis vingt ans, même pour des références arrêtées depuis longtemps.</li>
+<li><strong>Conséquences.</strong> En 2027, deux non-conformités sont dues à un programme périmé, chargé sur la machine à la place de la version correspondant au dernier indice de plan : 60 pièces rebutées à Saint-Orbès et une réclamation de TORSAVEN Moteurs pour une série livrée.</li>
+</ul>
+<h3 id="annexe-23--les-rebuts-de-2026-tableaux-de-la-direction-de-la-qualité-octobre-2027-et-positions">ANNEXE 2.3 – Les rebuts de 2026 (tableaux de la direction de la qualité, octobre 2027, et positions)</h3>
+<p>Conventions : chiffres arrondis ; les parts sont données, aucun calcul n'est nécessaire. Le taux de rebut rapporte les pièces rebutées aux pièces fabriquées. En 2026, environ 1 250 000 pièces ont été fabriquées et 50 000 rebutées (4 %).</p>
+<p><strong>A. Pièces fabriquées et taux de rebut, par usine et par famille de pièces</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Usine</th>
+<th>Structure aluminium</th>
+<th>Structure titane</th>
+<th>Moteur</th>
+<th>Ensemble de l'usine</th>
+<th>Part des rebuts du groupe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Valcor</td>
+<td>200 000 pièces ; 2 %</td>
+<td>100 000 pièces ; 5 %</td>
+<td>150 000 pièces ; 3 %</td>
+<td>450 000 pièces ; 3 %</td>
+<td>27 %</td>
+</tr>
+<tr class="even">
+<td>Saint-Orbès</td>
+<td>250 000 pièces ; 3 %</td>
+<td>—</td>
+<td>100 000 pièces ; 3 %</td>
+<td>350 000 pièces ; 3 %</td>
+<td>21 %</td>
+</tr>
+<tr class="odd">
+<td>Brassignac</td>
+<td>50 000 pièces ; 2 %</td>
+<td>150 000 pièces ; 10 %</td>
+<td>—</td>
+<td>200 000 pièces ; 8 %</td>
+<td>32 %</td>
+</tr>
+<tr class="even">
+<td>Nord du Portugal</td>
+<td>250 000 pièces ; 4 %</td>
+<td>—</td>
+<td>—</td>
+<td>250 000 pièces ; 4 %</td>
+<td>20 %</td>
+</tr>
+<tr class="odd">
+<td><strong>Groupe</strong></td>
+<td><strong>750 000 pièces ; 3 %</strong></td>
+<td><strong>250 000 pièces ; 8 %</strong></td>
+<td><strong>250 000 pièces ; 3 %</strong></td>
+<td><strong>1 250 000 pièces ; 4 %</strong></td>
+<td><strong>100 %</strong></td>
+</tr>
+<tr class="even">
+<td>Part des rebuts du groupe</td>
+<td>45 %</td>
+<td>40 %</td>
+<td>15 %</td>
+<td>100 %</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Valcor et Brassignac achètent leur titane aux deux mêmes producteurs de métal.</p>
+<p><strong>B. Causes déclarées (part des rebuts de chaque famille)</strong></p>
+<p>La cause est choisie par le chef d'équipe dans une liste de cinq rubriques, sans obligation de la renseigner ; une seule cause par pièce rebutée.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Cause déclarée</th>
+<th>Structure aluminium</th>
+<th>Structure titane</th>
+<th>Moteur</th>
+<th>Ensemble du groupe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Usure d'outil</td>
+<td>15 %</td>
+<td>35 %</td>
+<td>20 %</td>
+<td>environ 25 %</td>
+</tr>
+<tr class="even">
+<td>Défaut matière</td>
+<td>10 %</td>
+<td>15 %</td>
+<td>5 %</td>
+<td>environ 10 %</td>
+</tr>
+<tr class="odd">
+<td>Erreur de programme</td>
+<td>20 %</td>
+<td>10 %</td>
+<td>20 %</td>
+<td>environ 15 %</td>
+</tr>
+<tr class="even">
+<td>Réglage de la machine</td>
+<td>25 %</td>
+<td>10 %</td>
+<td>25 %</td>
+<td>environ 20 %</td>
+</tr>
+<tr class="odd">
+<td>Mesure contestée</td>
+<td>5 %</td>
+<td>5 %</td>
+<td>10 %</td>
+<td>environ 5 %</td>
+</tr>
+<tr class="even">
+<td>Cause non renseignée</td>
+<td>25 %</td>
+<td>25 %</td>
+<td>20 %</td>
+<td>environ 25 %</td>
+</tr>
+</tbody>
+</table>
+<p>En mars 2026, un même lot de titane, reconnu défectueux par son producteur, a causé à lui seul environ 1 500 rebuts à Brassignac, soit la moitié des rebuts de titane déclarés pour défaut matière.</p>
+<p><strong>C. Rebuts par équipe (ensemble du groupe)</strong></p>
+<p>Seules les usines de Valcor et de Brassignac travaillent de nuit ; les deux autres usines travaillent de 5 h à 21 h. La nuit, aucun régleur ni aucun technicien des méthodes n'est présent : les changements de série prévus après 21 h sont faits par les opérateurs.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Équipe</th>
+<th>Part des pièces fabriquées</th>
+<th>Taux de rebut</th>
+<th>Part des rebuts du groupe</th>
+<th>Part des rebuts de l'équipe sans cause renseignée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Matin (5 h – 13 h)</td>
+<td>45 %</td>
+<td>3 %</td>
+<td>environ 34 %</td>
+<td>20 %</td>
+</tr>
+<tr class="even">
+<td>Après-midi (13 h – 21 h)</td>
+<td>40 %</td>
+<td>4 %</td>
+<td>40 %</td>
+<td>20 %</td>
+</tr>
+<tr class="odd">
+<td>Nuit (21 h – 5 h)</td>
+<td>15 %</td>
+<td>7 %</td>
+<td>environ 26 %</td>
+<td>40 %</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Comment ces chiffres sont produits</strong></p>
+<ul>
+<li>Chaque usine tient son propre tableur des rebuts, tenu par son ingénieur qualité. Les définitions diffèrent : Brassignac compte comme rebutée toute pièce déclarée non conforme, même si elle est ensuite retouchée et livrée ; l'usine du Portugal ne compte que les pièces rejetées au contrôle final, et non celles qui sont écartées en cours d'usinage ; Valcor et Saint-Orbès comptent les pièces dont la non-conformité s'est conclue par la décision « rebut ».</li>
+<li>Le numéro de lot de matière n'est enregistré sur la fiche de rebut qu'à Valcor. Un défaut matière déclaré n'est confirmé par une analyse que pour un rebut sur trois environ.</li>
+<li>La direction de la qualité consolide les quatre tableurs une fois par trimestre ; cela lui demande trois jours. Le comité exécutif reçoit le taux de rebut du groupe, sans détail.</li>
+</ul>
+<p><strong>E. Une affirmation et deux positions sur les outils (comité exécutif du 15 novembre 2027 et échanges qui ont suivi)</strong></p>
+<ul>
+<li><strong>M. Éric SAUVETERNE, directeur industriel</strong> : « Nos rebuts viennent de la matière livrée par nos fournisseurs. »</li>
+<li><strong>Mme Claire VAUTRINEL, responsable de la DSI groupe</strong> : « Je propose un outil de visualisation en libre-service, relié au MES groupe au fil de son déploiement et aux trois progiciels de gestion. Chaque ingénieur qualité pourrait composer ses propres tableaux de bord à partir des mêmes données, mises à jour chaque jour. »</li>
+<li><strong>Un ingénieur qualité de Brassignac</strong> : « Mon tableur, je le maîtrise et je le modifie en cinq minutes. Avec un outil de la DSI, il faudra attendre des mois pour obtenir un nouveau graphique. Et mes chiffres sont justes pour mon usine. »</li>
+</ul>
+<h3 id="annexe-24--programmes-données-des-clients-et-hébergement-note-de-mme-claire-vautrinel-responsable-de-la-dsi-groupe-extrait-dun-courrier-de-torsaven-moteurs-et-offre-de-kestravia-octobre-et-novembre-2027">ANNEXE 2.4 – Programmes, données des clients et hébergement (note de Mme Claire VAUTRINEL, responsable de la DSI groupe, extrait d'un courrier de TORSAVEN Moteurs et offre de KESTRAVIA, octobre et novembre 2027)</h3>
+<p><strong>A. Note de la responsable de la DSI groupe (octobre 2027)</strong></p>
+<ul>
+<li><strong>Nos programmes.</strong> Les quelque 60 000 programmes de commande numérique sont le fruit de vingt ans de savoir-faire : choix des outils, des trajectoires et des vitesses de coupe. La mise au point du programme d'une pièce de titane demande deux à trois semaines de travail d'un programmeur et d'une machine ; un programme optimisé usine la même pièce en deux fois moins de temps que sa première version. Ces programmes ne figurent dans aucun inventaire et chaque usine les sauvegarde selon ses propres règles.</li>
+<li><strong>Un départ.</strong> En juin 2027, un régleur-programmeur de Brassignac a quitté le groupe pour rejoindre un concurrent. On a découvert ensuite qu'il avait copié plusieurs centaines de programmes de pièces en titane sur une clé USB personnelle.</li>
+<li><strong>Les données des clients.</strong> Les serveurs de fichiers contiennent aussi les plans, maquettes numériques et spécifications que les clients nous confient pour fabriquer leurs pièces, mélangés aux programmes. Les contrats nous imposent de les protéger et de ne les utiliser que pour leurs commandes.</li>
+<li><strong>Mon projet.</strong> Je propose de regrouper en 2028 les quatre serveurs de fichiers dans l'offre de stockage en ligne d'un grand fournisseur d'informatique en nuage, dont le siège est hors de l'Union européenne : données hébergées dans ses centres de données situés en Europe, accès depuis les quatre usines, sauvegarde et partage compris. Son offre n'est pas qualifiée SecNumCloud. Les offres qualifiées de prestataires européens que nous avons consultées coûtent environ 50 % de plus et proposent moins de fonctions de partage.</li>
+</ul>
+<p><strong>B. Extrait d'un courrier de TORSAVEN Moteurs à ses fournisseurs (septembre 2027)</strong></p>
+<p>« À compter du 1er janvier 2029, les plans, maquettes numériques et spécifications que TORSAVEN Moteurs confie à ses fournisseurs devront être hébergés dans l'Union européenne, par un prestataire dont l'offre est qualifiée SecNumCloud ou bénéficie d'une qualification européenne équivalente, et qui ne peut pas être contraint par une législation extérieure à l'Union de communiquer ces données. La réversibilité devra être garantie. Chaque fournisseur nous communiquera la liste de ses hébergeurs. Les fournisseurs qui ne respecteront pas cette exigence ne recevront plus les données techniques des nouvelles références. »</p>
+<p><strong>C. L'offre de KESTRAVIA (courrier de novembre 2027)</strong></p>
+<p>KESTRAVIA, avionneur d'affaires, représente environ 5 % du chiffre d'affaires du groupe. SOLMÉRAC Industries usine pour lui 120 références, dont 40 en titane.</p>
+<p>« Nous vous proposons de partager avec nous les programmes de commande numérique de nos 120 références, déposés dans notre plateforme d'échange. Nous pourrions ainsi les confier à d'autres fournisseurs en cas de pic de charge. En contrepartie, nous vous garantirions un volume de commandes de 12 M€ par an pendant trois ans. »</p>
+<p>Au comité exécutif, Mme Valérie DUTRENAC, directrice commerciale et des programmes, juge l'offre « intéressante : trois ans de visibilité ». M. Éric SAUVETERNE, directeur industriel, répond : « Ce sont nos meilleurs programmes de titane. »</p>
+<h3 id="annexe-25--un-registre-partagé-des-certificats-de-conformité-courrier-davernys-à-ses-fournisseurs-de-rang-1-octobre-2027-et-réactions">ANNEXE 2.5 – Un registre partagé des certificats de conformité (courrier d'AVERNYS à ses fournisseurs de rang 1, octobre 2027, et réactions)</h3>
+<p><strong>A. Le courrier d'AVERNYS</strong></p>
+<p>« En 2026, des certificats matière falsifiés ont été découverts dans notre filière, ce qui nous a contraints à rappeler des pièces déjà montées. Nous créons donc, avec nos 40 fournisseurs de rang 1 et deux laboratoires d'essais, un <strong>registre distribué à permission</strong> :</p>
+<ul>
+<li><strong>Ce qui y est inscrit.</strong> Pour chaque certificat de conformité et chaque certificat matière, une empreinte du document, horodatée et signée par son émetteur (le fournisseur pour le certificat de conformité ; le producteur de métal ou le laboratoire pour le certificat matière). Le document lui-même reste chez son émetteur. À la réception des pièces, AVERNYS vérifiera que le certificat reçu correspond à l'empreinte inscrite.</li>
+<li><strong>Qui fait quoi.</strong> AVERNYS et les deux laboratoires tiennent les nœuds qui valident les inscriptions ; les fournisseurs inscrivent leurs empreintes et consultent celles qui les concernent. AVERNYS fixe seul les règles d'admission, les évolutions du registre et les tarifs.</li>
+<li><strong>Ce que cela coûte.</strong> Adhésion de 20 k€, puis 10 k€ par an. Le raccordement des progiciels de gestion de chaque fournisseur au registre est à sa charge.</li>
+<li><strong>Ce que nous attendons.</strong> Les fournisseurs inscrits avant la fin de 2028 seront privilégiés lors de nos consultations pour les nouvelles références.</li>
+<li><strong>Une seconde phase, envisagée pour 2029.</strong> AVERNYS réglerait les factures des fournisseurs inscrits en jetons de monnaie électronique adossés à l'euro, émis par la Banque ORVELIS, établissement de crédit partenaire d'AVERNYS, et inscrits sur le même registre : le paiement interviendrait cinq jours après la livraison, au lieu de soixante aujourd'hui. Les jetons reçus seraient conservés, moyennant des frais de tenue, dans un portefeuille tenu par la Banque ORVELIS, qui les rembourserait en euros à la demande du fournisseur. »</li>
+</ul>
+<p>La Banque ORVELIS est une banque fictive.</p>
+<p><strong>B. Les réactions</strong></p>
+<ul>
+<li><strong>Mme Claire VAUTRINEL, responsable de la DSI groupe</strong> : « Il faudrait raccorder séparément nos trois progiciels de gestion, pour environ 40 k€ chacun, alors que le projet de MES groupe mobilise déjà l'équipe. »</li>
+<li><strong>Mme Anne LESCOUBET, directrice de la qualité</strong> : « Si nous quittons un jour ce consortium, que deviennent nos preuves de conformité ? »</li>
+<li><strong>M. Olivier BRESSOLIN, directeur administratif et financier</strong> : « Être payés à cinq jours plutôt qu'à soixante serait précieux, mais je ne veux pas que nos encaissements dépendent d'un jeton que je ne connais pas. »</li>
+</ul>
+<h3 id="annexe-26--repères-au-31122026">ANNEXE 2.6 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Qualité et gouvernance des données</td>
+<td>notions de cours</td>
+<td>dimensions de la qualité : exactitude, complétude, unicité, cohérence entre sources, actualité ; le propriétaire d'une donnée, responsable métier, fixe sa définition, ses règles et la qualité attendue ; l'intendant la tient au quotidien ; une donnée de référence est gérée en un lieu unique, qui fait foi ; cycle de vie : création, stockage, usage, archivage, suppression, avec pour chaque donnée une durée de conservation et un sort final</td>
+</tr>
+<tr class="even">
+<td>Analyse de données et outils décisionnels</td>
+<td>notions de cours</td>
+<td>l'analyse descriptive dit ce qui s'est passé ; l'analyse exploratoire croise les données pour repérer des concentrations, des anomalies et des pistes d'explication, sans les prouver ; l'analyse prédictive estime ce qui se passera ; une corrélation n'est pas une causalité ; l'informatique décisionnelle est une démarche (collecte, nettoyage, structuration, analyse, restitution) et non un simple outil ; un outil en libre-service laisse les utilisateurs composer leurs tableaux de bord à partir de données préparées et partagées</td>
+</tr>
+<tr class="odd">
+<td>Données comme patrimoine immatériel</td>
+<td>notions de cours</td>
+<td>une donnée a une valeur d'usage (ce qu'elle permet de produire ou de décider) et une valeur d'échange (ce qu'un tiers serait prêt à donner pour l'obtenir) ; elle est exposée à des risques de perte, de fuite, d'altération et d'obsolescence</td>
+</tr>
+<tr class="even">
+<td>Informatique en nuage et souveraineté numérique</td>
+<td>notions de cours</td>
+<td>la souveraineté numérique tient à la maîtrise de la localisation des données, du droit applicable au prestataire, y compris des lois extra-européennes qui peuvent le contraindre à communiquer des données, de la dépendance envers un fournisseur et de la réversibilité, c'est-à-dire la capacité à reprendre ses données et à changer de prestataire</td>
+</tr>
+<tr class="odd">
+<td>Qualification des offres d'informatique en nuage</td>
+<td>SecNumCloud, version 3.2 (ANSSI)</td>
+<td>référentiel d'exigences qui permet de qualifier des offres de services d'informatique en nuage, y compris au regard de leur protection contre l'application de lois extra-européennes ; en vigueur depuis le 08/03/2022</td>
+</tr>
+<tr class="even">
+<td>Registres distribués</td>
+<td>ISO 22739:2024, <em>Chaînes de blocs et technologies de registres distribués – Vocabulaire</em> (2e édition)</td>
+<td>norme de vocabulaire : elle définit les termes du domaine (registre distribué, nœud, consensus, empreinte, contrat intelligent, jeton…) ; ce n'est ni une norme d'exigences ni une solution ; un registre distribué à permission n'admet que des participants identifiés</td>
+</tr>
+<tr class="odd">
+<td>Crypto-actifs</td>
+<td>règlement (UE) 2023/1114 du 31 mai 2023 sur les marchés de crypto-actifs (MiCA), applicable depuis le 30/12/2024 ; ses dispositions sur les jetons se référant à des actifs et sur les jetons de monnaie électronique s'appliquent depuis le 30/06/2024</td>
+<td>encadre l'offre au public de crypto-actifs ; l'émission de jetons stables, dont les jetons de monnaie électronique, qui visent à garder une valeur stable en se référant à une seule monnaie officielle, et dont l'émetteur doit être agréé comme établissement de crédit ou comme établissement de monnaie électronique et publier un livre blanc ; l'agrément et les obligations des prestataires de services sur crypto-actifs, parmi lesquels la conservation de crypto-actifs pour le compte de clients et leur échange contre des fonds ; depuis le 02/07/2026, seuls les prestataires agréés selon ce règlement peuvent exercer ; les crypto-actifs uniques et non fongibles et les instruments financiers sont exclus de son champ</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire-1">Travail à faire</h3>
+<p>Le plan « Cadences 2030 » veut ramener le taux de rebut de 4 % à 2 % et garantir la traçabilité complète de chaque pièce. Or le groupe met neuf jours à retrouver les pièces issues d'un lot de matière, ses données techniques sont incohérentes, ses rebuts sont mesurés de trois façons et attribués à la matière, ses programmes et les données de ses clients sont mal protégés, et AVERNYS lui propose de rejoindre un registre partagé des certificats. M. ORBANEL vous demande de modéliser les données de la traçabilité, de proposer des règles de gouvernance des données techniques, d'analyser les rebuts et l'outil qui servira à les suivre, d'éclairer les décisions sur les programmes, les données des clients et leur hébergement, puis sur le registre d'AVERNYS. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.6 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – La traçabilité des pièces (2,5 points)</strong></p>
+<p>a) À partir des règles de gestion de l'annexe 2.1 B, établissez le modèle conceptuel des données de la traçabilité des pièces, puis traduisez-le en modèle logique, en énonçant les règles de passage que vous appliquez.</p>
+<p>b) Montrez comment ce modèle permet de répondre à la demande d'AVERNYS, puis indiquez une limite du modèle et une condition pour que la réponse soit obtenue en moins d'une heure dans les quatre usines. Aucune requête n'est attendue.</p>
+<p><strong>2.2 – La qualité des données techniques (1,5 point)</strong></p>
+<p>Identifiez, à partir de l'annexe 2.2, trois défauts de qualité des données techniques, en rattachant chacun à une dimension de la qualité ou à une lacune de gouvernance, et proposez pour chacun une règle de gouvernance : la première désigne un propriétaire, la deuxième fixe une version de référence, la troisième organise le cycle de vie. Aucun paramétrage de progiciel n'est attendu.</p>
+<p><strong>2.3 – L'analyse des rebuts de 2026 (4 points)</strong></p>
+<p>a) Après avoir distingué l'analyse descriptive de l'analyse exploratoire, montrez ce que la seconde apporte à l'étude des rebuts de 2026.</p>
+<p>b) Formulez, à partir de l'annexe 2.3, trois constats argumentés, chacun tiré du croisement d'au moins deux informations de l'annexe, puis appréciez l'affirmation de M. SAUVETERNE. Aucun calcul statistique n'est attendu.</p>
+<p>c) Comparez les tableurs des ingénieurs qualité et l'outil de visualisation en libre-service proposé par la DSI groupe, puis recommandez une solution, avec trois conditions de réussite. Aucun outil du marché n'est à citer.</p>
+<p>d) Indiquez la représentation visuelle la plus adaptée pour montrer au comité exécutif où se concentrent les rebuts, et formulez en cinq lignes au plus le diagnostic que vous lui présenteriez.</p>
+<p><strong>2.4 – Programmes, données des clients et hébergement (3 points)</strong></p>
+<p>a) Appréciez, à partir de l'annexe 2.4, la valeur des programmes de commande numérique et des données techniques confiées par les clients comme patrimoine immatériel du groupe, et les risques qui pèsent sur eux, puis donnez votre avis sur l'offre de KESTRAVIA. Aucun calcul de valeur ni aucune analyse juridique n'est attendu.</p>
+<p>b) Analysez les enjeux du projet d'hébergement de la responsable de la DSI groupe au regard de la souveraineté numérique et de l'exigence de TORSAVEN Moteurs, puis indiquez l'orientation que vous recommandez. Aucune démarche de qualification ni aucune expertise des infrastructures n'est attendue.</p>
+<p>c) Proposez quatre principes d'une gouvernance stratégique des programmes et des données techniques des clients, qui couvrent ensemble la qualité, la conformité, la sécurité, la valorisation et le cycle de vie. L'analyse des droits d'accès n'est pas demandée.</p>
+<p><strong>2.5 – Le registre des certificats d'AVERNYS (2 points)</strong></p>
+<p>a) Appréciez, à partir de l'annexe 2.5, les opportunités et les risques, pour SOLMÉRAC Industries, de rejoindre le registre partagé d'AVERNYS, dans chacune de ses deux phases, puis donnez votre recommandation.</p>
+<p>b) Situez le projet au regard des cadres de l'annexe 2.6 : le vocabulaire de l'ISO 22739, puis le règlement MiCA pour la seconde phase, en précisant qui en relève et à quel titre, et si SOLMÉRAC Industries en relève. Aucun développement, aucun contrat intelligent ni aucune analyse juridique n'est attendu.</p>
+<hr />
+<h2 id="dossier-3--piloter-auditer-sécuriser-et-rendre-plus-sobre-le-système-dinformation-du-groupe-13-points">DOSSIER 3 – PILOTER, AUDITER, SÉCURISER ET RENDRE PLUS SOBRE LE SYSTÈME D'INFORMATION DU GROUPE (13 points)</h2>
+<h3 id="annexe-31--le-système-dinformation-des-quatre-usines-en-chiffres-tableau-de-m-fabien-verdaloux-contrôleur-de-gestion-et-de-la-dsi-groupe-octobre-2027">ANNEXE 3.1 – Le système d'information des quatre usines en chiffres (tableau de M. Fabien VERDALOUX, contrôleur de gestion, et de la DSI groupe, octobre 2027)</h3>
+<p><strong>A. Les dépenses et la performance du système d'information en 2026</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée (2026)</th>
+<th>Siège et services communs du groupe</th>
+<th>Valcor</th>
+<th>Saint-Orbès</th>
+<th>Brassignac</th>
+<th>Portugal</th>
+<th>Groupe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dépenses du système d'information (k€)</td>
+<td>2 900</td>
+<td>1 400</td>
+<td>900</td>
+<td>700</td>
+<td>500</td>
+<td>6 400</td>
+</tr>
+<tr class="even">
+<td>dont dépenses engagées par l'usine elle-même, sans la DSI groupe : prestataires locaux, logiciels, abonnements (k€)</td>
+<td>—</td>
+<td>200</td>
+<td>250</td>
+<td>500</td>
+<td>400</td>
+<td>1 350</td>
+</tr>
+<tr class="odd">
+<td>Effectif au 31/12/2026</td>
+<td>110</td>
+<td>560</td>
+<td>410</td>
+<td>250</td>
+<td>270</td>
+<td>1 600</td>
+</tr>
+<tr class="even">
+<td>Dépense du système d'information par salarié (k€, ratio arrondi)</td>
+<td>—</td>
+<td>2,5</td>
+<td>2,2</td>
+<td>2,8</td>
+<td>1,9</td>
+<td>4,0</td>
+</tr>
+<tr class="odd">
+<td>Postes de travail</td>
+<td>130</td>
+<td>460, dont 150 partagés en atelier</td>
+<td>330, dont 110 partagés</td>
+<td>190, dont 70 partagés</td>
+<td>190, dont 70 partagés</td>
+<td>1 300, dont 400 partagés</td>
+</tr>
+<tr class="even">
+<td>Applications utilisées</td>
+<td>25</td>
+<td>60</td>
+<td>40</td>
+<td>55</td>
+<td>35</td>
+<td>215, dont une cinquantaine qui remplissent la même fonction dans deux usines ou plus</td>
+</tr>
+<tr class="odd">
+<td>Disponibilité des applications de production (PGI, MES, serveurs de programmes) pendant les heures de production</td>
+<td>—</td>
+<td>99,5 %</td>
+<td>98,5 %</td>
+<td>97 %</td>
+<td>98 %</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Incidents signalés au support</td>
+<td>600</td>
+<td>2 800</td>
+<td>2 300</td>
+<td>1 900</td>
+<td>1 100</td>
+<td>8 700</td>
+</tr>
+<tr class="odd">
+<td>Incidents par poste de travail et par an (ratio arrondi)</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>10</td>
+<td>6</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Délai moyen de résolution d'un incident</td>
+<td>8 h</td>
+<td>6 h</td>
+<td>10 h</td>
+<td>30 h</td>
+<td>20 h</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Part du support assurée par des prestataires locaux</td>
+<td>0 %</td>
+<td>10 %</td>
+<td>30 %</td>
+<td>80 %</td>
+<td>70 %</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>Les services communs du groupe comprennent la DSI groupe (26 personnes), la comptabilité et la consolidation, la paie, la messagerie et la bureautique en ligne, et les réseaux entre les sites. Le ratio du groupe (4,0 k€ par salarié) inclut les dépenses du siège et de ces services communs.</p>
+<p><strong>B. Ce que reçoit le comité exécutif : le budget du système d'information par nature (2026, en k€)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Nature</th>
+<th>Montant</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Personnel de la DSI groupe</td>
+<td>2 000</td>
+</tr>
+<tr class="even">
+<td>Logiciels et abonnements</td>
+<td>1 800</td>
+</tr>
+<tr class="odd">
+<td>Prestations externes</td>
+<td>1 300</td>
+</tr>
+<tr class="even">
+<td>Matériel</td>
+<td>800</td>
+</tr>
+<tr class="odd">
+<td>Télécommunications et réseaux</td>
+<td>500</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>6 400</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Commentaires</strong></p>
+<ul>
+<li><strong>M. VERDALOUX</strong> : « Le tableau A a été reconstitué à la main, pour la première fois, à partir des factures des usines. Le comité exécutif ne reçoit que le budget B, une fois par an, en décembre : il ne voit ni les usines, ni la qualité du service, ni les risques. Aucun indicateur de risque n'est suivi. »</li>
+<li><strong>M. Olivier BRESSOLIN, directeur administratif et financier</strong> : « Chaque année, le conseil d'administration me demande pourquoi l'informatique coûte 6,4 M€. Je ne sais dire ni ce que coûte une usine, ni ce que nous obtenons en échange. »</li>
+<li><strong>M. Éric SAUVETERNE, directeur industriel</strong> : « Ce que les usines attendent du système d'information, c'est que les lignes ne s'arrêtent pas. »</li>
+<li><strong>Mme Claire VAUTRINEL, responsable de la DSI groupe</strong> : « À Brassignac et au Portugal, le support est assuré par des prestataires que la DSI groupe n'a pas choisis, et qui travaillent aux heures de bureau : un incident qui bloque une ligne la nuit attend le lendemain matin. »</li>
+</ul>
+<h3 id="annexe-32--les-licences-des-logiciels-note-de-mme-hélène-castayrol-responsable-de-laudit-interne-au-comité-daudit-octobre-2027">ANNEXE 3.2 – Les licences des logiciels (note de Mme Hélène CASTAYROL, responsable de l'audit interne, au comité d'audit, octobre 2027)</h3>
+<p><strong>A. Le courrier de CALVERIX Logiciels (septembre 2027)</strong></p>
+<p>CALVERIX Logiciels édite le logiciel de programmation des machines (fabrication assistée par ordinateur) qu'utilisent les programmeurs et les régleurs des quatre usines. « Conformément aux conditions de nos licences, nous vérifierons, à partir de mai 2028, l'utilisation de nos logiciels dans vos quatre usines. Vous voudrez bien nous communiquer d'ici là la liste des postes sur lesquels ils sont installés et celle des personnes qui les utilisent. »</p>
+<p><strong>B. Ce que l'on sait aujourd'hui</strong></p>
+<ul>
+<li><strong>Les achats</strong> : les usines ont acheté elles-mêmes, sur leurs budgets, 60 licences du logiciel de CALVERIX Logiciels : 25 à Valcor, 15 à Saint-Orbès, 12 à Brassignac et 8 au Portugal. L'usine portugaise passe par un revendeur local, dont les factures, en portugais, ne détaillent pas les licences. Les conditions des licences diffèrent d'un achat à l'autre : par poste pour certaines, par utilisateur nommé pour d'autres.</li>
+<li><strong>Les installations</strong> : un premier recensement de la DSI groupe, en octobre 2027, a trouvé 85 installations de ce logiciel, dont 20 sur des postes partagés en atelier, utilisés par les régleurs de toutes les équipes.</li>
+<li><strong>L'inventaire</strong> : l'outil d'inventaire de la DSI groupe ne couvre que les postes de bureau du siège, de Valcor et de Saint-Orbès, soit 660 postes, environ la moitié du parc. Ni les postes d'atelier, ni ceux de Brassignac et du Portugal n'y figurent.</li>
+<li><strong>Les abonnements en ligne</strong> : 35 abonnements (dessin, stockage et partage de fichiers, visioconférence, traduction, gestion de projets) sont payés avec les cartes d'achat des usines, pour environ 90 k€ en 2026. Leurs conditions ont été acceptées en ligne ; personne ne sait qui y accède.</li>
+<li><strong>Les départs et les postes remplacés</strong> : les postes remplacés sont réinstallés ou détruits sans que les logiciels soient désinstallés ni les licences récupérées. Les licences d'un logiciel de dessin sont encore attribuées à 30 personnes qui ont quitté le groupe.</li>
+<li><strong>Le montant</strong> : les usines ont engagé environ 400 k€ de logiciels et d'abonnements en 2026, hors de la DSI groupe.</li>
+</ul>
+<p><strong>C. La mission demandée par le comité d'audit (séance du 22 septembre 2027)</strong></p>
+<ul>
+<li><strong>Objectif</strong> : savoir si le groupe maîtrise ses licences et ses abonnements, de l'achat à la désinstallation, et être prêt avant la vérification de CALVERIX Logiciels.</li>
+<li><strong>Calendrier</strong> : premier trimestre 2028.</li>
+<li><strong>Équipe</strong> : deux auditeurs internes, venus du contrôle de gestion et de la comptabilité, sans spécialiste du système d'information ; ni l'un ni l'autre ne parle portugais.</li>
+</ul>
+<p><strong>D. Les réactions</strong></p>
+<ul>
+<li><strong>Mme Claire VAUTRINEL, responsable de la DSI groupe</strong> : « La DSI groupe ne sait pas ce que les usines achètent. Je fournirai les extractions, mais je ne veux pas que l'audit devienne le procès de la DSI. »</li>
+<li><strong>Mme Laure PEYRAMONDE, directrice de l'usine de Brassignac</strong> : « Nos logiciels sont payés par notre budget. Si l'audit nous les retire, nos programmeurs s'arrêtent, et l'atelier avec eux. »</li>
+</ul>
+<h3 id="annexe-33--les-risques-du-système-dinformation-industriel-note-de-m-sébastien-loubrante-responsable-de-la-sécurité-des-systèmes-dinformation-du-groupe-et-offre-de-sentoral-cyberdéfense-novembre-2027">ANNEXE 3.3 – Les risques du système d'information industriel (note de M. Sébastien LOUBRANTE, responsable de la sécurité des systèmes d'information du groupe, et offre de SENTORAL Cyberdéfense, novembre 2027)</h3>
+<p><strong>A. Les constats du responsable de la sécurité des systèmes d'information (RSSI)</strong></p>
+<p>M. LOUBRANTE est le RSSI du groupe depuis janvier 2027 ; il travaille seul, au sein de la DSI groupe.</p>
+<ul>
+<li><strong>Des machines sur le réseau des bureaux</strong> : les 120 machines-outils (sur 210) qui transmettent leurs données sont reliées, dans chaque usine, au même réseau que les postes de bureau ; depuis n'importe quel poste, on peut joindre une machine.</li>
+<li><strong>Des systèmes que plus personne ne met à jour</strong> : les commandes numériques de 70 de ces machines fonctionnent sous un système d'exploitation que son éditeur ne met plus à jour ; leurs constructeurs refusent toute modification. 150 des 400 postes partagés en atelier ont plus de huit ans et ne reçoivent plus de mises à jour de sécurité, parce que certains logiciels des machines ne fonctionnent pas sur les versions récentes.</li>
+<li><strong>Deux attaques dans le secteur</strong> : en 2027, deux sous-traitants aéronautiques de taille comparable ont subi un rançongiciel. Chez le premier, l'attaque, partie d'un poste de bureau, a atteint les machines par le réseau : ses ateliers sont restés à l'arrêt trois semaines. Chez le second, des plans de pièces d'un client ont été publiés ; ce client a suspendu ses nouvelles commandes.</li>
+<li><strong>Les exigences des clients</strong> : à partir du premier semestre 2028, AVERNYS et TORSAVEN Moteurs évalueront chaque année la cybersécurité de leurs fournisseurs, sur questionnaire et preuves ; un fournisseur jugé insuffisant ne sera plus consulté pour les nouvelles références.</li>
+<li><strong>Les données des opérateurs</strong> : depuis 2026, les capteurs des machines et le MES de Valcor enregistrent, avec l'identifiant de l'opérateur connecté, ses temps de cycle, ses arrêts, les pauses entre deux pièces et ses pièces rebutées. Ces données sont conservées sans limite de durée ; les opérateurs ne savent pas ce qui est enregistré ni à quoi cela sert. M. Jérôme CARBONNEL, directeur de l'usine de Valcor, voudrait afficher chaque semaine dans l'atelier « le classement des opérateurs par nombre de pièces bonnes à l'heure ». Les opérateurs ne travaillent pas tous sur les mêmes machines : certaines ont trente ans, d'autres deux.</li>
+</ul>
+<p><strong>B. L'offre de SENTORAL Cyberdéfense (entreprise de services du numérique spécialisée en cybersécurité, novembre 2027)</strong></p>
+<p><em>Ce que promet SENTORAL Cyberdéfense</em></p>
+<ul>
+<li>« Notre plateforme apprend en trois mois le comportement normal de vos réseaux, de vos postes, de vos serveurs, de vos machines et de vos comptes, puis détecte en temps réel tout comportement anormal : connexion à une heure inhabituelle, copie massive de fichiers, poste qui interroge des machines qu'il ne contacte jamais. »</li>
+<li>« Elle détecte 99 % des attaques et peut bloquer automatiquement un compte ou isoler un poste suspect. Nos analystes surveillent vos alertes 24 heures sur 24. Vous n'avez besoin d'aucune compétence interne. »</li>
+</ul>
+<p><em>Ce que disent les conditions de l'offre</em></p>
+<ul>
+<li>Les journaux de connexion et d'activité de tous les postes, serveurs, comptes et équipements de réseau des quatre usines sont transmis à la plateforme de SENTORAL Cyberdéfense et conservés douze mois. Les équipements qui ne produisent pas de journaux ne sont pas couverts.</li>
+<li>Pendant les trois mois d'apprentissage, « une part importante des alertes peut correspondre à des comportements normaux non encore appris ».</li>
+<li>Les analystes de SENTORAL Cyberdéfense qualifient les alertes ; la décision d'agir revient au client, qui désigne un interlocuteur joignable 24 heures sur 24. Le blocage automatique des comptes et des postes est activé par défaut.</li>
+</ul>
+<p><em>Le commentaire de M. LOUBRANTE</em> : « Je suis seul. Nos 400 postes d'atelier s'ouvrent avec des comptes génériques, et nos machines les plus anciennes ne produisent aucun journal. Quant aux horaires "inhabituels", ce sont ceux de nos équipes de nuit et de la maintenance du week-end. »</p>
+<p><strong>C. L'échelle d'évaluation des risques retenue par le comité exécutif</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Niveau</th>
+<th>Probabilité</th>
+<th>Gravité</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>peu probable : rien de comparable dans le groupe ni dans le secteur</td>
+<td>limitée : gêne pour les utilisateurs, sans arrêt de ligne ni atteinte à des données</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>possible : déjà survenu dans le secteur, ou dans le groupe il y a plus de deux ans, ou dont une partie des causes seulement est présente dans le groupe</td>
+<td>sérieuse : ligne arrêtée moins d'une journée, livraisons en retard, données personnelles traitées de façon non conforme ou exposées, confiance du personnel ou d'un client entamée</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>probable : déjà survenu dans le groupe depuis moins de deux ans, ou dont toutes les causes sont présentes dans le groupe (menace active dans le secteur, situation déjà en place, décision annoncée)</td>
+<td>grave : usine à l'arrêt plus d'une journée, données d'un client divulguées, nouvelles références perdues chez un client</td>
+</tr>
+</tbody>
+</table>
+<p>La criticité est le produit de la probabilité et de la gravité, de 1 à 9 : 6 ou plus, risque prioritaire ; 3 ou 4, risque à traiter ; 1 ou 2, risque à surveiller.</p>
+<h3 id="annexe-34--identités-ateliers-et-continuité-constats-de-la-dsi-groupe-novembre-2027">ANNEXE 3.4 – Identités, ateliers et continuité (constats de la DSI groupe, novembre 2027)</h3>
+<p><strong>A. Les identités et les accès</strong></p>
+<ul>
+<li><strong>Les postes partagés en atelier</strong> : les 400 postes partagés restent ouverts en permanence sous un compte générique par atelier, dont le mot de passe est collé sur l'écran. Dans le MES de Valcor, les opérateurs s'identifient par leur matricule, sans mot de passe.</li>
+<li><strong>Les comptes</strong> : le relevé d'octobre 2027 compte 1 900 comptes actifs dans l'annuaire du groupe, pour 1 600 salariés et environ 250 intérimaires présents en moyenne. Parmi eux, 140 comptes de salariés partis depuis plus de trois mois, dont 12 ont des droits d'administration ou un accès à distance, et 180 comptes d'intérimaires dont la mission est terminée.</li>
+<li><strong>Les intérimaires</strong> : leurs comptes sont créés par chaque usine, à la demande d'un chef d'équipe, sans date de fin.</li>
+<li><strong>Les départs</strong> : la direction des ressources humaines prévient l'usine par courriel ; la DSI groupe n'est pas informée.</li>
+<li><strong>Les badges</strong> : les badges d'accès aux ateliers sont gérés à part, par les services généraux de chaque usine. Un salarié qui part rend son badge, mais son compte reste ouvert.</li>
+<li><strong>Les prestataires</strong> : le prestataire local de Brassignac et le revendeur de l'usine portugaise disposent d'un accès à distance permanent, avec un compte d'administration partagé.</li>
+</ul>
+<p><strong>B. Les règles de sécurité</strong></p>
+<ul>
+<li>Aucune politique de sécurité n'est commune au groupe : Valcor applique des règles écrites en 2019, Brassignac celles de son prestataire, l'usine portugaise n'a aucune règle écrite.</li>
+<li>Le RSSI n'a aucune autorité sur les usines. Les directeurs d'usine rappellent que « la sécurité ne doit pas arrêter les lignes ».</li>
+<li>Aucune usine n'a de plan de continuité ni de plan de reprise. Les sauvegardes sont copiées chaque nuit sur un disque placé dans la salle informatique de l'usine ; aucune n'a jamais été restaurée pour essai.</li>
+</ul>
+<p><strong>C. L'arrêt du MES de Valcor (samedi 13 mars 2027)</strong></p>
+<ul>
+<li>À 2 h du matin, le disque du serveur du MES, installé dans la salle informatique de Valcor, est tombé en panne. La dernière sauvegarde datait de la veille à 23 h : les enregistrements de trois heures de production ont été perdus.</li>
+<li>Le MES est le seul support des ordres de fabrication, des dossiers de fabrication et des enregistrements des contrôles, et c'est lui qui édite les certificats de conformité. Sans lui, les lignes se sont arrêtées.</li>
+<li>Les deux personnes de la DSI groupe qui connaissent le MES ont été appelées chez elles ; l'assistance de l'éditeur est fermée le week-end. Le MES a été remis en service après huit heures d'arrêt.</li>
+<li>Les contrôles perdus ne pouvaient pas être reconstitués : 300 pièces ont été contrôlées une seconde fois. Faute de certificats, trois livraisons à AVERNYS et une à TORSAVEN Moteurs sont parties en retard.</li>
+</ul>
+<p><strong>D. Ce qu'il faut savoir pour la suite</strong></p>
+<ul>
+<li>L'usine de Valcor travaille en trois équipes et en continu le week-end. Le MES actuel, en service depuis 2015, doit fonctionner jusqu'à son remplacement par le MES groupe, prévu à Valcor en avril 2030.</li>
+<li>Selon M. CARBONNEL, une équipe peut travailler une durée de poste (8 heures) sur des dossiers de fabrication papier, à condition qu'ils aient été imprimés à l'avance, ce qui n'est pas le cas aujourd'hui. Au-delà de quatre heures d'arrêt des lignes, les expéditions du jour ne partent plus.</li>
+<li>Un enregistrement de contrôle perdu oblige à contrôler de nouveau les pièces concernées.</li>
+</ul>
+<h3 id="annexe-35--quatre-salles-informatiques-note-de-mme-claire-vautrinel-responsable-de-la-dsi-groupe-novembre-2027">ANNEXE 3.5 – Quatre salles informatiques (note de Mme Claire VAUTRINEL, responsable de la DSI groupe, novembre 2027)</h3>
+<p><strong>A. Les salles</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Salle</th>
+<th>Serveurs</th>
+<th>Taux moyen d'utilisation des serveurs</th>
+<th>Climatisation installée en</th>
+<th>Consommation électrique en 2026</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Valcor</td>
+<td>60</td>
+<td>20 %</td>
+<td>2009</td>
+<td>400 MWh</td>
+</tr>
+<tr class="even">
+<td>Saint-Orbès</td>
+<td>30</td>
+<td>15 %</td>
+<td>2012</td>
+<td>200 MWh</td>
+</tr>
+<tr class="odd">
+<td>Brassignac</td>
+<td>25</td>
+<td>10 %</td>
+<td>2008</td>
+<td>200 MWh</td>
+</tr>
+<tr class="even">
+<td>Portugal</td>
+<td>15</td>
+<td>15 %</td>
+<td>2014</td>
+<td>100 MWh</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td><strong>130 serveurs</strong></td>
+<td></td>
+<td></td>
+<td><strong>900 MWh</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Environ la moitié de l'électricité des salles sert à les refroidir ; dans un centre de données récent, cette part tombe à environ un quart.</li>
+<li>Une trentaine de serveurs ne servent plus à aucune application connue, mais personne n'ose les éteindre.</li>
+<li>Les quatre usines consomment environ 60 000 MWh d'électricité par an, surtout pour les machines, les fours de traitement thermique et l'air comprimé : les salles informatiques en représentent environ 1,5 %.</li>
+<li>Ni l'énergie consommée par le système d'information ni ses autres impacts environnementaux ne sont suivis ; aucune instance du groupe ne traite du numérique responsable.</li>
+</ul>
+<p><strong>B. Les équipements</strong></p>
+<ul>
+<li>Les 1 300 postes de travail sont renouvelés par lots tous les quatre ans, quel que soit leur état, soit environ 325 postes achetés chaque année ; les écrans sont remplacés en même temps. Les serveurs sont renouvelés tous les cinq ans.</li>
+<li>Les postes remplacés sont détruits par un prestataire de chaque usine ; aucun n'est réemployé ni reconditionné. Les achats ne comportent aucun critère de durée de vie ni de réparabilité.</li>
+</ul>
+<p><strong>C. Trois options pour l'hébergement des serveurs d'applications</strong> (le stockage des fichiers des usines fait l'objet d'une étude distincte)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Contenu</th>
+<th>Ce qu'il faut savoir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Moderniser les quatre salles</td>
+<td>climatisation neuve dans chaque salle ; serveurs regroupés par virtualisation dans chaque usine (de 130 à environ 50)</td>
+<td>énergie des salles divisée environ par deux ; quatre salles à exploiter, à sécuriser et à renouveler</td>
+</tr>
+<tr class="even">
+<td>2. Regrouper dans un centre de données régional à faible empreinte</td>
+<td>hébergeur régional alimenté en électricité bas carbone, dont la chaleur est récupérée par un réseau de chaleur urbain ; refroidissement d'environ un quart de l'électricité ; serveurs regroupés et virtualisés (de 130 à environ 35)</td>
+<td>chaque usine garde un petit local technique pour le réseau et pour les applications qui doivent fonctionner même si la liaison est coupée (MES, et copie locale des programmes des ordres de fabrication en cours) ; liaisons doublées entre les usines et le centre</td>
+</tr>
+<tr class="odd">
+<td>3. Basculer vers l'informatique en nuage d'un grand fournisseur</td>
+<td>plus aucune salle ni aucun serveur à acheter ; capacités « illimitées, à la demande »</td>
+<td>le fournisseur publie ses émissions pour l'ensemble de ses activités mondiales, sans détail par client ; les ateliers dépendraient de la liaison internet de chaque usine ; celle de l'usine portugaise a été coupée quatre fois en 2027</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Les positions</strong></p>
+<ul>
+<li><strong>Mme VAUTRINEL</strong> : « Notre priorité est de suivre les cadences ; le numérique responsable viendra ensuite. »</li>
+<li><strong>M. SAUVETERNE</strong> : « Si les salles ne pèsent que 1,5 % de notre électricité, elles ne nous feront pas gagner les 25 % d'énergie par pièce de "Cadences 2030". »</li>
+</ul>
+<h3 id="annexe-36--repères-au-31122026">ANNEXE 3.6 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+<th>Statut au 31/12/2026</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sécurité de l'information</td>
+<td>ISO/IEC 27001:2022, <em>Sécurité de l'information, cybersécurité et protection de la vie privée — Systèmes de management de la sécurité de l'information — Exigences</em></td>
+<td>Norme d'exigences d'un système de management de la sécurité de l'information fondé sur l'appréciation et le traitement des risques ; son annexe A énumère 93 mesures, organisationnelles, liées aux personnes, physiques et technologiques.</td>
+<td>En vigueur</td>
+</tr>
+<tr class="even">
+<td>Intelligence artificielle</td>
+<td>Règlement (UE) 2024/1689 du 13 juin 2024 établissant des règles harmonisées concernant l'intelligence artificielle (AI Act), modifié par le règlement (UE) 2026/1744</td>
+<td>Approche par les risques ; depuis le 2 février 2025, certaines pratiques sont interdites et les organisations qui utilisent des systèmes d'IA doivent assurer à leur personnel un niveau suffisant de maîtrise de l'IA. Aucun classement d'un système n'est attendu.</td>
+<td>Application générale depuis le 02/08/2026 ; obligations des systèmes à haut risque reportées par le règlement (UE) 2026/1744</td>
+</tr>
+<tr class="odd">
+<td>Protection des données personnelles</td>
+<td>Règlement (UE) 2016/679 du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel (RGPD)</td>
+<td>Les données personnelles sont collectées pour des finalités déterminées, limitées à ce qui est nécessaire, conservées pendant une durée limitée et protégées par des mesures de sécurité appropriées ; un traitement susceptible d'engendrer un risque élevé pour les personnes fait l'objet d'une analyse d'impact préalable. Aucune analyse juridique n'est attendue.</td>
+<td>Applicable depuis le 25/05/2018</td>
+</tr>
+<tr class="even">
+<td>Écoconception</td>
+<td>Référentiel général d'écoconception de services numériques (RGESN), version 2 (2024), publié par l'Arcep et l'Arcom en lien avec l'ADEME</td>
+<td>Critères d'écoconception des services numériques regroupés par thèmes, dont l'hébergement ; il prévoit notamment qu'un service reste utilisable sur des équipements anciens.</td>
+<td>Publié le 17/05/2024</td>
+</tr>
+<tr class="odd">
+<td>Empreinte du numérique</td>
+<td>Loi n° 2021-1485 du 15 novembre 2021 visant à réduire l'empreinte environnementale du numérique en France (REEN)</td>
+<td>Sensibilisation au numérique responsable ; limitation du renouvellement des terminaux ; écoconception des services numériques ; centres de données et réseaux moins énergivores.</td>
+<td>En vigueur</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire-2">Travail à faire</h3>
+<p>« Cadences 2030 » demande au groupe de suivre la hausse des cadences sans dégrader les délais, de répondre aux exigences de cybersécurité des donneurs d'ordre et de réduire de 25 % l'énergie consommée par pièce. Or le comité exécutif ne voit des dépenses du système d'information qu'un budget par nature, un éditeur annonce la vérification de ses licences, les machines des ateliers sont reliées au réseau des bureaux, le MES de Valcor s'est arrêté huit heures sans plan de secours, et quatre salles informatiques vieillissantes tournent à faible charge. M. ORBANEL vous demande de rendre lisibles les coûts et la performance du système d'information des usines, de préparer l'audit des licences, d'évaluer les risques du système d'information industriel et l'offre de détection par l'IA, de proposer la politique de sécurité, la gestion des identités et la continuité du MES de Valcor, puis de tracer une trajectoire plus sobre pour l'hébergement et les équipements. Vous mobiliserez pour cela les annexes 1.1 et 3.1 à 3.6 ainsi que vos connaissances professionnelles.</p>
+<p><strong>3.1 – Les coûts et la performance du système d'information des usines (2 points)</strong></p>
+<p>a) Analysez, à partir de l'annexe 3.1, les coûts et la performance du système d'information des quatre usines : relevez trois constats, puis proposez trois leviers d'optimisation, chacun appuyé sur un constat. Aucune analyse d'écarts ni aucun calcul actualisé n'est attendu.</p>
+<p>b) Après avoir indiqué ce qu'un tableau de bord du système d'information doit équilibrer, proposez quatre indicateurs, suivis par usine, qui équilibrent les coûts, la performance et les risques pour le comité exécutif ; précisez pour chacun sa formule, sa source, sa fréquence, sa cible et son axe.</p>
+<p><strong>3.2 – L'audit des licences des logiciels (2 points)</strong></p>
+<p>a) Présentez, à partir de l'annexe 3.2, la méthodologie de la mission d'audit interne : périmètre et objectifs, étapes, livrables et échéancier ; cartographie du processus de gestion des licences et des abonnements, de l'achat à la désinstallation, avec le risque principal de chaque étape ; trois contrôles à tester, avec la façon de les tester. Aucune analyse juridique des contrats de licence n'est attendue.</p>
+<p>b) Indiquez trois facteurs de succès et trois points de vigilance propres à cette mission.</p>
+<p><strong>3.3 – Les risques du système d'information industriel et la détection par l'IA (3 points)</strong></p>
+<p>a) Identifiez, à partir de l'annexe 3.3, trois risques du système d'information industriel, un technologique, un réglementaire et un éthique. Formulez chacun comme un événement redouté, évaluez-le avec l'échelle de l'annexe 3.3 C et proposez pour chacun un traitement justifié.</p>
+<p>b) Après avoir présenté ce que l'intelligence artificielle peut apporter à la détection des risques, appréciez l'offre de SENTORAL Cyberdéfense : son apport pour le groupe, ses limites et trois conditions de réussite, puis donnez votre recommandation. Aucun paramétrage ni aucun développement d'apprentissage automatique n'est attendu ; le règlement sur l'intelligence artificielle et le RGPD ne sont à mobiliser qu'en principe.</p>
+<p><strong>3.4 – La sécurité des ateliers, les identités et la continuité du MES de Valcor (3 points)</strong></p>
+<p>a) Après avoir défini la politique de sécurité du système d'information, proposez, à partir des annexes 3.3 et 3.4, quatre principes d'une politique de sécurité du groupe adaptée aux ateliers, puis indiquez comment la piloter entre le siège et les usines.</p>
+<p>b) Proposez le dispositif de gestion des identités et des accès pour les salariés permanents, les intérimaires, les postes partagés en atelier et les départs. Après avoir distingué le plan de continuité d'activité et le plan de reprise d'activité, proposez ensuite ceux du MES de Valcor, avec un RTO et un RPO justifiés par l'annexe 3.4. Aucun paramétrage d'équipement ni aucune expertise des réseaux n'est attendu.</p>
+<p><strong>3.5 – Les salles informatiques et la stratégie SI responsable (3 points)</strong></p>
+<p>a) Après avoir distingué le Green IT, l'IT for green et la sobriété numérique, proposez trois axes d'une stratégie SI responsable pour le groupe, puis répondez à l'objection de M. SAUVETERNE (annexe 3.5).</p>
+<p>b) Appréciez les trois options d'hébergement de l'annexe 3.5 au regard de la réduction de l'empreinte environnementale, puis recommandez une trajectoire de transition en trois étapes. Aucun calcul d'empreinte n'est attendu.</p>
+<p>c) Proposez trois bonnes pratiques Green IT qui accompagnent cette trajectoire, dont une de mutualisation et une sur le cycle de vie des équipements, chacune appuyée sur un constat de l'annexe 3.5.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
