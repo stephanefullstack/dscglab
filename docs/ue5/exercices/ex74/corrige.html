@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Organiser, exploiter et valoriser les données des séances et des spectateurs, et maîtriser les coûts de la vente : CINÉMAS ALVERDAN : modèle conceptuel des séances et des ventes, interopérabilité avec les distributeurs et les plateformes de réservation, chaîne de traitement et analyse de l'occupation des salles, cycle de vie et monétisation des données des abonnés, coût complet et coûts cachés des bornes et contrôle de gestion du SI</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, exploiter et valoriser les données des séances et des spectateurs, et maîtriser les coûts de la vente</h1><p class="cas">CINÉMAS ALVERDAN : modèle conceptuel des séances et des ventes, interopérabilité avec les distributeurs et les plateformes de réservation, chaîne de traitement et analyse de l'occupation des salles, cycle de vie et monétisation des données des abonnés, coût complet et coûts cachés des bornes et contrôle de gestion du SI</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1 à 4, modèle conceptuel, cardinalités et règles de passage ; § 6, entrepôt de données ; § 7, interopérabilité ; § 8.1, rôles ; § 8.4, cycle de vie ; § 8.6, valeur et monétisation des données), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 3, indicateurs ; § 4, qualité d'un extrait ; § 5, représentations et biais), F09 performance du SI (§ 2, contrôle de gestion appliqué aux SI ; § 3.1, coût complet et coûts cachés ; § 4, indicateurs à cinq champs), F15 RGPD opérationnel (§ 2, registre des traitements ; § 4, protection des données dès la conception ; § 5, prestataires), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les séances et les ventes</td>
+<td><code>2.1.b</code> Modélisation des données (modèles conceptuels, logiques et physiques)</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.2 Les échanges avec les distributeurs et les plateformes</td>
+<td><code>2.1.d</code> Normes et standards d'interopérabilité (XML, API, formats ouverts)</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>2.3 L'occupation des salles</td>
+<td><code>2.2.b</code> Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution ; <code>2.2.a</code> Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation ; <code>2.2.e</code> Représentation visuelle des résultats et formulation de diagnostics argumentés</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.4 Les données des abonnés</td>
+<td><code>2.3.b</code> Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression ; <code>2.3.e</code> Aspects réglementaires (RGPD, archivage légal) et monétisation des données</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>2.5 Le coût des bornes et le contrôle de gestion du système d'information</td>
+<td><code>3.1.c</code> Analyse des coûts directs et indirects : TCO, coûts cachés, ROI des projets SI ; <code>3.1.b</code> Fondamentaux du contrôle de gestion appliqué aux SI</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 2 – Organiser, exploiter et valoriser les données des séances et des spectateurs, et maîtriser les coûts de la vente</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (modèle conceptuel et règles de passage, interopérabilité et ses plans, chaîne de traitement et nettoyage, choix d'une représentation, cycle de vie, principes du RGPD, valeur d'usage et valeur d'échange, coût complet et coûts cachés, centres de responsabilité et imputation, indicateur à cinq champs) environ 3,5 points (les items 2.1-1 et 2.1-4, et la moitié des items 2.2-1, 2.3 a-1, 2.3 c-1, 2.4 a-1, 2.4 a-2, 2.5 a-1, 2.5 b-1 et 2.5 b-2, qui mêlent définition et application) ; analyse des annexes et recommandations environ 9,5 points, soit environ 73 %. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, soit 58 minutes.</p>
+<hr />
+<h3 id="21--les-séances-et-les-ventes-25-points">2.1 – Les séances et les ventes (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.b</code> « Modélisation des données (modèles conceptuels, logiques et physiques) », modèle conceptuel et modèle logique faits à la main à partir de règles de gestion écrites (neuf entités, sept associations hiérarchiques dont une à cardinalité minimale nulle du côté 1, une association plusieurs à plusieurs porteuse d'un attribut), puis usage du modèle pour répondre à un besoin de pilotage. Aucune requête ; modèle physique seulement nommé ; ni tarif, ni canal, ni plateforme, ni confiserie en entités.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (besoin de Mme MARCASSOL ; règles de gestion RG1 à RG8) ; annexe 1.1 (dix-huit cinémas, 150 salles dont 12 premium, carte « ALVERDAN Illimité », billetterie unique GUICHÈNE) ; annexe 2.3 A (capacités des salles non mises à jour, invitations et annulations comptées différemment).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Neuf entités, avec leur identifiant et des attributs élémentaires tirés de RG1 à RG8, sans attribut répété ni calculé ; version dans la séance et non dans le film, format et capacité dans la salle, statut et tarif dans le billet, canal dans la vente</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Six associations hiérarchiques à cardinalité 1,1 (distribuer, appartenir, projeter, avoir lieu, comprendre, donner accès), avec leurs cardinalités lues dans les deux sens, dont les cardinalités minimales nulles</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Association régler (billet 0,1, abonné 0,n) et association plusieurs à plusieurs réserver, porteuse du montant facturé, avec leurs cardinalités</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Règles de passage énoncées ; modèle logique de dix tables : clés primaires, clés étrangères (#), clé étrangère facultative #num_carte dans Billet, table Reservation à clé composée</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b</td>
+<td>Chemin du taux d'occupation dans le modèle (billets valides d'une séance rapportés à la capacité de sa salle, puis regroupement par film, format, créneau, type de jour et cinéma) ; une condition de fiabilité</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.1 a) – Le modèle conceptuel et le modèle logique</em></p>
+<p><strong>Le modèle conceptuel</strong> (0,5 pt pour les entités, 0,5 pt pour les associations hiérarchiques, 0,5 pt pour les associations régler et réserver) représente les objets de gestion (entités), leurs propriétés et leurs liens (associations), avec des cardinalités qui traduisent les règles de gestion, indépendamment de toute technique (F07 § 1 et 2). Les identifiants sont soulignés.</p>
+<p>Entités et attributs :</p>
+<ul>
+<li><strong>Distributeur</strong> (<u>code_distributeur</u>, raison_sociale, courriel_declarations) (RG1) ;</li>
+<li><strong>Film</strong> (<u>code_film</u>, titre, type_film, duree_minutes, date_sortie) (RG2) ;</li>
+<li><strong>Cinéma</strong> (<u>code_cinema</u>, nom_cinema, ville, statut_cinema) (RG3) ;</li>
+<li><strong>Salle</strong> (<u>code_salle</u>, numero_salle, capacite, format) (RG3) ;</li>
+<li><strong>Séance</strong> (<u>num_seance</u>, date_seance, heure_seance, version) (RG4) ;</li>
+<li><strong>Vente</strong> (<u>num_vente</u>, date_heure_vente, canal) (RG5) ;</li>
+<li><strong>Billet</strong> (<u>num_billet</u>, tarif, prix, statut_billet) (RG6) ;</li>
+<li><strong>Abonné</strong> (<u>num_carte</u>, nom, prenom, courriel, date_adhesion, date_resiliation) (RG7) ;</li>
+<li><strong>Privatisation</strong> (<u>num_privatisation</u>, date_privatisation, heure_debut, heure_fin, client, objet) (RG8).</li>
+</ul>
+<p>Quatre choix font la qualité du modèle :</p>
+<ul>
+<li>la <strong>version</strong> appartient à la séance, et non au film : un même film est projeté en version française dans une séance et en version originale sous-titrée dans une autre (RG4) ; placée dans le film, elle obligerait à créer deux films ;</li>
+<li>le <strong>format</strong> et la <strong>capacité</strong> appartiennent à la salle : ce sont eux qui donnent le format d'une séance et le nombre de fauteuils offerts ;</li>
+<li>le <strong>créneau</strong> (matin, après-midi, début ou fin de soirée) et le <strong>type de jour</strong> ne sont pas stockés : ils se déduisent de l'heure et de la date de la séance ; de même, le montant d'une vente se déduit des prix de ses billets ;</li>
+<li>le <strong>montant facturé</strong> d'une privatisation n'appartient ni à la privatisation ni à la salle : il dépend du couple privatisation-salle, c'est un attribut d'association.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Association</th>
+<th>Entités et cardinalités</th>
+<th>Lecture (règle de gestion)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>distribuer</td>
+<td>Film <strong>1,1</strong> — Distributeur <strong>1,n</strong></td>
+<td>un film est distribué par un seul distributeur ; un distributeur n'est enregistré qu'avec son premier film (RG1, RG2)</td>
+</tr>
+<tr class="even">
+<td>appartenir</td>
+<td>Salle <strong>1,1</strong> — Cinéma <strong>1,n</strong></td>
+<td>une salle appartient à un seul cinéma ; un cinéma comprend plusieurs salles (RG3)</td>
+</tr>
+<tr class="odd">
+<td>projeter</td>
+<td>Séance <strong>1,1</strong> — Film <strong>0,n</strong></td>
+<td>une séance projette un seul film ; un film annoncé peut n'avoir encore aucune séance (RG4)</td>
+</tr>
+<tr class="even">
+<td>avoir_lieu</td>
+<td>Séance <strong>1,1</strong> — Salle <strong>0,n</strong></td>
+<td>une séance a lieu dans une seule salle ; une salle fermée pour travaux peut n'en avoir aucune (RG4)</td>
+</tr>
+<tr class="odd">
+<td>comprendre</td>
+<td>Billet <strong>1,1</strong> — Vente <strong>1,n</strong></td>
+<td>un billet appartient à une seule vente ; une vente comprend au moins un billet (RG5, RG6)</td>
+</tr>
+<tr class="even">
+<td>donner_acces</td>
+<td>Billet <strong>1,1</strong> — Séance <strong>0,n</strong></td>
+<td>un billet donne accès à une seule séance ; une séance peut n'avoir vendu aucun billet (RG6)</td>
+</tr>
+<tr class="odd">
+<td>regler</td>
+<td>Billet <strong>0,1</strong> — Abonné <strong>0,n</strong></td>
+<td>un billet au tarif abonné est réglé par une seule carte, les autres par aucune ; un nouvel abonné peut n'avoir encore réglé aucun billet (RG7)</td>
+</tr>
+<tr class="even">
+<td>reserver (montant_facture)</td>
+<td>Privatisation <strong>1,n</strong> — Salle <strong>0,n</strong></td>
+<td>une privatisation réserve une ou plusieurs salles ; une salle peut être privatisée plusieurs fois, ou jamais ; le montant dépend du couple (RG8)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le modèle logique</strong> (0,5 pt pour les règles et les tables) s'obtient par les règles de passage (F07 § 4) :</p>
+<ol type="1">
+<li>chaque entité devient une table, dont l'identifiant devient la clé primaire et dont les attributs deviennent des colonnes ;</li>
+<li>pour une association binaire dont une patte a une cardinalité maximale 1 (distribuer, appartenir, projeter, avoir_lieu, comprendre, donner_acces, regler), l'identifiant de l'entité du côté n migre comme clé étrangère dans la table de l'entité du côté 1 ; elle est obligatoire si la cardinalité est 1,1, facultative (valeur nulle admise) si elle est 0,1 : c'est le cas de #num_carte dans Billet ;</li>
+<li>une association dont toutes les pattes ont une cardinalité maximale n (reserver) devient une table dont la clé primaire est composée des identifiants des entités reliées, chacun clé étrangère ; son attribut devient une colonne de cette table.</li>
+</ol>
+<ul>
+<li>Distributeur (<u>code_distributeur</u>, raison_sociale, courriel_declarations)</li>
+<li>Film (<u>code_film</u>, titre, type_film, duree_minutes, date_sortie, #code_distributeur)</li>
+<li>Cinema (<u>code_cinema</u>, nom_cinema, ville, statut_cinema)</li>
+<li>Salle (<u>code_salle</u>, numero_salle, capacite, format, #code_cinema)</li>
+<li>Seance (<u>num_seance</u>, date_seance, heure_seance, version, #code_film, #code_salle)</li>
+<li>Vente (<u>num_vente</u>, date_heure_vente, canal)</li>
+<li>Billet (<u>num_billet</u>, tarif, prix, statut_billet, #num_vente, #num_seance, #num_carte)</li>
+<li>Abonne (<u>num_carte</u>, nom, prenom, courriel, date_adhesion, date_resiliation)</li>
+<li>Privatisation (<u>num_privatisation</u>, date_privatisation, heure_debut, heure_fin, client, objet)</li>
+<li>Reservation (<u>#num_privatisation, #code_salle</u>, montant_facture)</li>
+</ul>
+<p>Les cardinalités minimales 1 (une vente comprend au moins un billet, un cinéma au moins une salle, une privatisation au moins une salle) ne se traduisent pas par une clé : elles se contrôlent à la saisie. La règle « les salles d'une même privatisation appartiennent au même cinéma » se contrôle aussi à la saisie. Le modèle physique (types, index sur les clés étrangères, dont #num_seance dans Billet, que le calcul de l'occupation sollicite à chaque séance) se déduirait du modèle logique ; il n'est pas demandé.</p>
+<p><em>2.1 b) – La réponse au besoin de Mme MARCASSOL</em></p>
+<p><strong>Le chemin</strong> (0,5 pt avec la condition) : pour chaque séance, on compte les billets dont le statut est « valide » (table Billet, #num_seance), et on les rapporte à la capacité de la salle où elle a eu lieu (Seance, #code_salle, puis Salle, capacite) : c'est le taux d'occupation de la séance, fauteuils occupés sur fauteuils offerts. On regroupe ensuite les séances par <strong>film</strong> (Seance, #code_film), par <strong>format</strong> (Salle, format), par <strong>créneau</strong> et par <strong>type de jour</strong> (déduits de heure_seance et de date_seance) et par <strong>cinéma</strong> (Salle, #code_cinema) : le taux d'un regroupement rapporte la somme des billets valides à la somme des capacités de ses séances, et non la moyenne des taux. Le même modèle donne le type de film (Film, type_film), la version (Seance) et le canal de vente (Vente), utiles pour les décisions de programmation.</p>
+<p><strong>Une condition</strong> de fiabilité parmi :</p>
+<ul>
+<li>une <strong>définition commune du billet compté</strong> : les billets annulés sont exclus, les invitations comptées comme fauteuils occupés mais distinguées par leur tarif, une vente en ligne retirée en caisse ne crée pas de second billet (annexe 2.3 A) ;</li>
+<li>des <strong>capacités à jour</strong> : la capacité d'une salle rénovée doit être modifiée dans la table Salle le jour de sa réouverture (neuf salles ne le sont pas, annexe 2.3 A) ;</li>
+<li><strong>toutes les ventes enregistrées dans la même base, en temps réel</strong>, y compris celles des plateformes de réservation, avec leur canal : c'est ce que permettra GUICHÈNE, à condition que la programmation valide le modèle avant son paramétrage ;</li>
+<li>les <strong>privatisations</strong> tenues à part : une salle privatisée n'offre pas de fauteuils au public sur ce créneau ; elle ne doit pas apparaître comme une séance vide.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Entité Carte distincte de l'entité Abonné, reliée par une association 1,1 – 1,1, si le candidat justifie le choix (une carte remplacée en cas de perte) ; dix entités et onze tables.</li>
+<li>Créneau stocké comme attribut de la séance, si le candidat indique qu'il est déduit de l'heure.</li>
+<li>Attribut montant_total dans Vente, s'il est signalé comme calculé et conservé pour la rapidité.</li>
+<li>Plateforme de réservation traitée en entité reliée à la vente, malgré la consigne, si elle est justifiée par les déclarations des ventes de chaque plateforme ; aucune pénalité, aucun bonus.</li>
+<li>Notation Merise ou « pattes de corbeau », si elle est lisible (<code>JUR-T10</code>).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Modèle conceptuel et modèle logique confondus</em> (<code>ET-23</code>) — clés étrangères dans le modèle conceptuel, ou table d'association oubliée pour reserver.</li>
+<li><em>Version placée dans le film</em> — le même film devrait être créé deux fois, et ses entrées seraient éclatées.</li>
+<li><em>Billet relié directement à la salle ou au film</em> — la séance est le pivot : sans elle, ni l'heure, ni la date, ni le format ne sont connus pour un billet.</li>
+<li><em>Clé étrangère #num_carte déclarée obligatoire</em> — elle empêcherait d'enregistrer les billets payés sans carte, soit la grande majorité.</li>
+<li><em>Montant facturé placé dans la privatisation</em> — il ne peut alors prendre qu'une valeur pour plusieurs salles.</li>
+<li><em>Requête écrite</em> (<code>JUR-T07</code>) — aucune requête n'est demandée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle conceptuel, cardinalités, règles de passage, modèle logique</td>
+<td>définitions et méthode</td>
+<td>F07 § 1 à 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Taux d'occupation : indicateur à cinq champs</td>
+<td>méthode</td>
+<td>F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--les-échanges-avec-les-distributeurs-et-les-plateformes-15-point">2.2 – Les échanges avec les distributeurs et les plateformes (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.d</code> « Normes et standards d'interopérabilité (XML, API, formats ouverts) », interopérabilité sur les plans technique, syntaxique, sémantique et organisationnel, rôle d'une API et d'un format ouvert et normalisé, sans détail de protocole. Limites : le programme exclut l'approfondissement technique des échanges et veut l'interopérabilité traitée « à la fois sur le plan technique et sur le plan organisationnel » ; aucun format réel de la profession, aucune réglementation des déclarations d'entrées, aucun code.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (déclarations hebdomadaires ressaisies, 60 distributeurs, 350 déclarations par semaine, écarts réclamés par MORLAVINE Films et ESTRELON Distribution, demande de MORLAVINE Films ; contingents et fichiers de SORTÉLIA et TICKORAL, 45 séances survendues ; API de GUICHÈNE) ; annexe 2.6 (plans de l'interopérabilité, API, format ouvert) ; annexe 1.1 (part des recettes reversée aux distributeurs, quatre logiciels de billetterie).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Interopérabilité définie ; trois défauts tirés de l'annexe 2.2, chacun rattaché à un plan (syntaxique, sémantique, technique ou organisationnel) et à sa conséquence</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Solution pour les distributeurs : déclarations produites par la billetterie unique, format ouvert et commun, définitions communes, transmission automatique au moins quotidienne par API ou dépôt automatique, contrôle avant envoi</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Solution pour les plateformes : disponibilités et ventes échangées en temps réel par API, contingent remplacé par les places réellement libres ; organisation : propriétaires des flux, contrat d'interface, traitement des écarts</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>L'<strong>interopérabilité</strong> est la capacité de systèmes différents à échanger des données et à les utiliser sans ressaisie (annexe 2.6 ; F07 § 7). Elle se joue sur quatre plans : technique (la façon d'échanger, par exemple une API), syntaxique (un format commun), sémantique (des données qui ont le même sens pour tous) et organisationnel (qui transmet quoi, quand, et qui traite les écarts). Pour CINÉMAS ALVERDAN, l'enjeu est financier (la moitié des recettes de billetterie revient aux distributeurs) et commercial (des spectateurs refusés en salle).</p>
+<p><strong>Trois défauts</strong> (0,5 pt), parmi :</p>
+<ol type="1">
+<li><strong>Une ressaisie dans autant de modèles de tableurs que de distributeurs</strong> — plan <strong>syntaxique</strong> et <strong>technique</strong> : environ 350 déclarations par semaine, préparées à la main et envoyées par courriel, soit une demi-journée par cinéma et par semaine ; chaque ressaisie est une source d'erreur, et le distributeur doit à son tour ressaisir ce qu'il reçoit.</li>
+<li><strong>Des données qui n'ont pas le même sens</strong> — plan <strong>sémantique</strong> : entrées par séance ou par jour, invitations comptées ou omises, billets en ligne comptés deux fois dans un cinéma racheté ; d'où les 800 entrées d'écart réclamées par MORLAVINE Films et trois semaines de rapprochement, et la contestation d'ESTRELON Distribution. Un écart sur les entrées est un écart sur les sommes reversées, et il entame la confiance des distributeurs.</li>
+<li><strong>Des ventes des plateformes connues le lendemain</strong> — plan <strong>technique</strong> et <strong>organisationnel</strong> : un fichier par jour, dans le format de chaque plateforme, ressaisi en caisse ; la billetterie ignore pendant une journée les places vendues par SORTÉLIA et TICKORAL : 45 séances survendues et environ 300 spectateurs replacés ou remboursés, les soirs de forte affluence. À l'inverse, le contingent fixe de 20 places fait afficher « complet » alors que la salle a des places : des ventes perdues. La ressaisie en caisse fausse en outre la part des canaux (annexe 2.3 D).</li>
+</ol>
+<p><strong>Pour les distributeurs</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>source unique</strong> : les déclarations sont produites automatiquement par GUICHÈNE à partir des billets, et non plus ressaisies par les cinémas ;</li>
+<li><strong>format ouvert, normalisé et commun</strong> à tous les distributeurs (une même structure : cinéma, salle, séance, film, entrées par tarif, invitations à part, annulations déduites, recettes), plutôt qu'un modèle par distributeur, de préférence un format déjà partagé par la profession s'il existe, sans dépendre d'un éditeur ;</li>
+<li><strong>définitions communes</strong> écrites dans un dictionnaire de données et convenues avec les distributeurs : ce qu'est une entrée, une invitation, une annulation ; c'est le plan sémantique, que la technique ne règle pas ;</li>
+<li><strong>transmission automatique, au moins quotidienne</strong>, par une API que le distributeur interroge ou par un dépôt automatique de fichier, comme le demande MORLAVINE Films ; un relevé hebdomadaire validé reste la référence pour les reversements ;</li>
+<li><strong>contrôle avant envoi</strong> (cohérence entre billets vendus et entrées déclarées) et journal des envois.</li>
+</ul>
+<p><strong>Pour les plateformes de réservation</strong> (0,5 pt avec l'organisation) :</p>
+<ul>
+<li><strong>échange en temps réel par API</strong> : la plateforme interroge les places réellement disponibles avant chaque vente, et la vente est enregistrée immédiatement dans GUICHÈNE, avec le canal « plateforme » et le nom de la plateforme ; plus de fichier du lendemain ni de ressaisie, donc plus de survente ;</li>
+<li>le <strong>contingent fixe disparaît</strong> au profit des places libres, éventuellement plafonnées par séance : la plateforme ne refuse plus de vendre une salle à moitié vide.</li>
+</ul>
+<p><strong>L'organisation</strong> (plan organisationnel) : un propriétaire de chaque flux (la direction de la programmation pour les déclarations, la direction du marketing et de la relation avec les spectateurs pour les plateformes), la DSI qui exploite les interfaces ; avec chaque partenaire, un <strong>contrat d'interface</strong> (données échangées, format, fréquence, disponibilité, sécurité des accès, procédure de traitement des écarts et des réclamations, interlocuteurs) ; un catalogue des flux. La mise en œuvre suit le déploiement de GUICHÈNE en 2028, ce qui permet de répondre à MORLAVINE Films avant 2029.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Trois plans seulement (technique, sémantique, organisationnel), si le format est traité avec la technique.</li>
+<li>XML ou JSON cités comme exemples de formats ouverts, sans détail.</li>
+<li>Échange de données informatisé (EDI) proposé pour les distributeurs, si la normalisation et la fréquence sont traitées.</li>
+<li>Portail mis à disposition des distributeurs, en complément de l'API, pour qu'ils consultent leurs entrées.</li>
+<li>Défaut « pas de responsable des échanges » retenu à la place d'un autre, s'il est tiré de l'annexe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Interopérabilité seulement technique</em> (<code>ET-36</code>) — « il suffit d'une API » : sans définitions communes, l'API transmettrait plus vite les mêmes écarts.</li>
+<li><em>Détail technique des échanges</em> (<code>JUR-T07</code>) — authentification, méthodes d'appel, schémas : non demandés.</li>
+<li><em>Réglementation des déclarations d'entrées ou partage des recettes analysé</em> — hors attente ; les demandes des distributeurs sont des faits.</li>
+<li><em>Format propre à CINÉMAS ALVERDAN imposé aux 60 distributeurs</em> — il reproduit le défaut inverse ; le format doit être commun et ouvert.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Interopérabilité : plans technique, syntaxique, sémantique, organisationnel ; API ; formats ouverts ; contrat d'interface</td>
+<td>définitions</td>
+<td>F07 § 7 ; annexe 2.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Dictionnaire de données</td>
+<td>définition</td>
+<td>F07 § 1</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--loccupation-des-salles-4-points">2.3 – L'occupation des salles (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.b</code> « Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution », nettoyage décrit et non exécuté ; <code>2.2.a</code> « Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation », constats reliés aux décisions de programmation ; <code>2.2.e</code> « Représentation visuelle des résultats et formulation de diagnostics argumentés ». Limites : aucun calcul statistique, aucun algorithme, aucune approche prédictive ; aucun choix d'outil décisionnel ; les chiffres se lisent.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (production des chiffres et trois défauts ; taux d'occupation par créneau et type de jour, par format, par type de film ; canaux ; position de M. CALMONDE) ; annexe 2.6 (chaîne de traitement, moyenne et sous-groupes, corrélation et causalité) ; annexe 1.1 (« Écrans 2030 » : 7 millions de spectateurs, formats premium, événements ; horaires de 10 h à minuit) ; annexe 2.1 (besoin de la programmation).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Chaîne décrite de la collecte à la restitution, appliquée au cas (sources, nettoyage, entrepôt, analyse, restitution, fréquence, rôles)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Règles de nettoyage pour deux défauts, appliquées aux faits de l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Règle de nettoyage pour le troisième défaut ; correction à la source plutôt qu'en aval</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Premier constat argumenté par croisement et relié à une décision de programmation</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Deuxième et troisième constats argumentés par croisement et reliés à une décision</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-3</td>
+<td>Affirmation de M. CALMONDE appréciée : vraie pour les matins de semaine hors vacances, fausse pour ceux du mercredi, du week-end et des vacances ; après-midi et fins de soirée de semaine ; prudence sur les chiffres</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c-1</td>
+<td>Représentation choisie et justifiée (carte de chaleur créneau × jour, ou barres groupées avec repère du réseau)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>c-2</td>
+<td>Diagnostic en cinq lignes au plus, chiffré et relié à « Écrans 2030 »</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>La question est dense pour 4 points : une réponse brève, qui contient les éléments du barème, obtient tous les points.</p>
+<p><em>2.3 a) – La chaîne de traitement et le nettoyage</em></p>
+<p><strong>La chaîne de traitement</strong> (0,5 pt) transforme des données brutes en information utile à la décision : collecte, nettoyage, structuration, analyse, restitution (annexe 2.6 ; F08 § 1). Elle est une démarche, avec des règles et des responsables, et non un outil. Appliquée à la fréquentation :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Aujourd'hui</th>
+<th>Demain</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Collecte</td>
+<td>dix-huit extractions de quatre logiciels, fichiers de l'agence et du fabricant des bornes, une fois par mois</td>
+<td>extraction automatique, chaque nuit, des billets, des séances et des salles de GUICHÈNE (dès 2028 ; d'ici là, des quatre billetteries), avec le canal et le statut de chaque billet</td>
+</tr>
+<tr class="even">
+<td>Nettoyage</td>
+<td>à la main, dans un tableur, environ quatre jours par mois</td>
+<td>règles écrites et automatisées (ci-dessous), journal des lignes rejetées ou corrigées, renvoyé aux cinémas</td>
+</tr>
+<tr class="odd">
+<td>Structuration</td>
+<td>un tableur</td>
+<td>un entrepôt de données organisé en faits (billets valides et fauteuils offerts par séance) et en dimensions (film, salle et format, cinéma, date et type de jour, créneau, canal), historisé</td>
+</tr>
+<tr class="even">
+<td>Analyse</td>
+<td>consolidation de totaux</td>
+<td>taux d'occupation par croisement de dimensions, comparaison avec la semaine précédente et avec le réseau</td>
+</tr>
+<tr class="odd">
+<td>Restitution</td>
+<td>un tableau vers le 20 du mois suivant</td>
+<td>tableau de bord mis à jour chaque matin pour la programmation (décisions du mardi) et les directeurs de cinéma, synthèse mensuelle pour le comité de direction</td>
+</tr>
+</tbody>
+</table>
+<p>Les rôles : la direction de la programmation est propriétaire des définitions (séance, billet compté, taux d'occupation), le contrôleur de gestion en est l'intendant, la DSI exploite la chaîne.</p>
+<p><strong>Trois règles de nettoyage</strong> (0,5 pt pour deux règles justes, 0,5 pt pour la troisième et la correction à la source) :</p>
+<ol type="1">
+<li><strong>Doublons</strong> : un billet est identifié par son numéro unique ; un billet vendu en ligne puis retiré en caisse reste un seul billet, dont seul le statut change (« retiré ») ; à la consolidation, les lignes qui portent le même numéro de billet, ou la même vente pour la même séance, ne sont comptées qu'une fois, et le fichier de l'agence ne sert plus qu'au contrôle. Environ 30 000 billets en 2026, de l'ordre de 0,5 % du réseau, mais concentrés dans cinq cinémas, dont ils gonflent l'occupation et les déclarations.</li>
+<li><strong>Invitations et annulations</strong> : une règle unique pour les dix-huit cinémas : les billets annulés et remboursés sont exclus de l'occupation et des recettes ; les invitations comptent comme fauteuils occupés, mais restent identifiées par leur tarif et à prix nul, pour être isolées dans les recettes et dans les déclarations.</li>
+<li><strong>Films et séances codés différemment</strong> : un référentiel unique des films (un code par film, la version portée par la séance, et non par le titre) et des salles ; une table de correspondance entre les codes des quatre logiciels et ce code unique, le temps de la transition ; l'heure des séances convertie dans un format horaire unique, puis rattachée à un créneau par une règle écrite (matin : 10 h – 13 h, etc.). Les 3 000 lignes recodées à la main disparaissent.</li>
+</ol>
+<p>Quatrième défaut acceptable à la place d'un des trois : <strong>capacités des salles</strong> périmées : une liste des salles tenue par la direction du patrimoine et des travaux, mise à jour à chaque réouverture, seule source de la capacité.</p>
+<p>Dans tous les cas, la correction se fait <strong>à la source</strong> (une saisie unique dans GUICHÈNE, un référentiel commun des films et des salles) plutôt qu'en aval, dans le tableur : nettoyer chaque mois les mêmes erreurs coûte plus cher que les empêcher.</p>
+<p><em>2.3 b) – Trois constats et l'affirmation de M. CALMONDE</em></p>
+<p><strong>Trois constats</strong> parmi les suivants (0,5 pt pour le premier, 0,5 pt pour les deux autres : les informations croisées, leur interprétation et la décision de programmation) :</p>
+<ol type="1">
+<li><p><strong>Les fauteuils vides sont surtout en semaine, l'après-midi et en fin de soirée, bien plus que le matin.</strong> La semaine porte 56 % des séances à 11 % d'occupation, contre 29 % le week-end. Au sein de la semaine, les matins sont les plus vides (3 %), mais ils ne font que 6 % des séances ; les après-midi de semaine, à 10 %, en font 24 %, quatre fois plus, et les fins de soirée de semaine, à 9 %, 11 %. <em>Décision</em> : réduire d'abord le nombre de séances l'après-midi et en fin de soirée en semaine (moins de films projetés en même temps, moins de salles ouvertes), et réserver une partie de ces créneaux à des propositions ciblées (séances pour les seniors, ciné-clubs, événements).</p></li>
+<li><p><strong>Le premium et les événements remplissent, mais l'offre est trop rare.</strong> Les salles premium font 8 % des séances et 19 % des spectateurs, à 43 % d'occupation, et 85 % le samedi en début de soirée : la demande y dépasse presque l'offre. Les événements font 2 % des séances pour 6 % des spectateurs, à 55 %, mais sept cinémas n'en ont organisé aucun : ils se décident cinéma par cinéma. <em>Décision</em> : plus de séances premium aux heures fortes, et un programme d'événements construit par la programmation pour les dix-huit cinémas, placé sur les soirs creux de la semaine, conformément au premier objectif d'« Écrans 2030 » (formats premium, événements).</p></li>
+<li><p><strong>Le film d'auteur occupe beaucoup de séances pour peu de spectateurs.</strong> Il fait 33 % des séances et 16 % des spectateurs, à 9 % d'occupation, contre 25 % pour le grand film populaire (40 % des séances, 55 % des spectateurs). <em>Décision</em> : moins de séances par film d'auteur, dans des salles plus petites, à des horaires choisis selon son public, plutôt que la suppression, qui priverait le réseau d'un public fidèle ; à vérifier par cinéma, car la moyenne peut masquer des écarts.</p></li>
+<li><p><strong>Le film pour enfants dépend du calendrier.</strong> 30 % d'occupation le mercredi et le week-end, 6 % en semaine hors vacances scolaires : <em>décision</em> : concentrer les films pour enfants sur le mercredi, le week-end et les vacances scolaires.</p></li>
+</ol>
+<p><strong>L'affirmation de M. CALMONDE</strong> (0,5 pt) n'est vraie qu'en partie :</p>
+<ul>
+<li><strong>vraie pour les matins de semaine hors vacances</strong> : 2 % d'occupation (3 % sur l'année), quelques spectateurs par séance ; les supprimer, ou les réserver à des propositions ciblées (séances scolaires, séances pour les seniors), est fondé ;</li>
+<li><strong>fausse pour les matins du mercredi et du week-end</strong> : 16 % et 20 %, autour du taux du réseau (18 %), avec les films pour enfants ; ils attirent plusieurs fois plus de spectateurs que les matins de semaine ; et pendant les vacances scolaires, les matins de semaine montent à environ 6 %, le triple, avec les films pour enfants ;</li>
+<li>le chiffre « matin : 11 % » est une <strong>moyenne qui masque des écarts</strong> entre sous-groupes (annexe 2.6) : c'est elle qui fonde l'affirmation ; supprimer tous les matins ferait perdre le public familial, que « Écrans 2030 » veut reconquérir ;</li>
+<li>les <strong>créneaux faibles qui pèsent le plus</strong> ne sont pas les matins (6 % des séances), mais l'après-midi et la fin de soirée en semaine (24 % et 11 % des séances, à 10 % et 9 %) ;</li>
+<li>les chiffres eux-mêmes sont <strong>fragiles</strong> (doublons, invitations et annulations, capacités de 2019) : les écarts entre créneaux sont assez nets pour conclure, pas pour trancher cinéma par cinéma ;</li>
+<li>l'économie d'énergie et de personnel invoquée n'est pas chiffrée par l'annexe : à vérifier avant de décider.</li>
+</ul>
+<p>Conclusion : supprimer ou transformer les matins de semaine hors vacances, garder ceux du mercredi, du week-end et des vacances, qui accueillent les familles et les films pour enfants, et revoir d'abord les après-midi et les fins de soirée de semaine.</p>
+<p><em>2.3 c) – La représentation et le diagnostic</em></p>
+<p><strong>La représentation</strong> (0,5 pt) : une <strong>carte de chaleur</strong> (matrice colorée) croisant les quatre créneaux et les trois types de jour, chaque case colorée selon son taux d'occupation, avec la valeur inscrite et la part des séances en étiquette ; elle montre d'un coup d'œil où sont les fauteuils vides (semaine : matins, après-midi et fins de soirée) et où sont les fauteuils pleins (week-end, début de soirée). Des <strong>barres groupées</strong> du taux par créneau, une barre par type de jour, avec une ligne horizontale au taux du réseau (18 %), sont équivalentes. Une note signale les limites des chiffres. À éviter : un secteur, de la 3D, des valeurs sans le taux du réseau, ou les seules moyennes par créneau, qui reproduisent l'erreur de M. CALMONDE.</p>
+<p><strong>Le diagnostic</strong> (0,5 pt, cinq lignes au plus) :</p>
+<!-- note -->
+
+<p>En 2026, 18 % des fauteuils offerts ont été occupés. La semaine pèse 56 % des séances à 11 % ; après-midi (24 % des séances, 10 %) et fins de soirée (11 %, 9 %) de semaine sont les créneaux faibles qui pèsent le plus, loin devant les matins de semaine (6 %, 3 %). Les matins du mercredi et du week-end (16 % et 20 %) sont à garder. Premium (43 %) et événements (55 %) sont trop rares. Réduire l'offre de semaine, développer premium et événements.</p>
+<!-- /note -->
+
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Chaîne présentée sous la forme collecte, ETL, entrepôt, restitution, si le nettoyage y figure.</li>
+<li>Règles de nettoyage plus simples (« dédoublonner sur le numéro de billet »), si elles sont précises et appliquées aux faits.</li>
+<li>Autres constats (part des ventes en ligne le samedi soir, poids du début de soirée), s'ils croisent au moins deux informations de l'annexe et débouchent sur une décision.</li>
+<li>Appréciation plus favorable à M. CALMONDE, si elle se limite aux matins de semaine et s'appuie sur les chiffres.</li>
+<li>Barres empilées ou tableau à mise en forme conditionnelle, si le choix est justifié par le message.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Chaîne réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>) — « il faut un logiciel de tableaux de bord » sans définitions communes ni nettoyage à la source.</li>
+<li><em>Nettoyage par suppression</em> — supprimer les invitations ou les lignes douteuses sans règle ni journal.</li>
+<li><em>Moyenne lue sans les sous-groupes</em> (<code>JUR-D06</code>) — accepter « matin : 10 %, donc tous les matins sont vides ».</li>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>) — « le film d'auteur vide les salles » : il est aussi programmé sur des créneaux faibles.</li>
+<li><em>Calcul statistique, prévision ou algorithme</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Constat sans décision</em> (<code>JUR-T03</code>) — décrire le tableau sans dire ce que la programmation doit changer.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne décisionnelle : collecte, nettoyage, structuration, analyse, restitution ; entrepôt en faits et dimensions</td>
+<td>définitions</td>
+<td>F08 § 1 ; F07 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Qualité d'un extrait : doublons, incohérences, correction à la source</td>
+<td>méthode</td>
+<td>F08 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Choix d'une représentation, moyenne et sous-groupes, corrélation et causalité</td>
+<td>méthode</td>
+<td>F08 § 5 ; annexe 2.6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--les-données-des-abonnés-2-points">2.4 – Les données des abonnés (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.b</code> « Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression » ; <code>2.3.e</code> « Aspects réglementaires (RGPD, archivage légal) et monétisation des données », monétisation abordée de façon critique (modèle économique, éthique). Limites : RGPD en principe, d'après l'annexe 2.6, sans analyse juridique, sans bases légales ni qualification des parties (UE 1) ; aucun calcul de valeur ; aucun droit de la consommation.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (données recueillies, conservation, copies, désinscriptions, registre de 2019, propositions de MORLAVINE Films et d'AUDIVANE Médias, positions) ; annexe 2.6 (cycle de vie, principes du RGPD, valeur et monétisation) ; annexe 1.1 (38 000 abonnés, chiffre d'affaires de 78 M€, « Écrans 2030 »).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Cycle de vie décrit étape par étape avec les faits de l'annexe 2.4, archivage distingué du stockage</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois manquements aux principes du RGPD, chacun rattaché à un principe de l'annexe 2.6 et à un fait</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Proposition de MORLAVINE Films appréciée (valeur d'usage contre 76 k€, finalité, confiance) ; refus, ou statistiques agrégées sans données nominatives</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Proposition d'AUDIVANE Médias appréciée (suivi des utilisateurs, données chez la régie, image) ; conditions d'acceptabilité ou refus motivé</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.4 a) – Le cycle de vie et les manquements</em></p>
+<p><strong>Le cycle de vie des données</strong> (0,5 pt) va de leur création à leur suppression : création, stockage, usage, archivage, suppression ; à chaque donnée correspondent une durée de conservation et un sort final (annexe 2.6 ; F07 § 8.4). Pour les abonnés :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Chez CINÉMAS ALVERDAN</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Création</td>
+<td>à l'adhésion (identité, date de naissance, coordonnées, photo, coordonnées bancaires, questionnaire sur les enfants, la profession et les goûts) ; à chaque passage (film, cinéma, date et heure) ; achats de confiserie copiés chaque mois</td>
+</tr>
+<tr class="even">
+<td>Stockage</td>
+<td>quatre fichiers dans quatre billetteries, une copie complète dans l'outil d'envoi de courriels, des tableurs de trois directeurs de cinéma</td>
+</tr>
+<tr class="odd">
+<td>Usage</td>
+<td>contrôle de la carte, prélèvement, lettre mensuelle identique pour tous ; les historiques ne sont pas exploités</td>
+</tr>
+<tr class="even">
+<td>Archivage</td>
+<td>aucun : les données des anciens abonnés restent dans les fichiers en service, ce qui est du stockage, non de l'archivage</td>
+</tr>
+<tr class="odd">
+<td>Suppression</td>
+<td>aucune : 25 000 anciens abonnés, certains depuis 2012, avec leurs coordonnées bancaires</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trois manquements</strong> (0,5 pt), parmi :</p>
+<ul>
+<li><strong>conservation illimitée</strong> (durée limitée) : les données des abonnés résiliés, dont leurs coordonnées bancaires, sont gardées jusqu'à quinze ans après la résiliation ; aucune durée n'est fixée, aucune purge n'est faite ;</li>
+<li><strong>minimisation</strong> : l'outil d'envoi de courriels ne sert qu'à la lettre, mais reçoit chaque mois tous les fichiers, historiques compris ; le questionnaire (enfants, profession) et les achats de confiserie sont recueillis sans usage défini ; la date de naissance n'est utile que si un tarif dépend de l'âge ;</li>
+<li><strong>finalités et respect des choix des personnes</strong> : un abonné désinscrit est réinscrit à la copie suivante, alors qu'il peut s'opposer à tout moment à la prospection (40 réclamations en 2027) ;</li>
+<li><strong>sécurité et maîtrise des copies</strong> : copies dans un outil souscrit sans la DSI et dans des tableurs de directeurs de cinéma ; aucun responsable désigné ; un registre des traitements de 2019 qui ignore l'outil d'envoi et la confiserie (F15 § 2).</li>
+</ul>
+<p>Le remède tient en une règle de gestion : pour chaque catégorie de données, une finalité, une durée de conservation (par exemple, effacement des coordonnées bancaires à la fin du dernier prélèvement et de l'historique quelques années après la résiliation, durées à fixer par l'entreprise), un propriétaire (la direction du marketing et de la relation avec les spectateurs), une purge programmée, une seule base de référence, et une mise à jour du registre ; la reprise des données dans GUICHÈNE est l'occasion de ne pas reprendre ce qui n'a plus d'utilité.</p>
+<p><em>2.4 b) – Les deux propositions</em></p>
+<p>Une donnée a une <strong>valeur d'usage</strong> (ce qu'elle permet à l'entreprise de décider ou de produire) et une <strong>valeur d'échange</strong> (ce qu'un tiers paierait pour l'obtenir) ; la monétisation s'apprécie au regard du modèle économique, de l'éthique et de la confiance (annexe 2.6 ; F07 § 8.6). Les deux offres réunies, 76 k€ et au moins 150 k€ par an, pèsent environ 0,3 % du chiffre d'affaires de 78 M€ ; la valeur d'usage des données des abonnés, qui doivent aider à retrouver 7 millions de spectateurs, est bien supérieure, comme le dit Mme BRONVILLE.</p>
+<p><strong>La proposition de MORLAVINE Films</strong> (0,5 pt) doit être refusée sous cette forme :</p>
+<ul>
+<li>la <strong>finalité</strong> : les abonnés ont donné leurs données pour leur carte et leurs séances, non pour être ciblés sur les réseaux sociaux par un distributeur ; vendre leurs profils nominatifs, avec leur adresse électronique, chaque mois, est un usage incompatible avec ce qu'ils pouvaient attendre ;</li>
+<li>la <strong>confiance</strong> : une revente découverte par les abonnés, par exemple par un écho dans la presse, ferait fuir le meilleur atout du réseau face aux plateformes ; et une fois vendues, les données échappent à tout contrôle ;</li>
+<li>le <strong>modèle économique</strong> : 2 € par abonné et par an, c'est peu face à ce que rapporte un abonné fidèle ; et le fichier, non nettoyé, avec 25 000 anciens abonnés, vaut moins qu'il n'y paraît ;</li>
+<li><em>ce qui serait acceptable</em> : des <strong>statistiques agrégées</strong> (fréquentation d'un type de film par cinéma, par tranche d'âge, sans aucune donnée nominative), éventuellement intégrées à un partenariat de lancement : CINÉMAS ALVERDAN informe lui-même ses abonnés qui l'ont accepté des sorties de MORLAVINE Films, sans transmettre leurs données.</li>
+</ul>
+<p><strong>La proposition d'AUDIVANE Médias</strong> (0,5 pt) n'est acceptable qu'à des conditions strictes, sinon à refuser :</p>
+<ul>
+<li>les <strong>risques</strong> : un module de suivi installé dans l'application, qui observe chaque utilisateur et rapproche ses écrans de l'historique des abonnés, avec des données conservées par la régie : CINÉMAS ALVERDAN ne maîtriserait plus ni les données, ni leur durée, ni leurs usages ; des publicités pour des automobiles ou des opérateurs dans l'application de réservation dégraderaient l'expérience que « Écrans 2030 » veut améliorer ; l'image d'une entreprise familiale ancrée dans ses villes en souffrirait ;</li>
+<li>les <strong>conditions</strong> qui la rendraient acceptable : des publicités <strong>contextuelles</strong> (liées au film ou au cinéma choisi, restaurants du quartier), sans profil individuel ni rapprochement avec l'historique des abonnés ; à défaut, un ciblage seulement pour les utilisateurs qui y ont <strong>consenti</strong> au préalable, librement et en connaissance de cause, avec un retrait aussi simple que l'accord ; aucune conservation des données par la régie au-delà de la diffusion, un contrat qui l'encadre et une durée limitée ; des annonceurs choisis, un volume limité ; un avis du responsable des données et la mise à jour du registre avant tout lancement ;</li>
+<li>sinon, refuser : 150 k€ garantis ne compensent pas une perte de confiance.</li>
+</ul>
+<p>Conclusion : valoriser d'abord les données en interne, une fois nettoyées (recommandations de films aux abonnés, programmation), et n'envisager une monétisation externe que sous forme agrégée ou consentie.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Cycle de vie présenté en sept étapes (collecte, stockage, traitement, partage, archivage, destruction…), s'il est appliqué aux faits.</li>
+<li>Manquements différents (exactitude des quatre fichiers non rapprochés, photo conservée après la résiliation), s'ils sont rattachés à un principe de l'annexe 2.6.</li>
+<li>Refus pur et simple de la proposition d'AUDIVANE Médias, s'il est motivé.</li>
+<li>Acceptation d'un partenariat agrégé avec MORLAVINE Films contre rémunération, si aucune donnée nominative n'est transmise.</li>
+<li>Mention du registre des traitements, de la protection des données dès la conception, ou de la désignation d'un délégué à la protection des données, en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Stockage et archivage confondus</em> — garder les anciens abonnés dans les fichiers en service n'est pas archiver.</li>
+<li><em>Analyse juridique du RGPD</em> (<code>JUR-T07</code>) — bases légales, droits des personnes en détail, sanctions : non attendus ; la question porte sur les principes et sur la décision.</li>
+<li><em>Monétisation acceptée sans regard critique</em> — « 226 k€ sans dépense » ; ou refusée sans examen de la valeur d'usage.</li>
+<li><em>Valeur des données calculée</em> — aucun calcul de valeur n'est demandé.</li>
+<li><em>Droit de la consommation mobilisé</em> — hors attente.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cycle de vie des données, durées de conservation, purge, archivage</td>
+<td>définitions</td>
+<td>F07 § 8.4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Valeur et monétisation des données (approche critique)</td>
+<td>méthode</td>
+<td>F07 § 8.6 ; annexe 2.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD) : finalités déterminées, traitement ultérieur compatible, minimisation, exactitude, conservation limitée, sécurité, consentement, opposition à la prospection, registre des traitements, en principe</td>
+<td>principe donné en annexe 2.6</td>
+<td><code>rgpd</code> / F15 § 2 et 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="25--le-coût-des-bornes-et-le-contrôle-de-gestion-du-système-dinformation-3-points">2.5 – Le coût des bornes et le contrôle de gestion du système d'information (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance (budgets, indicateurs, tableaux de bord) : <code>3.1.c</code> « Analyse des coûts directs et indirects : TCO, coûts cachés, ROI des projets SI », coût complet annuel par addition de sommes rondes et coûts cachés ; <code>3.1.b</code> « Fondamentaux du contrôle de gestion appliqué aux SI », centres de responsabilité, imputation des coûts du SI par inducteurs, en principe. Limites : aucune analyse d'écarts, aucun calcul actualisé, aucun retour sur investissement chiffré, aucune écriture ; le calcul des coûts de revient relève de l'UE 3.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.5 (parc, coûts suivis, coûts cachés, ventes par borne, budget unique du SI, projet d'extension, positions) ; annexe 2.3 D (10 % des billets vendus sur borne, 50 % en ligne ou sur borne le samedi soir) ; annexe 2.6 (coût complet, centres de responsabilité, imputation et inducteurs) ; annexe 1.1 (dépenses du SI de 2,3 M€, 60 % des billets en ligne ou sur borne visés en 2030, GUICHÈNE reliée aux bornes).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Coût complet défini ; coûts suivis : 200 k€ par an, dont l'achat ramené à 80 k€ par an</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Coûts cachés : 40 k€ chiffrés (30 + 10), soit 240 k€ par an et 6 k€ par borne ; coûts non chiffrés (ventes perdues, temps des projectionnistes)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Ce qu'il faut prendre en compte avant l'extension (usage par borne, cinémas plus petits, GUICHÈNE et l'application, coûts cachés) et avis motivé</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Centres de responsabilité : DSI centre de coûts ou de services, cinémas centres de profit (ou de coûts, si le choix est justifié)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Imputation des coûts du SI par inducteurs (bornes, billets vendus, postes, demandes de support), coûts propres au siège non imputés ; intérêt et réponse à M. LESTOURNEL</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-3</td>
+<td>Indicateur du coût de la vente sur borne complet (formule, source, fréquence, cible, axe)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.5 a) – Le coût complet des quarante bornes et le projet d'extension</em></p>
+<p><strong>Le coût complet</strong> (0,5 pt) d'un équipement réunit ses coûts directs, ses coûts indirects et ses coûts cachés, qui ne figurent dans aucun budget (annexe 2.6 ; F09 § 2 et 3.1). C'est la logique du coût total de possession, ramenée ici à une année.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Composante</th>
+<th>Poste</th>
+<th>k€ par an</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coûts suivis</td>
+<td>achat (400 k€ sur cinq ans)</td>
+<td>80</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>logiciel des bornes</td>
+<td>40</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>maintenance du fabricant</td>
+<td>30</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>papier, terminaux de paiement</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>connexion</td>
+<td>10</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>support de la DSI</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td><strong>sous-total</strong></td>
+<td><strong>200</strong></td>
+</tr>
+<tr class="even">
+<td>Coûts cachés chiffrés (0,5 pt)</td>
+<td>temps des agents d'accueil (environ 2 000 heures)</td>
+<td>30</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>caisses ouvertes en plus pendant les pannes</td>
+<td>10</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>sous-total</strong></td>
+<td><strong>40</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Coût complet</strong></td>
+<td></td>
+<td><strong>240 k€ par an</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Soit <strong>6 k€ par borne et par an</strong>, ou 24 k€ par cinéma équipé de quatre bornes, et environ <strong>0,40 € par billet</strong> vendu sur borne (240 k€ pour environ 620 000 billets). Les coûts cachés chiffrés ajoutent un cinquième aux coûts suivis, et d'autres ne sont pas chiffrés : les ventes perdues quand des spectateurs repartent pendant une panne un soir d'affluence, le temps des projectionnistes-techniciens qui redémarrent les bornes, et l'image donnée par une borne en panne. Les 200 k€ suivis représentent moins d'un dixième des 2,3 M€ du système d'information, mais ils sont aujourd'hui invisibles pour les cinémas.</p>
+<p><strong>Avant d'équiper les huit autres cinémas</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>l'usage réel</strong> : les ventes par borne vont de 5 000 à 30 000 billets par an ; les huit cinémas restants, plus petits, vendraient sans doute peu par borne : quatre bornes par cinéma n'y sont pas justifiées d'office ; au même coût complet par borne, 32 bornes coûteraient près de 200 k€ par an (32 × 6 = 192 k€), pour moins de billets, donc un coût par billet plus élevé ;</li>
+<li><strong>les coûts cachés</strong> croissent avec le parc : aide des agents d'accueil, pannes les soirs d'affluence, support de la DSI (déjà 20 k€ par an pour quarante bornes), redémarrages par les projectionnistes-techniciens, non comptés (annexe 2.5 B) ;</li>
+<li><strong>la cohérence avec « Écrans 2030 » et GUICHÈNE</strong> : l'objectif de 60 % des billets vendus en ligne ou sur borne peut être atteint en partie par l'application et le billet sur téléphone, qui ne demandent pas de matériel dans le cinéma ; les bornes devront en outre être reliées à GUICHÈNE en 2028, adaptation dont le coût n'est pas connu ;</li>
+<li><strong>l'affluence</strong> : les bornes sont utiles là où les files se forment (le samedi soir, la moitié des billets sont vendus en ligne ou sur borne).</li>
+</ul>
+<p><strong>Avis</strong> : ne pas décider l'extension en bloc. Mesurer d'abord l'usage et le coût complet par borne et par cinéma ; attendre la mise en service de GUICHÈNE pour choisir des bornes compatibles ; équiper d'abord les cinémas où les files sont les plus longues, avec deux bornes plutôt que quatre, et reporter des bornes peu utilisées vers ces cinémas ; pousser en parallèle la vente dans l'application.</p>
+<p><em>2.5 b) – Le contrôle de gestion du système d'information</em></p>
+<p><strong>Les centres de responsabilité</strong> (0,5 pt) :</p>
+<ul>
+<li>la <strong>DSI</strong> est un <strong>centre de coûts</strong> (son responsable répond du coût des services qu'elle maîtrise : support, infrastructures, contrats des éditeurs et des fabricants) ; elle peut devenir un <strong>centre de services</strong>, qui « facture » ses services aux cinémas au coût complet ;</li>
+<li>chaque <strong>cinéma</strong> peut être érigé en <strong>centre de profit</strong> : son directeur répondrait de ses recettes (billetterie, confiserie, privatisations) et de ses coûts, avec la limite que la programmation (films, salles, horaires) est décidée au siège (annexe 2.1 A) ; il doit voir aussi les coûts du système d'information qu'il consomme et sur lesquels il agit (nombre de bornes et de postes, usage du support) ;</li>
+<li>le <strong>siège</strong> garde les coûts communs qu'aucun cinéma ne commande (comptabilité, paie, sécurité, projets du réseau).</li>
+</ul>
+<p><strong>L'imputation</strong> (0,5 pt avec l'intérêt) : les coûts du SI sont imputés aux cinémas au moyen d'<strong>inducteurs</strong> simples et compris :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Coût du SI</th>
+<th>Inducteur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>bornes (achat, logiciel, maintenance, consommables)</td>
+<td>nombre de bornes, ou billets vendus sur borne</td>
+</tr>
+<tr class="even">
+<td>billetterie (demain, GUICHÈNE)</td>
+<td>billets vendus</td>
+</tr>
+<tr class="odd">
+<td>postes de travail et terminaux de caisse</td>
+<td>nombre de postes et de terminaux</td>
+</tr>
+<tr class="even">
+<td>support de la DSI</td>
+<td>nombre de demandes de support</td>
+</tr>
+<tr class="odd">
+<td>applications et projets communs du siège</td>
+<td>non imputés, ou répartis par une clé simple (nombre de spectateurs)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'intérêt</strong> : rendre visibles des coûts aujourd'hui « gratuits » pour les cinémas (« les bornes ne coûtent rien à mon cinéma », dit M. PORVELLEC) et responsabiliser leurs demandes ; répondre à M. MAUGENDRE sur le coût d'un billet vendu selon le canal ; éclairer la décision d'extension des bornes et les arbitrages du comité de direction. <strong>Réponse à M. LESTOURNEL</strong> : l'imputation n'est pas une facturation détaillée ; elle se fait une fois par trimestre ou par an, sur des inducteurs tirés automatiquement des outils (nombre de bornes, billets vendus, demandes de support), sans écriture ni négociation, et ne porte que sur les coûts que les cinémas peuvent influencer ; elle protège aussi la DSI, en montrant d'où viennent ses coûts. Aucune analyse d'écarts n'est nécessaire.</p>
+<p><strong>Un indicateur</strong> (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coût complet de la vente sur borne par billet</td>
+<td>(coûts suivis des bornes + coûts cachés estimés) / billets vendus sur borne, par cinéma et pour le réseau</td>
+<td>budget du SI (coûts imputés aux bornes), estimations des directeurs de cinéma (temps d'accueil, caisses ouvertes), billets par canal de la billetterie</td>
+<td>trimestrielle</td>
+<td>maintenu sous 0,40 € malgré une éventuelle extension, puis 0,35 € en 2030, à mesure que la vente sur borne progresse vers l'objectif de 60 % en ligne ou sur borne</td>
+<td>financier</td>
+</tr>
+</tbody>
+</table>
+<p>Un indicateur du taux d'occupation des séances (billets valides / fauteuils offerts, billetterie, hebdomadaire, environ 20 % en 2030 pour 7 millions de spectateurs à offre égale, axe client ou processus) peut compléter le pilotage (valorisé, non exigé).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Coût complet présenté sur cinq ans (1 200 k€), s'il est ramené à l'année ou si le raisonnement reste juste.</li>
+<li>Coûts cachés non chiffrés seulement cités, si les 40 k€ chiffrés sont retenus.</li>
+<li>Avis favorable à une extension limitée et progressive, ou défavorable, s'il est motivé par l'usage, le coût par billet et GUICHÈNE.</li>
+<li>DSI présentée comme centre de services d'emblée, avec une refacturation au coût complet.</li>
+<li>Cinéma traité en centre de coûts, si le choix est justifié par la programmation et les tarifs décidés au siège.</li>
+<li>Indicateur de coût par borne (coût complet / nombre de bornes) ou de part des billets vendus sur borne, s'il porte ses cinq champs.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Coût complet limité au prix d'achat</em> (<code>ET-33</code>) — 400 k€ présentés comme le coût des bornes.</li>
+<li><em>Calcul actualisé ou retour sur investissement chiffré</em> — non demandés.</li>
+<li><em>Analyse d'écarts ou procédure budgétaire détaillée</em> — hors programme de l'UE 5.</li>
+<li><em>Imputation détaillée transformée en facturation ligne à ligne</em> — elle donnerait raison à M. LESTOURNEL.</li>
+<li><em>Indicateur sans cible ni source</em> (<code>ET-18</code>, <code>JUR-A02</code>).</li>
+<li><em>Coût de revient d'un billet calculé selon une méthode de comptabilité de gestion</em> — relève de l'UE 3.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coût complet, coûts cachés, coût total de possession</td>
+<td>définitions et méthode</td>
+<td>F09 § 2 et 3.1 ; annexe 2.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Centres de coûts, de services, de profit ; imputation par inducteurs</td>
+<td>définitions</td>
+<td>F09 § 2 ; annexe 2.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Indicateur à cinq champs</td>
+<td>méthode</td>
+<td>F09 § 4 ; F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
