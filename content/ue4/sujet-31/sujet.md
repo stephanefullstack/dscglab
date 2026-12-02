@@ -61,7 +61,7 @@ Les écritures comptables devront comporter les numéros et les noms des comptes
 
 Le groupe ONDRAVAL conçoit, fabrique et installe du matériel d'irrigation : enrouleurs, rampes et pivots d'arrosage, systèmes de goutte-à-goutte et de filtration, et logiciels de pilotage de l'arrosage, vendus aux agriculteurs, aux maraîchers et aux arboriculteurs en France, en Europe et au Mexique. Sa société de tête, la SA ONDRAVAL, installée à Péronne (Somme), est une société anonyme à conseil d'administration dont les actions sont admises aux négociations sur Euronext Paris ; la famille du fondateur en détient 36 % du capital et 49 % des droits de vote. Le groupe établit ses comptes consolidés selon les normes IFRS adoptées dans l'Union européenne. Il emploie 1 150 salariés et son chiffre d'affaires consolidé s'est élevé à 264 M€ en 2026.
 
-Dans le département, d'autres entités préparent des décisions importantes. À Abbeville, la SA Imprimerie DORSÈNE, qui imprime des étiquettes adhésives pour l'agroalimentaire ainsi que des catalogues et des livres, prépare sa scission au profit de deux imprimeurs de la région, la SAS ADHÉMIS, installée à Ham, dont elle détient 12 % du capital, et la SA PRESSAVAL, installée à Amiens. À Amiens, la SELAS AMBRIANE Biologie exploite un laboratoire de biologie médicale réparti sur onze sites de la Somme ; elle emploie 310 salariés. Aucune de ces entités n'a de lien en capital avec le groupe ONDRAVAL.
+Dans le département, d'autres entités préparent des décisions importantes. À Abbeville, la SA Imprimerie DORSÈNE, qui imprime des étiquettes adhésives pour l'agroalimentaire ainsi que des catalogues et des brochures, prépare sa scission au profit de deux imprimeurs de la région, la SAS ADHÉMIS, installée à Ham, dont elle détient 12 % du capital, et la SA PRESSAVAL, installée à Amiens. À Amiens, la SELAS AMBRIANE Biologie exploite un laboratoire de biologie médicale réparti sur onze sites de la Somme ; elle emploie 310 salariés. Aucune de ces entités n'a de lien en capital avec le groupe ONDRAVAL.
 
 Vous êtes collaborateur ou collaboratrice du cabinet SANTERRE Audit et Conseil, société d'expertise comptable et de commissariat aux comptes installée à Amiens (Somme), avec un bureau à Péronne. Le cabinet, qui n'est commissaire aux comptes d'aucune société du groupe ONDRAVAL, assiste sa direction financière dans l'établissement des comptes consolidés. Il conseille les dirigeants de la SAS ADHÉMIS dans le projet de scission. Il est enfin, depuis l'exercice 2026, le commissaire aux comptes de la SELAS AMBRIANE Biologie, et il vérifie les informations en matière de durabilité qu'elle publie volontairement. Les organisations et les personnes citées sont fictives.
 
@@ -295,9 +295,9 @@ En février 2027, M. Thibaut LECAMBRE, directeur financier de la SA ONDRAVAL, vo
 
 ## DOSSIER 2 – OPÉRATIONS DE RESTRUCTURATION (25 points)
 
-La SA Imprimerie DORSÈNE, société anonyme à conseil d'administration fondée en 1972 par le père de M. Gérard DORSÈNE, son président-directeur général, exerce deux métiers dans deux bâtiments distincts de sa zone d'activité d'Abbeville. Son **atelier d'étiquettes** imprime en flexographie des étiquettes adhésives en rouleaux pour des conserveries, des laiteries et des transformateurs de légumes de la Somme et du Pas-de-Calais ; il emploie 26 salariés. Son **imprimerie de catalogues et de livres** imprime en offset et façonne des catalogues de vente pour des enseignes de jardinage et de bricolage et des livres pour des éditeurs régionaux ; elle emploie 34 salariés. Chaque branche a son responsable, son personnel, ses machines, ses fournisseurs et ses clients ; la comptable et la gestionnaire de paie, communes aux deux branches, sont rattachées par le projet de traité à l'une et à l'autre, au prorata du temps qu'elles leur consacrent.
+La SA Imprimerie DORSÈNE, société anonyme à conseil d'administration fondée par le père de M. Gérard DORSÈNE, son président-directeur général, exerce deux métiers dans deux bâtiments distincts de sa zone d'activité d'Abbeville. Son **atelier d'étiquettes** imprime en flexographie des étiquettes adhésives en rouleaux pour des conserveries, des laiteries et des transformateurs de légumes de la Somme et du Pas-de-Calais ; il emploie 26 salariés. Son **imprimerie de catalogues et de brochures** imprime en offset et façonne des catalogues de vente pour des enseignes de jardinage et de bricolage, ainsi que des brochures et des documents commerciaux pour des entreprises et des collectivités de la région ; elle emploie 34 salariés. Chaque branche a son responsable, son personnel, ses machines, ses fournisseurs et ses clients ; la comptable et la gestionnaire de paie, communes aux deux branches, sont rattachées par le projet de traité à l'une et à l'autre, au prorata du temps qu'elles leur consacrent.
 
-M. DORSÈNE, âgé de 64 ans, n'a pas de successeur dans la famille, et sa sœur, Mme Hélène DORSÈNE, actionnaire, ne travaille pas dans l'entreprise. La famille souhaite quitter la direction de l'imprimerie sans vendre ses deux métiers à la découpe : elle veut que chacun rejoigne un imprimeur de sa spécialité, dont elle deviendrait associée. Depuis 2019, DORSÈNE fait finir par la SAS ADHÉMIS, imprimeur d'étiquettes de Ham, les étiquettes qui demandent un marquage à chaud ou un vernis en relief ; elle a souscrit cette année-là 12 % de son capital, lors de l'augmentation de capital qui a financé la ligne de finition utilisée pour ses commandes. Les dirigeants de DORSÈNE, d'ADHÉMIS et de la SA PRESSAVAL, imprimeur de catalogues et de livres d'Amiens, ont arrêté un projet de traité : DORSÈNE serait scindée le **1er avril 2027**, son atelier d'étiquettes étant transmis à ADHÉMIS et son imprimerie de catalogues et de livres à PRESSAVAL.
+M. DORSÈNE, âgé de 64 ans, n'a pas de successeur dans la famille, et sa sœur, Mme Hélène DORSÈNE, actionnaire, ne travaille pas dans l'entreprise. La famille souhaite quitter la direction de l'imprimerie sans vendre ses deux métiers à la découpe : elle veut que chacun rejoigne un imprimeur de sa spécialité, dont elle deviendrait associée. Depuis 2019, DORSÈNE fait finir par la SAS ADHÉMIS, imprimeur d'étiquettes de Ham, les étiquettes qui demandent un marquage à chaud ou un vernis en relief ; elle a souscrit cette année-là 12 % de son capital, lors de l'augmentation de capital qui a financé la ligne de finition utilisée pour ses commandes. Les dirigeants de DORSÈNE, d'ADHÉMIS et de la SA PRESSAVAL, imprimeur de catalogues et de brochures d'Amiens, ont arrêté un projet de traité : DORSÈNE serait scindée le **1er avril 2027**, son atelier d'étiquettes étant transmis à ADHÉMIS et son imprimerie de catalogues et de brochures à PRESSAVAL.
 
 M. Florent HALVERNE, fondateur et président d'ADHÉMIS, vous demande d'analyser l'opération, de vérifier la rémunération proposée, de répondre à M. Antoine VERMANDE, actionnaire minoritaire de DORSÈNE, et à sa propre proposition sur l'évaluation de la branche, de préparer l'enregistrement de l'opération chez les trois sociétés, et de lui présenter ses conséquences pour ADHÉMIS. Les directions de DORSÈNE et de PRESSAVAL ont transmis au cabinet les données nécessaires. Le droit des sociétés et le droit du travail applicables à l'opération sont hors du champ de la mission.
 
@@ -379,7 +379,7 @@ b) dans les comptes d'ADHÉMIS, la réception de ses propres actions et leur ann
 (1) Actions souscrites en 2019 à 52 € l'une, lors de l'augmentation de capital d'ADHÉMIS qui a financé la ligne de finition utilisée pour les commandes de DORSÈNE. Le projet de traité les affecte à l'atelier d'étiquettes, dont elles garantissent l'approvisionnement.
 (2) Dont 48 000 € dus à ADHÉMIS pour des étiquettes finies en mars 2027 (annexe 2.6).
 
-**Imprimerie de catalogues et de livres (en €)**
+**Imprimerie de catalogues et de brochures (en €)**
 
 | Élément | Brut | Amortissements | Net |
 |---|---:|---:|---:|
@@ -412,7 +412,7 @@ b) dans les comptes d'ADHÉMIS, la réception de ses propres actions et leur ann
 
 ### ANNEXE 2.3 – VALEURS RÉELLES DES ÉLÉMENTS DES DEUX BRANCHES AU 1ER AVRIL 2027
 
-| Élément | Atelier d'étiquettes (€) | Imprimerie de catalogues et de livres (€) |
+| Élément | Atelier d'étiquettes (€) | Imprimerie de catalogues et de brochures (€) |
 |---|---:|---:|
 | Terrain (non amortissable ; aucune cession n'est envisagée) | 90 000 | 110 000 |
 | Bâtiment (construction amortissable) | 420 000 | 530 000 |
@@ -436,7 +436,7 @@ b) dans les comptes d'ADHÉMIS, la réception de ses propres actions et leur ann
 | Élément | Valeur d'échange (€) |
 |---|---:|
 | Atelier d'étiquettes de DORSÈNE, actions ADHÉMIS comprises | 2 250 000 |
-| Imprimerie de catalogues et de livres de DORSÈNE | 1 687 500 |
+| Imprimerie de catalogues et de brochures de DORSÈNE | 1 687 500 |
 | SAS ADHÉMIS (100 % du capital) | 4 800 000 |
 | SA PRESSAVAL (100 % du capital) | 3 600 000 |
 

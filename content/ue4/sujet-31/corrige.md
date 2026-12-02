@@ -745,7 +745,7 @@ L'état présente le résultat net, le total des autres éléments du résultat 
 ### 2.1 Qualification, distinctions et référentiel (2 pts)
 
 **Qualification et modalités (1 pt).** DORSÈNE transmet **l'ensemble de son patrimoine**, réparti en deux branches, à **deux sociétés existantes**, puis disparaît : c'est une **scission** [V C. com. L. 236-18, al. 1 ; PCG art. 710-2, F01 § 1]. Le PCG définit encore la scission par renvoi à l'ancien alinéa 2 de l'art. L. 236-1, qui ne vise plus que la fusion depuis l'ordonnance n° 2023-393 [V F01 § 1 et Corrections du 23/10/2026]. Les règles de la fusion s'appliquent à la scission [V L. 236-19, F01 § 6] :
-- **transmission universelle** : ADHÉMIS reçoit, dans l'état où ils se trouvent le 1er avril 2027, tous les éléments de l'atelier d'étiquettes, y compris les 6 000 actions ADHÉMIS et la dette de 48 000 € envers elle-même ; PRESSAVAL reçoit tous ceux de l'imprimerie de catalogues et de livres ; le résultat du premier trimestre suit l'actif net [V L. 236-3, I, F01 § 1] ;
+- **transmission universelle** : ADHÉMIS reçoit, dans l'état où ils se trouvent le 1er avril 2027, tous les éléments de l'atelier d'étiquettes, y compris les 6 000 actions ADHÉMIS et la dette de 48 000 € envers elle-même ; PRESSAVAL reçoit tous ceux de l'imprimerie de catalogues et de brochures ; le résultat du premier trimestre suit l'actif net [V L. 236-3, I, F01 § 1] ;
 - **dissolution sans liquidation** de DORSÈNE : aucun bien n'est vendu, aucune dette n'est payée par elle, aucun partage n'a lieu ;
 - **rémunération des associés de DORSÈNE** : ADHÉMIS et PRESSAVAL **augmentent leur capital** et remettent les actions nouvelles directement à M. et Mme DORSÈNE et à M. VERMANDE, qui deviennent associés des deux bénéficiaires ; les rompus sont payés par une soulte, limitée à 10 % de la valeur nominale des actions attribuées [V L. 236-18, al. 3, F01 § 4].
 
@@ -758,7 +758,7 @@ L'état présente le résultat net, le total des autres éléments du résultat 
 | Famille DORSÈNE | Associée directe des deux imprimeurs | Associée indirecte, à travers DORSÈNE | Reçoit un boni de liquidation en numéraire et ne garde aucun lien avec les deux métiers |
 | Fiscalité de DORSÈNE | Plus-values en sursis sous le régime de faveur (2.2) | Régime de faveur possible pour des branches complètes | Plus-values de cession imposées |
 
-**Référentiel (0,25 pt).** L'enregistrement dans les comptes individuels des trois sociétés relève du **PCG, livre II, titre VII** (règlement ANC n° 2014-03 modifié), qui fixe les valeurs d'inscription des apports [V art. 710-1 et 720-1, F01 § 1] ; ces règles ne visent pas le calcul de la parité, établi sur les valeurs d'échange [V art. 740-1, F01 § 1].
+**Référentiel (0,25 pt).** L'enregistrement dans les comptes individuels des trois sociétés relève du **PCG** (règlement ANC n° 2014-03 modifié), dont le **titre VII** fixe les valeurs d'inscription des apports [V art. 710-1 et 720-1, F01 § 1] ; ces règles ne visent pas le calcul de la parité, établi sur les valeurs d'échange [V art. 740-1, F01 § 1].
 
 Réponse tolérée : distinction avec la seule cession, si l'apport partiel d'actif est correctement défini dans la qualification. Erreur fréquente : parler de fusion de DORSÈNE dans ADHÉMIS (deux bénéficiaires reçoivent chacune une branche).
 
