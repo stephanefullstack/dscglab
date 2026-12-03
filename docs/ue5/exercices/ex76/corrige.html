@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Aligner le système d'information sur « Parcours 2032 » et conduire ses premiers projets : Centre hospitalier de Bramonde, établissement public de santé sur trois sites : matrice d'alignement et orientations du SI pour le virage ambulatoire, gouvernance du SI avec la communauté médicale et enjeux relationnels, télésurveillance et IA de tri des alertes dans la cartographie applicative des trois sites, exigences techniques, risques et contrôle du plan qualité du logiciel unique de rendez-vous et d'admission, stratégie et gouvernance du partage des connaissances entre soignants</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Aligner le système d'information sur « Parcours 2032 » et conduire ses premiers projets</h1><p class="cas">Centre hospitalier de Bramonde, établissement public de santé sur trois sites : matrice d'alignement et orientations du SI pour le virage ambulatoire, gouvernance du SI avec la communauté médicale et enjeux relationnels, télésurveillance et IA de tri des alertes dans la cartographie applicative des trois sites, exigences techniques, risques et contrôle du plan qualité du logiciel unique de rendez-vous et d'admission, stratégie et gouvernance du partage des connaissances entre soignants</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 alignement stratégique (§ 1, alignement ; § 4, relations entre la DSI, la direction et les métiers ; § 8, pièges), F02 gouvernance et référentiels (§ 1, norme, référentiel et solution ; § 2, gouvernance et management ; § 3, COBIT 2019 ; § 6, comitologie), F03 architecture (§ 2, cartographies ; § 3, interopérabilité ; § 7, pièges), F05 projets (§ 3, cahier des charges ; § 5, risques ; § 6, qualité, recette et maintenance), F06 connaissances (§ 1, tacite et explicite ; § 2.1, architecture fonctionnelle ; § 2.2, gouvernance ; § 2.3, appropriation), F13 intelligence artificielle (§ 1, typologie ; § 3, risques ; § 5, AI Act), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 L'alignement du système d'information sur « Parcours 2032 »</td>
+<td><code>1.1.b</code> Principes d'alignement stratégique SI/métier (modèle SAM, chaîne de valeur, etc.) ; <code>1.1.a</code> Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>1.2 La gouvernance du système d'information</td>
+<td><code>1.2.a</code> Mettre en œuvre une gouvernance des systèmes d'information intégrant les parties prenantes clés, des indicateurs de performance et des critères de durabilité ; <code>1.2.c</code> Enjeux relationnels entre DSI, direction générale et directions métiers</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>1.3 La télésurveillance, l'outil d'IA de tri des alertes et la cartographie des trois sites</td>
+<td><code>1.3.d</code> Fonctionnement et usages des technologies émergentes : blockchain, registres distribués, IA, … ; <code>1.3.b</code> Cartographie applicative et fonctionnelle des SI</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>1.4 Le projet PASSAVIA : cahier des charges, risques et plan qualité</td>
+<td><code>1.5.c</code> Élaboration d'un cahier des charges fonctionnel et technique ; <code>1.5.e</code> Identification et gestion des risques (maintenance, évolutivité, sécurité) ; <code>1.5.f</code> Mise en œuvre et contrôle du plan qualité</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td>1.5 Le partage des connaissances entre les soignants des trois sites</td>
+<td><code>1.6.a</code> Mettre en œuvre une stratégie de gestion des connaissances soutenue par les systèmes d'information, en assurant son pilotage, sa gouvernance et son appropriation organisationnelle ; <code>1.6.c</code> Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs)</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 1 – Aligner le système d'information sur « Parcours 2032 » et conduire ses premiers projets</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (alignement et matrice d'alignement, gouvernance du SI, apprentissage automatique et IA générative, cartographie applicative, cahier des charges, risques et plan qualité, connaissances tacites et explicites) environ 3,5 points (items 1.1 a-1, 1.2 a-1, 1.3 a-1, b-1, 1.4 a-1, c-1, 1.5 a-1, pour la part de définition qu'ils contiennent) ; analyse des annexes et recommandations environ 10,5 points, soit 75 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<p>Aucune réglementation de la santé ni des hôpitaux n'est attendue : les faits relatifs au directoire, à la CME, à la télésurveillance et aux événements indésirables sont donnés par l'énoncé et ne s'analysent pas juridiquement.</p>
+<hr />
+<h3 id="11--lalignement-du-système-dinformation-sur--parcours-2032--3-points">1.1 – L'alignement du système d'information sur « Parcours 2032 » (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.b</code> « Principes d'alignement stratégique SI/métier (modèle SAM, chaîne de valeur, etc.) » ; <code>1.1.a</code> « Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes ». Limite : « Ne pas confondre alignement stratégique et simple adéquation technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (objectifs déclinés en processus, matrice ébauchée, demandes des services), 1.1 (sites, activité, système d'information, « Parcours 2032 ») et 1.7 (alignement stratégique, matrice d'alignement).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Alignement stratégique défini (cohérence permanente et dynamique, non réduite à un choix technique) ; principe de la matrice expliqué (des objectifs aux processus, puis aux applications) et appliqué au cas</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Matrice complétée : gestion des lits reliée aux objectifs 2 et 1, rendez-vous et admission reliés aussi aux objectifs 1 et 2, ruptures rattachées à l'objectif 3, ligne de l'objectif 4 construite</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois constats commentés : objectifs mal servis (objectif 4 sans application, objectif 2 servi par des tableurs), fragmentation (trois applications pour un processus, doubles saisies), matrice construite par la DSI seule à partir des applications</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Trois orientations, chacune reliée à un objectif, à une technologie ou à un usage et aux demandes reprises (0,5 par orientation complète)</td>
+<td>1,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.1 a) – La matrice d'alignement</em></p>
+<p>L'<strong>alignement stratégique</strong> est la mise en cohérence permanente de la stratégie du système d'information avec celle de l'organisation (annexe 1.7 ; F01 § 1). Il est dynamique : l'adoption de « Parcours 2032 » en novembre 2027 oblige à le refaire. Il ne se réduit pas à un choix technique : un logiciel unique de rendez-vous ne vaut que par ce qu'il apporte aux parcours des patients. Une <strong>matrice d'alignement</strong> traduit ce principe en partant de la stratégie : chaque objectif est décliné en processus, puis chaque processus est rapproché des applications qui le soutiennent ; les cases vides montrent les objectifs mal servis, les cases multiples les doublons, les tableurs et les ressaisies les ruptures (0,5 pt).</p>
+<p>La matrice corrigée (en gras, les corrections ; 0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Processus</th>
+<th>Applications actuelles</th>
+<th>Objectif 1</th>
+<th>Objectif 2</th>
+<th>Objectif 3</th>
+<th>Objectif 4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programmation du bloc opératoire</td>
+<td>logiciel du bloc ; tableur de l'unité ambulatoire</td>
+<td>X</td>
+<td></td>
+<td><strong>X</strong> : le programme est saisi deux fois et l'identité ressaisie depuis l'admission</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Rendez-vous et admission</td>
+<td>trois logiciels ; portail de Bramonde</td>
+<td><strong>X</strong> : rendez-vous et préadmission avant l'opération ambulatoire</td>
+<td><strong>X</strong> : enregistrement à l'arrivée aux urgences, admission du patient qui monte dans un lit</td>
+<td>X : trois applications pour un même processus</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Sortie et suivi à domicile</td>
+<td>DOMIVEILLE ; deux dossiers patients ; papier</td>
+<td>X</td>
+<td></td>
+<td><strong>X</strong> : plateforme isolée, comptes rendus ressaisis</td>
+<td><strong>X</strong> : le suivi à domicile évite des déplacements des patients</td>
+</tr>
+<tr class="even">
+<td>Accueil aux urgences</td>
+<td>module urgences du dossier de Bramonde</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Gestion des lits</td>
+<td>un tableur par site</td>
+<td><strong>X</strong> : places de chirurgie ambulatoire et d'hospitalisation à prévoir</td>
+<td><strong>X</strong> : les patients des urgences qui doivent être hospitalisés attendent un lit (demande D2) ; la gestion des lits est l'un des leviers de l'objectif 2</td>
+<td><strong>X</strong> : rupture, aucun lien avec les admissions et les urgences</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><strong>Suivi de l'empreinte environnementale</strong> (énergie des bâtiments, équipements et usages numériques)</td>
+<td><strong>aucune application ; demande D7 non traitée</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>X</strong> : objectif sans application ni donnée</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trois constats</strong> (0,5 pt) :</p>
+<ol type="1">
+<li><strong>Deux objectifs sont mal servis.</strong> L'objectif 4 n'a ni processus, ni application, ni donnée : il ne peut être ni piloté ni mesuré. L'objectif 2 repose en partie sur la gestion des lits (demande D2), que la DSI juge hors de toute stratégie parce qu'elle « n'est qu'un tableur » : un processus utile à la stratégie repose sur trois tableurs tenus par téléphone.</li>
+<li><strong>Le système d'information est fragmenté.</strong> Un même processus est couvert par trois applications (rendez-vous et admission), deux dossiers patients se partagent les sites, la télésurveillance est isolée, le programme du bloc est saisi deux fois : chaque rupture ralentit l'ambulatoire et les urgences et contredit l'objectif 3.</li>
+<li><strong>La matrice est une vue technique, construite par la DSI seule à partir de la liste des applications.</strong> Elle ne met une croix que là où une application existe et ignore les processus que la stratégie rend prioritaires ; ni les médecins, ni les soignants, ni les directions n'y ont contribué, et les demandes des services ne lui sont pas rattachées. C'est l'alignement réduit à l'inventaire des outils (F01 § 8) : la matrice doit être refaite avec les métiers, puis tenue à jour par la gouvernance (question 1.2).</li>
+</ol>
+<p><em>1.1 b) – Trois orientations du système d'information</em></p>
+<p>Trois orientations (0,5 pt chacune, si l'objectif, la technologie ou l'usage, et les demandes reprises sont indiqués) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Orientation</th>
+<th>Objectif servi</th>
+<th>Technologie ou usage à saisir</th>
+<th>Demandes reprises</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Un parcours ambulatoire numérique de bout en bout</strong> : rendez-vous et préadmission en ligne pour les trois sites, rappel la veille et questionnaire le lendemain, programme du bloc relié à l'admission</td>
+<td>objectif 1 (60 % de chirurgie ambulatoire), objectif 3</td>
+<td>portail des patients étendu aux trois sites, messages automatiques sur téléphone, PASSAVIA comme socle unique de l'admission</td>
+<td>D1, D6</td>
+</tr>
+<tr class="even">
+<td><strong>2. Une télésurveillance prête à changer d'échelle</strong> : plateforme reliée à l'admission et aux dossiers patients, ouverte à d'autres maladies chroniques et aux patients de Lisseval et de Châtelvigne, tri des alertes assisté par l'apprentissage automatique, sous contrôle des infirmières</td>
+<td>objectif 1 (1 500 patients suivis), objectif 3</td>
+<td>objets connectés au domicile ; IA de tri des alertes (question 1.3)</td>
+<td>D3</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Une gestion des lits en temps réel pour les trois sites</strong> : lits occupés et libres mis à jour par les admissions et les sorties, visibles par les urgences et les cadres de santé</td>
+<td>objectif 2 (durée de passage réduite d'un tiers), objectif 3</td>
+<td>tableau de bord partagé en temps réel, alimenté automatiquement au lieu du téléphone</td>
+<td>D2</td>
+</tr>
+</tbody>
+</table>
+<p>Les demandes D4, D5, D7 et D8 ne sont pas écartées : elles passent par les règles d'arbitrage de la question 1.2, qui les situent au regard de « Parcours 2032 » (D7 sert l'objectif 4). Priorité : l'orientation 1 repose sur PASSAVIA, déjà en recette ; l'orientation 3 répond à l'objectif le moins outillé.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Référence au modèle d'alignement stratégique (Henderson et Venkatraman, 1993), en lisant la matrice comme une perspective d'exécution de la stratégie, si elle sert l'analyse et ne remplace pas la matrice.</li>
+<li>Croix discutées autrement si elles sont justifiées par l'annexe 1.2 A (rendez-vous et admission reliés à l'objectif 4 par la prise de rendez-vous en ligne qui évite des déplacements).</li>
+<li>Orientation tournée vers la <strong>mesure de l'empreinte environnementale</strong> (objectif 4, demande D7 et inventaire des équipements numériques), ou vers <strong>un dossier patient unique</strong> (objectif 3), à la place de l'une des trois.</li>
+<li>Matrice présentée sous la forme d'une liste des corrections, si chaque correction est justifiée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Alignement réduit au remplacement des logiciels</em> ou à la convergence technique des deux dossiers patients (<code>JUR-G02</code> ; ET-06).</li>
+<li><em>Matrice recopiée sans correction ni commentaire</em> (<code>JUR-T03</code> analyser, ne pas décrire ; <code>JUR-T08</code> exploiter toutes les annexes).</li>
+<li><em>Orientations sans objectif ni demande des services, ou chiffrées</em> (<code>JUR-T07</code> répondre à la seule question posée).</li>
+<li><em>Développement sur le financement de l'hôpital ou la réglementation de la télésurveillance</em> — non demandé.</li>
+<li><em>Schéma directeur ou portefeuille de projets construits</em> (ET-07) — non demandés.</li>
+<li><em>Analyse des causes de la durée de passage aux urgences</em> — non demandée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alignement stratégique</td>
+<td>cohérence permanente et dynamique ; erreur de l'adéquation technique</td>
+<td>F01 § 1 et § 8 ; ET-06</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Matrice d'alignement</td>
+<td>objectifs, processus, applications ; doublons et ruptures</td>
+<td>F01 § 1 et § 7 ; F03 § 2</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--la-gouvernance-du-système-dinformation-3-points">1.2 – La gouvernance du système d'information (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.a</code> « Mettre en œuvre une gouvernance des systèmes d'information intégrant les parties prenantes clés, des indicateurs de performance et des critères de durabilité » ; <code>1.2.c</code> « Enjeux relationnels entre DSI, direction générale et directions métiers ». Limite : « Le pilotage ESG est à comprendre dans une logique d'indicateurs intégrés, non isolés. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (note de la responsable de la DSI, témoignages), 1.1 (gouvernance de l'établissement, effectif, DSI, organigramme), 1.2 (demandes des services) et 1.7 (gouvernance du SI, COBIT 2019).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Gouvernance du SI définie (évaluer, orienter, surveiller ; distincte du management) ; instances associant la direction, la communauté médicale, les soignants des trois sites et la DSI, avec composition, fréquence et rôle</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Règles d'arbitrage des demandes : guichet unique, critères reliés à « Parcours 2032 », niveaux de décision, aucun achat sans la DSI, réponse motivée</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe) et un critère de durabilité intégré à la grille d'arbitrage</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Trois tensions tirées des témoignages, chacune avec un levier (0,5 par tension analysée avec son levier)</td>
+<td>1,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.2 a) – Une gouvernance du système d'information pour les trois sites</em></p>
+<p>La <strong>gouvernance du système d'information</strong> est l'ensemble des instances, des règles et des responsabilités par lesquelles la direction <strong>évalue</strong> les besoins, <strong>oriente</strong> les choix et <strong>surveille</strong> la performance et les risques du système d'information ; le <strong>management</strong> exécute ces choix (annexe 1.7 ; F02 § 2). COBIT 2019, référentiel de l'ISACA et non une norme, distingue ainsi gouvernance et management (F02 § 1 et § 3). Au Centre hospitalier de Bramonde, cette gouvernance n'existe pas : aucune instance commune depuis la fusion, 140 demandes reçues en 2027 par trois canaux sans être enregistrées, deux applications achetées hors de la DSI, aucun indicateur.</p>
+<p><strong>Les instances</strong> (0,5 pt ; F02 § 6) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance</th>
+<th>Composition</th>
+<th>Fréquence</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Comité stratégique du numérique</strong></td>
+<td>M. MARQUENOT (président) ; Dr LOUSTRÉAC, président de la CME ; Mme GARDEBOSC, directrice des soins ; Mme FONTAREUIL, directrice des finances ; vous-même (rapporteur) ; Mme VAURAGNE, responsable de la DSI ; un cadre de santé de chaque site</td>
+<td>semestrielle ; compte rendu au directoire</td>
+<td>relier le système d'information à « Parcours 2032 », valider les orientations et la matrice d'alignement, arbitrer les projets importants ou communs aux trois sites, suivre les indicateurs</td>
+</tr>
+<tr class="even">
+<td><strong>Comité d'arbitrage des demandes</strong></td>
+<td>vous-même (président) ; Mme VAURAGNE ; un médecin référent du SI désigné par la CME ; un cadre de santé de Bramonde, de Lisseval et de Châtelvigne ; un représentant des finances</td>
+<td>mensuelle, à distance pour éviter les déplacements</td>
+<td>examiner toutes les demandes enregistrées, appliquer la grille, accepter, reporter ou refuser, et répondre à chaque demandeur</td>
+</tr>
+<tr class="odd">
+<td><strong>Réseau des référents</strong></td>
+<td>un référent médical et un référent soignant par grand secteur et par site ; les correspondants de la DSI à Lisseval et à Châtelvigne</td>
+<td>réunion trimestrielle ; échanges continus</td>
+<td>faire remonter et préciser les besoins, participer aux cahiers des charges et aux recettes, relayer les décisions</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les règles d'arbitrage</strong> (0,5 pt) :</p>
+<ol type="1">
+<li><strong>Un guichet unique</strong> : toute demande d'application ou d'évolution est saisie dans un formulaire et enregistrée ; le dépannage reste au support. Fin du « premier qui appelle est servi ».</li>
+<li><strong>Une grille de critères connue de tous</strong> : contribution à un objectif de « Parcours 2032 » ; bénéfice pour les patients et la sécurité des soins ; nombre de sites concernés ; risques (sécurité, données des patients) ; charge de la DSI et coût en ordre de grandeur ; critère de durabilité (ci-dessous).</li>
+<li><strong>Des niveaux de décision</strong> : petites évolutions décidées par la DSI ; demandes ordinaires par le comité d'arbitrage ; projets importants ou communs aux trois sites par le comité stratégique.</li>
+<li><strong>Aucun achat d'application sans avis de la DSI</strong> : la direction des finances et celle des achats ne paient aucun abonnement sans cet avis ; les deux applications achetées en 2027 sont examinées et régularisées ou remplacées.</li>
+<li><strong>Une réponse motivée dans un délai annoncé</strong> et des décisions publiées, pour que chaque site voie où en sont ses demandes.</li>
+</ol>
+<p><strong>Deux indicateurs</strong> (0,5 pt avec le critère de durabilité) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Délai moyen de réponse aux demandes</td>
+<td>somme des durées entre l'enregistrement et la décision communiquée au demandeur / nombre de demandes décidées</td>
+<td>outil d'enregistrement des demandes de la DSI</td>
+<td>mensuelle</td>
+<td>30 jours au plus</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td>Taux de satisfaction des utilisateurs, par site</td>
+<td>utilisateurs satisfaits ou très satisfaits du système d'information / répondants × 100, calculé pour chaque site</td>
+<td>enquête auprès des agents des trois sites</td>
+<td>semestrielle</td>
+<td>70 % au moins dans chacun des trois sites</td>
+<td>client</td>
+</tr>
+</tbody>
+</table>
+<p>Le premier mesure la fin de l'arbitrage « au premier appel » ; le second, calculé site par site, rend visible le sentiment que « tout se décide à Bramonde ».</p>
+<p><strong>Le critère de durabilité</strong> : toute demande est évaluée, dans la grille d'arbitrage, sur son <strong>impact environnemental</strong>, en privilégiant la réutilisation d'une application déjà en place plutôt qu'un nouvel outil, des équipements dont on prévoit une longue durée d'usage et des déplacements évités entre les sites. Il est intégré aux autres critères, non suivi à part (limite du programme), et sert l'objectif 4 de « Parcours 2032 ».</p>
+<p><em>1.2 b) – Trois tensions et leurs leviers</em></p>
+<p>Trois tensions (0,5 pt chacune, avec son levier ; F01 § 4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Tension</th>
+<th>Ce que montrent les annexes</th>
+<th>Levier</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. La DSI et les médecins et soignants</strong></td>
+<td>les médecins « ne sont jamais consultés » et découvrent les logiciels à la formation ou à la recette ; les soignants veulent « avoir leur mot à dire » ; faute de réponse, deux services ont acheté seuls une application ; la DSI se sent réduite à un « guichet de dépannage »</td>
+<td>associer la communauté médicale et les soignants dès l'expression des besoins : médecin référent du SI désigné par la CME, référents soignants, utilisateurs clés des trois sites dans chaque projet ; la DSI passe d'une logique de fournisseur à une logique de partenaire</td>
+</tr>
+<tr class="even">
+<td><strong>2. Le site de Bramonde et ceux de Lisseval et de Châtelvigne</strong></td>
+<td>« tout se décide à Bramonde » ; demandes de Lisseval sans réponse pendant des mois ; un correspondant seul à Châtelvigne, sans remplaçant ; outils et intranet issus de l'ancien hôpital de Bramonde</td>
+<td>représenter chaque site dans les instances ; publier les demandes et les décisions par site ; organiser le remplacement des correspondants et leur rattachement effectif à la DSI ; suivre la satisfaction site par site</td>
+</tr>
+<tr class="odd">
+<td><strong>3. La DSI et la direction</strong></td>
+<td>la DSI n'est jamais invitée au directoire ; la direction des finances finance « ce qui arrive à échéance » ; la DSI passe 60 % de son temps à l'exploitation et mène vingt projets dont la moitié en retard : elle est vue comme « un poste de dépenses »</td>
+<td>relier chaque dépense à un objectif de « Parcours 2032 » dans le comité stratégique, où siègent le directeur et la directrice des finances ; limiter le nombre de projets menés en même temps pour en terminer davantage ; rendre compte au directoire par les indicateurs</td>
+</tr>
+</tbody>
+</table>
+<p>Conclusion : ces tensions viennent moins des personnes que de l'absence de règles communes après la fusion ; la gouvernance proposée les traite en donnant une place à chacun et en rendant les arbitrages visibles.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Deux instances au lieu de trois, si la communauté médicale et les soignants des trois sites y siègent et si l'arbitrage des demandes est confié à l'une d'elles.</li>
+<li>Critère de durabilité social (accessibilité des outils aux patients âgés et aux personnes handicapées, inclusion numérique) à la place du critère environnemental, s'il est intégré à la grille.</li>
+<li>Indicateurs admis s'ils sont complets et reliés aux constats : part des demandes enregistrées passées par le guichet unique (axe gouvernance) ; part des projets en cours rattachés à un objectif de « Parcours 2032 » (axe gouvernance).</li>
+<li>Référence aux relations DSI « fournisseur » et DSI « partenaire », ou au modèle « évaluer, diriger, surveiller » de COBIT 2019, en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gouvernance confondue avec l'organisation de la DSI</em> ou avec un choix de modèle centralisé ou fédéral (F01 § 4 ; F02 § 8) — la question porte sur les instances et les règles.</li>
+<li><em>Instances sans les médecins ni les sites de Lisseval et de Châtelvigne</em> (<code>JUR-G05</code> analyser les déséquilibres organisationnels et recommander de façon réaliste ; <code>JUR-T08</code>).</li>
+<li><em>Indicateurs génériques ou incomplets</em> (ET-18 ; <code>JUR-A02</code>) ; <em>critère de durabilité isolé de la grille</em> (limite du programme 1.2).</li>
+<li><em>Analyse des attributions légales de la CME ou du directoire, droit de la fonction publique</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>COBIT 2019 présenté comme une norme ou un logiciel</em> (ET-01 ; <code>JUR-S06</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance et management du SI</td>
+<td>évaluer, orienter, surveiller ; comitologie</td>
+<td>F02 § 2 et § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>COBIT 2019 (ISACA)</td>
+<td>référentiel de gouvernance et de management, en principe</td>
+<td><code>cobit_2019</code> / F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>Relations entre la DSI, la direction et les métiers</td>
+<td>DSI fournisseur ou partenaire, correspondants</td>
+<td>F01 § 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--la-télésurveillance-loutil-dia-de-tri-des-alertes-et-la-cartographie-des-trois-sites-3-points">1.3 – La télésurveillance, l'outil d'IA de tri des alertes et la cartographie des trois sites (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des SI : <code>1.3.d</code> « Fonctionnement et usages des technologies émergentes : blockchain, registres distribués, IA, … » ; <code>1.3.b</code> « Cartographie applicative et fonctionnelle des SI ». Limites : « L'usage de l'IA doit notamment être analysé dans ses effets métiers et non uniquement comme outil technique. » « Ne pas réduire l'urbanisation à une vision strictement technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (projet pilote, outil de tri, cartographie), 1.1 (activité, système d'information, « Parcours 2032 ») et 1.7 (apprentissage automatique et IA générative, AI Act, RGPD, cartographie applicative).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Apprentissage automatique distingué de l'IA générative ; fonctionnement de la télésurveillance (objets, transmission, plateforme, seuils fixés par le médecin, infirmières, cardiologue, compte rendu) et usages</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Fonctionnement et usage de l'outil de tri (apprentissage sur l'historique des alertes et des décisions, score, trois classes, priorisation face à la hausse des alertes)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois limites du dispositif tirées de l'annexe (erreur de tri et contrôle humain, biais d'apprentissage, données des patients, organisation, couverture et usage par les patients, dépendance, ressaisie)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Cartographie applicative définie ; plateforme et outil de tri situés, flux à créer (identité depuis l'admission, comptes rendus vers les dossiers patients)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Trois défauts de la cartographie, chacun avec sa correction (1 pt pour trois défauts corrigés, 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.3 a) – La télésurveillance et l'outil de tri des alertes</em></p>
+<p>L'<strong>apprentissage automatique</strong> produit, à partir de données passées, un modèle qui prédit, classe ou attribue un score à un cas nouveau ; l'<strong>IA générative</strong>, l'une de ses familles, produit des contenus nouveaux (textes, images) en langage naturel (annexe 1.7 ; F13 § 1). L'outil de DOMIVEILLE relève de la première : il classe des alertes, il ne rédige rien.</p>
+<p><strong>Le fonctionnement de la télésurveillance</strong> : une balance et un tensiomètre connectés au domicile mesurent chaque matin le poids et la tension ; un boîtier transmet les mesures par le réseau mobile à la plateforme de DOMIVEILLE, utilisée par navigateur ; la plateforme compare chaque mesure aux <strong>seuils fixés par le cardiologue</strong> pour chaque patient et affiche une alerte en cas de dépassement ou d'absence de mesure (ce déclenchement repose sur des règles, pas sur de l'IA) ; deux infirmières de coordination appellent le patient, vérifient et préviennent le cardiologue ; un compte rendu mensuel est ressaisi dans le dossier patient. <strong>Usages</strong> : suivre à domicile, après une hospitalisation, des patients atteints d'une maladie chronique, repérer tôt une dégradation et intervenir avant un retour aux urgences ; c'est le second volet de l'objectif 1 (400 patients, 1 500 visés), et il évite des déplacements (objectif 4) (0,5 pt).</p>
+<p><strong>L'outil de tri</strong> : un modèle d'apprentissage <strong>supervisé</strong> a été entraîné sur les alertes de 2026 et de 2027 et sur la décision prise par les infirmières pour chacune ; il attribue à chaque nouvelle alerte un score et la classe « à traiter en priorité », « à vérifier » ou « probablement non pertinente ». Son usage est de <strong>prioriser</strong> : environ deux alertes sur trois sont non pertinentes (environ 800 sur 1 200 par mois) et le volume passerait à environ 4 500 alertes par mois avec 1 500 patients, pour deux infirmières qui ne travaillent qu'en semaine et en journée ; l'outil oriente leur temps vers les alertes graves. Il change le métier des infirmières, qui passent du traitement de chaque alerte à la supervision d'un tri (0,5 pt).</p>
+<p><strong>Trois limites</strong> (0,5 pt) :</p>
+<ol type="1">
+<li><strong>L'erreur de tri et la responsabilité</strong> : une vraie alerte classée « probablement non pertinente » peut retarder une prise en charge (« qui en répond ? »). L'outil doit rester une aide : aucune alerte n'est écartée sans contrôle humain (les alertes classées non pertinentes restent visibles et sont vérifiées, au moins par sondage), les erreurs sont suivies et le personnel est formé ; l'AI Act, en principe, fonde ses obligations sur le niveau de risque du système et impose depuis le 2 février 2025 un niveau suffisant de maîtrise de l'IA aux organisations qui l'utilisent (annexe 1.7).</li>
+<li><strong>Le biais d'apprentissage</strong> : le modèle n'a appris que sur 400 patients cardiaques, presque tous suivis à Bramonde ; il n'est pas valable, sans nouvel apprentissage et sans mesure de ses erreurs, pour des patients diabétiques ou pour les patients âgés de Châtelvigne, alors que « Parcours 2032 » étend la télésurveillance à d'autres maladies chroniques.</li>
+<li><strong>Les données des patients</strong> : DOMIVEILLE veut réutiliser les données des patients de l'hôpital pour d'autres clients ; les données de santé bénéficient d'une protection renforcée par le RGPD et l'hôpital, qui détermine les finalités du traitement, en reste responsable ; DOMIVEILLE, qui agit sur ses instructions, ne peut pas réutiliser ces données pour un produit vendu à d'autres clients : l'hôpital refuse en l'état cette réutilisation et l'exclut par écrit, en principe (annexe 1.7 ; F13 § 3). Aucune analyse juridique n'est attendue.</li>
+</ol>
+<p><em>1.3 b) – La place de la télésurveillance dans la cartographie</em></p>
+<p>La <strong>cartographie applicative</strong> représente les applications, leurs domaines et les flux qui les relient ; elle fait apparaître doublons, ressaisies, applications isolées et flux manquants, et se complète d'une vue des processus et des fonctions (annexe 1.7 ; F03 § 2). La plateforme DOMIVEILLE se situe dans le domaine du <strong>parcours du patient</strong>, entre l'accueil (admission) et les soins (dossiers patients) ; l'outil de tri en est un <strong>module</strong>, interne à la plateforme. Aujourd'hui, elle n'a qu'un flux entrant, les mesures des objets connectés. Flux à créer (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Flux</th>
+<th>De → vers</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Inscription du patient</td>
+<td>logiciel d'admission (PASSAVIA demain) → plateforme</td>
+<td>identité du patient et inscription au suivi, sans saisie à la main</td>
+</tr>
+<tr class="even">
+<td>Comptes rendus et alertes traitées</td>
+<td>plateforme → dossier patient du site (puis dossier unique)</td>
+<td>compte rendu de suivi, alertes et décisions, sans ressaisie</td>
+</tr>
+<tr class="odd">
+<td>Seuils et prescription du suivi</td>
+<td>dossier patient → plateforme</td>
+<td>seuils fixés par le cardiologue, mis à jour à chaque consultation</td>
+</tr>
+<tr class="even">
+<td>Mesures</td>
+<td>objets connectés → plateforme → module de tri</td>
+<td>flux existant ; les décisions des infirmières reviennent au module, pour en mesurer les erreurs</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trois défauts de la cartographie et leurs corrections</strong> (1 pt) :</p>
+<ol type="1">
+<li><strong>Des doublons</strong> : trois logiciels de rendez-vous et d'admission sans échange (un patient venu dans deux sites y est créé deux fois) et deux dossiers patients. Correction : une seule application de rendez-vous et d'admission (PASSAVIA) pour les trois sites, source des admissions pour les autres applications ; l'organisation des identités des patients n'est pas à développer ici.</li>
+<li><strong>Des ruptures et des flux manquants</strong> : résultats du laboratoire envoyés par messagerie au dossier de Lisseval et Châtelvigne puis classés à la main, programme du bloc ressaisi, gestion des lits sans lien avec les admissions et les urgences, télésurveillance isolée. Correction : des échanges automatisés passant par une zone d'échange commune plutôt que des liens au cas par cas, en commençant par ceux qui servent l'ambulatoire et les urgences (F03 § 3).</li>
+<li><strong>Une cartographie incomplète et sans responsable</strong> : tableurs et applications achetées par les services absents ou inconnus, flux de la pharmacie non décrits, équipements biomédicaux reliés au réseau hors champ, aucune vue des processus ni des fonctions, personne pour la tenir à jour. Correction : inventaire complet, vues des processus et des fonctions reliées à la matrice d'alignement, un responsable de la cartographie à la DSI et une mise à jour à chaque projet validé par la gouvernance.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Cartographie présentée sous forme de schéma (boîtes et flèches légendées), si les flux à créer y figurent.</li>
+<li>Autres limites tirées de l'annexe : alertes du week-end traitées le lundi (organisation), patients en zone mal couverte ou gênés par les objets connectés, dépendance à une jeune entreprise (pérennité, réversibilité), comptes rendus ressaisis.</li>
+<li>Défaut relatif aux applications de gestion, communes mais non reliées au reste, s'il est justifié.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Outil de tri présenté comme une IA générative</em> (ET-09) ou <em>IA décrite comme un outil technique sans ses effets sur le travail des infirmières</em> (limite du programme 1.3 ; ET-19 opportunités sans risques).</li>
+<li><em>Classement juridique du système au regard de l'AI Act, réglementation de la télésurveillance ou expertise médicale</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Cartographie réduite à une liste de serveurs</em> (ET-20 ; <code>JUR-G07</code>) ; <em>schéma sans légende ni commentaire</em> (<code>JUR-T10</code>).</li>
+<li><em>Pilotage de la télésurveillance par des indicateurs</em> — non demandé.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Apprentissage automatique et IA générative</td>
+<td>typologie, apprentissage supervisé, effets métiers</td>
+<td>F13 § 1 et § 2 ; ET-09</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2024/1689 (AI Act), modifié par le règlement (UE) 2026/1744</td>
+<td>approche par les risques, maîtrise de l'IA depuis le 02/02/2025, en principe</td>
+<td><code>ai_act</code>, <code>omnibus_numerique_ia</code> / F13 § 5</td>
+<td>en vigueur ; application échelonnée [V]</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD)</td>
+<td>données de santé protégées ; responsable du traitement, en principe</td>
+<td><code>rgpd</code> / F13 § 3</td>
+<td>en vigueur depuis le 25/05/2018 [V]</td>
+</tr>
+<tr class="even">
+<td>Cartographie applicative, interopérabilité</td>
+<td>doublons, ruptures, zone d'échange</td>
+<td>F03 § 2 et § 3 ; ET-20</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--le-projet-passavia--cahier-des-charges-risques-et-plan-qualité-25-points">1.4 – Le projet PASSAVIA : cahier des charges, risques et plan qualité (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de SI : <code>1.5.c</code> « Élaboration d'un cahier des charges fonctionnel et technique » ; <code>1.5.e</code> « Identification et gestion des risques (maintenance, évolutivité, sécurité) » ; <code>1.5.f</code> « Mise en œuvre et contrôle du plan qualité ». Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (fiche du projet, cahier des charges, registre des risques, plan qualité, constats de la recette), 1.1 (sites, activité, système d'information) et 1.7 (cahier des charges, risques, plan qualité et recette, ISO 9001, RGPD).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Besoins fonctionnels et exigences techniques distingués ; quatre exigences techniques manquantes, chacune justifiée par un fait du cas</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Risque de maintenance et risque d'évolutivité tirés du cas, chacun avec une mesure</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Risque de sécurité tiré du cas, avec une mesure ; registre limité aux délais relevé</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>c-1</td>
+<td>Plan qualité défini ; application appréciée au regard de chaque engagement (revues, anomalies, cahier de recette, évolutions, critères d'acceptation non atteints)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c-2</td>
+<td>Trois actions correctives réalistes et reliées aux constats</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.4 a) – Quatre exigences techniques manquantes</em></p>
+<p>Le cahier des charges exprime les <strong>besoins fonctionnels</strong> (ce que le logiciel doit faire) et les <strong>exigences techniques</strong> (les conditions dans lesquelles il doit le faire), chacune vérifiable par un critère de recette (annexe 1.7 ; F05 § 3). Celui de PASSAVIA consacre 42 pages aux premiers et une page aux secondes. Quatre exigences manquantes (0,5 pt pour quatre exigences justifiées) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Exigence</th>
+<th>Pourquoi elle est nécessaire au Centre hospitalier de Bramonde</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Disponibilité et délais de rétablissement</strong></td>
+<td>les urgences enregistrent des patients jour et nuit (48 000 passages par an) : l'admission ne peut pas s'interrompre ; il faut un engagement de disponibilité, des interventions de maintenance hors des heures de forte activité et des délais de rétablissement</td>
+</tr>
+<tr class="even">
+<td><strong>Temps de réponse et montée en charge</strong></td>
+<td>l'objectif est « un accueil plus rapide » ; 210 000 consultations externes et trois sites connectés en même temps : temps de réponse maximal par opération et nombre d'utilisateurs simultanés à tenir</td>
+</tr>
+<tr class="odd">
+<td><strong>Reprise des données</strong></td>
+<td>les identités, les rendez-vous à venir et les historiques des trois logiciels actuels doivent être repris : contenu à reprendre, règles de transformation, contrôles et essais de reprise avant la bascule</td>
+</tr>
+<tr class="even">
+<td><strong>Interfaces</strong></td>
+<td>PASSAVIA doit alimenter les deux dossiers patients, le bloc, la gestion des lits, la plateforme de télésurveillance et le portail des patients ; le cahier des charges n'en cite aucune</td>
+</tr>
+<tr class="odd">
+<td><strong>Sécurité</strong></td>
+<td>données de santé (RGPD, en principe) : comptes individuels, habilitations par profil et par site, traçabilité des accès, sauvegardes, conditions d'accès à distance de l'éditeur</td>
+</tr>
+<tr class="even">
+<td><strong>Accès des patients et évolutivité</strong></td>
+<td>prise de rendez-vous en ligne pour les trois sites (demande D6 et objectif 1), absente de la version installée ; capacité à suivre « Parcours 2032 » (dossier patient unique à terme)</td>
+</tr>
+</tbody>
+</table>
+<p><em>1.4 b) – Trois risques du projet et leurs mesures</em></p>
+<p>Un risque se cote en probabilité et en impact, puis se traite et se suit (F05 § 5). Le registre du projet ne contient que des risques de délai, traités par des « relances de l'éditeur » : il ignore la maintenance, l'évolutivité et la sécurité.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque</th>
+<th>Ce qui le révèle</th>
+<th>Mesure de traitement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Maintenance</strong> : chaque nouvelle version de PASSAVIA peut dégrader les 35 développements spécifiques ; la maintenance corrective et évolutive dépend de l'éditeur et d'un seul agent de la DSI</td>
+<td>35 développements pour garder les habitudes des sites ; deux versions par an ; M. SORBÈZE seul à connaître le produit</td>
+<td>réduire les développements spécifiques en harmonisant les pratiques d'accueil des trois sites ; tests de non-régression à chaque version ; un second agent de la DSI formé et une documentation du paramétrage</td>
+</tr>
+<tr class="even">
+<td><strong>Évolutivité</strong> : le logiciel pourrait ne pas suivre « Parcours 2032 »</td>
+<td>version sans prise de rendez-vous en ligne ; interfaces non prévues avec la télésurveillance et un futur dossier patient unique ; hausse attendue de l'ambulatoire et du suivi à domicile</td>
+<td>obtenir de l'éditeur sa feuille de route ; inclure le module de rendez-vous en ligne et les interfaces dans le périmètre ; vérifier la montée en charge avant la mise en service</td>
+</tr>
+<tr class="odd">
+<td><strong>Sécurité</strong> : fuite ou usage non tracé des données de santé</td>
+<td>recette sur une copie complète des données réelles des patients de Bramonde ; identifiant partagé par les testeurs ; connexion à distance de l'éditeur</td>
+<td>recette sur des données rendues anonymes ou fictives ; comptes nominatifs ; accès à distance de l'éditeur ouvert à la demande et tracé</td>
+</tr>
+</tbody>
+</table>
+<p>(0,5 pt pour les risques de maintenance et d'évolutivité avec leurs mesures ; 0,5 pt pour le risque de sécurité avec sa mesure et la critique du registre.)</p>
+<p><em>1.4 c) – L'application du plan qualité et trois actions correctives</em></p>
+<p>Le <strong>plan qualité</strong> d'un projet fixe l'organisation, les revues, le plan de tests, les critères d'acceptation et la gestion des anomalies et des changements, pour maîtriser la qualité du livrable ; il s'inscrit dans la logique de management de la qualité d'ISO 9001 (6e édition, 2026), citée en principe (annexe 1.7 ; F05 § 6). Celui de PASSAVIA est bien conçu, mais il n'est pas appliqué (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Engagement du plan qualité</th>
+<th>Constat de la recette</th>
+<th>Appréciation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Revue à chaque jalon, procès-verbal signé</td>
+<td>jalon de décembre 2027 franchi sans revue ; comité de pilotage absent depuis septembre 2027</td>
+<td>non appliqué : personne n'a décidé de passer à la recette</td>
+</tr>
+<tr class="even">
+<td>Gestion des anomalies</td>
+<td>7 anomalies bloquantes sur 12 sans responsable depuis plus de trois semaines ; anomalies signalées par courriel sans être enregistrées</td>
+<td>non appliquée : le suivi est incomplet</td>
+</tr>
+<tr class="odd">
+<td>Cahier de recette par site</td>
+<td>300 cas de test pour Bramonde, 20 pour Lisseval, aucun pour Châtelvigne ; utilisateurs clés tous de Bramonde</td>
+<td>partiellement appliqué : deux sites sur trois ne sont pas testés</td>
+</tr>
+<tr class="even">
+<td>Procédure des demandes d'évolution</td>
+<td>25 demandes hors procédure, 10 développées, qui modifient des écrans déjà testés</td>
+<td>contournée : les tests déjà faits ne valent plus</td>
+</tr>
+<tr class="odd">
+<td>Critères d'acceptation</td>
+<td>12 anomalies bloquantes (cible : aucune) ; 85 % de cas réussis (cible : 95 %)</td>
+<td>non atteints : la recette ne peut pas être prononcée</td>
+</tr>
+</tbody>
+</table>
+<p>Conclusion : maintenir la mise en service de juin 2028 sans corriger ces écarts ferait entrer à l'accueil des patients un logiciel non conforme.</p>
+<p><strong>Trois actions correctives</strong> (0,5 pt) :</p>
+<ol type="1">
+<li><strong>Réunir sans délai le comité de pilotage</strong>, présidé par M. MARQUENOT : revue du jalon franchi, rétablissement des revues, décision de mise en service subordonnée aux critères d'acceptation.</li>
+<li><strong>Reprendre la gestion des anomalies</strong> : toutes enregistrées dans l'outil de suivi, un responsable et une date pour chaque anomalie bloquante, un point hebdomadaire avec ORLÉVANCE Informatique.</li>
+<li><strong>Compléter la recette et geler les évolutions</strong> : cahiers de recette de Lisseval et de Châtelvigne écrits et joués avec leurs utilisateurs clés (agendas à plusieurs professionnels de Châtelvigne), nouveaux tests des écrans modifiés ; aucune évolution acceptée par l'éditeur sans décision du comité de pilotage.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres exigences techniques justifiées par le cas : exploitabilité (supervision, sauvegardes), réversibilité, accessibilité des écrans.</li>
+<li>Mise en service par site décalée (Bramonde d'abord, si ses critères sont atteints) au lieu d'un report global, si la décision revient au comité de pilotage.</li>
+<li>Risque de reprise des données ou de conduite du changement cité en plus des trois risques demandés.</li>
+<li>Référence au cycle de la recette (procès-verbal avec ou sans réserves) ou à la maintenance corrective, évolutive et adaptative.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Exigences techniques confondues avec des besoins fonctionnels</em> (une fonction de plus) ou <em>non justifiées par le cas</em> (<code>JUR-T01</code> ; <code>JUR-T08</code>).</li>
+<li><em>Risques génériques sans mesure</em> (<code>JUR-P02</code> risques et facteurs clés de succès dans le contexte) ; <em>risques limités au délai</em>, comme le registre du projet.</li>
+<li><em>Nouveau plan qualité rédigé au lieu d'apprécier son application</em> (<code>JUR-T07</code>) ; <em>diagnostic sans lien avec les constats</em> (<code>JUR-P03</code> diagnostiquer les erreurs de gestion de projet par étapes).</li>
+<li><em>Planning, chiffrage, procédure de choix d'un autre éditeur ou analyse du contrat</em> — non demandés.</li>
+<li><em>ISO 9001 présentée comme une méthode de projet ou un logiciel</em> (ET-01).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cahier des charges fonctionnel et technique</td>
+<td>besoins, exigences, critères de recette</td>
+<td>F05 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Risques du projet</td>
+<td>probabilité, impact, traitement ; maintenance, évolutivité, sécurité</td>
+<td>F05 § 5 et § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Plan qualité, recette, anomalies</td>
+<td>revues, plan de tests, critères d'acceptation, changements</td>
+<td>F05 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ISO 9001 — Systèmes de management de la qualité — Exigences, 6e édition (2026)</td>
+<td>norme de management de la qualité, en principe</td>
+<td><code>iso_9001_2026</code> / F05 § 6</td>
+<td>en vigueur [S]</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD)</td>
+<td>données de santé protégées, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur depuis le 25/05/2018 [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--le-partage-des-connaissances-entre-les-soignants-des-trois-sites-25-points">1.5 – Le partage des connaissances entre les soignants des trois sites (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du SI : <code>1.6.a</code> « Mettre en œuvre une stratégie de gestion des connaissances soutenue par les systèmes d'information, en assurant son pilotage, sa gouvernance et son appropriation organisationnelle » ; <code>1.6.c</code> « Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs) ». Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le pilotage nécessite une approche systémique : outils, processus, culture. » « Le lien avec la gestion des compétences (RH) est complémentaire mais distinct. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (constats et témoignages), 1.1 (sites, effectif, soignants, système d'information) et 1.7 (gestion des connaissances).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Connaissances tacites et explicites distinguées et illustrées par le cas (protocoles, retours d'expérience, savoir-faire des soignants expérimentés)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Stratégie : objectifs et connaissances visées en priorité, reliés aux constats de l'annexe 1.6</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Dispositif soutenu par le SI (base commune des protocoles, partage des retours d'expérience, intranet et GED repensés pour les trois sites, transmission du savoir-faire) et conditions d'appropriation</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Quatre rôles et leurs responsabilités, avec une règle de mise à jour (la DSI, en soutien, peut remplacer l'un des quatre rôles ; quatre rôles avec leurs responsabilités suffisent)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe), reliés aux objectifs</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.5 a) – Une stratégie de partage des connaissances</em></p>
+<p>Les <strong>connaissances explicites</strong> sont formalisées et transmissibles : les près de 700 protocoles de soins, les analyses d'événements indésirables. Les <strong>connaissances tacites</strong> sont incorporées dans les personnes : ce que l'infirmière de Bramonde a « appris des anciennes, au lit du patient » (annexe 1.7 ; F06 § 1). Au Centre hospitalier de Bramonde, les connaissances explicites existent mais sont dispersées, en double ou triple version, et non revues pour 40 % d'entre elles ; les enseignements des 900 événements indésirables de 2027 restent dans chaque service (la même cause de chute découverte six mois plus tard dans un autre site) ; le savoir-faire tacite ne se transmet que de personne à personne ; et environ 150 infirmiers recrutés par an et une trentaine d'intérimaires par semaine arrivent sans repères (0,5 pt).</p>
+<p><strong>Objectifs et connaissances visées en priorité</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>un protocole par sujet pour tout l'hôpital</strong>, validé une fois et tenu à jour, en commençant par les sujets les plus fréquents ou les plus sensibles (prévention des chutes, surveillance d'une perfusion, préparation avant une opération, accueil d'un patient âgé) ;</li>
+<li><strong>des retours d'expérience partagés entre services et sites</strong> : chaque analyse d'événement indésirable produit un enseignement court, diffusé aux unités concernées ;</li>
+<li><strong>des repères immédiats pour les nouveaux venus et les intérimaires</strong> : où trouver les consignes, quelles différences entre les sites ;</li>
+<li><strong>la transmission du savoir-faire des soignants expérimentés</strong>.</li>
+</ul>
+<p><strong>Le dispositif, soutenu par le système d'information</strong> (0,5 pt avec l'appropriation ; F06 § 2.1) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Fonction</th>
+<th>Pratiques et outils</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Harmoniser et valider</td>
+<td>groupes de travail par sujet, réunissant des infirmiers des trois sites et un médecin, qui fusionnent les versions en un protocole commun ; validation unique, comme le demande le président de la CME</td>
+</tr>
+<tr class="even">
+<td>Stocker et organiser</td>
+<td>une <strong>base commune des protocoles</strong> dans la GED : une version en vigueur par sujet, classée par thème et non plus par service de l'ancien hôpital de Bramonde, avec son auteur, son valideur et sa date de révision ; retrait des classeurs et des anciennes versions</td>
+</tr>
+<tr class="odd">
+<td>Diffuser et rechercher</td>
+<td>l'<strong>intranet</strong>, réorganisé pour les trois sites, devient la porte d'entrée unique, avec un moteur de recherche, accessible depuis tous les postes des unités, jour et nuit ; lien direct depuis le poste de soins</td>
+</tr>
+<tr class="even">
+<td>Partager les retours d'expérience</td>
+<td>une fiche courte (événement, cause, mesure prise) publiée dans un espace commun après chaque analyse ; une revue mensuelle entre les cadres de santé des trois sites, à distance</td>
+</tr>
+<tr class="odd">
+<td>Transmettre le tacite</td>
+<td>binômes entre soignants expérimentés et nouveaux venus, courtes démonstrations filmées au lit du patient ; un tiers rédige ce que l'expert montre</td>
+</tr>
+<tr class="even">
+<td>Accueillir</td>
+<td>un parcours « premiers repères » pour chaque nouvel infirmier et chaque intérimaire : protocoles essentiels, différences entre les sites</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les conditions d'appropriation</strong> : des contenus courts et utiles tout de suite (la nuit, le bon protocole en une recherche) ; du temps prévu pour les groupes de travail ; la reconnaissance des auteurs ; l'exemple des cadres de santé et des médecins ; de premiers résultats rapides sur un sujet visible, comme les chutes (F06 § 2.3).</p>
+<p><em>1.5 b) – La gouvernance du dispositif</em></p>
+<p><strong>Quatre rôles et leurs responsabilités</strong> (0,5 pt ; F06 § 2.2) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rôle</th>
+<th>Titulaire</th>
+<th>Responsabilités</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Sponsor</strong></td>
+<td>Mme GARDEBOSC, directrice des soins, avec le Dr LOUSTRÉAC pour la communauté médicale</td>
+<td>fixe les priorités, donne le temps et les moyens, arbitre entre les sites</td>
+</tr>
+<tr class="even">
+<td><strong>Responsable du dispositif</strong></td>
+<td>un cadre de santé chargé de mission auprès de la directrice des soins, avec la cellule qualité</td>
+<td>anime les groupes de travail et la revue des retours d'expérience, tient le calendrier des révisions, suit les indicateurs</td>
+</tr>
+<tr class="odd">
+<td><strong>Référents de sujet</strong></td>
+<td>un binôme infirmier et médecin par sujet, issus de sites différents</td>
+<td>rédigent et mettent à jour le protocole commun ; le médecin le valide ; chaque protocole a un propriétaire nommé</td>
+</tr>
+<tr class="even">
+<td><strong>Cadres de santé des unités</strong></td>
+<td>les cadres de santé des trois sites</td>
+<td>font utiliser la base, publient les retours d'expérience de leur unité, signalent les protocoles à revoir</td>
+</tr>
+<tr class="odd">
+<td><strong>DSI</strong> (rôle de soutien)</td>
+<td>Mme VAURAGNE</td>
+<td>GED, intranet, accès depuis tous les postes, moteur de recherche</td>
+</tr>
+</tbody>
+</table>
+<p>Règle de mise à jour : chaque protocole est revu au moins tous les trois ans ou après un événement indésirable qui le met en cause ; une version périmée est retirée.</p>
+<p><strong>Deux indicateurs</strong> (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Part des protocoles communs à jour</td>
+<td>protocoles communs validés et revus depuis moins de trois ans / protocoles en usage × 100</td>
+<td>base commune des protocoles (dates de validation et de révision)</td>
+<td>trimestrielle</td>
+<td>80 % à la fin de 2028, 100 % à la fin de 2029</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td>Part des retours d'expérience partagés</td>
+<td>analyses d'événements indésirables publiées dans l'espace commun / analyses d'événements indésirables réalisées × 100</td>
+<td>espace commun des retours d'expérience et recensement de la cellule qualité</td>
+<td>trimestrielle</td>
+<td>90 % au moins</td>
+<td>apprentissage</td>
+</tr>
+</tbody>
+</table>
+<p>Le premier mesure la fin des versions multiples et périmées ; le second, la circulation des enseignements entre services et sites.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Référence au modèle SECI (Nonaka et Takeuchi) en appui, si elle ne remplace pas la stratégie demandée.</li>
+<li>Communauté de pratique des soignants par spécialité, entre les trois sites, comme pratique principale.</li>
+<li>Assistant de recherche par IA générative sur la base des protocoles, en principe, avec validation des contenus et sans données des patients.</li>
+<li>Indicateurs admis s'ils sont complets et reliés aux objectifs : délai entre l'analyse d'un événement indésirable et la publication de son enseignement (axe processus) ; part des nouveaux infirmiers et intérimaires ayant suivi le parcours « premiers repères » (axe apprentissage).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à la numérisation des classeurs dans la GED</em> (ET-21 ; limite du programme).</li>
+<li><em>Liste d'outils sans stratégie ni lien avec les constats de l'annexe 1.6</em> (<code>JUR-T01</code> ; <code>JUR-T08</code>).</li>
+<li><em>Rôles sans responsabilités ni règle de mise à jour ; indicateurs incomplets</em> (ET-18 ; <code>JUR-A02</code>).</li>
+<li><em>Développement sur la gestion des compétences, la formation des infirmiers ou la réglementation de la qualité des soins</em> (<code>JUR-T07</code>) — non demandés ; <em>produits du marché nommés</em>.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Connaissances tacites et explicites</td>
+<td>distinction appliquée au cas</td>
+<td>F06 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Dispositif de gestion des connaissances</td>
+<td>fonctions, GED, intranet, retours d'expérience</td>
+<td>F06 § 2.1 et § 3 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Gouvernance du dispositif</td>
+<td>rôles, règles de mise à jour, indicateurs</td>
+<td>F06 § 2.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Appropriation</td>
+<td>culture, temps, reconnaissance, intégration au travail</td>
+<td>F06 § 2.3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

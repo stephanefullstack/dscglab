@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aligner le système d'information sur « Parcours 2032 » et conduire ses premiers projets : Centre hospitalier de Bramonde, établissement public de santé sur trois sites : matrice d'alignement et orientations du SI pour le virage ambulatoire, gouvernance du SI avec la communauté médicale et enjeux relationnels, télésurveillance et IA de tri des alertes dans la cartographie applicative des trois sites, exigences techniques, risques et contrôle du plan qualité du logiciel unique de rendez-vous et d'admission, stratégie et gouvernance du partage des connaissances entre soignants</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Aligner le système d'information sur « Parcours 2032 » et conduire ses premiers projets</h1><p class="cas">Centre hospitalier de Bramonde, établissement public de santé sur trois sites : matrice d'alignement et orientations du SI pour le virage ambulatoire, gouvernance du SI avec la communauté médicale et enjeux relationnels, télésurveillance et IA de tri des alertes dans la cartographie applicative des trois sites, exigences techniques, risques et contrôle du plan qualité du logiciel unique de rendez-vous et d'admission, stratégie et gouvernance du partage des connaissances entre soignants</p><p><strong>DOSSIER 1 – ALIGNER LE SYSTÈME D'INFORMATION SUR « PARCOURS 2032 » ET CONDUIRE SES PREMIERS PROJETS (14 points)</strong></p>
+<p>Durée conseillée : 1 h 03 (14 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 26, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en février 2028. Le Centre hospitalier de Bramonde est un établissement public de santé né le 1er janvier 2025 de la fusion de trois hôpitaux d'un département rural du Sud-Ouest. Il dessert un bassin de 260 000 habitants sur trois sites : Bramonde (urgences, chirurgie, maternité, imagerie, laboratoire), Lisseval (médecine et soins de suite) et Châtelvigne (médecine gériatrique et consultations). Il compte 620 lits et places et emploie 2 000 agents, dont 260 médecins. En 2026, il a enregistré 48 000 passages aux urgences, 41 000 séjours et 210 000 consultations externes, pour 185 M€ de produits. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le projet d'établissement « Parcours 2032 », adopté en novembre 2027, fixe quatre objectifs. Le premier est le virage ambulatoire : opérer 60 % des patients de chirurgie sans nuit d'hospitalisation, contre 45 % en 2026, et suivre à domicile, par télésurveillance, 1 500 patients atteints de maladies chroniques, contre 400 dans le projet pilote lancé en 2026. Le deuxième est de réduire d'un tiers la durée moyenne de passage aux urgences. Le troisième est de doter les trois sites d'un système d'information unique et sûr. Le quatrième est de réduire l'empreinte environnementale de l'hôpital, y compris celle de son numérique. Le système d'information porte encore la trace de la fusion : deux dossiers patients informatisés, trois logiciels de rendez-vous et d'admission, de nombreux tableurs et des équipements biomédicaux reliés au réseau sans inventaire complet.</p>
+<p>Vous êtes directeur (directrice) adjoint(e) chargé(e) du numérique et des parcours des patients du Centre hospitalier de Bramonde depuis septembre 2027, membre de l'équipe de direction, et vous avez autorité sur la direction des systèmes d'information. Vous rendez compte au directeur de l'établissement, M. Laurent MARQUENOT. Il vous demande trois travaux : aligner le système d'information sur « Parcours 2032 » et conduire ses premiers projets (dossier 1) ; organiser, analyser et gouverner les données des patients, et piloter la télésurveillance (dossier 2) ; auditer, sécuriser et rendre plus responsable le système d'information de l'hôpital (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-du-centre-hospitalier-de-bramonde-et-chiffres-clés">ANNEXE 1.1 – Présentation du Centre hospitalier de Bramonde et chiffres clés</h3>
+<p>Le Centre hospitalier de Bramonde est un établissement public de santé né le 1er janvier 2025 de la fusion du centre hospitalier de Bramonde, de l'hôpital de Lisseval et de l'hôpital de Châtelvigne, trois villes d'un département rural du Sud-Ouest, distantes de 30 à 45 minutes de route. Il dessert un bassin de 260 000 habitants. L'exercice coïncide avec l'année civile : l'exercice 2026 est le dernier exercice clos.</p>
+<p><strong>Les trois sites</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Site</th>
+<th>Activités</th>
+<th>Lits et places</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bramonde (site principal)</td>
+<td>urgences, chirurgie (dont une unité de chirurgie ambulatoire), maternité, imagerie, laboratoire, pharmacie centrale ; direction de l'établissement et direction des systèmes d'information</td>
+<td>330</td>
+</tr>
+<tr class="even">
+<td>Lisseval</td>
+<td>médecine, soins de suite et de réadaptation</td>
+<td>170</td>
+</tr>
+<tr class="odd">
+<td>Châtelvigne</td>
+<td>médecine gériatrique, consultations</td>
+<td>120</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>620</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le statut et la gouvernance</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance</th>
+<th>Composition et rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Directeur de l'établissement</td>
+<td>M. Laurent MARQUENOT ; il dirige l'établissement et préside le directoire</td>
+</tr>
+<tr class="even">
+<td>Directoire</td>
+<td>le directeur, qui le préside, le président de la commission médicale d'établissement, qui en est le vice-président, des membres de l'équipe de direction et des médecins ; il a préparé « Parcours 2032 »</td>
+</tr>
+<tr class="odd">
+<td>Commission médicale d'établissement (CME)</td>
+<td>elle représente les 260 médecins de l'établissement ; son président est le Dr Bertrand LOUSTRÉAC, médecin anesthésiste à Bramonde</td>
+</tr>
+<tr class="even">
+<td>Équipe de direction</td>
+<td>le directeur et six directeurs (directrices) adjoint(e)s, chargé(e)s des finances, des ressources humaines, des soins (coordination des soins infirmiers), des achats et de la logistique, des travaux et de l'ingénierie biomédicale, et du numérique et des parcours des patients</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'activité en 2026</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lits et places</td>
+<td>620</td>
+</tr>
+<tr class="even">
+<td>Passages aux urgences (site de Bramonde seulement)</td>
+<td>48 000</td>
+</tr>
+<tr class="odd">
+<td>Séjours (hospitalisation complète et ambulatoire)</td>
+<td>41 000</td>
+</tr>
+<tr class="even">
+<td>Consultations externes</td>
+<td>210 000</td>
+</tr>
+<tr class="odd">
+<td>Naissances</td>
+<td>1 400</td>
+</tr>
+<tr class="even">
+<td>Patients de chirurgie opérés en ambulatoire (sans nuit d'hospitalisation)</td>
+<td>45 %</td>
+</tr>
+<tr class="odd">
+<td>Patients suivis à domicile par télésurveillance</td>
+<td>400 patients atteints d'insuffisance cardiaque, dans le projet pilote lancé en 2026</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les ressources en 2026</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Produits</td>
+<td>185 M€, dont environ 80 % versés par l'assurance maladie</td>
+</tr>
+<tr class="even">
+<td>Dépenses du système d'information</td>
+<td>3,7 M€, soit environ 2 % des produits</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'effectif au 31/12/2026 (2 000 agents)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Catégorie</th>
+<th>Effectif</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Médecins</td>
+<td>260</td>
+</tr>
+<tr class="even">
+<td>Soignants (infirmiers, aides-soignants, sages-femmes)</td>
+<td>environ 1 100</td>
+</tr>
+<tr class="odd">
+<td>Fonctions médico-techniques, administratives, techniques et logistiques</td>
+<td>environ 640, dont la direction des systèmes d'information (DSI) : 24 agents, installés à Bramonde, avec un correspondant à Lisseval et un à Châtelvigne</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li><strong>Dossiers patients</strong> : deux dossiers patients informatisés d'éditeurs différents, l'un à Bramonde, l'autre partagé par Lisseval et Châtelvigne.</li>
+<li><strong>Accueil des patients</strong> : trois logiciels de rendez-vous et d'admission, un par site ; un portail des patients limité à la prise de rendez-vous à Bramonde.</li>
+<li><strong>Plateaux techniques</strong> : logiciels du laboratoire, de l'imagerie (archivage et diffusion des images), de la pharmacie et du bloc opératoire, communs depuis 2025 ou propres à Bramonde.</li>
+<li><strong>Télésurveillance</strong> : une plateforme de la jeune entreprise DOMIVEILLE, utilisée dans le projet pilote.</li>
+<li><strong>Équipements biomédicaux</strong> : environ 4 800, dont 900 reliés au réseau (pompes à perfusion, moniteurs, appareils d'imagerie), sans inventaire complet.</li>
+<li><strong>Gestion</strong> : gestion financière, paie et gestion du temps communes depuis 2026 ; messagerie et bureautique ; de nombreux tableurs.</li>
+<li><strong>Parc et infrastructures</strong> : 2 300 postes de travail et terminaux ; deux salles informatiques, à Bramonde et à Lisseval.</li>
+<li><strong>Projet en cours</strong> : un logiciel unique de rendez-vous et d'admission pour les trois sites, PASSAVIA, de l'éditeur ORLÉVANCE Informatique, en recette au début de 2028.</li>
+</ul>
+<p><strong>Le projet d'établissement « Parcours 2032 » (novembre 2027)</strong></p>
+<ol type="1">
+<li>Le virage ambulatoire : 60 % des patients de chirurgie opérés en ambulatoire d'ici 2032, contre 45 % en 2026 ; 1 500 patients atteints de maladies chroniques suivis à domicile par télésurveillance, contre 400.</li>
+<li>La durée moyenne de passage aux urgences réduite d'un tiers.</li>
+<li>Un système d'information unique et sûr pour les trois sites.</li>
+<li>L'empreinte environnementale de l'hôpital et de son numérique réduite.</li>
+</ol>
+<p><strong>Organigramme simplifié (février 2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Rattachement</th>
+<th>Fonction</th>
+<th>Titulaire</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>—</td>
+<td>direction de l'établissement</td>
+<td>M. Laurent MARQUENOT, directeur</td>
+</tr>
+<tr class="even">
+<td>Directeur</td>
+<td>direction des finances</td>
+<td>Mme Isabelle FONTAREUIL</td>
+</tr>
+<tr class="odd">
+<td>Directeur</td>
+<td>direction des ressources humaines</td>
+<td>M. Didier LAMBERTÈS</td>
+</tr>
+<tr class="even">
+<td>Directeur</td>
+<td>direction des soins (coordination des soins infirmiers)</td>
+<td>Mme Nathalie GARDEBOSC, directrice des soins ; sous son autorité fonctionnelle, les cadres de santé des trois sites</td>
+</tr>
+<tr class="odd">
+<td>Directeur</td>
+<td>direction des achats et de la logistique</td>
+<td>M. Thierry BALZANÈS</td>
+</tr>
+<tr class="even">
+<td>Directeur</td>
+<td>direction des travaux et de l'ingénierie biomédicale</td>
+<td>M. Olivier PRADELIS</td>
+</tr>
+<tr class="odd">
+<td>Directeur</td>
+<td>direction du numérique et des parcours des patients</td>
+<td>vous, depuis septembre 2027 ; sous votre autorité, la DSI (24 agents), dirigée par Mme Corinne VAURAGNE, responsable de la DSI</td>
+</tr>
+<tr class="even">
+<td>—</td>
+<td>commission médicale d'établissement</td>
+<td>Dr Bertrand LOUSTRÉAC, président, vice-président du directoire</td>
+</tr>
+</tbody>
+</table>
+<h3 id="annexe-12---parcours-2032--et-le-système-dinformation-extraits-du-projet-détablissement-matrice-ébauchée-par-la-dsi-et-demandes-des-services-décembre-2027">ANNEXE 1.2 – « Parcours 2032 » et le système d'information (extraits du projet d'établissement, matrice ébauchée par la DSI et demandes des services, décembre 2027)</h3>
+<p><strong>A. Les objectifs déclinés en processus (extraits du projet d'établissement)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Objectif</th>
+<th>Ce que le projet d'établissement en attend</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Virage ambulatoire</td>
+<td>des patients de chirurgie programmés plus tôt et mieux préparés : rendez-vous et préadmission avant l'opération, appel la veille, sortie le soir même, appel le lendemain ; le suivi à domicile par télésurveillance étendu de l'insuffisance cardiaque à d'autres maladies chroniques et aux patients de Lisseval et de Châtelvigne</td>
+</tr>
+<tr class="even">
+<td>2. Urgences</td>
+<td>une durée moyenne de passage réduite d'un tiers : des patients accueillis, pris en charge puis orientés (retour à domicile ou hospitalisation) plus vite</td>
+</tr>
+<tr class="odd">
+<td>3. Système d'information unique et sûr</td>
+<td>un seul logiciel de rendez-vous et d'admission, puis, à terme, un seul dossier patient pour les trois sites ; des informations qui suivent le patient d'un site à l'autre</td>
+</tr>
+<tr class="even">
+<td>4. Empreinte environnementale</td>
+<td>moins de déplacements des patients et des agents entre les sites, des bâtiments et un numérique plus sobres</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. La matrice ébauchée par la DSI</strong></p>
+<p>Mme Corinne VAURAGNE a rempli seule cette matrice en décembre 2027, à partir de la liste des applications. Une croix indique que, selon la DSI, le processus contribue à l'objectif.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Processus</th>
+<th>Applications actuelles</th>
+<th>Objectif 1 Ambulatoire et domicile</th>
+<th>Objectif 2 Urgences</th>
+<th>Objectif 3 SI unique et sûr</th>
+<th>Objectif 4 Empreinte</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programmation du bloc opératoire</td>
+<td>logiciel du bloc (Bramonde) ; tableur de l'unité de chirurgie ambulatoire, où le programme est saisi une seconde fois</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Rendez-vous et admission</td>
+<td>trois logiciels de rendez-vous et d'admission, un par site ; portail des patients (Bramonde, rendez-vous seulement)</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Sortie et suivi à domicile</td>
+<td>plateforme de télésurveillance DOMIVEILLE ; courrier de sortie rédigé dans chacun des deux dossiers patients ; appels de la veille et du lendemain notés sur papier</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Accueil aux urgences</td>
+<td>module urgences du dossier patient de Bramonde</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Gestion des lits</td>
+<td>un tableur par site, mis à jour par téléphone par les cadres de santé</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>—</td>
+<td>aucune application</td>
+<td></td>
+<td></td>
+<td></td>
+<td>aucune donnée</td>
+</tr>
+</tbody>
+</table>
+<p>Note de la DSI : « La colonne de l'objectif 4 reste vide : nous ne savons pas ce que consomme notre numérique. La gestion des lits n'est reliée à aucun objectif : ce n'est qu'un tableur. »</p>
+<p><strong>C. Les demandes des services reçues par la DSI en 2027 (liste sans ordre de priorité)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>N°</th>
+<th>Demandeur</th>
+<th>Demande</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>D1</td>
+<td>unité de chirurgie ambulatoire</td>
+<td>envoyer automatiquement aux patients un message de rappel la veille de l'opération et un questionnaire le lendemain</td>
+</tr>
+<tr class="even">
+<td>D2</td>
+<td>service des urgences</td>
+<td>un écran qui montre en temps réel les patients en attente d'un lit et les lits disponibles dans les trois sites</td>
+</tr>
+<tr class="odd">
+<td>D3</td>
+<td>cardiologie</td>
+<td>relier la plateforme de télésurveillance aux deux dossiers patients</td>
+</tr>
+<tr class="even">
+<td>D4</td>
+<td>direction des finances</td>
+<td>remplacer les tableurs de suivi des contrats de maintenance</td>
+</tr>
+<tr class="odd">
+<td>D5</td>
+<td>maternité</td>
+<td>une application de préparation à la naissance pour les futures mères</td>
+</tr>
+<tr class="even">
+<td>D6</td>
+<td>imagerie</td>
+<td>permettre aux patients de prendre en ligne leurs rendez-vous d'examen, quel que soit le site</td>
+</tr>
+<tr class="odd">
+<td>D7</td>
+<td>direction des travaux</td>
+<td>des compteurs connectés pour suivre la consommation d'énergie des bâtiments</td>
+</tr>
+<tr class="even">
+<td>D8</td>
+<td>direction des ressources humaines</td>
+<td>une application de gestion des remplacements des soignants</td>
+</tr>
+</tbody>
+</table>
+<h3 id="annexe-13--la-gouvernance-du-système-dinformation-après-la-fusion-note-de-mme-corinne-vauragne-responsable-de-la-dsi-et-témoignages-janvier-2028">ANNEXE 1.3 – La gouvernance du système d'information après la fusion (note de Mme Corinne VAURAGNE, responsable de la DSI, et témoignages, janvier 2028)</h3>
+<p><strong>A. Note de la responsable de la DSI</strong></p>
+<ul>
+<li><strong>Les instances</strong> : depuis la fusion, aucune instance commune ne traite du système d'information. L'ancien comité informatique de l'hôpital de Bramonde ne se réunit plus depuis 2024 ; Lisseval et Châtelvigne n'en avaient pas. La DSI n'est jamais invitée au directoire.</li>
+<li><strong>Les demandes</strong> : en 2027, la DSI a reçu 140 demandes de nouvelles applications ou d'évolutions : 55 par les chefs de service, par courriel ou en réunion, 35 par la direction des finances, souvent à l'échéance d'un contrat, et 50 par appel direct d'un médecin ou d'un cadre de santé à un technicien. Aucune n'est enregistrée ni classée ; « le premier qui appelle est servi ».</li>
+<li><strong>La charge</strong> : la DSI consacre environ 60 % de son temps à l'exploitation et au dépannage ; vingt projets sont menés en même temps, dont la moitié est en retard. Les correspondants de Lisseval et de Châtelvigne travaillent seuls.</li>
+<li><strong>Les achats hors DSI</strong> : en 2027, deux services ont acheté seuls une application en ligne, par abonnement : le service de soins de suite et de réadaptation de Lisseval, pour suivre sur tablette les exercices des patients, et la maternité, pour échanger des messages avec les futures mères. La DSI l'a appris lors d'une panne.</li>
+<li><strong>Le pilotage</strong> : aucun indicateur n'est suivi, ni délai de traitement des demandes, ni satisfaction des utilisateurs ; les choix d'applications et d'équipements ne tiennent compte d'aucun critère environnemental ni social.</li>
+</ul>
+<p><strong>B. Témoignages</strong></p>
+<ul>
+<li><strong>Dr Bertrand LOUSTRÉAC, président de la CME</strong> : « Les médecins ne sont jamais consultés. On nous impose des logiciels pensés pour l'administration, et nous découvrons les écrans le jour de la formation. Le logiciel unique de rendez-vous, je l'ai découvert à la recette. »</li>
+<li><strong>Mme Martine TRESCALÈNE, cadre de santé à Lisseval</strong> : « Tout se décide à Bramonde. Nos demandes attendent des mois sans réponse ; alors le service de réadaptation a acheté son application. »</li>
+<li><strong>M. Éric TAURIGNAC, cadre de santé à Châtelvigne</strong> : « Notre correspondant informatique est seul pour tout le site. Quand il est en congé, nous appelons Bramonde, qui nous dit de patienter. »</li>
+<li><strong>Mme Isabelle FONTAREUIL, directrice des finances</strong> : « Je finance ce qui arrive à échéance. Personne ne me dit ce qui sert le projet d'établissement et ce qui peut attendre. »</li>
+<li><strong>Mme Nathalie GARDEBOSC, directrice des soins</strong> : « Les soignants utilisent le système d'information jour et nuit, dans les trois sites. Ils doivent avoir leur mot à dire, et pas seulement à Bramonde. »</li>
+<li><strong>Mme Corinne VAURAGNE</strong> : « Nous sommes débordés et on nous reproche tout. Les services nous voient comme un guichet de dépannage, la direction comme un poste de dépenses. »</li>
+</ul>
+<h3 id="annexe-14--la-télésurveillance-et-la-cartographie-des-trois-sites-présentation-du-dr-claire-salvedène-cardiologue-référente-du-projet-pilote-et-cartographie-établie-par-la-dsi-janvier-2028">ANNEXE 1.4 – La télésurveillance et la cartographie des trois sites (présentation du Dr Claire SALVEDÈNE, cardiologue référente du projet pilote, et cartographie établie par la DSI, janvier 2028)</h3>
+<p><strong>A. Le projet pilote de télésurveillance</strong></p>
+<ul>
+<li><strong>Les patients</strong> : depuis 2026, 400 patients atteints d'insuffisance cardiaque, presque tous suivis par les cardiologues de Bramonde, sont surveillés à domicile après une hospitalisation.</li>
+<li><strong>Le fonctionnement</strong> : chaque patient dispose d'une balance et d'un tensiomètre connectés. Chaque matin, ses mesures sont transmises, par un petit boîtier relié au réseau de téléphonie mobile, à la plateforme de la jeune entreprise DOMIVEILLE, utilisée par navigateur. Le cardiologue fixe pour chaque patient des seuils d'alerte (prise de poids rapide, tension trop haute ou trop basse). Quand une mesure dépasse un seuil, ou quand aucune mesure n'arrive, la plateforme affiche une alerte.</li>
+<li><strong>Le traitement des alertes</strong> : deux infirmières de coordination, à Bramonde, traitent les alertes du lundi au vendredi, de 8 h à 18 h : elles appellent le patient, vérifient la mesure et préviennent le cardiologue si nécessaire. Les alertes du week-end sont traitées le lundi.</li>
+<li><strong>Les volumes</strong> : environ 1 200 alertes par mois, dont environ deux sur trois se révèlent non pertinentes (balance mal posée, mesure oubliée, boîtier débranché). À organisation constante, 1 500 patients produiraient environ 4 500 alertes par mois.</li>
+<li><strong>Le dossier patient</strong> : la plateforme n'est reliée à aucun des deux dossiers patients. Les patients y sont inscrits à la main ; chaque mois, les infirmières ressaisissent un compte rendu de suivi dans le dossier patient du site concerné.</li>
+<li><strong>Les limites signalées</strong> : une trentaine de patients habitent des zones mal couvertes par le réseau mobile ; plusieurs patients âgés ont renoncé, gênés par les objets connectés.</li>
+</ul>
+<p><strong>B. L'outil d'IA de tri des alertes proposé par DOMIVEILLE</strong></p>
+<ul>
+<li>DOMIVEILLE propose un module complémentaire fondé sur l'apprentissage automatique. Le modèle a été entraîné sur les alertes de 2026 et de 2027 et sur les décisions prises par les infirmières pour chacune d'elles. Pour toute nouvelle alerte, il calcule un score et la classe en « à traiter en priorité », « à vérifier » ou « probablement non pertinente ».</li>
+<li>DOMIVEILLE annonce que « plus de la moitié des alertes non pertinentes pourraient être écartées sans intervention humaine ». Elle souhaite utiliser les données des patients de l'hôpital pour améliorer son modèle et le proposer à d'autres clients.</li>
+<li><strong>Mme Sandrine OUSTRIAC, infirmière de coordination</strong> : « Si l'outil écarte une vraie alerte, qui en répond ? Et il n'a appris que sur nos patients cardiaques : que fera-t-il avec des patients diabétiques ? »</li>
+</ul>
+<p><strong>C. La cartographie applicative simplifiée (DSI, janvier 2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Application</th>
+<th>Domaine</th>
+<th>Sites</th>
+<th>Flux existants</th>
+<th>Remarques de la DSI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Trois logiciels de rendez-vous et d'admission</td>
+<td>accueil des patients</td>
+<td>un par site</td>
+<td>identité du patient et admission envoyées au dossier patient du site</td>
+<td>aucun échange entre les trois logiciels : un patient venu dans deux sites y est créé deux fois</td>
+</tr>
+<tr class="even">
+<td>Portail des patients</td>
+<td>prise de rendez-vous en ligne</td>
+<td>Bramonde</td>
+<td>rendez-vous envoyés au logiciel de Bramonde</td>
+<td>aucun rendez-vous en ligne à Lisseval ni à Châtelvigne</td>
+</tr>
+<tr class="odd">
+<td>Dossier patient de Bramonde (dont module urgences)</td>
+<td>soins</td>
+<td>Bramonde</td>
+<td>reçoit les identités, les résultats du laboratoire et les comptes rendus d'imagerie</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Dossier patient de Lisseval et Châtelvigne</td>
+<td>soins</td>
+<td>Lisseval, Châtelvigne</td>
+<td>reçoit les identités</td>
+<td>résultats du laboratoire reçus en document par messagerie, puis classés à la main</td>
+</tr>
+<tr class="odd">
+<td>Logiciel du laboratoire</td>
+<td>analyses</td>
+<td>commun depuis 2025</td>
+<td>résultats envoyés au dossier patient de Bramonde</td>
+<td>aucun envoi automatique vers l'autre dossier patient</td>
+</tr>
+<tr class="even">
+<td>Imagerie (archivage et diffusion des images)</td>
+<td>examens d'imagerie</td>
+<td>commun depuis 2025</td>
+<td>images consultables depuis les deux dossiers patients</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Logiciel de la pharmacie</td>
+<td>médicaments</td>
+<td>commun depuis 2025</td>
+<td>flux non décrits dans cette cartographie</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Logiciel du bloc opératoire</td>
+<td>programmation et suivi des interventions</td>
+<td>Bramonde</td>
+<td>—</td>
+<td>programme ressaisi dans le tableur de l'unité ambulatoire ; identité du patient ressaisie depuis le logiciel d'admission</td>
+</tr>
+<tr class="odd">
+<td>Gestion des lits</td>
+<td>lits disponibles</td>
+<td>un tableur par site</td>
+<td>aucun</td>
+<td>mis à jour par téléphone ; aucun lien avec les admissions ni avec les urgences</td>
+</tr>
+<tr class="even">
+<td>Plateforme de télésurveillance DOMIVEILLE</td>
+<td>suivi à domicile</td>
+<td>projet pilote (Bramonde)</td>
+<td>reçoit les mesures des balances et des tensiomètres</td>
+<td>aucun lien avec les logiciels d'admission ni avec les dossiers patients</td>
+</tr>
+<tr class="odd">
+<td>Applications achetées par la réadaptation (Lisseval) et la maternité</td>
+<td>suivi des exercices ; messages aux futures mères</td>
+<td>Lisseval, Bramonde</td>
+<td>inconnus</td>
+<td>découvertes par la DSI en 2027</td>
+</tr>
+<tr class="even">
+<td>Gestion financière, paie et gestion du temps</td>
+<td>gestion</td>
+<td>communes depuis 2026</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>Les équipements biomédicaux reliés au réseau ne figurent pas dans cette cartographie. Aucune cartographie n'existait avant ce tableau ; il ne décrit ni les processus ni les fonctions, et personne n'est chargé de le tenir à jour.</p>
+<h3 id="annexe-15--le-projet-de-logiciel-unique-de-rendez-vous-et-dadmission-passavia-fiche-du-projet-extraits-du-cahier-des-charges-registre-des-risques-plan-qualité-et-constats-de-la-recette-janvier-2028">ANNEXE 1.5 – Le projet de logiciel unique de rendez-vous et d'admission PASSAVIA (fiche du projet, extraits du cahier des charges, registre des risques, plan qualité et constats de la recette, janvier 2028)</h3>
+<p><strong>A. Fiche du projet</strong></p>
+<ul>
+<li><strong>Objet</strong> : remplacer les trois logiciels de rendez-vous et d'admission par PASSAVIA, progiciel de l'éditeur ORLÉVANCE Informatique, installé dans la salle informatique de Bramonde et maintenu par l'éditeur, qui s'y connecte à distance.</li>
+<li><strong>Acteurs</strong> : un comité de pilotage présidé par M. MARQUENOT ; un chef de projet à la DSI, M. Yannick SORBÈZE, seul agent de la DSI à connaître le produit ; quatre agents des bureaux des admissions, tous de Bramonde, utilisateurs clés.</li>
+<li><strong>Calendrier</strong> : cahier des charges en 2026 ; paramétrage en 2027 ; recette de janvier à mars 2028 ; mise en service prévue à Bramonde en juin 2028, puis à Lisseval et à Châtelvigne en septembre 2028.</li>
+<li><strong>Adaptations</strong> : à la demande des trois sites, qui souhaitaient garder leurs habitudes, ORLÉVANCE Informatique a réalisé 35 développements spécifiques. L'éditeur publie deux nouvelles versions de PASSAVIA par an.</li>
+<li><strong>Données</strong> : les identités, les rendez-vous à venir et l'historique des admissions des trois logiciels actuels sont à reprendre dans PASSAVIA.</li>
+</ul>
+<p><strong>B. Extraits du cahier des charges (2026)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Partie</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Contexte et objectifs</td>
+<td>un seul logiciel pour les trois sites ; un accueil plus rapide des patients</td>
+</tr>
+<tr class="even">
+<td>2. Besoins fonctionnels (42 pages)</td>
+<td>prise de rendez-vous et gestion des agendas des consultations ; préadmission ; admission et sortie ; impression des étiquettes et des bracelets d'identification ; statistiques d'activité</td>
+</tr>
+<tr class="odd">
+<td>3. Exigences techniques (une page)</td>
+<td>« Le logiciel fonctionne sur les postes de travail de l'hôpital. L'éditeur assure la maintenance. »</td>
+</tr>
+<tr class="even">
+<td>4. Calendrier</td>
+<td>mise en service en 2028</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Registre des risques du projet (2027)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque</th>
+<th>Probabilité</th>
+<th>Impact</th>
+<th>Mesure</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Retard du paramétrage</td>
+<td>moyenne</td>
+<td>fort</td>
+<td>relances de l'éditeur</td>
+</tr>
+<tr class="even">
+<td>Retard de la formation des agents des admissions</td>
+<td>moyenne</td>
+<td>moyen</td>
+<td>formations groupées en mai 2028</td>
+</tr>
+<tr class="odd">
+<td>Retard de livraison des corrections par l'éditeur</td>
+<td>forte</td>
+<td>fort</td>
+<td>relances de l'éditeur</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Le plan qualité du projet (adopté en mars 2027)</strong></p>
+<ul>
+<li>Une <strong>revue à chaque jalon</strong> (fin du paramétrage, fin de la recette, mise en service), avec un procès-verbal signé par le comité de pilotage.</li>
+<li>Un <strong>cahier de recette</strong> pour chaque site, dont les cas de test sont reliés aux exigences du cahier des charges.</li>
+<li>Des <strong>critères d'acceptation</strong> : aucune anomalie bloquante, dix anomalies majeures au plus, au moins 95 % des cas de test réussis.</li>
+<li>Une <strong>gestion des anomalies</strong> : chaque anomalie est enregistrée dans l'outil de suivi, classée (bloquante, majeure, mineure), confiée à un responsable, corrigée puis testée à nouveau.</li>
+<li>Une <strong>procédure des demandes d'évolution</strong> : toute demande est présentée au comité de pilotage, qui l'accepte ou la refuse.</li>
+</ul>
+<p><strong>E. Les constats de la recette (note de M. SORBÈZE, fin janvier 2028)</strong></p>
+<ul>
+<li>Le jalon « fin du paramétrage » de décembre 2027 a été franchi sans revue ni procès-verbal : le comité de pilotage ne s'est pas réuni depuis septembre 2027.</li>
+<li>180 anomalies sont enregistrées, dont 12 bloquantes ; 7 anomalies bloquantes attendent depuis plus de trois semaines, sans correction ni responsable désigné. Des anomalies sont signalées à l'éditeur par courriel sans être enregistrées.</li>
+<li>Le cahier de recette compte 320 cas de test : 300 pour Bramonde, 20 pour Lisseval et aucun pour Châtelvigne, dont les agendas de consultation réunissent pourtant plusieurs professionnels pour un même patient âgé. Aucun agent de Lisseval ni de Châtelvigne ne participe à la recette.</li>
+<li>85 % des cas de test exécutés sont réussis.</li>
+<li>25 demandes d'évolution ont été adressées directement à l'éditeur par des services, hors procédure ; 10 sont déjà développées et modifient des écrans déjà testés.</li>
+<li>La recette se fait sur une copie complète des données réelles des patients de Bramonde ; les testeurs se partagent un même identifiant.</li>
+<li>ORLÉVANCE Informatique indique que la version installée ne comporte pas la prise de rendez-vous en ligne, proposée dans un module complémentaire.</li>
+</ul>
+<h3 id="annexe-16--ce-que-savent-les-soignants-constats-de-mme-nathalie-gardebosc-directrice-des-soins-et-témoignages-janvier-2028">ANNEXE 1.6 – Ce que savent les soignants (constats de Mme Nathalie GARDEBOSC, directrice des soins, et témoignages, janvier 2028)</h3>
+<p><strong>A. Constats de la directrice des soins</strong></p>
+<ul>
+<li><strong>Les protocoles de soins</strong> : l'établissement compte près de 700 protocoles (préparation d'un patient avant une opération, prévention des chutes, surveillance d'une perfusion, accueil d'un patient âgé…) pour environ 250 sujets : la plupart existent en deux ou trois versions, une par ancien hôpital. À Bramonde, ils sont rangés dans un dossier partagé du réseau, classé par service ; à Lisseval et à Châtelvigne, dans des classeurs papier, dans chaque unité. Environ 40 % n'ont pas été revus depuis plus de cinq ans.</li>
+<li><strong>Les événements indésirables</strong> : en 2027, 900 événements indésirables (chutes, erreurs de transmission, retards de prise en charge…) ont été déclarés. Chaque service analyse les siens en réunion, sans rien partager avec les autres services ni les autres sites. En 2027, deux chutes de patients la nuit, à Lisseval puis à Châtelvigne, avaient la même cause (sonnette hors de portée du lit) ; la seconde unité n'a connu la mesure prise par la première que six mois plus tard.</li>
+<li><strong>Les nouveaux venus</strong> : environ 150 infirmiers sont recrutés chaque année, en majorité jeunes diplômés, et une trentaine d'intérimaires travaillent chaque semaine dans l'établissement, souvent sur plusieurs sites.</li>
+<li><strong>Les outils</strong> : une GED et un intranet, issus de l'ancien hôpital de Bramonde, accessibles depuis les trois sites depuis 2026 ; ils sont organisés selon les services de l'ancien hôpital de Bramonde et servent surtout aux notes de service de la direction. Les soignants de Lisseval et de Châtelvigne n'y trouvent pas leurs services.</li>
+<li><strong>Les responsabilités</strong> : personne n'est chargé de tenir les protocoles à jour ; la cellule qualité (deux agents) recense les déclarations d'événements indésirables.</li>
+</ul>
+<p><strong>B. Témoignages</strong></p>
+<ul>
+<li><strong>Une infirmière de Châtelvigne, diplômée en 2027</strong> : « La nuit, je cherche le protocole dans le classeur et j'en trouve deux versions. J'appelle l'infirmière de l'unité voisine. »</li>
+<li><strong>Un infirmier intérimaire</strong> : « Chaque site fait à sa façon, et personne ne m'explique où sont les consignes. »</li>
+<li><strong>Mme Martine TRESCALÈNE, cadre de santé à Lisseval</strong> : « Nous analysons nos événements indésirables avec sérieux, mais je ne sais jamais ce que les autres services en ont appris. »</li>
+<li><strong>Une infirmière de Bramonde, en poste depuis 25 ans</strong> : « Ce que je sais, je l'ai appris des anciennes, au lit du patient. Je montre volontiers, mais je n'ai pas le temps d'écrire. »</li>
+<li><strong>Dr Bertrand LOUSTRÉAC, président de la CME</strong> : « Les médecins valident des protocoles qui ne sont pas les mêmes d'un site à l'autre. Il en faut un par sujet pour tout l'hôpital, validé une fois et tenu à jour. »</li>
+</ul>
+<h3 id="annexe-17--repères-au-31122026">ANNEXE 1.7 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alignement stratégique du système d'information</td>
+<td>notion de cours</td>
+<td>mise en cohérence permanente de la stratégie du système d'information avec celle de l'organisation ; elle se refait à chaque changement de stratégie et ne se réduit pas à un choix technique</td>
+</tr>
+<tr class="even">
+<td>Matrice d'alignement</td>
+<td>notion de cours</td>
+<td>tableau qui croise les objectifs stratégiques, les processus qui les servent et les applications qui soutiennent ces processus, pour repérer les objectifs mal servis, les doublons et les ruptures</td>
+</tr>
+<tr class="odd">
+<td>Gouvernance du système d'information</td>
+<td>notion de cours ; COBIT 2019 (ISACA)</td>
+<td>ensemble des instances, des règles et des responsabilités par lesquelles la direction évalue les besoins, oriente les choix et surveille la performance et les risques du système d'information ; COBIT 2019 est un référentiel de gouvernance et de management du système d'information</td>
+</tr>
+<tr class="even">
+<td>Apprentissage automatique et IA générative</td>
+<td>notions de cours</td>
+<td>l'apprentissage automatique produit, à partir de données passées, un modèle qui prédit, classe ou attribue un score ; l'IA générative, une famille de ces techniques, produit des contenus nouveaux (textes, images)</td>
+</tr>
+<tr class="odd">
+<td>Règlement sur l'intelligence artificielle</td>
+<td>Règlement (UE) 2024/1689 du 13 juin 2024 (AI Act), modifié par le règlement (UE) 2026/1744</td>
+<td>approche par les risques : les obligations dépendent du niveau de risque du système ; depuis le 2 février 2025, les organisations qui utilisent des systèmes d'IA assurent un niveau suffisant de maîtrise de l'IA de leur personnel ; application générale depuis le 2 août 2026</td>
+</tr>
+<tr class="even">
+<td>Règlement général sur la protection des données</td>
+<td>Règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données de santé bénéficient d'une protection renforcée ; l'établissement qui détermine les finalités et les moyens d'un traitement en est responsable ; un prestataire qui traite des données pour son compte agit sur ses instructions</td>
+</tr>
+<tr class="odd">
+<td>Cartographie applicative</td>
+<td>notion de cours</td>
+<td>représentation des applications, de leurs domaines et des flux qui les relient (nature, sens) ; elle fait apparaître les doublons, les ressaisies, les applications isolées et les flux manquants, et se complète d'une vue des processus et des fonctions</td>
+</tr>
+<tr class="even">
+<td>Cahier des charges</td>
+<td>notion de cours</td>
+<td>il exprime les besoins fonctionnels (ce que le logiciel doit faire) et les exigences techniques (disponibilité, performances, interfaces, reprise des données, sécurité, exploitation, évolutivité), chacune vérifiable par un critère de recette</td>
+</tr>
+<tr class="odd">
+<td>Risques d'un projet</td>
+<td>notion de cours</td>
+<td>identifier, coter (probabilité et impact), traiter et suivre les risques, y compris ceux de la maintenance (corrective, évolutive), de l'évolutivité et de la sécurité</td>
+</tr>
+<tr class="even">
+<td>Plan qualité et recette</td>
+<td>notions de cours ; ISO 9001 — Systèmes de management de la qualité — Exigences, 6e édition (2026)</td>
+<td>le plan qualité fixe l'organisation, les revues, le plan de tests, les critères d'acceptation et la gestion des anomalies et des changements ; la recette vérifie, cas de test à l'appui, que le logiciel répond aux exigences ; ISO 9001 est une norme de management de la qualité</td>
+</tr>
+<tr class="odd">
+<td>Gestion des connaissances</td>
+<td>notions de cours</td>
+<td>connaissances tacites (savoir-faire incorporé dans les personnes) et explicites (formalisées et transmissibles) ; un dispositif de gestion des connaissances identifie, formalise, organise, diffuse, fait utiliser et met à jour les connaissances ; il combine des outils, des processus, des rôles et une culture du partage et ne se réduit pas à la numérisation de documents</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>« Parcours 2032 » demande au système d'information de soutenir le virage ambulatoire, d'accélérer la prise en charge aux urgences, d'unifier les trois sites et de réduire l'empreinte de l'hôpital. Or le système d'information n'a jamais été relié au projet d'établissement, personne n'arbitre les demandes, la télésurveillance grandit en dehors des dossiers patients, le logiciel unique de rendez-vous et d'admission arrive en recette dans de mauvaises conditions, et les soignants des trois sites ne partagent ni leurs protocoles ni leurs retours d'expérience. M. MARQUENOT vous demande d'aligner le système d'information sur « Parcours 2032 », de proposer sa gouvernance, de situer la télésurveillance et son outil d'IA dans la cartographie des trois sites, de redresser le projet PASSAVIA, puis d'organiser le partage des connaissances des soignants. Vous mobiliserez pour cela les annexes 1.1 à 1.7 ainsi que vos connaissances professionnelles.</p>
+<p><strong>1.1 – L'alignement du système d'information sur « Parcours 2032 » (3 points)</strong></p>
+<p>a) Après avoir défini l'alignement stratégique du système d'information et expliqué le principe d'une matrice d'alignement, complétez la matrice de l'annexe 1.2 en corrigeant ses cases vides ou contestables, puis commentez-la en dégageant trois constats.</p>
+<p>b) Proposez trois orientations du système d'information, chacune reliée à un objectif de « Parcours 2032 », à une technologie ou à un usage à saisir, et aux demandes de l'annexe 1.2 qu'elle reprend. Aucun chiffrage n'est demandé.</p>
+<p><strong>1.2 – La gouvernance du système d'information (3 points)</strong></p>
+<p>a) Après avoir défini la gouvernance du système d'information, proposez, à partir de l'annexe 1.3, une gouvernance du système d'information du Centre hospitalier de Bramonde associant la direction, la communauté médicale, les soignants des trois sites et la DSI : les instances (composition, fréquence, rôle), les règles d'arbitrage des demandes, deux indicateurs, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe, et un critère de durabilité à appliquer aux choix.</p>
+<p>b) Analysez trois tensions entre la DSI, la direction et les services de soins, et proposez pour chacune un levier pour la dépasser.</p>
+<p><strong>1.3 – La télésurveillance, l'outil d'IA de tri des alertes et la cartographie des trois sites (3 points)</strong></p>
+<p>a) Après avoir distingué l'apprentissage automatique de l'IA générative, expliquez, à partir de l'annexe 1.4, le fonctionnement et les usages de la télésurveillance des patients et de l'outil de tri des alertes proposé par DOMIVEILLE, puis présentez trois limites de ce dispositif. Aucune expertise médicale n'est attendue ; l'AI Act n'est à citer qu'en principe, sans classement du système au regard de ce règlement.</p>
+<p>b) Après avoir défini la cartographie applicative, situez la plateforme de télésurveillance et l'outil de tri dans la cartographie des trois sites, en indiquant les flux à créer, puis relevez trois défauts de la cartographie actuelle à corriger, avec pour chacun la correction proposée.</p>
+<p><strong>1.4 – Le projet PASSAVIA : cahier des charges, risques et plan qualité (2,5 points)</strong></p>
+<p>a) Relevez, à partir de l'annexe 1.5, quatre exigences techniques qui manquent au cahier des charges de PASSAVIA, en justifiant chacune par un fait du cas.</p>
+<p>b) Identifiez trois risques du projet, l'un de maintenance, l'un d'évolutivité et l'un de sécurité, et proposez pour chacun une mesure de traitement.</p>
+<p>c) Après avoir défini le plan qualité d'un projet, appréciez son application d'après les constats de la recette, puis proposez trois actions correctives. Aucun nouveau plan qualité, aucun planning et aucun chiffrage ne sont demandés ; aucune procédure de choix d'un prestataire n'est à organiser.</p>
+<p><strong>1.5 – Le partage des connaissances entre les soignants des trois sites (2,5 points)</strong></p>
+<p>a) Après avoir distingué connaissances tacites et explicites, proposez, à partir de l'annexe 1.6, une stratégie de partage des connaissances entre les soignants des trois sites, soutenue par le système d'information : objectifs, connaissances visées en priorité, dispositif (pratiques et outils) et conditions de son appropriation. Aucun produit du marché n'est à nommer.</p>
+<p>b) Proposez la gouvernance de ce dispositif : quatre rôles et leurs responsabilités, et deux indicateurs, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe. La gestion des compétences n'est pas à traiter.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

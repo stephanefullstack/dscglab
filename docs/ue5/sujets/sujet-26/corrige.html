@@ -1,0 +1,2635 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Sujet complet n° 26</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Sujet complet</p><p>3 heures</p><p>40 points</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Sujet d'entraînement n° 26</h1><p class="cas">dossier 1, Centre hospitalier de Bramonde, établissement public de santé sur trois sites : matrice d'alignement et orientations du SI pour le virage ambulatoire, gouvernance du SI avec la communauté médicale et enjeux relationnels, télésurveillance et IA de tri des alertes dans la cartographie applicative des trois sites, exigences techniques, risques et contrôle du plan qualité du logiciel unique de rendez-vous et d'admission, stratégie et gouvernance du partage des connaissances entre soignants ; dossier 2, Centre hospitalier de Bramonde : modèle conceptuel des séjours, des lits et des mouvements, organisation des identités des patients entre les sites, analyse de la durée de passage aux urgences et diagnostic, gouvernance stratégique des données des patients, tableau de bord et revue du pilotage de la télésurveillance ; dossier 3, Centre hospitalier de Bramonde : audit du circuit informatisé du médicament, risques des équipements biomédicaux connectés et IA de détection, politique de sécurité orientée résilience et rôles dans la gouvernance des systèmes critiques, stratégie SI responsable et bonnes pratiques Green IT.</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base d'une réglementation au 31/12/2026.</p>
+<p>Textes intégrés : fiches de travail datées et base des référentiels datés.</p>
+<p>Bien que le corrigé mentionne des textes juridiques et normatifs, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte avant tout sur la pertinence et la cohérence des réponses.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dossier</th>
+<th style="text-align: right;">Points</th>
+<th>Questions</th>
+<th>Exercice d'origine</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 – Aligner le système d'information sur « Parcours 2032 » et conduire ses premiers projets</td>
+<td style="text-align: right;">14</td>
+<td>1.1 à 1.5</td>
+<td><a href="../../exercices/ex76/sujet.html">Centre hospitalier de Bramonde, établissement public de santé sur trois sites : matrice d'alignement et orientations du SI pour le virage ambulatoire, gouvernance du SI avec la communauté médicale et enjeux relationnels, télésurveillance et IA de tri des alertes dans la cartographie applicative des trois sites, exigences techniques, risques et contrôle du plan qualité du logiciel unique de rendez-vous et d'admission, stratégie et gouvernance du partage des connaissances entre soignants</a></td>
+</tr>
+<tr class="even">
+<td>2 – Organiser, analyser et gouverner les données des patients, et piloter la télésurveillance</td>
+<td style="text-align: right;">13</td>
+<td>2.1 à 2.5</td>
+<td><a href="../../exercices/ex77/sujet.html">Centre hospitalier de Bramonde : modèle conceptuel des séjours, des lits et des mouvements, organisation des identités des patients entre les sites, analyse de la durée de passage aux urgences et diagnostic, gouvernance stratégique des données des patients, tableau de bord et revue du pilotage de la télésurveillance</a></td>
+</tr>
+<tr class="odd">
+<td>3 – Auditer, sécuriser et rendre plus responsable le système d'information de l'hôpital</td>
+<td style="text-align: right;">13</td>
+<td>3.1 à 3.4</td>
+<td><a href="../../exercices/ex78/sujet.html">Centre hospitalier de Bramonde : audit du circuit informatisé du médicament, risques des équipements biomédicaux connectés et IA de détection, politique de sécurité orientée résilience et rôles dans la gouvernance des systèmes critiques, stratégie SI responsable et bonnes pratiques Green IT</a></td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>40</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-1--aligner-le-système-dinformation-sur--parcours-2032--et-conduire-ses-premiers-projets-14-points">DOSSIER 1 – ALIGNER LE SYSTÈME D'INFORMATION SUR « PARCOURS 2032 » ET CONDUIRE SES PREMIERS PROJETS (14 points)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 L'alignement du système d'information sur « Parcours 2032 »</td>
+<td><code>1.1.b</code> Principes d'alignement stratégique SI/métier (modèle SAM, chaîne de valeur, etc.) ; <code>1.1.a</code> Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>1.2 La gouvernance du système d'information</td>
+<td><code>1.2.a</code> Mettre en œuvre une gouvernance des systèmes d'information intégrant les parties prenantes clés, des indicateurs de performance et des critères de durabilité ; <code>1.2.c</code> Enjeux relationnels entre DSI, direction générale et directions métiers</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>1.3 La télésurveillance, l'outil d'IA de tri des alertes et la cartographie des trois sites</td>
+<td><code>1.3.d</code> Fonctionnement et usages des technologies émergentes : blockchain, registres distribués, IA, … ; <code>1.3.b</code> Cartographie applicative et fonctionnelle des SI</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>1.4 Le projet PASSAVIA : cahier des charges, risques et plan qualité</td>
+<td><code>1.5.c</code> Élaboration d'un cahier des charges fonctionnel et technique ; <code>1.5.e</code> Identification et gestion des risques (maintenance, évolutivité, sécurité) ; <code>1.5.f</code> Mise en œuvre et contrôle du plan qualité</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td>1.5 Le partage des connaissances entre les soignants des trois sites</td>
+<td><code>1.6.a</code> Mettre en œuvre une stratégie de gestion des connaissances soutenue par les systèmes d'information, en assurant son pilotage, sa gouvernance et son appropriation organisationnelle ; <code>1.6.c</code> Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs)</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 1 – Aligner le système d'information sur « Parcours 2032 » et conduire ses premiers projets</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (alignement et matrice d'alignement, gouvernance du SI, apprentissage automatique et IA générative, cartographie applicative, cahier des charges, risques et plan qualité, connaissances tacites et explicites) environ 3,5 points (items 1.1 a-1, 1.2 a-1, 1.3 a-1, b-1, 1.4 a-1, c-1, 1.5 a-1, pour la part de définition qu'ils contiennent) ; analyse des annexes et recommandations environ 10,5 points, soit 75 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<p>Aucune réglementation de la santé ni des hôpitaux n'est attendue : les faits relatifs au directoire, à la CME, à la télésurveillance et aux événements indésirables sont donnés par l'énoncé et ne s'analysent pas juridiquement.</p>
+<hr />
+<h3 id="11--lalignement-du-système-dinformation-sur--parcours-2032--3-points">1.1 – L'alignement du système d'information sur « Parcours 2032 » (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.b</code> « Principes d'alignement stratégique SI/métier (modèle SAM, chaîne de valeur, etc.) » ; <code>1.1.a</code> « Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes ». Limite : « Ne pas confondre alignement stratégique et simple adéquation technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (objectifs déclinés en processus, matrice ébauchée, demandes des services), 1.1 (sites, activité, système d'information, « Parcours 2032 ») et 1.7 (alignement stratégique, matrice d'alignement).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Alignement stratégique défini (cohérence permanente et dynamique, non réduite à un choix technique) ; principe de la matrice expliqué (des objectifs aux processus, puis aux applications) et appliqué au cas</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Matrice complétée : gestion des lits reliée aux objectifs 2 et 1, rendez-vous et admission reliés aussi aux objectifs 1 et 2, ruptures rattachées à l'objectif 3, ligne de l'objectif 4 construite</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois constats commentés : objectifs mal servis (objectif 4 sans application, objectif 2 servi par des tableurs), fragmentation (trois applications pour un processus, doubles saisies), matrice construite par la DSI seule à partir des applications</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Trois orientations, chacune reliée à un objectif, à une technologie ou à un usage et aux demandes reprises (0,5 par orientation complète)</td>
+<td>1,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.1 a) – La matrice d'alignement</em></p>
+<p>L'<strong>alignement stratégique</strong> est la mise en cohérence permanente de la stratégie du système d'information avec celle de l'organisation (annexe 1.7 ; F01 § 1). Il est dynamique : l'adoption de « Parcours 2032 » en novembre 2027 oblige à le refaire. Il ne se réduit pas à un choix technique : un logiciel unique de rendez-vous ne vaut que par ce qu'il apporte aux parcours des patients. Une <strong>matrice d'alignement</strong> traduit ce principe en partant de la stratégie : chaque objectif est décliné en processus, puis chaque processus est rapproché des applications qui le soutiennent ; les cases vides montrent les objectifs mal servis, les cases multiples les doublons, les tableurs et les ressaisies les ruptures (0,5 pt).</p>
+<p>La matrice corrigée (en gras, les corrections ; 0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Processus</th>
+<th>Applications actuelles</th>
+<th>Objectif 1</th>
+<th>Objectif 2</th>
+<th>Objectif 3</th>
+<th>Objectif 4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programmation du bloc opératoire</td>
+<td>logiciel du bloc ; tableur de l'unité ambulatoire</td>
+<td>X</td>
+<td></td>
+<td><strong>X</strong> : le programme est saisi deux fois et l'identité ressaisie depuis l'admission</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Rendez-vous et admission</td>
+<td>trois logiciels ; portail de Bramonde</td>
+<td><strong>X</strong> : rendez-vous et préadmission avant l'opération ambulatoire</td>
+<td><strong>X</strong> : enregistrement à l'arrivée aux urgences, admission du patient qui monte dans un lit</td>
+<td>X : trois applications pour un même processus</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Sortie et suivi à domicile</td>
+<td>DOMIVEILLE ; deux dossiers patients ; papier</td>
+<td>X</td>
+<td></td>
+<td><strong>X</strong> : plateforme isolée, comptes rendus ressaisis</td>
+<td><strong>X</strong> : le suivi à domicile évite des déplacements des patients</td>
+</tr>
+<tr class="even">
+<td>Accueil aux urgences</td>
+<td>module urgences du dossier de Bramonde</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Gestion des lits</td>
+<td>un tableur par site</td>
+<td><strong>X</strong> : places de chirurgie ambulatoire et d'hospitalisation à prévoir</td>
+<td><strong>X</strong> : les patients des urgences qui doivent être hospitalisés attendent un lit (demande D2) ; la gestion des lits est l'un des leviers de l'objectif 2</td>
+<td><strong>X</strong> : rupture, aucun lien avec les admissions et les urgences</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><strong>Suivi de l'empreinte environnementale</strong> (énergie des bâtiments, équipements et usages numériques)</td>
+<td><strong>aucune application ; demande D7 non traitée</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>X</strong> : objectif sans application ni donnée</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trois constats</strong> (0,5 pt) :</p>
+<ol type="1">
+<li><strong>Deux objectifs sont mal servis.</strong> L'objectif 4 n'a ni processus, ni application, ni donnée : il ne peut être ni piloté ni mesuré. L'objectif 2 repose en partie sur la gestion des lits (demande D2), que la DSI juge hors de toute stratégie parce qu'elle « n'est qu'un tableur » : un processus utile à la stratégie repose sur trois tableurs tenus par téléphone.</li>
+<li><strong>Le système d'information est fragmenté.</strong> Un même processus est couvert par trois applications (rendez-vous et admission), deux dossiers patients se partagent les sites, la télésurveillance est isolée, le programme du bloc est saisi deux fois : chaque rupture ralentit l'ambulatoire et les urgences et contredit l'objectif 3.</li>
+<li><strong>La matrice est une vue technique, construite par la DSI seule à partir de la liste des applications.</strong> Elle ne met une croix que là où une application existe et ignore les processus que la stratégie rend prioritaires ; ni les médecins, ni les soignants, ni les directions n'y ont contribué, et les demandes des services ne lui sont pas rattachées. C'est l'alignement réduit à l'inventaire des outils (F01 § 8) : la matrice doit être refaite avec les métiers, puis tenue à jour par la gouvernance (question 1.2).</li>
+</ol>
+<p><em>1.1 b) – Trois orientations du système d'information</em></p>
+<p>Trois orientations (0,5 pt chacune, si l'objectif, la technologie ou l'usage, et les demandes reprises sont indiqués) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Orientation</th>
+<th>Objectif servi</th>
+<th>Technologie ou usage à saisir</th>
+<th>Demandes reprises</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Un parcours ambulatoire numérique de bout en bout</strong> : rendez-vous et préadmission en ligne pour les trois sites, rappel la veille et questionnaire le lendemain, programme du bloc relié à l'admission</td>
+<td>objectif 1 (60 % de chirurgie ambulatoire), objectif 3</td>
+<td>portail des patients étendu aux trois sites, messages automatiques sur téléphone, PASSAVIA comme socle unique de l'admission</td>
+<td>D1, D6</td>
+</tr>
+<tr class="even">
+<td><strong>2. Une télésurveillance prête à changer d'échelle</strong> : plateforme reliée à l'admission et aux dossiers patients, ouverte à d'autres maladies chroniques et aux patients de Lisseval et de Châtelvigne, tri des alertes assisté par l'apprentissage automatique, sous contrôle des infirmières</td>
+<td>objectif 1 (1 500 patients suivis), objectif 3</td>
+<td>objets connectés au domicile ; IA de tri des alertes (question 1.3)</td>
+<td>D3</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Une gestion des lits en temps réel pour les trois sites</strong> : lits occupés et libres mis à jour par les admissions et les sorties, visibles par les urgences et les cadres de santé</td>
+<td>objectif 2 (durée de passage réduite d'un tiers), objectif 3</td>
+<td>tableau de bord partagé en temps réel, alimenté automatiquement au lieu du téléphone</td>
+<td>D2</td>
+</tr>
+</tbody>
+</table>
+<p>Les demandes D4, D5, D7 et D8 ne sont pas écartées : elles passent par les règles d'arbitrage de la question 1.2, qui les situent au regard de « Parcours 2032 » (D7 sert l'objectif 4). Priorité : l'orientation 1 repose sur PASSAVIA, déjà en recette ; l'orientation 3 répond à l'objectif le moins outillé.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Référence au modèle d'alignement stratégique (Henderson et Venkatraman, 1993), en lisant la matrice comme une perspective d'exécution de la stratégie, si elle sert l'analyse et ne remplace pas la matrice.</li>
+<li>Croix discutées autrement si elles sont justifiées par l'annexe 1.2 A (rendez-vous et admission reliés à l'objectif 4 par la prise de rendez-vous en ligne qui évite des déplacements).</li>
+<li>Orientation tournée vers la <strong>mesure de l'empreinte environnementale</strong> (objectif 4, demande D7 et inventaire des équipements numériques), ou vers <strong>un dossier patient unique</strong> (objectif 3), à la place de l'une des trois.</li>
+<li>Matrice présentée sous la forme d'une liste des corrections, si chaque correction est justifiée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Alignement réduit au remplacement des logiciels</em> ou à la convergence technique des deux dossiers patients (<code>JUR-G02</code> ; ET-06).</li>
+<li><em>Matrice recopiée sans correction ni commentaire</em> (<code>JUR-T03</code> analyser, ne pas décrire ; <code>JUR-T08</code> exploiter toutes les annexes).</li>
+<li><em>Orientations sans objectif ni demande des services, ou chiffrées</em> (<code>JUR-T07</code> répondre à la seule question posée).</li>
+<li><em>Développement sur le financement de l'hôpital ou la réglementation de la télésurveillance</em> — non demandé.</li>
+<li><em>Schéma directeur ou portefeuille de projets construits</em> (ET-07) — non demandés.</li>
+<li><em>Analyse des causes de la durée de passage aux urgences</em> — non demandée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alignement stratégique</td>
+<td>cohérence permanente et dynamique ; erreur de l'adéquation technique</td>
+<td>F01 § 1 et § 8 ; ET-06</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Matrice d'alignement</td>
+<td>objectifs, processus, applications ; doublons et ruptures</td>
+<td>F01 § 1 et § 7 ; F03 § 2</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--la-gouvernance-du-système-dinformation-3-points">1.2 – La gouvernance du système d'information (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.a</code> « Mettre en œuvre une gouvernance des systèmes d'information intégrant les parties prenantes clés, des indicateurs de performance et des critères de durabilité » ; <code>1.2.c</code> « Enjeux relationnels entre DSI, direction générale et directions métiers ». Limite : « Le pilotage ESG est à comprendre dans une logique d'indicateurs intégrés, non isolés. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (note de la responsable de la DSI, témoignages), 1.1 (gouvernance de l'établissement, effectif, DSI, organigramme), 1.2 (demandes des services) et 1.7 (gouvernance du SI, COBIT 2019).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Gouvernance du SI définie (évaluer, orienter, surveiller ; distincte du management) ; instances associant la direction, la communauté médicale, les soignants des trois sites et la DSI, avec composition, fréquence et rôle</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Règles d'arbitrage des demandes : guichet unique, critères reliés à « Parcours 2032 », niveaux de décision, aucun achat sans la DSI, réponse motivée</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe) et un critère de durabilité intégré à la grille d'arbitrage</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Trois tensions tirées des témoignages, chacune avec un levier (0,5 par tension analysée avec son levier)</td>
+<td>1,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.2 a) – Une gouvernance du système d'information pour les trois sites</em></p>
+<p>La <strong>gouvernance du système d'information</strong> est l'ensemble des instances, des règles et des responsabilités par lesquelles la direction <strong>évalue</strong> les besoins, <strong>oriente</strong> les choix et <strong>surveille</strong> la performance et les risques du système d'information ; le <strong>management</strong> exécute ces choix (annexe 1.7 ; F02 § 2). COBIT 2019, référentiel de l'ISACA et non une norme, distingue ainsi gouvernance et management (F02 § 1 et § 3). Au Centre hospitalier de Bramonde, cette gouvernance n'existe pas : aucune instance commune depuis la fusion, 140 demandes reçues en 2027 par trois canaux sans être enregistrées, deux applications achetées hors de la DSI, aucun indicateur.</p>
+<p><strong>Les instances</strong> (0,5 pt ; F02 § 6) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance</th>
+<th>Composition</th>
+<th>Fréquence</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Comité stratégique du numérique</strong></td>
+<td>M. MARQUENOT (président) ; Dr LOUSTRÉAC, président de la CME ; Mme GARDEBOSC, directrice des soins ; Mme FONTAREUIL, directrice des finances ; vous-même (rapporteur) ; Mme VAURAGNE, responsable de la DSI ; un cadre de santé de chaque site</td>
+<td>semestrielle ; compte rendu au directoire</td>
+<td>relier le système d'information à « Parcours 2032 », valider les orientations et la matrice d'alignement, arbitrer les projets importants ou communs aux trois sites, suivre les indicateurs</td>
+</tr>
+<tr class="even">
+<td><strong>Comité d'arbitrage des demandes</strong></td>
+<td>vous-même (président) ; Mme VAURAGNE ; un médecin référent du SI désigné par la CME ; un cadre de santé de Bramonde, de Lisseval et de Châtelvigne ; un représentant des finances</td>
+<td>mensuelle, à distance pour éviter les déplacements</td>
+<td>examiner toutes les demandes enregistrées, appliquer la grille, accepter, reporter ou refuser, et répondre à chaque demandeur</td>
+</tr>
+<tr class="odd">
+<td><strong>Réseau des référents</strong></td>
+<td>un référent médical et un référent soignant par grand secteur et par site ; les correspondants de la DSI à Lisseval et à Châtelvigne</td>
+<td>réunion trimestrielle ; échanges continus</td>
+<td>faire remonter et préciser les besoins, participer aux cahiers des charges et aux recettes, relayer les décisions</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les règles d'arbitrage</strong> (0,5 pt) :</p>
+<ol type="1">
+<li><strong>Un guichet unique</strong> : toute demande d'application ou d'évolution est saisie dans un formulaire et enregistrée ; le dépannage reste au support. Fin du « premier qui appelle est servi ».</li>
+<li><strong>Une grille de critères connue de tous</strong> : contribution à un objectif de « Parcours 2032 » ; bénéfice pour les patients et la sécurité des soins ; nombre de sites concernés ; risques (sécurité, données des patients) ; charge de la DSI et coût en ordre de grandeur ; critère de durabilité (ci-dessous).</li>
+<li><strong>Des niveaux de décision</strong> : petites évolutions décidées par la DSI ; demandes ordinaires par le comité d'arbitrage ; projets importants ou communs aux trois sites par le comité stratégique.</li>
+<li><strong>Aucun achat d'application sans avis de la DSI</strong> : la direction des finances et celle des achats ne paient aucun abonnement sans cet avis ; les deux applications achetées en 2027 sont examinées et régularisées ou remplacées.</li>
+<li><strong>Une réponse motivée dans un délai annoncé</strong> et des décisions publiées, pour que chaque site voie où en sont ses demandes.</li>
+</ol>
+<p><strong>Deux indicateurs</strong> (0,5 pt avec le critère de durabilité) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Délai moyen de réponse aux demandes</td>
+<td>somme des durées entre l'enregistrement et la décision communiquée au demandeur / nombre de demandes décidées</td>
+<td>outil d'enregistrement des demandes de la DSI</td>
+<td>mensuelle</td>
+<td>30 jours au plus</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td>Taux de satisfaction des utilisateurs, par site</td>
+<td>utilisateurs satisfaits ou très satisfaits du système d'information / répondants × 100, calculé pour chaque site</td>
+<td>enquête auprès des agents des trois sites</td>
+<td>semestrielle</td>
+<td>70 % au moins dans chacun des trois sites</td>
+<td>client</td>
+</tr>
+</tbody>
+</table>
+<p>Le premier mesure la fin de l'arbitrage « au premier appel » ; le second, calculé site par site, rend visible le sentiment que « tout se décide à Bramonde ».</p>
+<p><strong>Le critère de durabilité</strong> : toute demande est évaluée, dans la grille d'arbitrage, sur son <strong>impact environnemental</strong>, en privilégiant la réutilisation d'une application déjà en place plutôt qu'un nouvel outil, des équipements dont on prévoit une longue durée d'usage et des déplacements évités entre les sites. Il est intégré aux autres critères, non suivi à part (limite du programme), et sert l'objectif 4 de « Parcours 2032 ».</p>
+<p><em>1.2 b) – Trois tensions et leurs leviers</em></p>
+<p>Trois tensions (0,5 pt chacune, avec son levier ; F01 § 4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Tension</th>
+<th>Ce que montrent les annexes</th>
+<th>Levier</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. La DSI et les médecins et soignants</strong></td>
+<td>les médecins « ne sont jamais consultés » et découvrent les logiciels à la formation ou à la recette ; les soignants veulent « avoir leur mot à dire » ; faute de réponse, deux services ont acheté seuls une application ; la DSI se sent réduite à un « guichet de dépannage »</td>
+<td>associer la communauté médicale et les soignants dès l'expression des besoins : médecin référent du SI désigné par la CME, référents soignants, utilisateurs clés des trois sites dans chaque projet ; la DSI passe d'une logique de fournisseur à une logique de partenaire</td>
+</tr>
+<tr class="even">
+<td><strong>2. Le site de Bramonde et ceux de Lisseval et de Châtelvigne</strong></td>
+<td>« tout se décide à Bramonde » ; demandes de Lisseval sans réponse pendant des mois ; un correspondant seul à Châtelvigne, sans remplaçant ; outils et intranet issus de l'ancien hôpital de Bramonde</td>
+<td>représenter chaque site dans les instances ; publier les demandes et les décisions par site ; organiser le remplacement des correspondants et leur rattachement effectif à la DSI ; suivre la satisfaction site par site</td>
+</tr>
+<tr class="odd">
+<td><strong>3. La DSI et la direction</strong></td>
+<td>la DSI n'est jamais invitée au directoire ; la direction des finances finance « ce qui arrive à échéance » ; la DSI passe 60 % de son temps à l'exploitation et mène vingt projets dont la moitié en retard : elle est vue comme « un poste de dépenses »</td>
+<td>relier chaque dépense à un objectif de « Parcours 2032 » dans le comité stratégique, où siègent le directeur et la directrice des finances ; limiter le nombre de projets menés en même temps pour en terminer davantage ; rendre compte au directoire par les indicateurs</td>
+</tr>
+</tbody>
+</table>
+<p>Conclusion : ces tensions viennent moins des personnes que de l'absence de règles communes après la fusion ; la gouvernance proposée les traite en donnant une place à chacun et en rendant les arbitrages visibles.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Deux instances au lieu de trois, si la communauté médicale et les soignants des trois sites y siègent et si l'arbitrage des demandes est confié à l'une d'elles.</li>
+<li>Critère de durabilité social (accessibilité des outils aux patients âgés et aux personnes handicapées, inclusion numérique) à la place du critère environnemental, s'il est intégré à la grille.</li>
+<li>Indicateurs admis s'ils sont complets et reliés aux constats : part des demandes enregistrées passées par le guichet unique (axe gouvernance) ; part des projets en cours rattachés à un objectif de « Parcours 2032 » (axe gouvernance).</li>
+<li>Référence aux relations DSI « fournisseur » et DSI « partenaire », ou au modèle « évaluer, diriger, surveiller » de COBIT 2019, en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gouvernance confondue avec l'organisation de la DSI</em> ou avec un choix de modèle centralisé ou fédéral (F01 § 4 ; F02 § 8) — la question porte sur les instances et les règles.</li>
+<li><em>Instances sans les médecins ni les sites de Lisseval et de Châtelvigne</em> (<code>JUR-G05</code> analyser les déséquilibres organisationnels et recommander de façon réaliste ; <code>JUR-T08</code>).</li>
+<li><em>Indicateurs génériques ou incomplets</em> (ET-18 ; <code>JUR-A02</code>) ; <em>critère de durabilité isolé de la grille</em> (limite du programme 1.2).</li>
+<li><em>Analyse des attributions légales de la CME ou du directoire, droit de la fonction publique</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>COBIT 2019 présenté comme une norme ou un logiciel</em> (ET-01 ; <code>JUR-S06</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance et management du SI</td>
+<td>évaluer, orienter, surveiller ; comitologie</td>
+<td>F02 § 2 et § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>COBIT 2019 (ISACA)</td>
+<td>référentiel de gouvernance et de management, en principe</td>
+<td><code>cobit_2019</code> / F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>Relations entre la DSI, la direction et les métiers</td>
+<td>DSI fournisseur ou partenaire, correspondants</td>
+<td>F01 § 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--la-télésurveillance-loutil-dia-de-tri-des-alertes-et-la-cartographie-des-trois-sites-3-points">1.3 – La télésurveillance, l'outil d'IA de tri des alertes et la cartographie des trois sites (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des SI : <code>1.3.d</code> « Fonctionnement et usages des technologies émergentes : blockchain, registres distribués, IA, … » ; <code>1.3.b</code> « Cartographie applicative et fonctionnelle des SI ». Limites : « L'usage de l'IA doit notamment être analysé dans ses effets métiers et non uniquement comme outil technique. » « Ne pas réduire l'urbanisation à une vision strictement technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (projet pilote, outil de tri, cartographie), 1.1 (activité, système d'information, « Parcours 2032 ») et 1.7 (apprentissage automatique et IA générative, AI Act, RGPD, cartographie applicative).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Apprentissage automatique distingué de l'IA générative ; fonctionnement de la télésurveillance (objets, transmission, plateforme, seuils fixés par le médecin, infirmières, cardiologue, compte rendu) et usages</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Fonctionnement et usage de l'outil de tri (apprentissage sur l'historique des alertes et des décisions, score, trois classes, priorisation face à la hausse des alertes)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois limites du dispositif tirées de l'annexe (erreur de tri et contrôle humain, biais d'apprentissage, données des patients, organisation, couverture et usage par les patients, dépendance, ressaisie)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Cartographie applicative définie ; plateforme et outil de tri situés, flux à créer (identité depuis l'admission, comptes rendus vers les dossiers patients)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Trois défauts de la cartographie, chacun avec sa correction (1 pt pour trois défauts corrigés, 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.3 a) – La télésurveillance et l'outil de tri des alertes</em></p>
+<p>L'<strong>apprentissage automatique</strong> produit, à partir de données passées, un modèle qui prédit, classe ou attribue un score à un cas nouveau ; l'<strong>IA générative</strong>, l'une de ses familles, produit des contenus nouveaux (textes, images) en langage naturel (annexe 1.7 ; F13 § 1). L'outil de DOMIVEILLE relève de la première : il classe des alertes, il ne rédige rien.</p>
+<p><strong>Le fonctionnement de la télésurveillance</strong> : une balance et un tensiomètre connectés au domicile mesurent chaque matin le poids et la tension ; un boîtier transmet les mesures par le réseau mobile à la plateforme de DOMIVEILLE, utilisée par navigateur ; la plateforme compare chaque mesure aux <strong>seuils fixés par le cardiologue</strong> pour chaque patient et affiche une alerte en cas de dépassement ou d'absence de mesure (ce déclenchement repose sur des règles, pas sur de l'IA) ; deux infirmières de coordination appellent le patient, vérifient et préviennent le cardiologue ; un compte rendu mensuel est ressaisi dans le dossier patient. <strong>Usages</strong> : suivre à domicile, après une hospitalisation, des patients atteints d'une maladie chronique, repérer tôt une dégradation et intervenir avant un retour aux urgences ; c'est le second volet de l'objectif 1 (400 patients, 1 500 visés), et il évite des déplacements (objectif 4) (0,5 pt).</p>
+<p><strong>L'outil de tri</strong> : un modèle d'apprentissage <strong>supervisé</strong> a été entraîné sur les alertes de 2026 et de 2027 et sur la décision prise par les infirmières pour chacune ; il attribue à chaque nouvelle alerte un score et la classe « à traiter en priorité », « à vérifier » ou « probablement non pertinente ». Son usage est de <strong>prioriser</strong> : environ deux alertes sur trois sont non pertinentes (environ 800 sur 1 200 par mois) et le volume passerait à environ 4 500 alertes par mois avec 1 500 patients, pour deux infirmières qui ne travaillent qu'en semaine et en journée ; l'outil oriente leur temps vers les alertes graves. Il change le métier des infirmières, qui passent du traitement de chaque alerte à la supervision d'un tri (0,5 pt).</p>
+<p><strong>Trois limites</strong> (0,5 pt) :</p>
+<ol type="1">
+<li><strong>L'erreur de tri et la responsabilité</strong> : une vraie alerte classée « probablement non pertinente » peut retarder une prise en charge (« qui en répond ? »). L'outil doit rester une aide : aucune alerte n'est écartée sans contrôle humain (les alertes classées non pertinentes restent visibles et sont vérifiées, au moins par sondage), les erreurs sont suivies et le personnel est formé ; l'AI Act, en principe, fonde ses obligations sur le niveau de risque du système et impose depuis le 2 février 2025 un niveau suffisant de maîtrise de l'IA aux organisations qui l'utilisent (annexe 1.7).</li>
+<li><strong>Le biais d'apprentissage</strong> : le modèle n'a appris que sur 400 patients cardiaques, presque tous suivis à Bramonde ; il n'est pas valable, sans nouvel apprentissage et sans mesure de ses erreurs, pour des patients diabétiques ou pour les patients âgés de Châtelvigne, alors que « Parcours 2032 » étend la télésurveillance à d'autres maladies chroniques.</li>
+<li><strong>Les données des patients</strong> : DOMIVEILLE veut réutiliser les données des patients de l'hôpital pour d'autres clients ; les données de santé bénéficient d'une protection renforcée par le RGPD et l'hôpital, qui détermine les finalités du traitement, en reste responsable ; DOMIVEILLE, qui agit sur ses instructions, ne peut pas réutiliser ces données pour un produit vendu à d'autres clients : l'hôpital refuse en l'état cette réutilisation et l'exclut par écrit, en principe (annexe 1.7 ; F13 § 3). Aucune analyse juridique n'est attendue.</li>
+</ol>
+<p><em>1.3 b) – La place de la télésurveillance dans la cartographie</em></p>
+<p>La <strong>cartographie applicative</strong> représente les applications, leurs domaines et les flux qui les relient ; elle fait apparaître doublons, ressaisies, applications isolées et flux manquants, et se complète d'une vue des processus et des fonctions (annexe 1.7 ; F03 § 2). La plateforme DOMIVEILLE se situe dans le domaine du <strong>parcours du patient</strong>, entre l'accueil (admission) et les soins (dossiers patients) ; l'outil de tri en est un <strong>module</strong>, interne à la plateforme. Aujourd'hui, elle n'a qu'un flux entrant, les mesures des objets connectés. Flux à créer (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Flux</th>
+<th>De → vers</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Inscription du patient</td>
+<td>logiciel d'admission (PASSAVIA demain) → plateforme</td>
+<td>identité du patient et inscription au suivi, sans saisie à la main</td>
+</tr>
+<tr class="even">
+<td>Comptes rendus et alertes traitées</td>
+<td>plateforme → dossier patient du site (puis dossier unique)</td>
+<td>compte rendu de suivi, alertes et décisions, sans ressaisie</td>
+</tr>
+<tr class="odd">
+<td>Seuils et prescription du suivi</td>
+<td>dossier patient → plateforme</td>
+<td>seuils fixés par le cardiologue, mis à jour à chaque consultation</td>
+</tr>
+<tr class="even">
+<td>Mesures</td>
+<td>objets connectés → plateforme → module de tri</td>
+<td>flux existant ; les décisions des infirmières reviennent au module, pour en mesurer les erreurs</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trois défauts de la cartographie et leurs corrections</strong> (1 pt) :</p>
+<ol type="1">
+<li><strong>Des doublons</strong> : trois logiciels de rendez-vous et d'admission sans échange (un patient venu dans deux sites y est créé deux fois) et deux dossiers patients. Correction : une seule application de rendez-vous et d'admission (PASSAVIA) pour les trois sites, source des admissions pour les autres applications ; l'organisation des identités des patients n'est pas à développer ici.</li>
+<li><strong>Des ruptures et des flux manquants</strong> : résultats du laboratoire envoyés par messagerie au dossier de Lisseval et Châtelvigne puis classés à la main, programme du bloc ressaisi, gestion des lits sans lien avec les admissions et les urgences, télésurveillance isolée. Correction : des échanges automatisés passant par une zone d'échange commune plutôt que des liens au cas par cas, en commençant par ceux qui servent l'ambulatoire et les urgences (F03 § 3).</li>
+<li><strong>Une cartographie incomplète et sans responsable</strong> : tableurs et applications achetées par les services absents ou inconnus, flux de la pharmacie non décrits, équipements biomédicaux reliés au réseau hors champ, aucune vue des processus ni des fonctions, personne pour la tenir à jour. Correction : inventaire complet, vues des processus et des fonctions reliées à la matrice d'alignement, un responsable de la cartographie à la DSI et une mise à jour à chaque projet validé par la gouvernance.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Cartographie présentée sous forme de schéma (boîtes et flèches légendées), si les flux à créer y figurent.</li>
+<li>Autres limites tirées de l'annexe : alertes du week-end traitées le lundi (organisation), patients en zone mal couverte ou gênés par les objets connectés, dépendance à une jeune entreprise (pérennité, réversibilité), comptes rendus ressaisis.</li>
+<li>Défaut relatif aux applications de gestion, communes mais non reliées au reste, s'il est justifié.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Outil de tri présenté comme une IA générative</em> (ET-09) ou <em>IA décrite comme un outil technique sans ses effets sur le travail des infirmières</em> (limite du programme 1.3 ; ET-19 opportunités sans risques).</li>
+<li><em>Classement juridique du système au regard de l'AI Act, réglementation de la télésurveillance ou expertise médicale</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Cartographie réduite à une liste de serveurs</em> (ET-20 ; <code>JUR-G07</code>) ; <em>schéma sans légende ni commentaire</em> (<code>JUR-T10</code>).</li>
+<li><em>Pilotage de la télésurveillance par des indicateurs</em> — non demandé.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Apprentissage automatique et IA générative</td>
+<td>typologie, apprentissage supervisé, effets métiers</td>
+<td>F13 § 1 et § 2 ; ET-09</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2024/1689 (AI Act), modifié par le règlement (UE) 2026/1744</td>
+<td>approche par les risques, maîtrise de l'IA depuis le 02/02/2025, en principe</td>
+<td><code>ai_act</code>, <code>omnibus_numerique_ia</code> / F13 § 5</td>
+<td>en vigueur ; application échelonnée [V]</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD)</td>
+<td>données de santé protégées ; responsable du traitement, en principe</td>
+<td><code>rgpd</code> / F13 § 3</td>
+<td>en vigueur depuis le 25/05/2018 [V]</td>
+</tr>
+<tr class="even">
+<td>Cartographie applicative, interopérabilité</td>
+<td>doublons, ruptures, zone d'échange</td>
+<td>F03 § 2 et § 3 ; ET-20</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--le-projet-passavia--cahier-des-charges-risques-et-plan-qualité-25-points">1.4 – Le projet PASSAVIA : cahier des charges, risques et plan qualité (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de SI : <code>1.5.c</code> « Élaboration d'un cahier des charges fonctionnel et technique » ; <code>1.5.e</code> « Identification et gestion des risques (maintenance, évolutivité, sécurité) » ; <code>1.5.f</code> « Mise en œuvre et contrôle du plan qualité ». Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (fiche du projet, cahier des charges, registre des risques, plan qualité, constats de la recette), 1.1 (sites, activité, système d'information) et 1.7 (cahier des charges, risques, plan qualité et recette, ISO 9001, RGPD).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Besoins fonctionnels et exigences techniques distingués ; quatre exigences techniques manquantes, chacune justifiée par un fait du cas</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Risque de maintenance et risque d'évolutivité tirés du cas, chacun avec une mesure</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Risque de sécurité tiré du cas, avec une mesure ; registre limité aux délais relevé</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>c-1</td>
+<td>Plan qualité défini ; application appréciée au regard de chaque engagement (revues, anomalies, cahier de recette, évolutions, critères d'acceptation non atteints)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c-2</td>
+<td>Trois actions correctives réalistes et reliées aux constats</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.4 a) – Quatre exigences techniques manquantes</em></p>
+<p>Le cahier des charges exprime les <strong>besoins fonctionnels</strong> (ce que le logiciel doit faire) et les <strong>exigences techniques</strong> (les conditions dans lesquelles il doit le faire), chacune vérifiable par un critère de recette (annexe 1.7 ; F05 § 3). Celui de PASSAVIA consacre 42 pages aux premiers et une page aux secondes. Quatre exigences manquantes (0,5 pt pour quatre exigences justifiées) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Exigence</th>
+<th>Pourquoi elle est nécessaire au Centre hospitalier de Bramonde</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Disponibilité et délais de rétablissement</strong></td>
+<td>les urgences enregistrent des patients jour et nuit (48 000 passages par an) : l'admission ne peut pas s'interrompre ; il faut un engagement de disponibilité, des interventions de maintenance hors des heures de forte activité et des délais de rétablissement</td>
+</tr>
+<tr class="even">
+<td><strong>Temps de réponse et montée en charge</strong></td>
+<td>l'objectif est « un accueil plus rapide » ; 210 000 consultations externes et trois sites connectés en même temps : temps de réponse maximal par opération et nombre d'utilisateurs simultanés à tenir</td>
+</tr>
+<tr class="odd">
+<td><strong>Reprise des données</strong></td>
+<td>les identités, les rendez-vous à venir et les historiques des trois logiciels actuels doivent être repris : contenu à reprendre, règles de transformation, contrôles et essais de reprise avant la bascule</td>
+</tr>
+<tr class="even">
+<td><strong>Interfaces</strong></td>
+<td>PASSAVIA doit alimenter les deux dossiers patients, le bloc, la gestion des lits, la plateforme de télésurveillance et le portail des patients ; le cahier des charges n'en cite aucune</td>
+</tr>
+<tr class="odd">
+<td><strong>Sécurité</strong></td>
+<td>données de santé (RGPD, en principe) : comptes individuels, habilitations par profil et par site, traçabilité des accès, sauvegardes, conditions d'accès à distance de l'éditeur</td>
+</tr>
+<tr class="even">
+<td><strong>Accès des patients et évolutivité</strong></td>
+<td>prise de rendez-vous en ligne pour les trois sites (demande D6 et objectif 1), absente de la version installée ; capacité à suivre « Parcours 2032 » (dossier patient unique à terme)</td>
+</tr>
+</tbody>
+</table>
+<p><em>1.4 b) – Trois risques du projet et leurs mesures</em></p>
+<p>Un risque se cote en probabilité et en impact, puis se traite et se suit (F05 § 5). Le registre du projet ne contient que des risques de délai, traités par des « relances de l'éditeur » : il ignore la maintenance, l'évolutivité et la sécurité.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque</th>
+<th>Ce qui le révèle</th>
+<th>Mesure de traitement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Maintenance</strong> : chaque nouvelle version de PASSAVIA peut dégrader les 35 développements spécifiques ; la maintenance corrective et évolutive dépend de l'éditeur et d'un seul agent de la DSI</td>
+<td>35 développements pour garder les habitudes des sites ; deux versions par an ; M. SORBÈZE seul à connaître le produit</td>
+<td>réduire les développements spécifiques en harmonisant les pratiques d'accueil des trois sites ; tests de non-régression à chaque version ; un second agent de la DSI formé et une documentation du paramétrage</td>
+</tr>
+<tr class="even">
+<td><strong>Évolutivité</strong> : le logiciel pourrait ne pas suivre « Parcours 2032 »</td>
+<td>version sans prise de rendez-vous en ligne ; interfaces non prévues avec la télésurveillance et un futur dossier patient unique ; hausse attendue de l'ambulatoire et du suivi à domicile</td>
+<td>obtenir de l'éditeur sa feuille de route ; inclure le module de rendez-vous en ligne et les interfaces dans le périmètre ; vérifier la montée en charge avant la mise en service</td>
+</tr>
+<tr class="odd">
+<td><strong>Sécurité</strong> : fuite ou usage non tracé des données de santé</td>
+<td>recette sur une copie complète des données réelles des patients de Bramonde ; identifiant partagé par les testeurs ; connexion à distance de l'éditeur</td>
+<td>recette sur des données rendues anonymes ou fictives ; comptes nominatifs ; accès à distance de l'éditeur ouvert à la demande et tracé</td>
+</tr>
+</tbody>
+</table>
+<p>(0,5 pt pour les risques de maintenance et d'évolutivité avec leurs mesures ; 0,5 pt pour le risque de sécurité avec sa mesure et la critique du registre.)</p>
+<p><em>1.4 c) – L'application du plan qualité et trois actions correctives</em></p>
+<p>Le <strong>plan qualité</strong> d'un projet fixe l'organisation, les revues, le plan de tests, les critères d'acceptation et la gestion des anomalies et des changements, pour maîtriser la qualité du livrable ; il s'inscrit dans la logique de management de la qualité d'ISO 9001 (6e édition, 2026), citée en principe (annexe 1.7 ; F05 § 6). Celui de PASSAVIA est bien conçu, mais il n'est pas appliqué (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Engagement du plan qualité</th>
+<th>Constat de la recette</th>
+<th>Appréciation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Revue à chaque jalon, procès-verbal signé</td>
+<td>jalon de décembre 2027 franchi sans revue ; comité de pilotage absent depuis septembre 2027</td>
+<td>non appliqué : personne n'a décidé de passer à la recette</td>
+</tr>
+<tr class="even">
+<td>Gestion des anomalies</td>
+<td>7 anomalies bloquantes sur 12 sans responsable depuis plus de trois semaines ; anomalies signalées par courriel sans être enregistrées</td>
+<td>non appliquée : le suivi est incomplet</td>
+</tr>
+<tr class="odd">
+<td>Cahier de recette par site</td>
+<td>300 cas de test pour Bramonde, 20 pour Lisseval, aucun pour Châtelvigne ; utilisateurs clés tous de Bramonde</td>
+<td>partiellement appliqué : deux sites sur trois ne sont pas testés</td>
+</tr>
+<tr class="even">
+<td>Procédure des demandes d'évolution</td>
+<td>25 demandes hors procédure, 10 développées, qui modifient des écrans déjà testés</td>
+<td>contournée : les tests déjà faits ne valent plus</td>
+</tr>
+<tr class="odd">
+<td>Critères d'acceptation</td>
+<td>12 anomalies bloquantes (cible : aucune) ; 85 % de cas réussis (cible : 95 %)</td>
+<td>non atteints : la recette ne peut pas être prononcée</td>
+</tr>
+</tbody>
+</table>
+<p>Conclusion : maintenir la mise en service de juin 2028 sans corriger ces écarts ferait entrer à l'accueil des patients un logiciel non conforme.</p>
+<p><strong>Trois actions correctives</strong> (0,5 pt) :</p>
+<ol type="1">
+<li><strong>Réunir sans délai le comité de pilotage</strong>, présidé par M. MARQUENOT : revue du jalon franchi, rétablissement des revues, décision de mise en service subordonnée aux critères d'acceptation.</li>
+<li><strong>Reprendre la gestion des anomalies</strong> : toutes enregistrées dans l'outil de suivi, un responsable et une date pour chaque anomalie bloquante, un point hebdomadaire avec ORLÉVANCE Informatique.</li>
+<li><strong>Compléter la recette et geler les évolutions</strong> : cahiers de recette de Lisseval et de Châtelvigne écrits et joués avec leurs utilisateurs clés (agendas à plusieurs professionnels de Châtelvigne), nouveaux tests des écrans modifiés ; aucune évolution acceptée par l'éditeur sans décision du comité de pilotage.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres exigences techniques justifiées par le cas : exploitabilité (supervision, sauvegardes), réversibilité, accessibilité des écrans.</li>
+<li>Mise en service par site décalée (Bramonde d'abord, si ses critères sont atteints) au lieu d'un report global, si la décision revient au comité de pilotage.</li>
+<li>Risque de reprise des données ou de conduite du changement cité en plus des trois risques demandés.</li>
+<li>Référence au cycle de la recette (procès-verbal avec ou sans réserves) ou à la maintenance corrective, évolutive et adaptative.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Exigences techniques confondues avec des besoins fonctionnels</em> (une fonction de plus) ou <em>non justifiées par le cas</em> (<code>JUR-T01</code> ; <code>JUR-T08</code>).</li>
+<li><em>Risques génériques sans mesure</em> (<code>JUR-P02</code> risques et facteurs clés de succès dans le contexte) ; <em>risques limités au délai</em>, comme le registre du projet.</li>
+<li><em>Nouveau plan qualité rédigé au lieu d'apprécier son application</em> (<code>JUR-T07</code>) ; <em>diagnostic sans lien avec les constats</em> (<code>JUR-P03</code> diagnostiquer les erreurs de gestion de projet par étapes).</li>
+<li><em>Planning, chiffrage, procédure de choix d'un autre éditeur ou analyse du contrat</em> — non demandés.</li>
+<li><em>ISO 9001 présentée comme une méthode de projet ou un logiciel</em> (ET-01).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cahier des charges fonctionnel et technique</td>
+<td>besoins, exigences, critères de recette</td>
+<td>F05 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Risques du projet</td>
+<td>probabilité, impact, traitement ; maintenance, évolutivité, sécurité</td>
+<td>F05 § 5 et § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Plan qualité, recette, anomalies</td>
+<td>revues, plan de tests, critères d'acceptation, changements</td>
+<td>F05 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ISO 9001 — Systèmes de management de la qualité — Exigences, 6e édition (2026)</td>
+<td>norme de management de la qualité, en principe</td>
+<td><code>iso_9001_2026</code> / F05 § 6</td>
+<td>en vigueur [S]</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD)</td>
+<td>données de santé protégées, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur depuis le 25/05/2018 [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--le-partage-des-connaissances-entre-les-soignants-des-trois-sites-25-points">1.5 – Le partage des connaissances entre les soignants des trois sites (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du SI : <code>1.6.a</code> « Mettre en œuvre une stratégie de gestion des connaissances soutenue par les systèmes d'information, en assurant son pilotage, sa gouvernance et son appropriation organisationnelle » ; <code>1.6.c</code> « Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs) ». Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le pilotage nécessite une approche systémique : outils, processus, culture. » « Le lien avec la gestion des compétences (RH) est complémentaire mais distinct. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (constats et témoignages), 1.1 (sites, effectif, soignants, système d'information) et 1.7 (gestion des connaissances).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Connaissances tacites et explicites distinguées et illustrées par le cas (protocoles, retours d'expérience, savoir-faire des soignants expérimentés)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Stratégie : objectifs et connaissances visées en priorité, reliés aux constats de l'annexe 1.6</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Dispositif soutenu par le SI (base commune des protocoles, partage des retours d'expérience, intranet et GED repensés pour les trois sites, transmission du savoir-faire) et conditions d'appropriation</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Quatre rôles et leurs responsabilités, avec une règle de mise à jour (la DSI, en soutien, peut remplacer l'un des quatre rôles ; quatre rôles avec leurs responsabilités suffisent)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe), reliés aux objectifs</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.5 a) – Une stratégie de partage des connaissances</em></p>
+<p>Les <strong>connaissances explicites</strong> sont formalisées et transmissibles : les près de 700 protocoles de soins, les analyses d'événements indésirables. Les <strong>connaissances tacites</strong> sont incorporées dans les personnes : ce que l'infirmière de Bramonde a « appris des anciennes, au lit du patient » (annexe 1.7 ; F06 § 1). Au Centre hospitalier de Bramonde, les connaissances explicites existent mais sont dispersées, en double ou triple version, et non revues pour 40 % d'entre elles ; les enseignements des 900 événements indésirables de 2027 restent dans chaque service (la même cause de chute découverte six mois plus tard dans un autre site) ; le savoir-faire tacite ne se transmet que de personne à personne ; et environ 150 infirmiers recrutés par an et une trentaine d'intérimaires par semaine arrivent sans repères (0,5 pt).</p>
+<p><strong>Objectifs et connaissances visées en priorité</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>un protocole par sujet pour tout l'hôpital</strong>, validé une fois et tenu à jour, en commençant par les sujets les plus fréquents ou les plus sensibles (prévention des chutes, surveillance d'une perfusion, préparation avant une opération, accueil d'un patient âgé) ;</li>
+<li><strong>des retours d'expérience partagés entre services et sites</strong> : chaque analyse d'événement indésirable produit un enseignement court, diffusé aux unités concernées ;</li>
+<li><strong>des repères immédiats pour les nouveaux venus et les intérimaires</strong> : où trouver les consignes, quelles différences entre les sites ;</li>
+<li><strong>la transmission du savoir-faire des soignants expérimentés</strong>.</li>
+</ul>
+<p><strong>Le dispositif, soutenu par le système d'information</strong> (0,5 pt avec l'appropriation ; F06 § 2.1) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Fonction</th>
+<th>Pratiques et outils</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Harmoniser et valider</td>
+<td>groupes de travail par sujet, réunissant des infirmiers des trois sites et un médecin, qui fusionnent les versions en un protocole commun ; validation unique, comme le demande le président de la CME</td>
+</tr>
+<tr class="even">
+<td>Stocker et organiser</td>
+<td>une <strong>base commune des protocoles</strong> dans la GED : une version en vigueur par sujet, classée par thème et non plus par service de l'ancien hôpital de Bramonde, avec son auteur, son valideur et sa date de révision ; retrait des classeurs et des anciennes versions</td>
+</tr>
+<tr class="odd">
+<td>Diffuser et rechercher</td>
+<td>l'<strong>intranet</strong>, réorganisé pour les trois sites, devient la porte d'entrée unique, avec un moteur de recherche, accessible depuis tous les postes des unités, jour et nuit ; lien direct depuis le poste de soins</td>
+</tr>
+<tr class="even">
+<td>Partager les retours d'expérience</td>
+<td>une fiche courte (événement, cause, mesure prise) publiée dans un espace commun après chaque analyse ; une revue mensuelle entre les cadres de santé des trois sites, à distance</td>
+</tr>
+<tr class="odd">
+<td>Transmettre le tacite</td>
+<td>binômes entre soignants expérimentés et nouveaux venus, courtes démonstrations filmées au lit du patient ; un tiers rédige ce que l'expert montre</td>
+</tr>
+<tr class="even">
+<td>Accueillir</td>
+<td>un parcours « premiers repères » pour chaque nouvel infirmier et chaque intérimaire : protocoles essentiels, différences entre les sites</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les conditions d'appropriation</strong> : des contenus courts et utiles tout de suite (la nuit, le bon protocole en une recherche) ; du temps prévu pour les groupes de travail ; la reconnaissance des auteurs ; l'exemple des cadres de santé et des médecins ; de premiers résultats rapides sur un sujet visible, comme les chutes (F06 § 2.3).</p>
+<p><em>1.5 b) – La gouvernance du dispositif</em></p>
+<p><strong>Quatre rôles et leurs responsabilités</strong> (0,5 pt ; F06 § 2.2) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rôle</th>
+<th>Titulaire</th>
+<th>Responsabilités</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Sponsor</strong></td>
+<td>Mme GARDEBOSC, directrice des soins, avec le Dr LOUSTRÉAC pour la communauté médicale</td>
+<td>fixe les priorités, donne le temps et les moyens, arbitre entre les sites</td>
+</tr>
+<tr class="even">
+<td><strong>Responsable du dispositif</strong></td>
+<td>un cadre de santé chargé de mission auprès de la directrice des soins, avec la cellule qualité</td>
+<td>anime les groupes de travail et la revue des retours d'expérience, tient le calendrier des révisions, suit les indicateurs</td>
+</tr>
+<tr class="odd">
+<td><strong>Référents de sujet</strong></td>
+<td>un binôme infirmier et médecin par sujet, issus de sites différents</td>
+<td>rédigent et mettent à jour le protocole commun ; le médecin le valide ; chaque protocole a un propriétaire nommé</td>
+</tr>
+<tr class="even">
+<td><strong>Cadres de santé des unités</strong></td>
+<td>les cadres de santé des trois sites</td>
+<td>font utiliser la base, publient les retours d'expérience de leur unité, signalent les protocoles à revoir</td>
+</tr>
+<tr class="odd">
+<td><strong>DSI</strong> (rôle de soutien)</td>
+<td>Mme VAURAGNE</td>
+<td>GED, intranet, accès depuis tous les postes, moteur de recherche</td>
+</tr>
+</tbody>
+</table>
+<p>Règle de mise à jour : chaque protocole est revu au moins tous les trois ans ou après un événement indésirable qui le met en cause ; une version périmée est retirée.</p>
+<p><strong>Deux indicateurs</strong> (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Part des protocoles communs à jour</td>
+<td>protocoles communs validés et revus depuis moins de trois ans / protocoles en usage × 100</td>
+<td>base commune des protocoles (dates de validation et de révision)</td>
+<td>trimestrielle</td>
+<td>80 % à la fin de 2028, 100 % à la fin de 2029</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td>Part des retours d'expérience partagés</td>
+<td>analyses d'événements indésirables publiées dans l'espace commun / analyses d'événements indésirables réalisées × 100</td>
+<td>espace commun des retours d'expérience et recensement de la cellule qualité</td>
+<td>trimestrielle</td>
+<td>90 % au moins</td>
+<td>apprentissage</td>
+</tr>
+</tbody>
+</table>
+<p>Le premier mesure la fin des versions multiples et périmées ; le second, la circulation des enseignements entre services et sites.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Référence au modèle SECI (Nonaka et Takeuchi) en appui, si elle ne remplace pas la stratégie demandée.</li>
+<li>Communauté de pratique des soignants par spécialité, entre les trois sites, comme pratique principale.</li>
+<li>Assistant de recherche par IA générative sur la base des protocoles, en principe, avec validation des contenus et sans données des patients.</li>
+<li>Indicateurs admis s'ils sont complets et reliés aux objectifs : délai entre l'analyse d'un événement indésirable et la publication de son enseignement (axe processus) ; part des nouveaux infirmiers et intérimaires ayant suivi le parcours « premiers repères » (axe apprentissage).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à la numérisation des classeurs dans la GED</em> (ET-21 ; limite du programme).</li>
+<li><em>Liste d'outils sans stratégie ni lien avec les constats de l'annexe 1.6</em> (<code>JUR-T01</code> ; <code>JUR-T08</code>).</li>
+<li><em>Rôles sans responsabilités ni règle de mise à jour ; indicateurs incomplets</em> (ET-18 ; <code>JUR-A02</code>).</li>
+<li><em>Développement sur la gestion des compétences, la formation des infirmiers ou la réglementation de la qualité des soins</em> (<code>JUR-T07</code>) — non demandés ; <em>produits du marché nommés</em>.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Connaissances tacites et explicites</td>
+<td>distinction appliquée au cas</td>
+<td>F06 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Dispositif de gestion des connaissances</td>
+<td>fonctions, GED, intranet, retours d'expérience</td>
+<td>F06 § 2.1 et § 3 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Gouvernance du dispositif</td>
+<td>rôles, règles de mise à jour, indicateurs</td>
+<td>F06 § 2.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Appropriation</td>
+<td>culture, temps, reconnaissance, intégration au travail</td>
+<td>F06 § 2.3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-2--organiser-analyser-et-gouverner-les-données-des-patients-et-piloter-la-télésurveillance-13-points">DOSSIER 2 – ORGANISER, ANALYSER ET GOUVERNER LES DONNÉES DES PATIENTS, ET PILOTER LA TÉLÉSURVEILLANCE (13 points)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les séjours et les mouvements des patients</td>
+<td><code>2.1.b</code> Modélisation des données (modèles conceptuels, logiques et physiques)</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.2 Les identités des patients</td>
+<td><code>2.1.a</code> Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>2.3 Le passage aux urgences</td>
+<td><code>2.2.c</code> Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model ; <code>2.2.a</code> Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation ; <code>2.2.e</code> Représentation visuelle des résultats et formulation de diagnostics argumentés</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.4 La gouvernance des données des patients</td>
+<td><code>2.3.a</code> Mettre en place une gouvernance stratégique de la donnée intégrant les enjeux de qualité, de conformité, de sécurité, de valorisation et de cycle de vie des actifs numériques ; <code>2.3.c</code> Gouvernance de l'information : rôles, responsabilités, référentiels (ex. : DAMA-DMBOK)</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td>2.5 Le pilotage du programme de télésurveillance</td>
+<td><code>3.1.d</code> Construction et suivi de tableaux de bord SI (KPI, équilibrage performance / risques / coûts) ; <code>3.1.e</code> Revue et amélioration continue des dispositifs de pilotage</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 2 – Organiser, analyser et gouverner les données des patients, et piloter la télésurveillance</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (modèle conceptuel et règles de passage, données de référence, méthodes d'analyse descriptive, exploratoire et prédictive, choix d'une représentation, gouvernance des données et ses rôles, DAMA-DMBOK, principes du RGPD, cycle de vie, indicateur à cinq champs, amélioration continue) environ 3,25 points (les items 2.1-1 et 2.1-4, l'item 2.3 a-1, et la moitié des items 2.2-2, 2.3 c-1, 2.4 a-1, 2.4 b-1, 2.4 b-2, 2.5 a-1 et 2.5 b-2, qui mêlent définition et application) ; analyse des annexes et recommandations environ 9,75 points, soit 75 %. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, soit 58 minutes.</p>
+<hr />
+<h3 id="21--les-séjours-et-les-mouvements-des-patients-25-points">2.1 – Les séjours et les mouvements des patients (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.b</code> « Modélisation des données (modèles conceptuels, logiques et physiques) », modèle conceptuel et modèle logique faits à la main à partir de règles de gestion écrites (neuf entités, onze associations hiérarchiques, dont une à cardinalité 0,1 qui donne une clé étrangère facultative et une association 0,1 – 1,1 qui donne une clé étrangère unique), puis usage du modèle pour répondre à deux besoins de pilotage. Aucune requête ; modèle physique seulement nommé ; ni mode d'entrée ou de sortie, ni spécialité, ni programme, ni type d'unité ou de lit en entités.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (besoins de Mme PEYROLADE ; règles de gestion RG1 à RG8) ; annexe 1.1 (trois sites, 620 lits et places répartis en 330, 170 et 120, 41 000 séjours, télésurveillance) ; annexe 2.3 A (lits déclarés par téléphone à 9 h et à 15 h, attente d'un lit d'aval).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Neuf entités, avec leur identifiant et des attributs élémentaires tirés de RG1 à RG8, sans attribut répété ni calculé ; modes d'entrée et de sortie dans le séjour, état dans le lit, début et fin dans le mouvement</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Associations hiérarchiques de structure et de séjour (situer, appartenir, compter, rattacher, concerner, se dérouler, avoir pour responsable, comprendre, avoir lieu dans) avec leurs cardinalités lues dans les deux sens, dont les cardinalités minimales nulles</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Association occuper (mouvement 0,1, lit 0,n) et association donner lieu (inscription 1,1, séjour 0,1), avec leurs cardinalités ; unité portée par le mouvement et non déduite du lit</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Règles de passage énoncées ; modèle logique de neuf tables : clés primaires, clés étrangères (#), #code_lit facultative dans Mouvement, #num_sejour unique dans Inscription</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b</td>
+<td>Chemin des lits disponibles (lits ouverts de l'unité sans mouvement en cours) et de la durée de séjour par service (par le médecin responsable ou par les mouvements) ; une condition de fiabilité</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.1 a) – Le modèle conceptuel et le modèle logique</em></p>
+<p><strong>Le modèle conceptuel</strong> (0,5 pt pour les entités, 0,5 pt pour les associations de structure et de séjour, 0,5 pt pour les associations occuper et donner lieu) représente les objets de gestion (entités), leurs propriétés et leurs liens (associations), avec des cardinalités qui traduisent les règles de gestion, indépendamment de toute technique (F07 § 1 et 2). Les identifiants sont soulignés.</p>
+<p>Entités et attributs :</p>
+<ul>
+<li><strong>Patient</strong> (<u>num_patient</u>, nom_naissance, prenom, date_naissance, sexe, commune_residence) (RG1) ;</li>
+<li><strong>Site</strong> (<u>code_site</u>, nom_site, ville) (RG2) ;</li>
+<li><strong>Service</strong> (<u>code_service</u>, libelle_service) (RG2) ;</li>
+<li><strong>Unité</strong> (<u>code_unite</u>, libelle_unite, type_unite) (RG3) ;</li>
+<li><strong>Lit</strong> (<u>code_lit</u>, numero_chambre, type_lit, etat_lit) (RG4) ;</li>
+<li><strong>Médecin</strong> (<u>matricule</u>, nom, prenom, specialite) (RG5) ;</li>
+<li><strong>Séjour</strong> (<u>num_sejour</u>, date_heure_entree, mode_entree, date_heure_sortie, mode_sortie) (RG6) ;</li>
+<li><strong>Mouvement</strong> (<u>num_mouvement</u>, date_heure_debut, date_heure_fin) (RG7) ;</li>
+<li><strong>Inscription</strong> en télésurveillance (<u>num_inscription</u>, programme, date_inclusion, date_fin, motif_fin) (RG8).</li>
+</ul>
+<p>Quatre choix font la qualité du modèle :</p>
+<ul>
+<li>le <strong>mouvement</strong> est le pivot de la gestion des lits : c'est lui qui dit où se trouve un patient, depuis quand et jusqu'à quand ; un séjour sans mouvements ne dirait pas dans quelles unités le patient est passé ;</li>
+<li>le <strong>service n'est pas relié au site</strong> : un service peut avoir des unités sur plusieurs sites (RG2) ; c'est l'unité qui porte à la fois son service et son site ;</li>
+<li>le mouvement est relié <strong>à l'unité et au lit</strong>, et non au seul lit : un patient en fauteuil ou en surnombre est bien dans une unité sans occuper de lit (RG7) ; quand un lit est occupé, il doit appartenir à l'unité du mouvement, règle à contrôler à la saisie ;</li>
+<li>les <strong>durées ne sont pas stockées</strong> : la durée d'un séjour ou d'un mouvement se déduit des dates et heures d'entrée et de sortie, de début et de fin ; de même, l'âge se déduit de la date de naissance.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Association</th>
+<th>Entités et cardinalités</th>
+<th>Lecture (règle de gestion)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>appartenir</td>
+<td>Unité <strong>1,1</strong> — Service <strong>1,n</strong></td>
+<td>une unité appartient à un seul service ; un service compte au moins une unité (RG3)</td>
+</tr>
+<tr class="even">
+<td>situer</td>
+<td>Unité <strong>1,1</strong> — Site <strong>1,n</strong></td>
+<td>une unité se trouve sur un seul site ; un site compte au moins une unité (RG3)</td>
+</tr>
+<tr class="odd">
+<td>compter</td>
+<td>Lit <strong>1,1</strong> — Unité <strong>1,n</strong></td>
+<td>un lit appartient à une seule unité ; une unité compte au moins un lit (RG4)</td>
+</tr>
+<tr class="even">
+<td>rattacher</td>
+<td>Médecin <strong>1,1</strong> — Service <strong>1,n</strong></td>
+<td>un médecin est rattaché à un seul service ; un service compte au moins un médecin (RG5)</td>
+</tr>
+<tr class="odd">
+<td>concerner</td>
+<td>Séjour <strong>1,1</strong> — Patient <strong>0,n</strong></td>
+<td>un séjour concerne un seul patient ; un patient peut avoir plusieurs séjours, ou aucun s'il n'est venu qu'en consultation (RG1, RG6)</td>
+</tr>
+<tr class="even">
+<td>se_derouler</td>
+<td>Séjour <strong>1,1</strong> — Site <strong>1,n</strong></td>
+<td>un séjour se déroule sur un seul site ; un site accueille de nombreux séjours (RG6)</td>
+</tr>
+<tr class="odd">
+<td>avoir_pour_responsable</td>
+<td>Séjour <strong>1,1</strong> — Médecin <strong>0,n</strong></td>
+<td>un séjour a un seul médecin responsable ; un anesthésiste ou un radiologue peut n'être responsable d'aucun séjour (RG6)</td>
+</tr>
+<tr class="even">
+<td>comprendre</td>
+<td>Mouvement <strong>1,1</strong> — Séjour <strong>1,n</strong></td>
+<td>un mouvement appartient à un seul séjour ; un séjour comprend au moins un mouvement (RG7)</td>
+</tr>
+<tr class="odd">
+<td>avoir_lieu_dans</td>
+<td>Mouvement <strong>1,1</strong> — Unité <strong>0,n</strong></td>
+<td>un mouvement se déroule dans une seule unité ; une unité nouvellement ouverte peut n'en avoir aucun (RG7)</td>
+</tr>
+<tr class="even">
+<td>occuper</td>
+<td>Mouvement <strong>0,1</strong> — Lit <strong>0,n</strong></td>
+<td>un mouvement occupe au plus un lit ; un lit peut avoir été occupé par de nombreux mouvements, ou par aucun (RG7)</td>
+</tr>
+<tr class="odd">
+<td>donner_lieu</td>
+<td>Inscription <strong>1,1</strong> — Séjour <strong>0,1</strong></td>
+<td>une inscription est décidée au cours d'un seul séjour ; un séjour donne lieu à une inscription au plus, le plus souvent à aucune (RG8)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le modèle logique</strong> (0,5 pt pour les règles et les tables) s'obtient par les règles de passage (F07 § 4) :</p>
+<ol type="1">
+<li>chaque entité devient une table, dont l'identifiant devient la clé primaire et dont les attributs deviennent des colonnes ;</li>
+<li>pour une association binaire dont une patte a une cardinalité maximale 1, l'identifiant de l'entité de l'autre côté migre comme clé étrangère dans la table de l'entité du côté 1 ; elle est obligatoire si la cardinalité est 1,1, facultative (valeur nulle admise) si elle est 0,1 : c'est le cas de #code_lit dans Mouvement ;</li>
+<li>pour l'association donner_lieu, dont les deux pattes ont une cardinalité maximale 1, la clé étrangère est placée du côté 1,1, dans Inscription, et déclarée unique : un séjour ne peut donner lieu qu'à une inscription. Aucune association n'a deux cardinalités maximales n : aucune table d'association n'est créée.</li>
+</ol>
+<ul>
+<li>Patient (<u>num_patient</u>, nom_naissance, prenom, date_naissance, sexe, commune_residence)</li>
+<li>Site (<u>code_site</u>, nom_site, ville)</li>
+<li>Service (<u>code_service</u>, libelle_service)</li>
+<li>Unite (<u>code_unite</u>, libelle_unite, type_unite, #code_service, #code_site)</li>
+<li>Lit (<u>code_lit</u>, numero_chambre, type_lit, etat_lit, #code_unite)</li>
+<li>Medecin (<u>matricule</u>, nom, prenom, specialite, #code_service)</li>
+<li>Sejour (<u>num_sejour</u>, date_heure_entree, mode_entree, date_heure_sortie, mode_sortie, #num_patient, #code_site, #matricule)</li>
+<li>Mouvement (<u>num_mouvement</u>, date_heure_debut, date_heure_fin, #num_sejour, #code_unite, #code_lit)</li>
+<li>Inscription (<u>num_inscription</u>, programme, date_inclusion, date_fin, motif_fin, #num_sejour)</li>
+</ul>
+<p>Les cardinalités minimales 1 (un séjour comprend au moins un mouvement, une unité compte au moins un lit) ne se traduisent pas par une clé : elles se contrôlent à la saisie, comme la règle « le lit occupé appartient à l'unité du mouvement » et la règle « l'unité d'un mouvement se trouve sur le site du séjour ». Le modèle physique (types, index sur #code_lit et #code_unite dans Mouvement, sollicités à chaque recherche d'un lit libre) se déduirait du modèle logique ; il n'est pas demandé.</p>
+<p><em>2.1 b) – La réponse aux besoins de Mme PEYROLADE</em></p>
+<p><strong>Les deux chemins</strong> (0,5 pt avec la condition) :</p>
+<ul>
+<li><strong>Lits disponibles en temps réel</strong> : un lit est disponible s'il est ouvert (Lit, etat_lit) et si aucun mouvement en cours ne l'occupe, c'est-à-dire aucun mouvement qui le référence (#code_lit) et dont la date_heure_fin est vide. On compte ces lits par unité (Lit, #code_unite), puis par site (Unite, #code_site), et l'on peut les filtrer par service (Unite, #code_service) ou par type de lit. Les patients en fauteuil ou en surnombre apparaissent aussi : ce sont les mouvements en cours sans lit, qui signalent une unité saturée.</li>
+<li><strong>Durées de séjour par service</strong> : deux lectures, à distinguer et à nommer. La <strong>durée du séjour</strong> (date_heure_sortie − date_heure_entree) se rattache au service du médecin responsable (Sejour, #matricule, puis Medecin, #code_service). La <strong>durée de présence dans un service</strong> se calcule à partir des mouvements : chaque mouvement donne une durée (fin − début), rattachée au service de son unité (Mouvement, #code_unite, puis Unite, #code_service) ; c'est la seule lecture juste pour un patient passé par la chirurgie puis par la médecine. Les deux se suivent par site, par mode d'entrée (part des entrées par les urgences) et par âge du patient.</li>
+</ul>
+<p><strong>Une condition</strong> de fiabilité parmi :</p>
+<ul>
+<li>les <strong>mouvements enregistrés au moment où ils se produisent</strong>, et non en fin de journée : une sortie saisie le soir laisse un lit occupé tout l'après-midi, alors que 60 % des sorties de médecine ont lieu après 15 h (annexe 2.3 A) ; c'est la condition qui remplace les appels de 9 h et de 15 h ;</li>
+<li>l'<strong>état des lits à jour</strong> : un lit fermé (travaux, manque de personnel) doit l'être aussi dans la base, sinon il apparaît libre ;</li>
+<li>une <strong>identité unique par patient</strong> : un patient enregistré sous deux numéros paraît avoir deux séjours (annexe 2.2) ;</li>
+<li>un <strong>seul enregistrement pour les trois sites</strong>, dans une application commune, au lieu de trois tableurs.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Service relié au site par une association plusieurs à plusieurs (« un service est présent sur un ou plusieurs sites »), en plus du lien par l'unité, si le candidat le justifie ; une table de plus.</li>
+<li>Mouvement relié au seul lit, avec une cardinalité 1,1, si le candidat pose l'hypothèse qu'un patient occupe toujours un lit ou une place ; la règle sur les patients en fauteuil est alors perdue (pénalité légère).</li>
+<li>Inscription reliée au patient plutôt qu'au séjour, si le candidat indique de quel séjour elle provient ou justifie le choix.</li>
+<li>Durées stockées dans le séjour ou le mouvement, si elles sont signalées comme calculées.</li>
+<li>Notation Merise ou « pattes de corbeau », si elle est lisible (<code>JUR-T10</code>).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Modèle conceptuel et modèle logique confondus</em> (<code>ET-23</code>) — clés étrangères dans le modèle conceptuel, ou modèle logique non dérivé du modèle conceptuel.</li>
+<li><em>Séjour relié directement au lit</em> — un séjour comprend plusieurs mouvements, donc plusieurs lits : la disponibilité d'un lit ne peut plus être connue.</li>
+<li><em>Service relié au seul site</em> — un service présent sur deux sites devrait être créé deux fois.</li>
+<li><em>Clé étrangère #code_lit déclarée obligatoire</em> — elle empêcherait d'enregistrer un patient installé en fauteuil.</li>
+<li><em>Clé étrangère de l'inscription placée dans le séjour</em> — elle serait presque toujours vide ; la placer dans Inscription, unique, est plus juste.</li>
+<li><em>Mode d'entrée ou spécialité traités en entités</em> — contraire à la consigne de l'annexe 2.1.</li>
+<li><em>Requête écrite</em> (<code>JUR-T07</code>) — aucune requête n'est demandée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle conceptuel, cardinalités, règles de passage, modèle logique</td>
+<td>définitions et méthode</td>
+<td>F07 § 1 à 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Clé étrangère facultative et association un-à-un</td>
+<td>méthode</td>
+<td>F07 § 3 et 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--les-identités-des-patients-15-point">2.2 – Les identités des patients (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.a</code> « Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes », appliquée aux données d'identité des patients : défauts d'organisation, référentiel unique de données de référence, règles de création et de rapprochement, circulation vers les applications. Limites : aucun identifiant national, aucune réglementation de l'identité des patients, aucun fonctionnement technique des échanges ; pas de dictionnaire de données ni d'indicateurs de qualité détaillés.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (510 000 identités pour 260 000 habitants, échantillon de Lisseval, 4 % de doublons à Bramonde, applications alimentées par ressaisie, fusions non propagées, règles de saisie divergentes, 2 000 identités provisoires, 150 fusions par mois, 40 résultats rattachés à un autre patient, reprise prévue en 2028, projet de la DSI) ; annexe 2.6 (données de référence) ; annexe 1.1 (deux dossiers patients, trois logiciels de rendez-vous et d'admission, logiciels communs du laboratoire et de l'imagerie, plateforme DOMIVEILLE, logiciel unique en recette).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Trois défauts d'organisation tirés de l'annexe 2.2, chacun avec sa conséquence (sécurité des soins, double travail, données fausses pour le pilotage)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Référentiel unique des identités défini comme gestion de données de référence et appliqué : seule source, identifiant unique non signifiant, responsable désigné, traitement des doublons existants avant la reprise</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Règles de création et de rapprochement (recherche avant création, traits obligatoires et format commun, pièce d'identité, identité provisoire, fusion validée) et circulation vers toutes les applications, fusions comprises</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Trois défauts</strong> (0,5 pt) parmi :</p>
+<ol type="1">
+<li><strong>Trois sources d'identités sans lien</strong> : chaque site crée ses patients dans son logiciel, avec sa propre numérotation ; 510 000 identités pour un bassin de 260 000 habitants, 300 des 1 000 identités de l'échantillon de Lisseval déjà présentes à Bramonde sous un autre numéro. <em>Conséquence</em> : un patient suivi dans deux sites a deux dossiers ; ses antécédents et ses résultats ne le suivent pas ; aucun chiffre de patients n'est fiable.</li>
+<li><strong>Aucune règle commune de création</strong> : nom d'usage à Bramonde, nom de naissance ailleurs ; accents, tirets et prénoms composés variables ; jour et mois inversés ; pièce d'identité demandée à Bramonde seulement ; identités provisoires jamais rapprochées (2 000 en 2026). <em>Conséquence</em> : doublons (4 % à Bramonde) et homonymes confondus, donc 40 résultats de laboratoire rattachés à un autre patient en 2027 et deux examens refaits : un risque pour la sécurité des soins.</li>
+<li><strong>Une circulation partielle, par ressaisie, sans propagation des fusions</strong> : laboratoire et imagerie recréent les identités des autres sites ; bloc opératoire et DOMIVEILLE sont alimentés par ressaisie ; une fusion faite au bureau des admissions n'est reportée nulle part. <em>Conséquence</em> : une identité corrigée dans un logiciel reste fausse dans les autres, et 150 fusions manuelles par mois ne règlent rien en aval.</li>
+<li><strong>Personne n'est responsable de l'identité</strong> : « personne ne nous a jamais dit ce qu'est une identité correcte ni qui décide de fusionner ». <em>Conséquence</em> : chaque agent décide seul, et les doublons se transporteront dans le logiciel unique en 2028.</li>
+</ol>
+<p><strong>L'organisation cible</strong> (0,5 pt pour le référentiel, 0,5 pt pour les règles et la circulation) :</p>
+<ul>
+<li><strong>Un référentiel unique des identités</strong> : les identités sont des <strong>données de référence</strong>, partagées par toutes les applications ; elles se gèrent une seule fois, dans un référentiel unique qui les diffuse (annexe 2.6 ; F07 § 1, gestion des données de référence, en anglais <em>Master Data Management</em>, à écrire en toutes lettres). Chaque patient y reçoit un <strong>identifiant unique pour les trois sites</strong>, non signifiant (il ne contient ni le site, ni la date de naissance) et stable (il ne change pas quand le nom change) ; les anciens numéros des trois logiciels y sont conservés comme correspondances. Le référentiel est la <strong>seule source</strong> : aucune application ne crée plus d'identité elle-même.</li>
+<li><strong>Un responsable</strong> : la direction du numérique et des parcours des patients en est propriétaire (définition d'une identité correcte, règles, arbitrages) ; une cellule de gestion des identités, rattachée aux bureaux des admissions des trois sites, en est gestionnaire au quotidien (recherche des doublons, fusions, rapprochement des identités provisoires).</li>
+<li><strong>Le traitement de l'existant, avant la reprise de 2028</strong> : rapprocher les 510 000 identités des trois logiciels selon les règles ci-dessous, fusionner les doublons certains, faire valider par la cellule les cas douteux ; ne reprendre dans le logiciel unique que des identités dédoublonnées, faute de quoi la reprise importerait les doublons.</li>
+<li><strong>Des règles de création</strong> : rechercher le patient avant toute création (sur le nom de naissance, le prénom, la date de naissance et le sexe) ; traits obligatoires et format commun (nom de naissance toujours saisi, nom d'usage à part ; règles écrites pour les accents, les tirets, les prénoms composés ; date contrôlée) ; pièce d'identité demandée dans les trois sites ; identité provisoire signalée comme telle, à rapprocher de la vraie fiche dans un délai fixé (par exemple avant la sortie du patient).</li>
+<li><strong>Des règles de rapprochement</strong> : un traitement régulier propose les doublons probables (mêmes traits, ou traits voisins : jour et mois inversés, nom d'usage et nom de naissance) ; la fusion est <strong>décidée par la cellule</strong>, jamais automatiquement pour les homonymes ; chaque fusion est tracée et réversible.</li>
+<li><strong>La circulation</strong> : le référentiel diffuse chaque création, chaque modification et <strong>chaque fusion</strong> à toutes les applications (logiciel unique de rendez-vous et d'admission, deux dossiers patients, laboratoire, imagerie, bloc opératoire, plateforme de télésurveillance), automatiquement, sans ressaisie ; une application qui reçoit une fusion rattache les résultats et les documents à l'identité conservée. Le fonctionnement technique des échanges n'est pas à détailler.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Référentiel porté par le futur logiciel unique de rendez-vous et d'admission, plutôt que par un référentiel distinct, si le candidat prévoit le traitement des doublons avant la reprise et la diffusion aux autres applications.</li>
+<li>Propriétaire placé auprès de la direction des soins ou du président de la CME, si le choix est justifié.</li>
+<li>Indicateurs de qualité des identités (part de doublons, identités provisoires non rapprochées), en complément, sans bonus.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Référentiel réduit à un outil</em> (<code>JUR-T03</code>) — « acheter un logiciel d'identités » sans règles, sans responsable ni traitement des doublons.</li>
+<li><em>Fusion automatique de toutes les identités proches</em> — elle confondrait des homonymes, l'erreur même qui a rattaché des résultats à un autre patient.</li>
+<li><em>Identifiant signifiant</em> — un numéro qui contient le site ou la date de naissance devrait changer avec eux.</li>
+<li><em>Identifiant national ou réglementation de l'identité des patients</em> — hors du sujet, exclus par l'énoncé.</li>
+<li><em>Gestion des données de référence confondue avec la gestion des terminaux mobiles</em> (<code>ET-13</code>) — le sigle doit être écrit en toutes lettres.</li>
+<li><em>Interopérabilité seulement technique</em> (<code>ET-36</code>) — oublier la propagation des fusions et les responsabilités.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données de référence et référentiel unique</td>
+<td>définitions</td>
+<td>F07 § 1 et 6.2 ; annexe 2.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Qualité des données : unicité, exactitude, correction à la source</td>
+<td>méthode</td>
+<td>F07 § 8.3 ; F08 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Propriétaire et gestionnaire des données</td>
+<td>rôles</td>
+<td>F07 § 8.1</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--le-passage-aux-urgences-4-points">2.3 – Le passage aux urgences (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.c</code> « Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model », choix justifié de la méthode adaptée à une question de décision ; <code>2.2.a</code> « Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation », constats tirés du rapprochement des tableaux et appréciation critique d'une affirmation ; <code>2.2.e</code> « Représentation visuelle des résultats et formulation de diagnostics argumentés ». Limites : aucun calcul statistique, aucun algorithme, aucune approche prédictive construite ; aucun choix d'outil décisionnel ; aucune expertise médicale ; les chiffres se lisent.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (note du chef des urgences : lits déclarés à 9 h et à 15 h, sorties après 15 h, week-end, transferts vers Lisseval et Châtelvigne, 3 000 nuits sur un brancard, limites des données ; tableau des durées par heure d'arrivée, jour, âge et orientation ; décomposition de la durée moyenne ; position de M. MARQUENOT) ; annexe 1.1 (48 000 passages, objectif de « Parcours 2032 » : durée moyenne réduite d'un tiers) ; annexe 2.1 (gestion des lits par tableurs et téléphone).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Analyses descriptive, exploratoire et prédictive distinguées par leur objet</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Analyse exploratoire choisie, adossée à la description, et justifiée par la question (« pourquoi ») et par les données disponibles ; prédictive écartée pour ce besoin, utile ensuite</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Premier constat tiré du rapprochement d'au moins deux informations et interprété</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Deuxième constat argumenté de même</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-3</td>
+<td>Troisième constat argumenté de même</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-4</td>
+<td>Affirmation de M. MARQUENOT appréciée : non fondée par les données (premier examen la nuit aussi court que le matin, temps perdu à attendre un lit), limites des données, piste de décision</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c-1</td>
+<td>Représentation choisie et justifiée (barres empilées décomposant la durée moyenne par étape et par groupe de patients, repère de l'objectif de 4 h)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>c-2</td>
+<td>Diagnostic en cinq lignes au plus, chiffré et relié à « Parcours 2032 »</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>La question est dense pour 4 points : une réponse brève, qui contient les éléments du barème, obtient tous les points.</p>
+<p><em>2.3 a) – La méthode d'analyse</em></p>
+<p><strong>Trois méthodes</strong> (0,5 pt) (F08 § 2) :</p>
+<ul>
+<li>l'<strong>analyse descriptive</strong> dit ce qui s'est passé : totaux, moyennes, répartitions, évolutions, écart à une cible (la durée moyenne de 6 h, la part des passages de plus de 4 h) ; c'est le niveau du tableau de bord ;</li>
+<li>l'<strong>analyse exploratoire</strong> cherche à comprendre pourquoi : elle croise les données selon plusieurs axes, compare des groupes, repère des profils, des valeurs extrêmes et des motifs inattendus, pour formuler des explications à vérifier ;</li>
+<li>l'<strong>analyse prédictive</strong> estime ce qui va se passer à partir des données passées : prévision des arrivées, des besoins en lits, score de risque ; elle suppose des données fiables et suffisamment longues, et l'on en interprète les résultats sans construire le modèle à l'examen.</li>
+</ul>
+<p><strong>Le choix</strong> (0,5 pt) : M. MARQUENOT demande <strong>pourquoi</strong> les passages sont longs : c'est une question d'explication, à laquelle répond une <strong>analyse exploratoire</strong>, adossée à une description préalable. La moyenne globale ne suffit pas (description seule) : il faut rapprocher les durées de l'heure d'arrivée, du jour, de l'âge, de l'orientation et des étapes du passage pour voir où le temps se perd, puis rapprocher ces durées des données des lits. Les données le permettent en partie : le logiciel des urgences et les tableurs des lits fournissent ces axes, mais ils ne sont pas reliés et l'heure de départ est saisie par lots, ce qui oblige à présenter les explications comme des hypothèses. L'<strong>analyse prédictive</strong> ne répond pas à la question posée (elle prévoit sans expliquer) ; elle deviendra utile ensuite, pour prévoir chaque matin le nombre de lits d'aval nécessaires, une fois les mouvements enregistrés en temps réel (question 2.1).</p>
+<p><em>2.3 b) – Trois constats et l'affirmation de M. MARQUENOT</em></p>
+<p><strong>Trois constats</strong> parmi les suivants (0,5 pt chacun : les informations rapprochées, leur interprétation, la conséquence) :</p>
+<ol type="1">
+<li><strong>Une minorité de passages très longs tire la moyenne : ceux des patients hospitalisés.</strong> La durée moyenne (6 h) est le double de la médiane (3 h) : la moitié des passages dure moins de 3 h, mais une minorité dure beaucoup plus. Les patients hospitalisés font 22 % des passages, mais 48 % des heures passées aux urgences : 13 h en moyenne, dont <strong>7 h d'attente d'un lit d'aval</strong> une fois la décision prise, contre 4 h pour un retour à domicile. <em>Conséquence</em> : c'est l'aval, et non l'accueil, qui allonge le plus la durée moyenne.</li>
+<li><strong>Les patients de 75 ans et plus concentrent les passages longs, parce qu'ils sont souvent hospitalisés.</strong> Ils font 20 % des passages, mais restent 10 h en moyenne (7 h en médiane), et 70 % d'entre eux restent plus de 4 h ; la moitié est hospitalisée, contre 15 % des moins de 75 ans : ils représentent ainsi près de la moitié des patients hospitalisés. <em>Conséquence</em> : les lits de médecine et de médecine gériatrique, à Lisseval et à Châtelvigne, et le transfert en ambulance entre sites, sont au cœur du problème.</li>
+<li><strong>Le temps se perd quand les lits ne se libèrent pas : l'après-midi, le soir et le week-end.</strong> Les passages commencés entre 14 h et 20 h sont les plus longs (7 h, 50 % de plus de 4 h) ; ceux du samedi et du dimanche durent 8 h, contre 5 h en semaine, et l'attente d'un lit y passe de 4 h à 15 h. Or 60 % des sorties de médecine ont lieu après 15 h, peu de sorties sont organisées le week-end, et les lits libres ne sont connus qu'à 9 h et à 15 h. <em>Conséquence</em> : avancer les sorties dans la journée, organiser des sorties le week-end et connaître les lits en temps réel (question 2.1) sont les leviers les plus directs.</li>
+<li><strong>L'attente avant le premier examen médical est courte et peu variable.</strong> Elle va de 60 à 80 min selon l'heure d'arrivée, et 1 h 10 pour les retours à domicile : c'est une part modeste des 6 h. Les plus longues attentes de ce type sont l'après-midi (80 min), pas la nuit (60 min).</li>
+</ol>
+<p><strong>L'affirmation de M. MARQUENOT</strong> (0,5 pt) n'est pas fondée par les données :</p>
+<ul>
+<li>la <strong>nuit n'est pas le moment critique de l'accueil</strong> : les patients arrivés de 20 h à 8 h attendent le premier examen médical 60 min en moyenne, comme le matin et moins que l'après-midi (80 min) ; leur durée moyenne (6 h) est celle de l'ensemble, et 40 % de leurs passages dépassent 4 h, contre 50 % l'après-midi ;</li>
+<li>quand un passage de nuit est long, c'est surtout parce que le patient hospitalisé <strong>attend les sorties de la journée suivante</strong> (3 000 nuits sur un brancard) : un médecin de plus n'y changerait rien ;</li>
+<li>même s'il supprimait toute l'attente du premier examen la nuit, ce qui est irréaliste, il ne réduirait la durée moyenne que d'environ un quart d'heure (25 % des passages × 1 h), très loin des 2 h que demande « Parcours 2032 » (de 6 h à 4 h) ; à l'inverse, supprimer l'attente d'un lit d'aval la ramènerait vers 4 h 30 ;</li>
+<li><strong>prudence</strong> : les données ont des limites (heure de départ saisie par lots, tableurs des lits non reliés aux urgences, gravité non enregistrée, aucune donnée sur l'effectif présent la nuit) ; les écarts sont assez nets pour écarter l'explication par la nuit, pas pour mesurer précisément l'effet de chaque levier. Croire d'emblée à la cause qu'on avait en tête est un <strong>biais de confirmation</strong> ; un lien entre deux chiffres n'est pas une preuve de cause (F08 § 5).</li>
+</ul>
+<p>Conclusion : avant de recruter un médecin de nuit, agir sur l'aval (sorties plus tôt et le week-end, lits connus en temps réel, place des patients âgés), et mesurer de façon fiable les étapes du passage pour vérifier l'effet de ces mesures.</p>
+<p><em>2.3 c) – La représentation et le diagnostic</em></p>
+<p><strong>La représentation</strong> (0,5 pt) : des <strong>barres horizontales empilées</strong> qui décomposent la durée moyenne de passage en étapes (attente avant le premier examen médical, examens et soins, attente d'un lit d'aval), une barre par groupe de patients (retour à domicile, hospitalisation ; éventuellement moins de 75 ans et 75 ans et plus, semaine et week-end), avec une <strong>ligne verticale à 4 h</strong>, l'objectif de « Parcours 2032 ». Elles montrent d'un coup d'œil où se perd le temps : le segment « attente d'un lit » des patients hospitalisés est le plus long, et le segment « premier examen » est court partout. Une note donne les limites des données. Une <strong>carte de chaleur</strong> croisant l'heure d'arrivée et le jour, colorée selon la durée moyenne ou la part des passages de plus de 4 h, est un complément acceptable. À éviter : la seule durée moyenne (elle masque l'écart avec la médiane), un secteur, de la 3D, un axe tronqué.</p>
+<p><strong>Le diagnostic</strong> (0,5 pt, cinq lignes au plus) :</p>
+<!-- note -->
+
+<p>En 2026, un passage aux urgences dure 6 h en moyenne, mais 3 h en médiane : la moyenne est tirée par les 22 % de patients hospitalisés (13 h, dont 7 h à attendre un lit d'aval, 15 h le week-end), souvent âgés de 75 ans et plus. L'attente du premier examen médical est courte, y compris la nuit (60 min). Le levier est l'aval : sorties plus tôt et le week-end, lits connus en temps réel, place des patients âgés.</p>
+<!-- /note -->
+
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Analyse descriptive retenue comme méthode, si le candidat la prolonge par des croisements qui relèvent en fait de l'exploration et en tire des explications.</li>
+<li>Analyse diagnostique, ou descriptive puis exploratoire, nommée comme une étape distincte, si l'explication est recherchée.</li>
+<li>Autres constats (attente de 60 min seulement pour les hospitalisés, transferts en ambulance vers les autres sites, nuits sur un brancard), s'ils rapprochent au moins deux informations de l'annexe et débouchent sur une conséquence.</li>
+<li>Appréciation nuancée (un médecin de plus la nuit pourrait réduire un peu l'attente, mais n'est pas le levier principal), si elle s'appuie sur les chiffres.</li>
+<li>Barres groupées ou tableau à mise en forme conditionnelle, si le choix est justifié par le message.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Analyse prédictive choisie pour expliquer</em> — prévoir les arrivées ne dit pas pourquoi les passages sont longs.</li>
+<li><em>Moyenne lue sans la médiane ni les sous-groupes</em> (<code>JUR-D06</code>) — « 6 h pour tous les patients ».</li>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>) — « les patients âgés allongent les passages » sans voir que leur hospitalisation, donc l'attente d'un lit, explique l'essentiel de l'écart.</li>
+<li><em>Expertise médicale</em> — juger des soins, de la gravité ou des effectifs médicaux nécessaires : non demandé.</li>
+<li><em>Calcul statistique, prévision ou algorithme</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Constat sans conséquence</em> (<code>JUR-T03</code>) — décrire le tableau sans dire ce qu'il implique pour la décision.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Analyses descriptive, exploratoire, prédictive</td>
+<td>définitions</td>
+<td>F08 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Choix d'une représentation, moyenne et sous-groupes, biais de confirmation, corrélation et causalité</td>
+<td>méthode</td>
+<td>F08 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Données passées extrapolées avec prudence</td>
+<td>méthode</td>
+<td>F08 § 5 et 7</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--la-gouvernance-des-données-des-patients-25-points">2.4 – La gouvernance des données des patients (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.a</code> « Mettre en place une gouvernance stratégique de la donnée intégrant les enjeux de qualité, de conformité, de sécurité, de valorisation et de cycle de vie des actifs numériques », appliquée aux données de santé dispersées et à deux demandes de réutilisation pour la recherche ; <code>2.3.c</code> « Gouvernance de l'information : rôles, responsabilités, référentiels (ex. : DAMA-DMBOK) ». Limites : RGPD en principe d'après l'annexe 2.6, sans analyse juridique ni formalité ; aucune règle de la recherche en santé ni de l'hébergement des données de santé ; aucun calcul de valeur ; organisation de la gouvernance illustrative et non normative.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (données réparties et 300 tableurs, aucun responsable, définitions divergentes, accès sans règle ni revue, conservation sans limite, copie mensuelle de la cardiologie, DPO à mi-temps et registre incomplet, projet d'entrepôt sans pilote ; demandes des Laboratoires MERVOLAN et de l'équipe universitaire ; positions) ; annexe 2.6 (gouvernance des données, DAMA-DMBOK, cycle de vie, principes du RGPD) ; annexe 1.1 (organigramme, CME, directoire, DSI, plateforme DOMIVEILLE) ; annexe 2.5 (250 patients sortis du programme).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Gouvernance stratégique définie ; principes de qualité et de cycle de vie appliqués aux faits (inventaire, définitions communes, durées de conservation, suppression des copies)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Principes de conformité et de sécurité appliqués aux faits (finalités, minimisation, registre complet, DPO associé, accès selon le besoin, revue des droits)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Valorisation pour la recherche : principe d'instruction des demandes ; réponse motivée et conditions pour la demande des Laboratoires MERVOLAN et pour celle de l'équipe universitaire</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Référentiel de gouvernance présenté (DAMA-DMBOK, référentiel et non norme) ; propriétaires et gestionnaires des données définis et désignés par domaine au Centre hospitalier de Bramonde</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Comité de gouvernance des données : composition, fréquence, décisions ; place du DPO, du RSSI et de la DSI</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.4 a) – Les principes de la gouvernance des données des patients</em></p>
+<p>La <strong>gouvernance des données</strong> est l'ensemble des règles, des rôles et des instances par lesquels l'établissement décide de ce que ses données doivent être (qualité), de ce qui peut en être fait (conformité, sécurité, valorisation) et de leur durée de vie (annexe 2.6 ; F07 § 8). Elle est <strong>stratégique</strong> parce que les données des patients servent les soins, le pilotage de « Parcours 2032 » et la recherche, et que leur mauvais usage engage la confiance des patients et la responsabilité de l'hôpital. Elle n'est ni un outil, ni l'affaire de la seule DSI.</p>
+<p><strong>Qualité et cycle de vie</strong> (0,5 pt) :</p>
+<ul>
+<li>dresser l'<strong>inventaire</strong> des données de santé par domaine (identités, séjours, résultats, images, mesures de la télésurveillance) et par application, tableurs compris ;</li>
+<li>fixer des <strong>définitions communes</strong> aux trois sites (« patient suivi », « réhospitalisation », « durée de séjour »), validées par le propriétaire du domaine ; corriger les données à la source, par celui qui les produit, et non par la DSI à la demande de chacun ;</li>
+<li>fixer pour chaque domaine une <strong>durée de conservation</strong> et un <strong>sort final</strong> (archivage ou suppression) : les mesures des 250 patients sortis du programme, conservées sans limite par DOMIVEILLE, sont à archiver ou à supprimer selon la règle fixée ; les tableurs contenant des données de patients sont recensés, remplacés par les applications quand c'est possible, et purgés ;</li>
+<li>conditionner l'<strong>entrepôt de données</strong> à cette gouvernance : un pilote désigné, des données entrées selon leurs définitions et leur qualité, des accès définis par finalité ; sinon il réunirait des données incohérentes et ouvertes à tous.</li>
+</ul>
+<p><strong>Conformité et sécurité</strong> (0,5 pt) :</p>
+<ul>
+<li>les données de santé bénéficient d'une <strong>protection renforcée</strong> (RGPD, annexe 2.6) : chaque usage a une <strong>finalité</strong> écrite (la copie mensuelle de la cardiologie, « pour une étude interne dont l'objet n'est écrit nulle part », n'en a pas) ; les données sont <strong>limitées à ce qui est nécessaire</strong> à cette finalité (minimisation) ; elles sont exactes et conservées pendant une durée limitée ;</li>
+<li>le <strong>registre des traitements</strong> est complété (tableurs, copie de la cardiologie, télésurveillance, entrepôt) et le <strong>DPO</strong> est consulté sur tout nouvel usage des données, et pas seulement sur les nouveaux projets (F15 § 1 et 2) ;</li>
+<li>la <strong>sécurité</strong> fait partie de la gouvernance : accès accordés selon le besoin d'en connaître, par profil (un soignant accède aux patients de son unité ou de son service), attribués selon une règle écrite par le propriétaire du domaine, et <strong>revus</strong> périodiquement ; copies dans des tableurs ouverts à tout un site supprimées ; les mesures techniques relèvent de la politique de sécurité et ne sont pas à détailler ici.</li>
+</ul>
+<p><strong>Valorisation pour la recherche</strong> (0,5 pt) : les données des patients ont une <strong>valeur d'usage</strong> pour la recherche et pour l'hôpital ; leur réutilisation est possible, mais <strong>instruite</strong> par le comité de gouvernance des données selon des critères écrits : finalité et intérêt pour les patients, données strictement nécessaires, pseudonymisation au minimum (des données pseudonymisées restent des données personnelles, annexe 2.6), durée et lieu de conservation, publication des résultats, convention écrite, avis du DPO. Aucune analyse juridique n'est attendue.</p>
+<ul>
+<li><strong>Laboratoires MERVOLAN</strong> : <strong>refus en l'état.</strong> La finalité (l'usage d'un produit commercial) n'est pas celle pour laquelle les patients ont accepté la télésurveillance (« pour être mieux soignés », Dr SALVEDÈNE) ; la demande porte sur des données détaillées et identifiantes (mesures quotidiennes, âge, sexe, commune, hospitalisations) envoyées chaque trimestre hors de l'hôpital ; la contrepartie de 60 k€ par an, invoquée par la directrice des finances, crée un conflit d'intérêts et ferait des données des patients une marchandise. <em>Conditions</em> qui permettraient de la réexaminer : une question de recherche précise, des résultats agrégés ou des données rendues anonymes produits par l'hôpital lui-même, sans transmission des données détaillées, aucune contrepartie liée à l'accès aux données, avis du comité et du DPO.</li>
+<li><strong>Équipe universitaire</strong> : <strong>accord sous conditions.</strong> La finalité (savoir si la télésurveillance réduit les réhospitalisations) sert les patients et le pilotage du programme (question 2.5) ; les cardiologues de l'hôpital y participent. <em>Conditions</em> : un protocole écrit qui fixe la finalité et les seules données nécessaires ; des données pseudonymisées, préparées par l'hôpital, et pour les patients non suivis, choisies selon des critères écrits ; une durée de conservation fixée et une suppression en fin d'étude ; une convention ; des résultats publiés sans aucune donnée individuelle ; inscription au registre et avis du DPO.</li>
+</ul>
+<p><em>2.4 b) – Les rôles et les responsabilités</em></p>
+<p><strong>Le référentiel</strong> (0,5 pt avec les propriétaires et les gestionnaires) : le <strong>DAMA-DMBOK</strong> (DAMA International, 2e édition de 2017, révisée à partir de 2024) est un <strong>référentiel de bonnes pratiques</strong>, et non une norme ni un logiciel : il organise la gestion des données en onze domaines autour de la gouvernance (qualité, données de référence, sécurité, métadonnées…) et en décrit les rôles (F07 § 8.2). Les rôles qui suivent sont illustratifs : leur organisation n'est pas imposée.</p>
+<ul>
+<li><strong>Propriétaires des données</strong> (responsables métier d'un domaine : ils en fixent les définitions, la qualité attendue, les règles d'accès et de conservation, et autorisent les usages) : un propriétaire par domaine, choisi parmi les responsables qui produisent ou utilisent ces données : les <strong>identités</strong> et les <strong>séjours et mouvements</strong> : la direction du numérique et des parcours des patients, avec la cadre supérieure chargée de la gestion des lits pour les mouvements ; les <strong>données cliniques</strong> des dossiers patients : le président de la CME, ou un médecin désigné par elle ; les <strong>résultats d'examens</strong> : les responsables du laboratoire et de l'imagerie ; les <strong>mesures de la télésurveillance</strong> : la cardiologue référente du programme.</li>
+<li><strong>Gestionnaires des données</strong>, ou intendants (ils font appliquer les règles au quotidien : définitions, contrôles de qualité, corrections, réponses aux utilisateurs) : la cellule de gestion des identités des bureaux des admissions, les cadres de santé pour les mouvements, les infirmières de coordination pour la télésurveillance, un référent par service pour ses tableurs.</li>
+<li><strong>Dépositaire technique</strong> : la <strong>DSI</strong> exploite les applications, applique les droits décidés par les propriétaires et assure les sauvegardes ; elle ne décide plus seule de l'usage des données.</li>
+</ul>
+<p><strong>Le comité de gouvernance des données</strong> (0,5 pt) :</p>
+<ul>
+<li><em>Composition</em> : présidé par le (la) directeur (directrice) adjoint(e) chargé(e) du numérique et des parcours des patients ; le président de la CME ou son représentant, la directrice des soins, les propriétaires des domaines, la responsable de la DSI, le <strong>DPO</strong> (avis sur la conformité) et le <strong>responsable de la sécurité des systèmes d'information</strong> (avis sur la sécurité) ; un représentant des usagers peut y être associé pour la valorisation.</li>
+<li><em>Fréquence</em> : chaque trimestre, et à la demande pour instruire une demande de réutilisation.</li>
+<li><em>Décisions</em> : il adopte les définitions communes, les durées de conservation et les règles d'accès ; il désigne les propriétaires ; il instruit et décide les demandes de réutilisation (MERVOLAN, équipe universitaire) et le cadre de l'entrepôt de données ; il suit des indicateurs de qualité et de conformité et rend compte au directoire.</li>
+<li>Il répond à la question du Dr LOUSTRÉAC : c'est lui qui « décide de l'usage des données de nos patients », au nom de l'établissement.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Délégué ou administrateur général des données (Chief Data Officer) proposé pour animer la gouvernance, s'il est présenté comme un choix d'organisation et non comme une obligation.</li>
+<li>Accord conditionnel aussi pour les Laboratoires MERVOLAN, si les conditions excluent toute transmission de données détaillées et toute contrepartie liée à l'accès.</li>
+<li>Comité réuni chaque mois au démarrage, ou fusionné avec une instance existante, si ses décisions sont précisées.</li>
+<li>Autres répartitions des propriétaires, si elles sont justifiées par la production ou l'usage des données.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gouvernance confiée à la DSI</em> — la DSI est dépositaire, pas propriétaire des données des patients.</li>
+<li><em>DPO présenté comme responsable des données ou confondu avec le RSSI</em> (<code>ET-29</code>).</li>
+<li><em>DAMA-DMBOK présenté comme une norme ou un logiciel</em> (<code>ET-01</code>).</li>
+<li><em>Valorisation présentée sans regard critique</em> — accepter l'offre de 60 k€ comme « une recette sans dépense ».</li>
+<li><em>Analyse juridique</em> (bases légales, formalités, règles de la recherche en santé) — non demandée, exclue par l'énoncé.</li>
+<li><em>Liste de principes sans application aux faits</em> (<code>JUR-T01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>principes : protection renforcée des données de santé, finalités, minimisation, exactitude, conservation limitée, sécurité, registre ; pseudonymisation, en principe</td>
+<td><code>rgpd</code> ; F15 § 1, 2 et 4 ; F07 § 8.6 ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>référentiel de gestion des données, onze domaines, rôles</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Propriétaire, intendant, CDO, DPO, RSSI</td>
+<td>rôles illustratifs</td>
+<td>F07 § 8.1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Cycle de vie, valeur d'usage, réutilisation critique</td>
+<td>définitions</td>
+<td>F07 § 8.4 et 8.6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="25--le-pilotage-du-programme-de-télésurveillance-25-points">2.5 – Le pilotage du programme de télésurveillance (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.d</code> « Construction et suivi de tableaux de bord SI (KPI, équilibrage performance / risques / coûts) », quatre indicateurs à cinq champs pour un programme numérique de soins ; <code>3.1.e</code> « Revue et amélioration continue des dispositifs de pilotage », critique d'un reporting existant et démarche de revue. Limites : aucune analyse d'écarts, aucun coût complet ni coût caché, aucun calcul actualisé ni retour sur investissement ; aucune règle de financement de la télésurveillance ; aucune expertise médicale.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.5 (reporting trimestriel limité aux patients inclus ; coûts de 280 k€ ; 1 200 alertes par mois, deux sur trois non pertinentes, un quart en attente du lundi ; 60 patients silencieux ; 650 inclus et 250 sortis ; réhospitalisations non comptées ; deux interruptions ; positions) ; annexe 1.1 (400 patients, objectif de 1 500, « Parcours 2032 ») ; annexe 2.4 (étude universitaire sur les réhospitalisations) ; annexe 2.2 (plateforme alimentée par ressaisie des identités).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Deux indicateurs de performance (observance des patients, réhospitalisations ou équivalents), chacun avec ses cinq champs et relié à un fait de l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Un indicateur de risque (alertes traitées dans le délai fixé, ou patients silencieux, ou disponibilité de la plateforme) avec ses cinq champs</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Un indicateur de coût (coût annuel par patient suivi) avec ses cinq champs, cible reliée aux 700 € de 2027 et à l'extension</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Trois faiblesses du reporting actuel, tirées de l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Démarche de revue et d'amélioration continue : cycle planifier, réaliser, vérifier, agir appliqué (revue périodique des indicateurs et des cibles, qualité des données, décisions, responsables)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.5 a) – Le tableau de bord du programme</em></p>
+<p>Un <strong>tableau de bord</strong> réunit un petit nombre d'indicateurs reliés aux objectifs, chacun défini par sa formule, sa source, sa fréquence, sa cible et son axe, pour décider et non pour décrire (F09 § 4 ; F08 § 3). Celui du programme répond à la question de M. MARQUENOT (« si le programme fonctionne, ce qu'il coûte et ce qu'il fait courir comme risques ») en équilibrant <strong>performance</strong>, <strong>risques</strong> et <strong>coûts</strong>. Quatre indicateurs (0,5 pt pour les deux indicateurs de performance, 0,5 pt pour l'indicateur de risque, 0,5 pt pour l'indicateur de coût) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Taux d'observance des patients</strong> (performance : le programme fonctionne-t-il ?)</td>
+<td>patients ayant transmis au moins une mesure au cours des sept derniers jours / patients inscrits × 100</td>
+<td>plateforme DOMIVEILLE (journal des transmissions)</td>
+<td>hebdomadaire pour la cardiologie, trimestrielle pour le directoire</td>
+<td>au moins 95 % fin 2028, contre au plus 85 % fin 2027 (60 patients sans mesure depuis plus de quinze jours sur 400)</td>
+<td>client (patients)</td>
+</tr>
+<tr class="even">
+<td><strong>Taux de réhospitalisation à six mois des patients suivis</strong> (performance : le programme est-il utile ?)</td>
+<td>patients suivis réhospitalisés dans les six mois suivant leur inclusion / patients inclus depuis au moins six mois × 100, comparé au même taux pour des patients comparables non suivis</td>
+<td>séjours des dossiers patients (date et mode d'entrée), rapprochés des inscriptions par le référentiel des identités ; étude universitaire pour la comparaison</td>
+<td>trimestrielle</td>
+<td>mesure de référence en 2028, puis un taux inférieur à celui des patients comparables non suivis</td>
+<td>client (patients)</td>
+</tr>
+<tr class="odd">
+<td><strong>Part des alertes traitées dans les 24 heures</strong> (risque)</td>
+<td>alertes examinées (patient rappelé ou mesure vérifiée, cardiologue prévenu si nécessaire) dans les 24 h suivant leur émission / alertes émises × 100, week-end compris : la pertinence d'une alerte n'est connue qu'une fois examinée</td>
+<td>plateforme DOMIVEILLE (journal des alertes et de leur traitement)</td>
+<td>hebdomadaire</td>
+<td>100 % des alertes examinées dans les 24 h, y compris celles du week-end, aujourd'hui traitées le lundi</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td><strong>Coût annuel par patient suivi</strong> (coût)</td>
+<td>(abonnement + objets connectés + temps des infirmières de coordination + support de la DSI) / nombre moyen de patients inscrits (l'abonnement est payé pour chaque patient inscrit)</td>
+<td>coûts du programme suivis par le contrôle de gestion ; plateforme pour le nombre de patients</td>
+<td>trimestrielle, en cumul annuel</td>
+<td>au plus 700 € par patient en 2028 (280 k€ pour 400 patients en 2027), puis en baisse à mesure que le programme approche 1 500 patients</td>
+<td>financier</td>
+</tr>
+</tbody>
+</table>
+<p>Ces quatre indicateurs se lisent ensemble : un coût par patient en baisse n'est un progrès que si l'observance et le traitement des alertes tiennent leur cible. Chaque indicateur a un <strong>responsable</strong> (cardiologue référente, infirmières de coordination, contrôleuse de gestion) et une <strong>action</strong> prévue en cas d'écart à la cible (relance des patients silencieux, permanence des alertes le week-end, renégociation de l'abonnement). Le taux de réhospitalisation dépend du rapprochement de la plateforme et des dossiers patients, donc du référentiel des identités (question 2.2) : il faut le dire au directoire, et l'étude universitaire (question 2.4) fournira la comparaison avec les patients non suivis.</p>
+<p><em>2.5 b) – Le reporting actuel et la démarche de revue</em></p>
+<p><strong>Trois faiblesses</strong> (0,5 pt) parmi :</p>
+<ol type="1">
+<li><strong>Un seul indicateur, de volume</strong> : le nombre de patients inclus ne dit ni si le programme fonctionne (observance, réhospitalisations), ni ce qu'il coûte, ni ce qu'il risque ; il compte même les 60 patients silencieux comme suivis : la « stabilité » affichée masque des patients qui décrochent.</li>
+<li><strong>Aucune cible ni trajectoire</strong> : l'objectif de 1 500 patients en 2032 est rappelé, mais aucune étape annuelle n'est fixée ; le tableau n'a « jamais donné lieu à une décision du directoire ».</li>
+<li><strong>Aucun indicateur de coût ni de risque</strong> : les 280 k€ ne figurent dans aucun reporting ; ni les alertes en attente (un quart attend le lundi), ni les interruptions de la plateforme, ni la dépendance à DOMIVEILLE ne sont suivies.</li>
+<li><strong>Des données fragiles et manuelles</strong> : une extraction trimestrielle de la plateforme, sans lien avec les dossiers patients, et des identités ressaisies.</li>
+</ol>
+<p><strong>La démarche de revue et d'amélioration continue</strong> (0,5 pt) applique la roue de Deming (planifier, réaliser, vérifier, agir) au dispositif de pilotage lui-même (F09 § 4.3 ; périmètre 3.1.e, notions incluses) :</p>
+<ul>
+<li><em>Planifier</em> : relier chaque indicateur à un objectif de « Parcours 2032 » et à une décision ; fixer les cibles annuelles et les seuils d'alerte, les responsables, les sources et les définitions (avec le propriétaire des données de la télésurveillance, question 2.4).</li>
+<li><em>Réaliser</em> : produire le tableau de bord à partir des sources, automatiquement quand la plateforme sera reliée aux dossiers patients ; le présenter au directoire chaque trimestre, avec un commentaire et des propositions de décision.</li>
+<li><em>Vérifier</em> : une <strong>revue annuelle</strong> du tableau de bord par la contrôleuse de gestion, la cardiologue référente et la DSI : chaque indicateur a-t-il servi à décider ? les données sont-elles fiables ? les cibles sont-elles encore pertinentes ? le recueil des avis des utilisateurs (directoire, cardiologues, infirmières).</li>
+<li><em>Agir</em> : supprimer les indicateurs inutiles, en ajouter quand le programme change (nouvelles maladies chroniques, extension à Lisseval et à Châtelvigne, outil de tri des alertes éventuel), relever les cibles, corriger les sources ; puis recommencer le cycle. Aucune analyse d'écarts budgétaires n'est attendue : l'écart à la cible se lit et déclenche une action.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Part calculée sur les seules alertes jugées urgentes, si le candidat dit comment elles sont repérées avant leur traitement.</li>
+<li>Part des alertes non pertinentes, taux de patients silencieux ou disponibilité de la plateforme comme indicateur de risque, s'il porte ses cinq champs.</li>
+<li>Nombre de patients suivis rapporté à la trajectoire vers 1 500 comme indicateur de performance, en remplacement de l'un des deux, s'il est assorti d'une cible annuelle et s'il exclut les patients silencieux.</li>
+<li>Cible de coût exprimée autrement (stabilité à 700 € en 2028, puis baisse), si elle est justifiée.</li>
+<li>Axe « processus » pour l'observance, ou axe social pour les réhospitalisations, s'il est justifié.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Indicateurs génériques ou sans cible ni source</em> (<code>ET-18</code>, <code>JUR-A02</code>) — « satisfaction » ou « qualité du programme » sans formule.</li>
+<li><em>Tableau de bord réduit aux volumes ou aux coûts</em> — il doit équilibrer performance, risques et coûts.</li>
+<li><em>Coût complet, coûts cachés ou retour sur investissement chiffré</em> — non demandés.</li>
+<li><em>Analyse d'écarts ou procédure budgétaire</em> — hors programme de l'UE 5.</li>
+<li><em>Indicateur médical</em> (valeurs de poids ou de tension des patients) — le tableau de bord pilote le programme, pas les soins.</li>
+<li><em>Amélioration continue réduite à « mettre à jour le tableau »</em> (<code>JUR-T03</code>) — sans revue des cibles ni décisions.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tableau de bord, indicateur à cinq champs, axes du tableau de bord équilibré</td>
+<td>définitions et méthode</td>
+<td>F09 § 4 ; F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Revue et amélioration continue, roue de Deming</td>
+<td>méthode</td>
+<td>F09 § 4.3 ; périmètre 3.1.e (notions incluses)</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-3--auditer-sécuriser-et-rendre-plus-responsable-le-système-dinformation-de-lhôpital-13-points">DOSSIER 3 – AUDITER, SÉCURISER ET RENDRE PLUS RESPONSABLE LE SYSTÈME D'INFORMATION DE L'HÔPITAL (13 points)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3.1 L'audit du circuit informatisé du médicament</td>
+<td><code>3.2.b</code> Méthodologies d'audit SI : cartographie des processus, évaluation des risques, contrôles internes ; <code>3.2.e</code> Facteurs de succès et points de vigilance spécifiques à l'audit SI</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>3.2 Les risques des équipements biomédicaux connectés et l'outil d'IA de détection</td>
+<td><code>4.1.b</code> Typologies des risques SI : cybermenaces, défaillances opérationnelles, risques réglementaires et métiers ; <code>4.1.a</code> Détecter, évaluer et traiter les risques associés aux systèmes d'information, en intégrant les dimensions réglementaires, éthiques et technologiques, y compris les apports de l'IA ; <code>4.1.f</code> Apports potentiels de l'intelligence artificielle dans la détection et la prévention des risques</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>3.3 La politique de sécurité et la gouvernance des systèmes critiques</td>
+<td><code>4.2.a</code> Définir et piloter une politique de sécurité du SI, en intégrant les enjeux de cybersécurité, de résilience organisationnelle et de gouvernance des systèmes critiques ; <code>4.2.e</code> Rôles et responsabilités des acteurs dans la gouvernance des systèmes critiques</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>3.4 La stratégie du système d'information responsable</td>
+<td><code>4.3.a</code> Déployer une stratégie SI responsable en intégrant les principes de durabilité, de sobriété numérique et les exigences réglementaires en matière de RSE et de performance environnementale ; <code>4.3.d</code> Bonnes pratiques Green IT : éco-conception, mutualisation, cycle de vie des équipements ; <code>4.3.f</code> Stratégies de transition numérique responsable (cloud éthique, datacenters verts, réduction de l'empreinte carbone)</td>
+<td>3,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 3 – Auditer, sécuriser et rendre plus responsable le système d'information de l'hôpital</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (audit du SI, typologie des risques et apprentissage automatique, politique de sécurité et résilience organisationnelle, Green IT, IT for green et sobriété : items 3.1 a-1, 3.2 b-1, 3.3 a-1 et 3.4 a-1, chacun en partie appliqué au cas) environ 2 points ; analyse des annexes et recommandations environ 11 points, soit environ 85 %. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, soit 59 minutes.</p>
+<hr />
+<h3 id="31--laudit-du-circuit-informatisé-du-médicament-3-points">3.1 – L'audit du circuit informatisé du médicament (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.2 – Auditer, contrôler et évaluer la performance et la conformité des systèmes d'information : <code>3.2.b</code> « Méthodologies d'audit SI : cartographie des processus, évaluation des risques, contrôles internes » ; <code>3.2.e</code> « Facteurs de succès et points de vigilance spécifiques à l'audit SI ». Limites : aucune réglementation du médicament ni de la pharmacie, aucune expertise médicale ni appréciation des pratiques de soins ; aucune écriture, aucune règle comptable, aucun audit légal ; aucun essai technique de sécurité ; aucune note de synthèse ni fiche de constat à rédiger.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.1 (demande du directeur, circuit et constats de la pharmacienne cheffe, erreurs déclarées, mission), annexe 3.5 (RGPD) et annexe 1.1 (trois sites, 620 lits et places dont 170 à Lisseval et 120 à Châtelvigne, deux dossiers patients, logiciel de la pharmacie commun, directoire, organigramme).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Audit du SI défini (examen indépendant et méthodique, au regard de critères, recommandations) ; étapes de la mission (cadrage et lettre de mission, prise de connaissance, analyse des risques, programme de travail, tests, restitution, suivi), livrables et échéancier tenus de février à fin avril 2028, pour le directoire de mai</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Cartographie du processus en quatre à six étapes, de la prescription à l'enregistrement de l'administration, avec les acteurs, les applications et les deux interfaces, et le risque principal de chaque étape</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Évaluation des risques qui oriente les travaux, appuyée sur les chiffres de l'annexe (Lisseval et Châtelvigne, administration, prescriptions sur papier, interface sans alerte, comptes communs et droits non revus)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Trois contrôles à tester, chacun rattaché à une étape, avec sa nature (préventif ou détectif, automatisé ou manuel) et la façon de le tester (sondage, rapprochement refait, observation)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Trois facteurs de succès propres à la mission (mandat et accès, compétences complémentaires, adhésion des soignants et des pharmaciens)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Trois points de vigilance propres à la mission (indépendance du cabinet, données de santé, périmètre et délai, nuit et trois sites)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.1 a) – La démarche de la mission</em></p>
+<p>L'<strong>audit du système d'information</strong> est un examen indépendant et méthodique qui apprécie, au regard de critères définis à l'avance (règles internes, bonnes pratiques, référentiel), la gouvernance, la performance, la sécurité et la conformité d'une partie du SI, et qui formule des recommandations hiérarchisées (F10 § 1.1). Ici, c'est un <strong>audit interne</strong>, demandé par le directeur et conduit par une auditrice qui lui est rattachée : il porte sur le système d'information qui soutient le circuit du médicament (applications, interfaces, accès, traçabilité), et non sur les pratiques médicales ni sur la réglementation du médicament.</p>
+<p><strong>Étapes, livrables et échéancier</strong> (a-1), en trois mois :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Période</th>
+<th>Contenu appliqué</th>
+<th>Livrable</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cadrage</td>
+<td>début février 2028</td>
+<td>objectifs (fiabilité du circuit informatisé, respect des règles internes, sécurité des accès, responsabilités), périmètre (trois sites, 38 unités de soins, deux dossiers patients, logiciel de la pharmacie, deux interfaces, droits d'accès, prescriptions sur papier), critères à faire valider faute de règles écrites, équipe, calendrier</td>
+<td>lettre de mission signée par le directeur</td>
+</tr>
+<tr class="even">
+<td>Prise de connaissance</td>
+<td>février</td>
+<td>entretiens (pharmacie, cadres de santé, médecins, DSI), déclarations d'erreurs de 2027, visite d'unités dans les trois sites</td>
+<td>cartographie du processus et des risques</td>
+</tr>
+<tr class="odd">
+<td>Programme de travail</td>
+<td>fin février</td>
+<td>contrôles à tester, unités et périodes à sonder, de jour, de nuit et le week-end</td>
+<td>programme de travail</td>
+</tr>
+<tr class="even">
+<td>Tests</td>
+<td>mars à mi-avril</td>
+<td>sondages, rapprochements, observations dans les unités</td>
+<td>feuilles de constats</td>
+</tr>
+<tr class="odd">
+<td>Restitution</td>
+<td>fin avril</td>
+<td>constats validés avec les audités, recommandations hiérarchisées</td>
+<td>rapport et présentation au directoire de mai 2028</td>
+</tr>
+<tr class="even">
+<td>Suivi</td>
+<td>à partir de mai</td>
+<td>responsables et échéances, audit de suivi fin 2028</td>
+<td>plan d'action</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cartographie du processus</strong> (a-2) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Acteurs</th>
+<th>Applications</th>
+<th>Risque principal (annexe 3.1)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Prescription</td>
+<td>médecin, médecin remplaçant, interne ; infirmier qui recopie</td>
+<td>dossier patient de Bramonde ; dossier patient de Lisseval et de Châtelvigne ; papier (environ 40 % à Lisseval et à Châtelvigne)</td>
+<td>prescription sur papier mal lue ou mal recopiée (40 des 60 erreurs de prescription) ; prescription par un interne dont le droit n'a pas de fin, ou sous le compte d'un agent parti</td>
+</tr>
+<tr class="even">
+<td>2. Transmission et relecture</td>
+<td>pharmacien</td>
+<td>deux interfaces vers le logiciel de la pharmacie</td>
+<td>prescription non transmise (interface arrêtée deux jours en octobre 2027 sans alerte) ; prescriptions sur papier jamais relues</td>
+</tr>
+<tr class="odd">
+<td>3. Préparation et livraison</td>
+<td>pharmacie centrale, navette</td>
+<td>logiciel de la pharmacie</td>
+<td>livraison incomplète ou erronée (20 erreurs)</td>
+</tr>
+<tr class="even">
+<td>4. Administration au patient</td>
+<td>infirmier</td>
+<td>dossier patient sur l'ordinateur du chariot</td>
+<td>médicament oublié, donné deux fois ou à une mauvaise heure (100 erreurs)</td>
+</tr>
+<tr class="odd">
+<td>5. Enregistrement de l'administration</td>
+<td>infirmier</td>
+<td>dossier patient, compte nominatif ou compte commun</td>
+<td>enregistrement en fin de poste (une administration sur trois) : le dossier est faux pendant le poste, l'équipe suivante peut redonner un médicament ; compte commun dans 9 unités : on ne sait pas qui a administré</td>
+</tr>
+<tr class="even">
+<td>Transversal : gestion des accès</td>
+<td>DSI, services</td>
+<td>deux dossiers patients</td>
+<td>environ 120 comptes d'agents partis encore actifs, aucune revue des droits depuis la fusion</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Évaluation des risques qui oriente les travaux</strong> (a-3) : l'auditrice classe les risques par probabilité et par gravité, en s'appuyant sur les faits de l'annexe, pour concentrer ses quinze jours d'appui extérieur sur ce qui compte :</p>
+<ul>
+<li><em>Lisseval et Châtelvigne d'abord</em> : ces deux sites réunissent 290 des 620 lits et places, moins de la moitié, mais déclarent 110 des 180 erreurs, plus de la moitié ; c'est là que se cumulent les prescriptions sur papier non relues, l'interface qui s'est arrêtée, les comptes communs et les comptes d'agents partis.</li>
+<li><em>L'administration et sa traçabilité</em> : 100 erreurs sur 180, plus de la moitié ; un enregistrement sur trois en fin de poste ; c'est l'étape la plus risquée et la moins tracée.</li>
+<li><em>Les interfaces</em> : un arrêt de deux jours non détecté montre l'absence de contrôle des échanges entre applications.</li>
+<li><em>Les accès</em> : comptes communs, comptes non fermés et droits sans fin rendent toute action non imputable. La préparation à la pharmacie (20 erreurs, application commune, relecture des prescriptions informatisées) est un risque plus faible, revu plus légèrement.</li>
+</ul>
+<p><strong>Trois contrôles internes à tester</strong> (a-4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Contrôle attendu</th>
+<th>Étape</th>
+<th>Nature</th>
+<th>Comment le tester</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rapprochement quotidien, pour chaque interface, du nombre de prescriptions émises par le dossier patient et reçues par le logiciel de la pharmacie, avec une alerte à la DSI et à la pharmacie en cas d'écart ou d'arrêt</td>
+<td>2</td>
+<td>détectif, automatisé</td>
+<td>demander la preuve du contrôle ; refaire le rapprochement sur un échantillon de jours, dont ceux d'octobre 2027, pour les deux interfaces</td>
+</tr>
+<tr class="even">
+<td>Revue des droits d'accès des deux dossiers patients chaque semestre par les chefs de service et les cadres de santé, et fermeture des comptes à chaque départ ; droits de prescrire des internes limités à leur stage</td>
+<td>1 et transversal</td>
+<td>détectif (revue) et préventif (fermeture) ; manuels</td>
+<td>rapprocher la liste des comptes actifs de la liste des agents présents tenue par la direction des ressources humaines ; sondage sur les départs de 2027 et sur les droits des internes</td>
+</tr>
+<tr class="odd">
+<td>Enregistrement de chaque administration au moment du soin, sous un compte nominatif, sur le chariot</td>
+<td>4 et 5</td>
+<td>préventif, automatisé (identification de l'infirmier, heure enregistrée par le système)</td>
+<td>observation dans des unités des trois sites, de jour et de nuit ; analyse, sur un échantillon de patients, de l'écart entre l'heure prévue et l'heure d'enregistrement ; recherche des comptes communs dans les journaux du dossier patient</td>
+</tr>
+</tbody>
+</table>
+<p>Aujourd'hui, ces contrôles n'existent pas ou ne sont pas formalisés : la mission en constate d'abord l'absence ou la faiblesse (conception), puis mesure l'étendue des écarts par les sondages (fonctionnement). Elle ne corrige pas elle-même les droits ni les interfaces.</p>
+<p><em>3.1 b) – Facteurs de succès et points de vigilance</em></p>
+<p><strong>Trois facteurs de succès</strong> (b-1) :</p>
+<ol type="1">
+<li><strong>Un mandat fort et des accès garantis</strong> : lettre de mission signée par le directeur et présentée au directoire, soutenue par le président de la CME et la directrice des soins, qui ouvre à l'équipe les trois sites, les unités de nuit, les applications et les journaux.</li>
+<li><strong>Des compétences complémentaires</strong> : l'auditrice apporte la méthode et la connaissance de l'établissement, le consultant l'audit des SI ; il faut y ajouter la connaissance du circuit (un pharmacien ou un cadre de santé d'un site non audité, comme personne-ressource), sans juger les pratiques médicales.</li>
+<li><strong>L'adhésion des audités</strong> : présenter la mission comme une démarche d'amélioration et non comme la recherche de coupables (crainte du Dr MORVEZAC), valider chaque constat avec les équipes, confier chaque recommandation à un responsable.</li>
+</ol>
+<p><strong>Trois points de vigilance</strong> (b-2) :</p>
+<ol type="1">
+<li><strong>L'indépendance du consultant</strong> : CORVALDE Conseil a accompagné en 2025 le paramétrage de l'interface entre le dossier patient de Lisseval et de Châtelvigne et le logiciel de la pharmacie ; le consultant ne peut pas auditer ce travail. Il faut le déclarer dans la lettre de mission et confier l'examen de cette interface à l'auditrice, avec un autre appui si besoin.</li>
+<li><strong>Les données de santé</strong> : l'extraction complète et nominative des prescriptions et des administrations de 2027, analysée dans les locaux du cabinet, va au-delà du nécessaire. En principe (RGPD, annexe 3.5 ; secret médical en principe), l'analyse se fait dans l'établissement, sur les seuls champs utiles (unité, dates et heures, étape, compte utilisé), sans le nom des patients, avec des accès tracés ; le délégué à la protection des données est consulté.</li>
+<li><strong>Un périmètre réaliste et représentatif</strong> : une auditrice seule, quinze jours de consultant et trois mois pour trois sites ; il faut hiérarchiser (Lisseval et Châtelvigne, administration, interfaces, accès), aller voir les équipes de nuit et du week-end, qui portent une grande part des prescriptions sur papier, et ne pas dériver vers l'évaluation des pratiques de soins ou de la réglementation du médicament.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Démarche en cinq à sept étapes autrement nommées, si le périmètre, les livrables et l'échéancier y figurent et si l'échéance du directoire de mai est tenue.</li>
+<li>Cartographie en quatre étapes (administration et enregistrement réunis), ou sous forme de schéma ou de diagramme de flux.</li>
+<li>Autres contrôles justes : double vérification de la recopie d'une prescription sur papier et transmission à la pharmacie ; contrôle par la pharmacie des livraisons à Lisseval et à Châtelvigne ; alerte du dossier patient quand une administration prévue n'est pas enregistrée dans un délai donné.</li>
+<li>Autres facteurs ou points de vigilance justes : sponsor désigné au directoire ; suites données aux recommandations ; charge des unités pendant la mission ; risque de découvrir des faits graves à remonter aussitôt au directeur.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Méthodologie incomplète</em> : périmètre, livrables ou échéancier oubliés (<code>JUR-A01</code>).</li>
+<li><em>Audit du SI confondu avec l'audit légal des comptes</em>, ou glissement vers des normes d'exercice professionnel (<code>ET-34</code>).</li>
+<li><em>Essais techniques de sécurité</em> proposés comme diligences — non attendus (<code>JUR-T12</code>).</li>
+<li><em>Évaluation des pratiques médicales ou exposé de la réglementation du médicament</em> — non attendus.</li>
+<li><em>Contrôles cités sans dire comment les tester</em>, ou contrôles sans lien avec les constats de l'annexe (<code>JUR-T08</code>).</li>
+<li><em>Facteurs de succès génériques</em> (« bonne communication ») sans lien avec le cabinet, les données de santé et les équipes de nuit (<code>JUR-T01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Démarche d'audit du SI</td>
+<td>définition, étapes, livrables, échéancier</td>
+<td>F10 § 1.1 et § 1.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Contrôle interne du SI</td>
+<td>contrôles préventifs et détectifs, contrôles d'interface, habilitations et revue des droits, traçabilité</td>
+<td>F10 § 2, § 3.1 et § 3.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Facteurs de succès de l'audit</td>
+<td>indépendance, compétences, accès aux données, adhésion, suites</td>
+<td>F10 § 0</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>données de santé, minimisation</td>
+<td><code>rgpd</code> ; F15 § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="32--les-risques-des-équipements-biomédicaux-connectés-et-loutil-dia-de-détection-3-points">3.2 – Les risques des équipements biomédicaux connectés et l'outil d'IA de détection (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.1 – Identifier, analyser et gérer les risques liés aux systèmes d'information : <code>4.1.b</code> « Typologies des risques SI : cybermenaces, défaillances opérationnelles, risques réglementaires et métiers » ; <code>4.1.a</code> « Détecter, évaluer et traiter les risques associés aux systèmes d'information, en intégrant les dimensions réglementaires, éthiques et technologiques, y compris les apports de l'IA » ; <code>4.1.f</code> « Apports potentiels de l'intelligence artificielle dans la détection et la prévention des risques ». Limites : aucune réglementation des dispositifs médicaux, aucun paramétrage d'équipement, aucune analyse de sécurité technique détaillée ; AI Act en principe, sans classement du système ; aucune analyse d'impact chiffrée d'une panne.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.2 (parc, incidents et alertes de 2027, projet d'outil d'IA, échelle d'évaluation), annexe 3.5 (RGPD, AI Act) et annexe 1.1 (environ 4 800 équipements biomédicaux, dont 900 reliés au réseau sans inventaire complet ; DSI de 24 agents).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Deux risques formulés comme des événements redoutés, rattachés chacun à sa catégorie de la typologie, appuyés sur des faits de l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deux autres risques, de deux autres catégories, les quatre catégories étant couvertes</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Évaluation avec l'échelle fournie (probabilité et gravité justifiées par un fait, criticité, hiérarchie des risques)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Un traitement par risque (réduire, transférer, éviter, accepter), concret et proportionné, sans paramétrage</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Apport et limites de l'outil : apprentissage automatique et détection d'écarts, surveillance d'équipements qu'on ne peut pas mettre à jour, aide à l'inventaire ; faux positifs (1 200 alertes, une trentaine utiles), alertes non traitées la nuit, comportement « habituel » déjà risqué, outil qui ne remplace pas les mesures de base</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Dimension éthique (pas de blocage automatique d'un équipement de soins, décision humaine ; surveillance de l'activité des agents écartée ou strictement encadrée ; données de santé ; AI Act en principe) et conditions pour retenir l'outil</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.2 a) – Quatre risques, leur évaluation et leur traitement</em></p>
+<p>Un <strong>risque du SI</strong> est un événement redouté, dont la survenue est incertaine, qui affecterait les objectifs de l'établissement ; on le décrit par sa cause, l'événement et ses conséquences, puis on l'évalue par sa probabilité et sa gravité. La typologie du programme distingue les <strong>cybermenaces</strong> (actes malveillants), les <strong>défaillances opérationnelles</strong> (pannes, erreurs, fournisseurs), les <strong>risques réglementaires</strong> (manquement à une obligation, comme la protection des données) et les <strong>risques métiers</strong> (atteinte à l'activité elle-même, ici les soins) (F12 § 0 et § 5).</p>
+<p><strong>Quatre risques</strong> (a-1, a-2), <strong>évalués avec l'échelle de l'annexe 3.2 D</strong> (a-3) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Événement redouté</th>
+<th>Catégorie</th>
+<th>Faits de l'annexe</th>
+<th>Probabilité</th>
+<th>Gravité</th>
+<th>Criticité</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Un logiciel malveillant, entré par l'accès à distance permanent d'un fabricant ou par un équipement sans mises à jour, bloque les moniteurs de plusieurs unités</strong></td>
+<td>cybermenace</td>
+<td>150 équipements sans mises à jour, dont 120 moniteurs ; accès des fabricants ouverts en permanence et non tracés ; même réseau que les postes ; alerte de septembre 2027</td>
+<td>3 : toutes les causes sont présentes dans l'établissement</td>
+<td>3 : surveillance des patients interrompue dans plusieurs unités</td>
+<td><strong>9, prioritaire</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Une intervention à distance non annoncée d'un fabricant ou une coupure du réseau rend inutilisable un équipement critique</strong></td>
+<td>défaillance opérationnelle</td>
+<td>scanner arrêté 36 heures en mars 2027, 25 patients des urgences transportés ; 60 pompes effacées en juin 2027</td>
+<td>3 : survenu dans l'établissement en 2027</td>
+<td>2 : examens ou soins retardés dans un service</td>
+<td><strong>6, prioritaire</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Une pompe reprogrammée à la main pendant une panne délivre une mauvaise dose à un patient</strong></td>
+<td>risque métier (les soins)</td>
+<td>reprogrammation de 60 pompes pendant deux jours, sans procédure écrite ; bibliothèque des médicaments chargée par le réseau</td>
+<td>2 : aucune erreur déclarée, une partie des causes seulement est présente (les infirmiers ont vérifié à deux)</td>
+<td>3 : erreur de traitement possible dans plusieurs unités</td>
+<td><strong>6, prioritaire</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Les mesures de patients conservées dans des moniteurs repris par un fabricant, ou consultées par un accès à distance non tracé, sont divulguées</strong></td>
+<td>risque réglementaire (protection des données de santé)</td>
+<td>40 moniteurs repris en 2027 sans effacement ; accès des fabricants sans trace</td>
+<td>2 : aucune divulgation constatée, une partie des causes est présente ; la reprise de 2027 reste à éclaircir (une probabilité 3 est défendable)</td>
+<td>2 : données de quelques patients par appareil</td>
+<td><strong>4, à traiter</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Hiérarchie : la cybermenace sur les moniteurs passe en premier ; la défaillance après une intervention à distance et l'erreur de dose en fonctionnement manuel suivent ; le risque sur les données est à traiter dans l'année.</p>
+<p><strong>Traitements</strong> (a-4) :</p>
+<ul>
+<li><em>Cybermenace</em> — <strong>réduire</strong> : un inventaire commun à l'ingénierie biomédicale et à la DSI des équipements reliés au réseau (type, version de logiciel, service, criticité) ; des accès des fabricants fermés par défaut, ouverts à la demande pour une intervention, nominatifs et tracés ; les équipements biomédicaux séparés des postes de travail sur le réseau (principe, sans paramétrage) ; un plan de remplacement des 150 équipements sans mises à jour, en commençant par les moniteurs ; la garantie de mises à jour pendant la durée d'usage comme critère de choix des futurs équipements. Le risque résiduel est surveillé (question b).</li>
+<li><em>Défaillance opérationnelle</em> — <strong>réduire</strong> et <strong>transférer en partie</strong> : toute intervention à distance planifiée, annoncée et validée par l'ingénierie biomédicale et la DSI, hors des heures de forte activité, avec un retour en arrière prévu ; des engagements de délai et de prévenance demandés aux fabricants dans les contrats de maintenance, sans analyse juridique ; une solution d'examen de secours organisée à l'avance pour le scanner.</li>
+<li><em>Risque métier</em> — <strong>réduire</strong> : une copie de la bibliothèque des médicaments rechargeable rapidement ; une procédure écrite de fonctionnement manuel des pompes, avec double vérification, intégrée aux procédures dégradées (question 3.3) et connue des équipes ; le risque résiduel, faible une fois la procédure en place, est <strong>accepté</strong> par la direction.</li>
+<li><em>Risque réglementaire</em> — <strong>traiter l'événement de 2027, puis réduire</strong> : analyser aussitôt avec le délégué à la protection des données la reprise des 40 moniteurs (le fabricant a-t-il effacé les données ? peut-il l'attester ?), consigner l'événement dans le registre des violations et apprécier s'il faut le notifier à l'autorité de contrôle, en principe ; ensuite, effacement attesté des données de tout équipement qui sort de l'établissement (reprise, réparation, mise au rebut) ; accès à distance tracés ; délégué à la protection des données associé ; toute divulgation constatée est consignée dans le registre des violations et notifiée à l'autorité de contrôle si elle présente un risque pour les personnes (annexe 3.5).</li>
+</ul>
+<p><em>3.2 b) – L'outil d'IA de détection</em></p>
+<p>L'outil relève de l'<strong>apprentissage automatique</strong>, et non de l'IA générative : il construit à partir des échanges observés un modèle du comportement habituel de chaque équipement, puis attribue aux nouveaux échanges un degré d'anomalie (F13 § 1 et § 2).</p>
+<p><strong>Apport</strong> (b-1) :</p>
+<ul>
+<li>Il surveille des équipements qu'on ne peut ni mettre à jour ni équiper d'un logiciel de sécurité (150 équipements) : c'est une des rares protections possibles pour eux.</li>
+<li>Il détecte ce que personne ne voyait : deux connexions d'un fabricant un dimanche à 3 h, un moniteur qui envoie des données vers une adresse à l'étranger (à analyser aussitôt comme une possible violation de données).</li>
+<li>Il dresse la liste des équipements vus sur le réseau : une aide à l'inventaire qui manque aujourd'hui.</li>
+</ul>
+<p><strong>Limites</strong> (b-1) :</p>
+<ul>
+<li><em>Trop d'alertes</em> : 1 200 en quatre semaines, soit environ 300 par semaine, pour une trentaine d'utiles ; une RSSI seule ne peut pas les traiter, et une alerte utile se perd dans le bruit.</li>
+<li><em>Personne pour répondre</em> : aucune alerte n'est traitée la nuit ni le week-end ; une détection sans réponse ne protège pas.</li>
+<li><em>Un « habituel » déjà risqué</em> : l'outil apprend un mois de comportement d'un parc où les accès des fabricants sont ouverts en permanence ; il peut tenir pour normal ce qui ne l'est pas.</li>
+<li><em>Un complément, pas un remède</em> : il ne remplace ni l'inventaire, ni la fermeture des accès, ni le remplacement des équipements ; ses résultats sont difficiles à expliquer, et l'hôpital dépend de son prestataire.</li>
+</ul>
+<p><strong>Dimension éthique</strong> (b-2) :</p>
+<ul>
+<li><em>Le blocage automatique</em> : bloquer automatiquement une pompe ou un moniteur en cours de soin peut mettre un patient en danger, plus que l'attaque elle-même ; toute mesure sur un équipement de soins doit rester une décision humaine, prise avec le service et l'ingénierie biomédicale.</li>
+<li><em>La surveillance des agents</em> : analyser l'activité de chaque agent (heures de connexion, dossiers patients consultés) dépasse le but poursuivi, la sécurité des équipements, et installerait une surveillance générale des soignants ; cette option est à écarter, ou à limiter à des règles connues de tous, définies avec le délégué à la protection des données et appliquées sous contrôle humain.</li>
+<li><em>Les données de santé</em> : l'outil observe des échanges qui contiennent des données de patients ; il ne doit traiter que ce qui est nécessaire à la détection, conserver ses traces une durée limitée et être protégé (RGPD en principe, annexe 3.5).</li>
+<li><em>L'AI Act</em>, en principe : son approche par les risques fait dépendre les obligations du niveau de risque du système ; l'établissement qui utilise l'outil doit assurer un niveau suffisant de maîtrise de l'IA de son personnel, ici la RSSI et ceux qui traiteront les alertes. Aucun classement juridique de l'outil n'est attendu.</li>
+</ul>
+<p><strong>Conditions pour le retenir</strong> (b-2) : le retenir comme un complément, après les mesures de base (inventaire, accès des fabricants fermés par défaut) ; refaire l'apprentissage une fois ces accès maîtrisés ; organiser le traitement des alertes en permanence (astreinte de la DSI ou prestataire de surveillance) avant de l'étendre ; réduire les fausses alertes et mesurer le résultat lors d'un second essai, sur les trois sites ; exclure le blocage automatique des équipements de soins et l'analyse de l'activité des agents ; associer le délégué à la protection des données ; former les personnes qui l'utilisent.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres rattachements cohérents : perte de la bibliothèque des pompes en défaillance opérationnelle et dépendance aux fabricants (équipements arrêtés, support abandonné) en risque métier ; atteinte à la confiance des patients en risque métier.</li>
+<li>Autres évaluations justifiées par l'échelle : probabilité 3 pour l'erreur de dose (la panne de juin 2027 a réuni toutes les causes), criticité 9 ; gravité 3 pour l'arrêt du scanner (patients des urgences transportés), criticité 9 ; gravité 3 pour les données (40 moniteurs, nombreux patients), criticité 6 ; probabilité 3 pour les données (40 moniteurs repris en 2027 sans effacement : les données sont déjà sorties de l'établissement), criticité 6, ou 9 avec une gravité 3 ; probabilité 2 pour la cybermenace si le candidat retient que l'attaque n'est survenue qu'ailleurs, criticité 6.</li>
+<li>Refus argumenté de l'outil à ce stade (moyens insuffisants pour traiter les alertes), si l'apport est reconnu et les conditions d'une adoption ultérieure indiquées.</li>
+<li>Mention d'un centre de supervision de la sécurité ou d'une surveillance des événements de sécurité, cités en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Risque formulé comme un manque</em> (« pas d'inventaire ») et non comme un événement redouté ; <em>évaluation qui ne suit pas l'échelle fournie</em> (<code>JUR-T08</code>).</li>
+<li><em>Typologie non appliquée</em> : quatre cybermenaces, ou catégories citées sans faits de l'annexe (<code>JUR-T01</code>).</li>
+<li><em>Traitements techniques détaillés</em> (paramétrage d'équipements de réseau, outils nommés) — non attendus (<code>JUR-T12</code>).</li>
+<li><em>IA générative confondue avec l'apprentissage automatique</em> (<code>ET-09</code>) ; <em>opportunités sans risques</em> ou <em>éthique ignorée</em> (<code>ET-19</code>).</li>
+<li><em>Réglementation des dispositifs médicaux exposée</em>, ou <em>classement de l'outil au regard de l'AI Act</em> — non attendus.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Typologie et traitement des risques</td>
+<td>événement redouté, probabilité et gravité, réduire, transférer, éviter, accepter</td>
+<td>F12 § 0 et § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>IA de détection</td>
+<td>apprentissage automatique, détection d'anomalies, faux positifs, biais, explicabilité, gouvernance</td>
+<td>F13 § 1 à § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>AI Act</td>
+<td>approche par les risques, maîtrise de l'IA du personnel</td>
+<td><code>ai_act</code>, <code>omnibus_numerique_ia</code> ; F13 § 5</td>
+<td>en vigueur ; application générale depuis le 02/08/2026</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>données de santé, minimisation, violation de données</td>
+<td><code>rgpd</code> ; F15 § 6</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="33--la-politique-de-sécurité-et-la-gouvernance-des-systèmes-critiques-35-points">3.3 – La politique de sécurité et la gouvernance des systèmes critiques (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.2 – Concevoir, mettre en œuvre et contrôler une politique de sécurité des systèmes d'information : <code>4.2.a</code> « Définir et piloter une politique de sécurité du SI, en intégrant les enjeux de cybersécurité, de résilience organisationnelle et de gouvernance des systèmes critiques » ; <code>4.2.e</code> « Rôles et responsabilités des acteurs dans la gouvernance des systèmes critiques ». Limites : aucun plan de continuité détaillé ni durée maximale d'interruption chiffrée ; aucune architecture de confiance, aucune gestion détaillée des identités ; aucun paramétrage d'équipement, aucune démarche de reconnaissance formelle d'une norme ; aucun droit de la fonction publique ni du travail ; aucune réglementation de la gestion des crises sanitaires.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.3 (exercice des 23 et 24 novembre 2027, note de la RSSI), annexe 3.5 (ISO/IEC 27001:2022, ISO 22301:2019, RGPD) et annexe 1.1 (trois sites, directoire, CME, équipe de direction, DSI de 24 agents avec un correspondant à Lisseval et un à Châtelvigne, organigramme).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Politique de sécurité du SI définie (document approuvé par la direction : objectifs CID et traçabilité, périmètre, principes, organisation, règles, contrôle) et résilience organisationnelle définie, appliquées à l'hôpital (disponibilité et intégrité des données de soins au premier plan)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Axe des procédures dégradées : communes aux trois sites, par système critique, disponibles et connues des équipes de nuit, avec les règles de décision et de retour à la normale ; justifié par l'exercice</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Axe des exercices : programme régulier par site et par système, de nuit et le week-end, retour d'expérience et mise à jour, sensibilisation des équipes ; justifié par l'exercice</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Axe de la gouvernance des systèmes critiques (liste, responsable de chaque système, astreintes, engagements des prestataires) et quatrième axe (socle unique approuvé par le directoire ou accès et prestataires), chacun justifié</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Tableau : trois acteurs avec des rôles et des responsabilités précis et appliqués</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Tableau : trois autres acteurs, dont les acteurs métiers (soins, pharmacie, biomédical) ou les prestataires</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-3</td>
+<td>Rattachement de la RSSI hors de la DSI, avec un accès direct au directoire, justifié (indépendance, transversalité des systèmes critiques) ; moyens</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.3 a) – Quatre axes de la politique de sécurité du système d'information</em></p>
+<p>La <strong>politique de sécurité du système d'information</strong> (PSSI) est le document de référence, approuvé par la direction, qui fixe les objectifs de sécurité (confidentialité, intégrité, disponibilité et traçabilité), son périmètre, ses principes, l'organisation et les rôles, les règles et le dispositif de contrôle ; elle se décline en charte d'usage et en procédures (F12 § 1). La <strong>résilience organisationnelle</strong> est la capacité de l'établissement, et pas seulement de son informatique, à continuer ses activités essentielles pendant une crise, en mode dégradé, puis à revenir à la normale : elle repose sur des procédures, des personnes formées, des décisions claires et des exercices (F12 § 4 ; ISO 22301:2019 en principe, annexe 3.5). Pour un hôpital, la <strong>disponibilité</strong> et l'<strong>intégrité</strong> des informations de soins passent au premier plan, car elles conditionnent la sécurité des patients, avec la <strong>confidentialité</strong> des données de santé et la <strong>traçabilité</strong> des actes.</p>
+<p><strong>Quatre axes</strong> (a-2 à a-4) :</p>
+<ol type="1">
+<li><strong>Un socle commun, approuvé par le directoire, fondé sur les risques</strong> : une seule politique pour les trois sites, qui remplace la charte de Bramonde de 2018 et l'absence de règles à Lisseval et à Châtelvigne ; elle couvre les applications, les équipements biomédicaux reliés au réseau et les prestataires ; ses règles de base (accès nominatifs, accès des prestataires ouverts à la demande et tracés, équipements suivis) découlent des risques évalués ; elle est revue chaque année à partir des incidents et des exercices. <em>Constat</em> : « aucune politique de sécurité du système d'information n'a été écrite depuis la fusion ».</li>
+<li><strong>Des procédures dégradées pour chaque système critique</strong> : des procédures communes aux trois sites, écrites avec les soignants, les médecins, la pharmacie et l'ingénierie biomédicale (prescription, administration, demandes d'examens, délivrance des médicaments, surveillance des patients sans moniteurs reliés) ; des formulaires présents dans chaque unité, vérifiés chaque année ; une règle de décision (qui déclenche le mode dégradé, qui y met fin) et une procédure de retour à la normale (ressaisie, contrôle de ce qui a été ressaisi). <em>Constats</em> : 12 soignants de nuit sur 40 savaient où se trouvait le classeur de Bramonde ; procédure de Lisseval de 2016 qui renvoie à un logiciel disparu ; aucun formulaire à Châtelvigne ; personne ne savait qui décide ; feuilles perdues et huit heures de soins ressaisies.</li>
+<li><strong>Des exercices réguliers et une sensibilisation des équipes</strong> : un programme d'exercices, au moins un par site et par an, alterné entre les systèmes critiques (dossiers patients, pharmacie, réseau, équipements biomédicaux), souvent la nuit ou le week-end, avec des observateurs et un retour d'expérience qui met à jour les procédures ; une formation aux procédures dégradées à l'arrivée des soignants, des intérimaires et des cadres de garde. <em>Constats</em> : un seul exercice depuis la fusion ; équipes de nuit qui ignorent les procédures.</li>
+<li><strong>Une gouvernance des systèmes critiques</strong> : une liste des systèmes critiques approuvée par le directoire (à partir de celle de la RSSI) ; pour chacun, un responsable métier et un responsable technique désignés ; une astreinte de la DSI fiable, joignable par un numéro tenu à jour dans les trois sites et capable d'intervenir sur les deux dossiers patients (plus un seul agent qui sait le faire) ; une joignabilité de l'ingénierie biomédicale ; des engagements d'intervention la nuit demandés aux éditeurs et aux fabricants des systèmes critiques ; un comité de sécurité des systèmes critiques qui suit les risques, les incidents et les exercices. <em>Constats</em> : aucune liste ; astreinte jointe après une heure quarante, numéro périmé à Lisseval et à Châtelvigne ; ingénieur biomédical sans astreinte ; éditeurs sans intervention la nuit ; responsabilités dispersées entre directions.</li>
+</ol>
+<p><em>3.3 b) – Rôles et responsabilités dans la gouvernance des systèmes critiques</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Acteur</th>
+<th>Rôle</th>
+<th>Responsabilités appliquées aux systèmes critiques</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Directeur et directoire</strong> (b-1)</td>
+<td>approuvent et arbitrent</td>
+<td>approuvent la politique de sécurité et la liste des systèmes critiques ; fixent le niveau de risque accepté et donnent les moyens ; reçoivent chaque année le bilan des risques, des incidents et des exercices ; le directeur, ou l'administrateur de garde la nuit, dirige la cellule de crise</td>
+</tr>
+<tr class="even">
+<td><strong>Directeur (directrice) adjoint(e) chargé(e) du numérique et des parcours des patients</strong> (vous) (b-1)</td>
+<td>porte la politique</td>
+<td>pilote sa mise en œuvre, préside le comité de sécurité des systèmes critiques, rend compte au directoire, coordonne les directions concernées</td>
+</tr>
+<tr class="odd">
+<td><strong>RSSI</strong> (b-1)</td>
+<td>définit et contrôle</td>
+<td>rédige et fait vivre la politique, tient la liste des systèmes critiques et la cartographie de leurs risques, organise les exercices et leurs retours d'expérience, suit les incidents, conseille les responsables ; elle n'exploite pas les systèmes</td>
+</tr>
+<tr class="even">
+<td><strong>Responsable de la DSI et ses équipes</strong> (b-2)</td>
+<td>mettent en œuvre et exploitent</td>
+<td>astreinte fiable sur les trois sites et sur les deux dossiers patients, sauvegardes et reprise, accès des prestataires ouverts à la demande et tracés, relation technique avec les éditeurs ; deux agents au moins formés à chaque système critique</td>
+</tr>
+<tr class="odd">
+<td><strong>Responsables métiers : président de la CME et chefs de service, directrice des soins et cadres de santé</strong> (b-2)</td>
+<td>propriétaires des usages</td>
+<td>valident les procédures dégradées de soins, décident avec l'administrateur de garde du passage en mode dégradé dans les unités, forment les équipes de jour et de nuit, revoient les droits d'accès de leur service</td>
+</tr>
+<tr class="even">
+<td><strong>Pharmacienne cheffe</strong> (b-2)</td>
+<td>propriétaire du circuit du médicament et du logiciel de la pharmacie</td>
+<td>procédure dégradée du circuit du médicament (dont l'accès aux traitements en cours de Lisseval et de Châtelvigne), participation aux exercices, garde formée</td>
+</tr>
+<tr class="odd">
+<td><strong>Direction des travaux et de l'ingénierie biomédicale, ingénieur biomédical</strong> (b-2)</td>
+<td>propriétaire des équipements biomédicaux</td>
+<td>inventaire commun avec la DSI, comportement des équipements en mode dégradé, accès des fabricants, joignabilité en dehors des heures ouvrables</td>
+</tr>
+<tr class="even">
+<td><strong>Délégué à la protection des données</strong></td>
+<td>conseille et contrôle sur les données personnelles</td>
+<td>associé aux exercices et aux incidents ; tenue du registre des violations, préparation de la notification à l'autorité de contrôle</td>
+</tr>
+<tr class="odd">
+<td><strong>Direction des achats et de la logistique, prestataires (éditeurs, fabricants)</strong></td>
+<td>engagements des fournisseurs</td>
+<td>la direction des achats inscrit les exigences de sécurité et d'intervention dans les contrats ; les prestataires interviennent selon leurs engagements, annoncent leurs interventions et signalent leurs incidents</td>
+</tr>
+<tr class="even">
+<td><strong>Agents utilisateurs</strong></td>
+<td>appliquent</td>
+<td>connaissent les procédures dégradées de leur unité, utilisent des comptes nominatifs, signalent les incidents</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le rattachement de la RSSI</strong> (b-3) : la RSSI est aujourd'hui rattachée à la responsable de la DSI, qui exploite les systèmes qu'elle doit contrôler, et elle n'a jamais présenté la sécurité au directoire. Il est proposé de la rattacher <strong>hors de la DSI</strong>, au directeur de l'établissement, avec une présentation annuelle au directoire et une place de secrétaire du comité de sécurité : les systèmes critiques relèvent de plusieurs directions (numérique, ingénierie biomédicale, soins, pharmacie, achats), et seule une RSSI indépendante de l'exploitation et placée haut peut les faire travailler ensemble et signaler un risque sans conflit d'intérêts (F12 § 1). Elle reçoit des moyens à la mesure de trois sites : un correspondant sécurité par site (les correspondants de la DSI de Lisseval et de Châtelvigne, formés), et l'appui d'un prestataire pour la surveillance.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Rattachement de la RSSI au directeur (à la directrice) adjoint(e) chargé(e) du numérique, à côté de la responsable de la DSI et non sous son autorité, avec un accès direct au directoire : accepté si l'indépendance vis-à-vis de l'exploitation est justifiée.</li>
+<li>Autres axes justes : sécurité des prestataires et des accès à distance ; sensibilisation présentée comme un axe distinct ; continuité d'activité organisée en principe selon ISO 22301:2019, sans durées chiffrées ; référence à ISO/IEC 27001:2022 pour structurer la politique, sans démarche de reconnaissance formelle.</li>
+<li>Tableau qui regroupe autrement les acteurs (direction des soins et cadres de santé distincts de la CME ; correspondants de site présentés comme un acteur), si six acteurs au moins ont des responsabilités précises.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>PSSI confondue avec la charte informatique</em> (<code>ET-27</code>) ; <em>RSSI présentée comme une technicienne subordonnée au DSI</em> (<code>ET-15</code>).</li>
+<li><em>Sécurité réduite à la technique</em>, sans les procédures, les personnes et les décisions (<code>JUR-S08</code>, <code>JUR-T11</code>).</li>
+<li><em>Plan de continuité détaillé avec des durées chiffrées</em> — non demandé (<code>JUR-T07</code>) ; <em>PCA et PRA confondus</em> s'ils sont cités (<code>ET-02</code>).</li>
+<li><em>Rôles génériques</em> (« la direction est responsable ») sans lien avec les constats de l'exercice (<code>JUR-T01</code>).</li>
+<li><em>Démarche de reconnaissance formelle d'une norme décrite</em>, <em>droit de la fonction publique</em> ou <em>réglementation des crises sanitaires</em> — hors sujet.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>PSSI, CID et traçabilité, acteurs</td>
+<td>contenu de la politique, rôles de la direction, du RSSI, du DPO, de la DSI</td>
+<td>F12 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Résilience et continuité</td>
+<td>mode dégradé, retour à la normale, exercices</td>
+<td>F12 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 27001:2022</td>
+<td>appréciation et traitement des risques, mesures</td>
+<td><code>iso_27001_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>ISO 22301:2019</td>
+<td>système de management de la continuité d'activité</td>
+<td><code>iso_22301_2019</code> ; F12 § 4</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>délégué à la protection des données, violation de données</td>
+<td><code>rgpd</code> ; F15 § 1 et § 6</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="34--la-stratégie-du-système-dinformation-responsable-35-points">3.4 – La stratégie du système d'information responsable (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.3 – Intégrer les enjeux de durabilité et de sobriété numérique dans le management des SI : <code>4.3.a</code> « Déployer une stratégie SI responsable en intégrant les principes de durabilité, de sobriété numérique et les exigences réglementaires en matière de RSE et de performance environnementale » ; <code>4.3.d</code> « Bonnes pratiques Green IT : éco-conception, mutualisation, cycle de vie des équipements » ; <code>4.3.f</code> « Stratégies de transition numérique responsable (cloud éthique, datacenters verts, réduction de l'empreinte carbone) ». Limites : aucun calcul d'empreinte, aucun chiffre de l'étude de l'ADEME et de l'Arcep, aucun cadre de durabilité appliqué à l'établissement ; aucun chiffrage ; aucune règle propre à l'hébergement des données de santé ; ni instance de gouvernance RSE ni indicateurs d'impact à proposer.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.4 (note du directeur des travaux et de l'ingénierie biomédicale, demande de la commission de développement durable), annexe 3.5 (RGESN, loi REEN) et annexe 1.1 (quatrième objectif de « Parcours 2032 », 2 300 postes de travail et terminaux, deux salles informatiques, portail des patients, DOMIVEILLE, 400 patients suivis et objectif de 1 500).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Green IT, IT for green et sobriété numérique distingués et appliqués au cas ; sobriété qui questionne le besoin et ne se réduit pas à éteindre les écrans</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Ambition et principes de la stratégie, reliés à « Parcours 2032 » et à la gouvernance du SI ; réponse à la crainte des soignants (le juste besoin, les soins d'abord)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Étapes datées jusqu'en 2032 (diagnostic et premières mesures en 2028, achats et écoconception, décision sur l'hébergement, généralisation et bilan), loi REEN en principe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Deux bonnes pratiques justifiées par l'annexe (écoconception du portail avec le RGESN ; durée de vie, réparation et réemploi des équipements)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Deux autres bonnes pratiques justifiées par l'annexe (mutualisation des impressions ; récupération et reconditionnement des objets connectés avec DOMIVEILLE)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>c-1</td>
+<td>Apport et limites de l'hébergement externe au regard de l'empreinte (PUE annoncé de 1,3 contre 2,0, électricité, chaleur ; chiffres annoncés et non mesurés, empreinte déplacée, liaisons réseau, volume des données)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c-2</td>
+<td>Comparaison avec la modernisation des salles et recommandation conditionnée, qui commence par la sobriété des données (durées de conservation, archivage distinct du stockage)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.4 a) – La stratégie du système d'information responsable</em></p>
+<p>Le <strong>Green IT</strong> réduit l'empreinte environnementale du système d'information lui-même (équipements, salles informatiques, logiciels, usages) ; l'<strong>IT for green</strong> met le numérique au service de la réduction de l'empreinte de toute l'organisation ; la <strong>sobriété numérique</strong> questionne d'abord le besoin, avant de chercher l'efficacité : renoncer à ce qui n'est pas utile, dimensionner au juste besoin, faire durer (F14 § 3) (a-1). À Bramonde, le Green IT, c'est allonger la vie des 2 300 postes et terminaux ou alléger le portail ; l'IT for green, c'est par exemple remplacer les dossiers imprimés pour passer d'un site à l'autre par des échanges numériques, et éviter des transports ; la sobriété, c'est se demander si 1 100 imprimantes, des pages de 8 Mo ou une durée de conservation illimitée des fichiers sont nécessaires. La commission a raison : éteindre les écrans est utile, mais ne suffit pas, car l'empreinte des équipements tient surtout à leur fabrication.</p>
+<p><strong>L'ambition</strong> (a-2) : un numérique au service des soins, plus sobre et plus durable, qui contribue au quatrième objectif de « Parcours 2032 » sans réduire la qualité ni la sécurité des soins. La stratégie est intégrée à la gouvernance du SI et aux projets (portail, système d'information unique, télésurveillance), et non ajoutée à côté.</p>
+<p><strong>Les principes</strong> (a-2) :</p>
+<ol type="1">
+<li><em>Le juste besoin, les soins d'abord</em> : la sobriété porte sur ce qui est inutile (postes des bureaux allumés la nuit, imprimantes individuelles, renouvellement par lots, données jamais relues, pages trop lourdes) ; les postes des unités de soins restent disponibles jour et nuit et sont réparés ou remplacés dès que les soins l'exigent. C'est la réponse à la crainte des soignants : la sobriété ne leur retire rien d'utile, elle libère des moyens.</li>
+<li><em>Faire durer avant d'acheter</em> : la fabrication pesant le plus dans l'empreinte des équipements, l'allongement de leur durée de vie est le premier levier.</li>
+<li><em>Concevoir sobre</em> : tout nouveau service numérique (portail étendu, applications) respecte les critères d'écoconception du RGESN.</li>
+<li><em>Mesurer et associer</em> : partir d'un état des lieux mesuré (parc, consommation des salles, volume des données) et rendre compte chaque année à la commission de développement durable, qui est associée aux choix.</li>
+<li><em>Acheter responsable</em> : critères de durée de vie, de réparabilité et de reprise dans le choix des équipements, et exigences environnementales demandées aux prestataires (hébergeur, DOMIVEILLE).</li>
+</ol>
+<p><strong>Les étapes jusqu'en 2032</strong> (a-3) :</p>
+<ul>
+<li><em>2028</em> : état des lieux (inventaire du parc, état des 900 postes et écrans stockés, consommation des salles, volume et âge des données) ; premières mesures (extinction des postes des bureaux et des consultations la nuit et le week-end, impression partagée dans un premier bâtiment) ; présentation de la stratégie à la commission avant l'été.</li>
+<li><em>2029</em> : nouvelle règle de renouvellement selon l'état, critères d'achat, filière de réemploi et de reconditionnement ; écoconception du portail avant son extension aux trois sites ; récupération des objets connectés avec DOMIVEILLE.</li>
+<li><em>2030</em> : décision sur l'hébergement et sur les deux salles, dont la climatisation est à remplacer ; durées de conservation des fichiers appliquées.</li>
+<li><em>2031-2032</em> : généralisation dans les trois sites, bilan présenté à la commission et au directoire, ajustement des engagements. La loi REEN, en principe, va dans le même sens : sensibilisation au numérique responsable, limitation du renouvellement des terminaux, écoconception des services numériques et centres de données moins énergivores (annexe 3.5).</li>
+</ul>
+<p><em>3.4 b) – Quatre bonnes pratiques Green IT</em></p>
+<ol type="1">
+<li><strong>Écoconcevoir le portail des patients</strong> (b-1) : la page de prise de rendez-vous pèse environ 8 Mo et charge plus de 150 éléments ; elle s'affiche mal sur les téléphones de plus de cinq ans, et seuls 10 % des rendez-vous de Bramonde sont pris en ligne. Il faut l'alléger (vidéo et carte supprimées, images réduites, parcours de rendez-vous court) et la rendre utilisable sur des téléphones anciens, comme le prévoit le RGESN, avant de l'étendre aux trois sites. Le gain est double : moins de données transférées et un portail utilisable par des patients âgés ou modestement équipés.</li>
+<li><strong>Allonger la durée de vie des équipements</strong> (b-1) : renouveler les 2 300 postes et terminaux selon leur état et non tous les quatre ans par lots ; viser six ans quand c'est possible, ce qui réduirait d'environ un tiers les achats annuels (environ 575 aujourd'hui) ; réparer ; réemployer ou faire reconditionner par une filière tracée les 900 postes et écrans stockés à Lisseval, au lieu de les laisser sans décision ; choisir les nouveaux équipements aussi sur leur durée de vie, leur réparabilité et leur reprise.</li>
+<li><strong>Mutualiser les impressions</strong> (b-2) : remplacer une grande partie des 1 100 imprimantes, dont neuf sur dix sont individuelles, par des appareils partagés par étage ou par unité, avec impression déclenchée par l'agent à l'appareil, ce qui protège aussi la confidentialité des documents des patients ; réduire les 20 millions de pages par an en supprimant les dossiers imprimés pour passer d'un site à l'autre.</li>
+<li><strong>Faire vivre plus longtemps les objets connectés de la télésurveillance</strong> (b-2) : aujourd'hui, chaque patient reçoit une balance, un tensiomètre et un boîtier neufs, que les familles jettent le plus souvent ; une vingtaine de lots seulement ont été rapportés en 2027, puis jetés. Avec DOMIVEILLE, organiser la récupération à la fin du suivi (retour simple pour la famille, collecte lors d'une visite), le contrôle, le nettoyage et la réattribution des objets en état, et le recyclage par une filière des autres ; en faire une exigence demandée à DOMIVEILLE. L'enjeu grandit : « Parcours 2032 » prévoit 1 500 patients suivis.</li>
+</ol>
+<p><em>3.4 c) – L'hébergement externe chez NIVÉLIA Data</em></p>
+<p><strong>Apport au regard de l'empreinte</strong> (c-1) : un centre de données récent et mutualisé est plus efficace : un PUE annoncé de 1,3 contre environ 2,0 pour les salles de l'hôpital, soit, pour chaque kilowattheure consommé par les serveurs, environ 0,3 kWh de plus pour le refroidissement et l'alimentation au lieu d'environ 1 ; une électricité annoncée d'origine renouvelable ; la chaleur récupérée ; l'hôpital n'aurait pas à remplacer la climatisation de deux salles.</p>
+<p><strong>Limites</strong> (c-1) :</p>
+<ul>
+<li><em>Des chiffres annoncés, non mesurés</em> : NIVÉLIA Data ne publie ni la consommation réelle ni les émissions de chaque client ; l'hôpital ne pourrait pas vérifier le gain.</li>
+<li><em>Une empreinte déplacée, non supprimée</em> : les serveurs et leur fabrication restent dans l'empreinte de l'hôpital, comptée chez l'hébergeur ; le PUE ne mesure ni la fabrication ni l'origine de l'électricité.</li>
+<li><em>Le réseau</em> : tous les échanges passeraient par des liaisons vers un centre situé à 120 km ; il faudrait des liaisons doublées vers chaque site, qui ont aussi une empreinte ; et les six coupures de 2027 à Lisseval et à Châtelvigne y arrêteraient l'accès aux dossiers patients, ce qui pèse plus lourd, pour un hôpital, que le gain d'énergie.</li>
+<li><em>Le volume des données</em> : environ 600 To, qui doublent tous les cinq ans ; les déplacer ne réduit pas ce volume, et une capacité qui paraît illimitée peut l'accroître encore (effet rebond).</li>
+</ul>
+<p><strong>Comparaison et recommandation</strong> (c-2) : moderniser les deux salles garde la maîtrise et le fonctionnement local en cas de coupure des liaisons, mais oblige à remplacer deux climatisations et laisse deux petites salles moins efficaces qu'un grand centre. Dans les deux cas, il faut commencer par la <strong>sobriété des données</strong> : appliquer des durées de conservation aux fichiers bureautiques et aux copies (40 % des fichiers n'ont pas été ouverts depuis trois ans), supprimer les doublons, et <strong>archiver</strong>, c'est-à-dire conserver à part, sur un support moins coûteux en énergie, les données rarement consultées, comme les images anciennes, selon des règles fixées avec les responsables médicaux ; l'archivage n'est pas le stockage courant. Ensuite, l'hébergement externe est à retenir <strong>sous conditions</strong> : mesures réelles de consommation et d'émissions publiées pour l'hôpital, liaisons doublées vers les trois sites, maintien d'un fonctionnement local de secours pour les systèmes critiques, possibilité de reprendre ses données. Si ces conditions ne sont pas réunies d'ici 2030, la modernisation des salles, sur un volume de données réduit, reste préférable. La protection des données de santé chez un hébergeur relève d'autres règles, qui ne sont pas à traiter ici.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres bonnes pratiques justes, si les quatre thèmes demandés sont couverts : achats responsables présentés avec la durée de vie ; extinction des postes des bureaux la nuit présentée avec la mutualisation, si le candidat la distingue de la sobriété.</li>
+<li>Durée de vie cible de cinq ans, ou renouvellement seulement selon l'état, si l'effet sur les achats est expliqué.</li>
+<li>Recommandation inverse (modernisation des salles d'abord, ou hébergement externe dès 2030), si elle est argumentée sur l'empreinte, les liaisons réseau et la sobriété des données.</li>
+<li>Mention de l'EcoIndex comme moyen d'apprécier l'allègement des pages du portail, sans indicateur détaillé.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Sobriété confondue avec l'économie d'énergie</em>, ou <em>Green IT, IT for green et sobriété confondus</em> (<code>ET-12</code>).</li>
+<li><em>Empreinte du SI réduite à l'électricité</em>, sans la fabrication et la durée de vie des équipements ; <em>PUE présenté comme la mesure de l'empreinte totale</em> (<code>ET-38</code>).</li>
+<li><em>Hébergement externe présenté comme sans empreinte</em> (« le cloud est vert »), sans les liaisons ni le volume des données ; <em>stockage et archivage confondus</em>.</li>
+<li><em>Chiffres de l'empreinte du numérique cités sans source datée</em>, ou <em>calcul d'empreinte</em> — non attendus.</li>
+<li><em>Durabilité traitée comme un ajout marginal</em>, hors des projets et de la gouvernance du SI (<code>JUR-T11</code>).</li>
+<li><em>Règles propres à l'hébergement des données de santé exposées</em> — hors de la question.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Green IT, IT for green, sobriété</td>
+<td>distinction et application, actions par domaine</td>
+<td>F14 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Empreinte du numérique</td>
+<td>fabrication des équipements, centres de données, effet rebond</td>
+<td>F14 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Cloud et centres de données</td>
+<td>mutualisation, PUE, empreinte déplacée, transparence</td>
+<td>F14 § 4 et § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGESN, version 2 (2024)</td>
+<td>écoconception des services numériques, usage sur des équipements anciens</td>
+<td><code>rgesn_2024</code> ; F14 § 2</td>
+<td>publié le 17/05/2024</td>
+</tr>
+<tr class="odd">
+<td>Loi REEN</td>
+<td>sensibilisation, limitation du renouvellement des terminaux, écoconception, centres de données</td>
+<td><code>loi_reen</code> ; F14 § 2</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
