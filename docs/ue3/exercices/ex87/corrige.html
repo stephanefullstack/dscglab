@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Sécuriser le beurre et la chaîne du froid : planning d'approvisionnement saisonnier, capacité de stockage, cartographie et coût attendu des risques : DORNAVAL : planning d'approvisionnement du beurre sur une demande saisonnière sous contrainte de stockage, cartographie et mesure des risques du beurre et du froid</title>
+<meta name="description" content="Entraînement à l'UE 3 du DSCG, contrôle de gestion et stratégie, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 3</span></a>
+<p>Dossier 2</p><p>7 points</p><p>1 h 24</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Sécuriser le beurre et la chaîne du froid : planning d'approvisionnement saisonnier, capacité de stockage, cartographie et coût attendu des risques</h1><p class="cas">DORNAVAL : planning d'approvisionnement du beurre sur une demande saisonnière sous contrainte de stockage, cartographie et mesure des risques du beurre et du froid</p><p class="avant">Corrigé indicatif et barème. Les mentions [V] signalent un point vérifié sur la source officielle ; les renvois F01 à F13 et JUR désignent des fiches de travail et les constats des rapports du jury.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F06 pilotage des processus support et approvisionnements (§ 0, compétences 2.3.a à 2.3.g ; § 1, conventions ; § 2, modèle de Wilson ; § 5, stock de sécurité ; § 6, plannings d'approvisionnement ; § 7, processus support ; § 8, pièges), F08 gestion des risques et contrôle interne (§ 0 ; § 1, typologie ; § 2.1, cartographie, criticité et traitement ; § 3, COSO et positionnement par rapport au contrôle de gestion ; § 5, gabarit de réponse ; § 6, pièges), F09 ressources humaines (GEPP), F12 performance globale (§ 3, tableaux de bord), F13 registre des auteurs (toutes à jour au 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des auteurs, des textes et des données, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur le choix et la justification des outils, la justesse des calculs, la pertinence de l'analyse au regard du cas et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet) ; pour chaque question, la présentation des concepts et outils avant leur mobilisation puis la conclusion sont notées. Une erreur n'est sanctionnée qu'une fois : les calculs et les analyses qui en découlent sont notés en cohérence avec les résultats antérieurs du candidat.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Choix de l'outil, planning des commandes aux négociants, des livraisons et des stocks de juillet 2027 à janvier 2028, mois déclencheurs et dépassements de la capacité de la chambre froide</td>
+<td><code>2.3.b</code> Sélectionner des outils de gestion adaptés à l'organisation ; <code>2.3.c</code> Élaborer et mettre en œuvre des outils de gestion adaptés au contexte ; <code>2.3.d</code> Mettre en œuvre ces outils</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>2.2 Coût du planning, coût des deux solutions qui respectent la capacité, choix, organisation des approvisionnements adaptée à la saisonnalité</td>
+<td><code>2.3.e</code> Évaluer les résultats obtenus ; <code>2.3.f</code> Élaborer des préconisations afin de mieux piloter la performance des activités hors production</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>2.3 Identification, classement, cotation et cartographie des sept risques ; coût annuel attendu avant et après chaque mesure, seule et combinée ; intérêt des mesures et mode de traitement</td>
+<td><code>2.5.a</code> Identifier les risques rencontrés par l'organisation ; <code>2.5.b</code> Analyser les risques rencontrés par l'organisation ; <code>2.5.c</code> Mettre en œuvre les outils de gestion des risques</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>2.4 Note au comité de direction (20 lignes au maximum)</td>
+<td><code>2.3.g</code> Produire une synthèse rédigée et structurée concernant les décisions liées aux processus support ; <code>2.5.d</code> Élaborer des préconisations permettant de gérer les risques ; <code>2.5.e</code> Produire une synthèse rédigée et structurée sur la gestion des risques</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Sécuriser le beurre et la chaîne du froid : planning d'approvisionnement saisonnier, capacité de stockage, cartographie et coût attendu des risques</strong></td>
+<td></td>
+<td style="text-align: right;"><strong>7</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-2--sécuriser-le-beurre-et-la-chaîne-du-froid--planning-dapprovisionnement-saisonnier-capacité-de-stockage-cartographie-et-coût-attendu-des-risques-7-points">DOSSIER 2 – SÉCURISER LE BEURRE ET LA CHAÎNE DU FROID : PLANNING D'APPROVISIONNEMENT SAISONNIER, CAPACITÉ DE STOCKAGE, CARTOGRAPHIE ET COÛT ATTENDU DES RISQUES (7 points)</h2>
+<h3 id="21-loutil-adapté-et-le-planning-du-beurre-de-juillet-2027-à-janvier-2028-2-pts">2.1 L'outil adapté et le planning du beurre de juillet 2027 à janvier 2028 (2 pts)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>2.3.b</code> — Sélectionner des outils de gestion adaptés à l'organisation (planning d'approvisionnement plutôt qu'une quantité économique)</li>
+<li><code>2.3.c</code> — Élaborer et mettre en œuvre des outils de gestion adaptés au contexte (planning qui intègre les livraisons fixes de la coopérative, les lots des négociants, la capacité et la conservation)</li>
+<li><code>2.3.d</code> — Mettre en œuvre ces outils (commandes, livraisons, stocks, mois déclencheurs, capacité)</li>
+</ul>
+<p><strong>Barème (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1-01</td>
+<td>Outil justifié : <strong>planning d'approvisionnement</strong> mensuel (programmation des commandes, des livraisons et des stocks), parce que la consommation est <strong>prévue mais saisonnière</strong> (de 270 t en août à 480 t en décembre, avec 280 t de produits de fête de novembre à janvier), que la coopérative livre un <strong>volume fixe</strong> (190 t par mois) et que les négociants complètent par <strong>lots</strong> de 120 t avec un <strong>délai</strong> d'un mois, sous une <strong>capacité</strong> de 600 t et une conservation de trois mois ; logique « quantités constantes, dates variables » ; limites de la quantité économique de Wilson (demande supposée régulière, ni capacité, ni lot imposé, ni livraisons fixes d'un fournisseur) et du modèle avec pénurie (une rupture arrête les galettes, elle n'est pas admise)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.1-02</td>
+<td>Consommations <strong>300, 270, 330, 360, 450, 480 et 410 t</strong> (2 600 t) ; stocks de fin sans la commande déclenchée pour le mois : juillet 210 et août 130 (couverts par les livraisons prévues), puis <strong>septembre − 10, octobre 60, novembre − 80, décembre − 130, janvier 10</strong>, tous sous 120 t : ce sont les mois qui déclenchent une commande le mois précédent</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.1-03</td>
+<td>Commandes aux négociants : <strong>août 240 t (2 lots), septembre 120 t, octobre 240 t, novembre 360 t (3 lots), décembre 120 t</strong> : 5 commandes, 9 lots, 1 080 t ; livraisons 310, 190, 430, 310, 430, 550, 310 t ; stocks de fin <strong>210, 130, 230, 180, 160, 230, 130 t</strong> ; aucun mois sous le stock de sécurité ni en rupture</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.1-04</td>
+<td>Capacité : stock après la livraison du début de mois 510, 400, 560, 540, <strong>610, 710</strong>, 540 t : dépassement de <strong>10 t en novembre</strong> et de <strong>110 t en décembre</strong> (118,33 % de la capacité) ; conservation respectée (chaque stock de fin est consommé le mois suivant) ; lecture : la capacité est saturée au moment même où la dépendance aux négociants est la plus forte (360 t livrées par eux en décembre). Lecture valorisée, non exigée : le stock de sécurité constant protège moins pendant la pointe (environ 7,5 jours de consommation en décembre contre 13,33 en août avec des mois de 30 jours ; tout autre nombre de jours accepté)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : le <strong>planning d'approvisionnement</strong>, c'est-à-dire la programmation, mois par mois, des besoins, des livraisons déjà prévues, des commandes à passer et des stocks, avec un stock de sécurité, un délai de livraison, une capacité de stockage et une durée de conservation. Il convient parce que la consommation est connue à l'avance mais irrégulière, et parce qu'une partie des livraisons (la coopérative) est fixée d'avance : seules les commandes aux négociants sont à programmer, par lots entiers.</li>
+<li>Alternatives acceptées : un raisonnement sur les <strong>besoins nets</strong> (consommation − livraisons de la coopérative : 110, 80, 140, 170, 260, 290, 220 t), puis un planning des seuls achats aux négociants ; un tableau qui fait apparaître, pour chaque mois, le stock de fin « sans commande » avant le nombre de lots. Non accepté : une quantité économique annuelle présentée comme la règle de commande ; une livraison placée le mois de la commande (délai ignoré) ; un nombre de lots fractionnaire.</li>
+</ul>
+<p><strong>Conventions rappelées</strong> (annexes 2.1 et 2.2)</p>
+<p>Livraisons au début du mois ; stock de fin = stock de début + livraisons − consommation ; coopérative : 190 t au début de chaque mois ; lot de 120 t d'un négociant déjà confirmé pour juillet ; commande passée au début du mois qui précède le premier mois dont le stock de fin, sans elle, passerait strictement sous 120 t, avec le nombre de lots juste nécessaire ; capacité : stock de début + livraisons du début du mois ≤ 600 t.</p>
+<p><strong>Calculs détaillés</strong> (tonnes)</p>
+<p><em>Consommations.</em> Fabrications courantes + produits de fête : 300, 270, 330, 360, 360 + 90 = 450, 360 + 120 = 480, 340 + 70 = 410 ; total <strong>2 600 t</strong>, dont 280 t de galettes et de brioches de fête.</p>
+<p><em>Mois déclencheurs et nombre de lots.</em></p>
+<ul>
+<li>Juillet : 200 + 190 + 120 − 300 = 210 ≥ 120 ; août : 210 + 190 − 270 = 130 ≥ 120 : aucune commande en juillet.</li>
+<li>Septembre sans commande : 130 + 190 − 330 = <strong>− 10</strong> &lt; 120 ; un lot donne 110, encore sous 120 : <strong>2 lots</strong> commandés début août, stock de fin 230.</li>
+<li>Octobre : 230 + 190 − 360 = <strong>60</strong> : <strong>1 lot</strong> commandé début septembre, stock de fin 180.</li>
+<li>Novembre : 180 + 190 − 450 = <strong>− 80</strong> : 2 lots donnent 160 : <strong>2 lots</strong> commandés début octobre.</li>
+<li>Décembre : 160 + 190 − 480 = <strong>− 130</strong> : 3 lots donnent 230 : <strong>3 lots</strong> commandés début novembre.</li>
+<li>Janvier : 230 + 190 − 410 = <strong>10</strong> : <strong>1 lot</strong> commandé début décembre, stock de fin 130.</li>
+</ul>
+<p><em>Planning retenu</em></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">juil.</th>
+<th style="text-align: right;">août</th>
+<th style="text-align: right;">sept.</th>
+<th style="text-align: right;">oct.</th>
+<th style="text-align: right;">nov.</th>
+<th style="text-align: right;">déc.</th>
+<th style="text-align: right;">janv.</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stock de début</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">230</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">160</td>
+<td style="text-align: right;">230</td>
+</tr>
+<tr class="even">
+<td>Livraison de la coopérative</td>
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">190</td>
+</tr>
+<tr class="odd">
+<td>Livraison des négociants</td>
+<td style="text-align: right;">120 (confirmée)</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">360</td>
+<td style="text-align: right;">120</td>
+</tr>
+<tr class="even">
+<td>Stock après livraison (capacité 600)</td>
+<td style="text-align: right;">510</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">560</td>
+<td style="text-align: right;">540</td>
+<td style="text-align: right;"><strong>610</strong></td>
+<td style="text-align: right;"><strong>710</strong></td>
+<td style="text-align: right;">540</td>
+</tr>
+<tr class="odd">
+<td>Consommation</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">270</td>
+<td style="text-align: right;">330</td>
+<td style="text-align: right;">360</td>
+<td style="text-align: right;">450</td>
+<td style="text-align: right;">480</td>
+<td style="text-align: right;">410</td>
+</tr>
+<tr class="even">
+<td><strong>Stock de fin</strong></td>
+<td style="text-align: right;"><strong>210</strong></td>
+<td style="text-align: right;"><strong>130</strong></td>
+<td style="text-align: right;"><strong>230</strong></td>
+<td style="text-align: right;"><strong>180</strong></td>
+<td style="text-align: right;"><strong>160</strong></td>
+<td style="text-align: right;"><strong>230</strong></td>
+<td style="text-align: right;"><strong>130</strong></td>
+</tr>
+<tr class="odd">
+<td>Commande aux négociants (livrée le mois suivant)</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">360</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">–</td>
+</tr>
+<tr class="even">
+<td>Lecture</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">capacité dépassée de 10</td>
+<td style="text-align: right;">capacité dépassée de 110</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>Sur la période, la coopérative livre 7 × 190 = 1 330 t et les négociants 120 + 1 080 = 1 200 t ; 200 + 2 530 − 2 600 = 130 t en stock à la fin de janvier. Le stock de sécurité de 120 t représente 120 / (270 / 30) = <strong>13,33 jours</strong> de consommation en août, mais 120 / (480 / 30) = <strong>7,5 jours</strong> en décembre (lecture valorisée, avec des mois de 30 jours ; avec 31 jours : 13,78 et 7,75 jours).</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Concepts.</em> La gestion des approvisionnements arbitre entre le coût de passation des commandes, le coût de possession du stock et le risque de rupture. Le modèle de Wilson donne une quantité économique pour une demande <strong>régulière et certaine</strong>, sans contrainte de capacité ni de lot. Le <strong>planning d'approvisionnement</strong> programme, période par période, les besoins, les livraisons et les stocks, avec un stock de sécurité, un délai et des contraintes de stockage. Deux logiques existent : des quantités constantes commandées à des dates variables, ou des dates fixes avec des quantités variables (recomplètement).</p>
+<p><em>Application.</em> Pour DORNAVAL, l'approvisionnement en beurre est un processus support dont dépend toute la production : sans beurre, ni croissant, ni galette. La consommation passe de 270 t en août à 480 t en décembre, soit 77,78 % de plus, et les produits de fête y ajoutent 280 t en trois mois. Une quantité économique calculée sur une année régulière n'a pas de sens ici. La coopérative livre un volume fixe, les négociants livrent par lots entiers de six camions, le délai est d'un mois, et la chambre froide plafonne à 600 t. Le planning à <strong>lots constants déclenchés par le stock prévisionnel</strong> est donc l'outil adapté : il programme seulement la part variable, celle des négociants.</p>
+<p>Le planning conduit à <strong>cinq commandes</strong> (9 lots, 1 080 t) et garde chaque stock de fin au-dessus de 120 t. Mais il fait apparaître un <strong>dépassement de la capacité</strong> en novembre (610 t, + 10) et surtout en décembre (710 t, + 110), quand il faut à la fois livrer les 190 t de la coopérative et trois lots de négociants pour la consommation la plus forte de l'année. La conservation de trois mois n'est pas en cause, car chaque stock de fin est inférieur à la consommation du mois suivant. En revanche, la même contrainte de capacité interdit de constituer en été un stock d'avance pour les fêtes.</p>
+<p><strong>Conclusion</strong> : le planning sécurise la quantité de beurre, mais la saison des fêtes heurte la capacité de la chambre froide. De plus, le stock de sécurité fixé en tonnes protège deux fois moins en décembre qu'en août, alors que c'est en décembre qu'une rupture coûterait le plus.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Planning présenté sur les besoins nets des négociants (consommation − 190 t), s'il conduit aux mêmes commandes.</li>
+<li>Capacité contrôlée aussi en fin de mois, si le candidat retient bien le contrôle après la livraison du début de mois que prévoit l'annexe.</li>
+<li>Lecture du stock de sécurité en jours de consommation prévue ou de consommation moyenne, avec des mois de 30 ou de 31 jours, si la conclusion relève sa baisse pendant la pointe.</li>
+<li>Stocks calculés sans aucune commande depuis juillet (− 10, − 180, − 440, − 730, − 950 t de septembre à janvier), si les mois repérés sont les mêmes (septembre à janvier).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T07</code> — Appliquer le modèle de Wilson à la consommation annuelle parce que la question porte sur des approvisionnements, sans voir la saisonnalité, les lots et la capacité.</li>
+<li><code>JUR-P02</code> — Ne pas appliquer la règle de l'annexe : commande placée le mois du besoin, un seul lot quand il en faut deux ou trois, ou livraisons de la coopérative oubliées.</li>
+<li><code>JUR-T03</code> — Dresser le tableau sans repérer les dépassements de capacité ni en tirer de lecture.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3, partie 2.3 (l. 808-810 : outils classiques de gestion des approvisionnements, plannings) ; guide p. 122 (programmation des approvisionnements à travers l'élaboration de plannings)</td>
+<td>choix et construction du planning</td>
+<td>[V]</td>
+<td>F06 § 0, § 6</td>
+</tr>
+<tr class="even">
+<td>Modèle de Wilson (DCG) et stock de sécurité</td>
+<td>hypothèses du modèle, limites</td>
+<td>[S]</td>
+<td>F06 § 1, § 2, § 5 ; F13</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22-coût-du-planning-solutions-qui-respectent-la-capacité-et-organisation-des-approvisionnements-1-pt">2.2 Coût du planning, solutions qui respectent la capacité et organisation des approvisionnements (1 pt)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>2.3.e</code> — Évaluer les résultats obtenus (coût du planning, coût des deux solutions, choix)</li>
+<li><code>2.3.f</code> — Élaborer des préconisations afin de mieux piloter la performance des activités hors production (organisation des approvisionnements selon la saison)</li>
+</ul>
+<p><strong>Barème (1 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.2-01</td>
+<td>Coût du planning : passation 5 × 400 = <strong>2 000 €</strong> ; possession 1 270 t-mois × 30 = <strong>38 100 €</strong> ; <strong>40 100 €</strong>. Solution 1 : novembre 10 × 65 + 1 000 = 1 650 € ; décembre 110 × 65 + 1 000 = 8 150 € ; <strong>9 800 €</strong> (49 900 € au total). Solution 2 : un lot livré au milieu du mois en novembre (490 t puis 385 t) et en décembre (590 t puis 470 t) ; <strong>5 200 €</strong> (45 300 € au total) ; solution 2 moins chère de <strong>4 600 €</strong>, retenue, avec ses limites (une livraison de plus en pleine pointe, dont le retard serait grave : lien avec R7 ; dépendance accrue aux négociants)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.2-02</td>
+<td>Organisation préconisée : la coopérative comme <strong>socle</strong> régulier, les négociants comme <strong>ajustement</strong> saisonnier ; livraisons <strong>plus fréquentes</strong> pendant la pointe, en priorité celles de la coopérative, voisine de 35 km (livraisons hebdomadaires pendant la pointe, à inscrire dans le programme 2028 fixé en décembre 2027, puisque celui de 2027 ne peut plus être modifié) ; programme annuel de la coopérative <strong>modulé</strong> selon la saison à volume constant, à négocier pour 2028 (plus en novembre et décembre, moins en été), ce qui réduit la part des négociants au moment le plus risqué ; stock de sécurité exprimé en <strong>jours de consommation</strong> et revu pour la pointe ; part du beurre des négociants achetée à prix fixé (question 2.3) ; programme revu chaque mois avec la production</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : un <strong>coût complet du planning</strong> (passation + possession) auquel s'ajoute le coût propre de chaque solution, puis une comparaison qui ne retient que les coûts qui changent d'une solution à l'autre.</li>
+<li>Alternatives acceptées : comparer directement les coûts propres des solutions (9 800 € contre 5 200 €), puisque la passation et la possession sont les mêmes ; un coût rapporté à la tonne consommée (17,42 € par tonne avec la solution 2 contre 19,19 € avec la solution 1). Non accepté : le prix d'achat du beurre ajouté à la comparaison ; une solution 2 avec deux lots livrés au milieu de décembre alors qu'un seul suffit.</li>
+</ul>
+<p><strong>Calculs détaillés</strong> (€)</p>
+<p><em>Coût du planning.</em> Commandes comptées : août, septembre, octobre, novembre et décembre, soit 5 × 400 = <strong>2 000 €</strong> (le lot de juillet n'est pas compté). Stock de fin cumulé : 210 + 130 + 230 + 180 + 160 + 230 + 130 = 1 270 t-mois, soit 1 270 × 30 = <strong>38 100 €</strong>. Total <strong>40 100 €</strong>.</p>
+<p><em>Solution 1 – entreposage extérieur.</em> Novembre : 10 t × (45 + 20) + 1 000 = <strong>1 650 €</strong> ; décembre : 110 t × 65 + 1 000 = <strong>8 150 €</strong> ; total <strong>9 800 €</strong>, soit 49 900 € avec le planning.</p>
+<p><em>Solution 2 – un lot livré au milieu du mois.</em></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">Stock après livraison du début de mois</th>
+<th style="text-align: right;">Stock juste avant la livraison du milieu du mois</th>
+<th style="text-align: right;">Stock après livraison du milieu du mois</th>
+<th>Capacité respectée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Novembre (1 lot au milieu du mois)</td>
+<td style="text-align: right;">180 + 190 + 120 = <strong>490</strong></td>
+<td style="text-align: right;">490 − 450 / 2 = 265</td>
+<td style="text-align: right;">265 + 120 = <strong>385</strong></td>
+<td>oui</td>
+</tr>
+<tr class="even">
+<td>Décembre (1 lot au milieu du mois)</td>
+<td style="text-align: right;">160 + 190 + 240 = <strong>590</strong></td>
+<td style="text-align: right;">590 − 480 / 2 = 350</td>
+<td style="text-align: right;">350 + 120 = <strong>470</strong></td>
+<td>oui</td>
+</tr>
+</tbody>
+</table>
+<p>Sans lot au milieu du mois, le stock dépasserait 600 t (610 et 710) : un lot suffit chaque mois. Coût : 2 × 2 600 = <strong>5 200 €</strong>, soit 45 300 € avec le planning. Économie de la solution 2 : 9 800 − 5 200 = <strong>4 600 €</strong>. Le stock de fin moyen de la période est de 1 270 / 7 = 181,43 t.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Concepts.</em> Évaluer un planning, c'est en mesurer le coût (passation, possession, coût des contraintes non respectées) et le service rendu à la production. Un processus support se pilote aussi par sa fiabilité : pour DORNAVAL, la continuité de la fabrication des produits de fête compte davantage que quelques milliers d'euros de stock.</p>
+<p><em>Application.</em> Le planning coûte 40 100 € sur sept mois, dont 95,01 % de possession. Pour respecter la capacité, faire livrer un lot au milieu du mois en novembre et en décembre coûte <strong>5 200 €</strong>, contre 9 800 € pour l'entreposage extérieur. La solution 2 est retenue. Elle a cependant ses limites. Elle ajoute une livraison en pleine pointe, dont le retard arrêterait les galettes, et elle accroît la dépendance aux négociants au moment où leur part est la plus forte. La solution 1 sécurise mieux le stock, mais multiplie les navettes, donc les ruptures possibles de la chaîne du froid.</p>
+<p>L'organisation des approvisionnements doit être conçue pour la saison des fêtes :</p>
+<ul>
+<li><strong>La coopérative comme socle.</strong> Elle est proche (35 km) et régulière. Son programme de 2027 ne peut plus être modifié ; mais des livraisons hebdomadaires pendant la pointe, inscrites dans le programme 2028 fixé en décembre 2027, abaisseraient le stock de début de mois sans surcoût de négociant : c'est à chiffrer avec elle.</li>
+<li><strong>Un programme de la coopérative modulé.</strong> À volume annuel constant, le programme fixé en décembre 2027 pour 2028 devrait prévoir plus de beurre en novembre et en décembre et moins en été. La part des négociants baisserait alors au moment le plus risqué.</li>
+<li><strong>Les négociants comme ajustement.</strong> Leurs lots se programment chaque mois sur le planning, en partie à prix fixé (question 2.3).</li>
+<li><strong>Un stock de sécurité en jours.</strong> Dix jours de consommation représenteraient 160 t en décembre : ce stock se finance par la réduction des stocks de l'été et se loge grâce aux livraisons fractionnées.</li>
+</ul>
+<p><strong>Conclusion</strong> : la solution 2 respecte la capacité au moindre coût. À plus long terme, c'est la fréquence et le partage des livraisons entre la coopérative et les négociants qui doivent épouser la saison.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Solution 1 retenue, si le candidat la justifie par la sécurité du stock pendant la pointe (aucune livraison supplémentaire à attendre) et accepte le surcoût de 4 600 €.</li>
+<li>Coûts présentés sans le coût commun du planning, si la comparaison est juste.</li>
+<li>Autres préconisations cohérentes : agrandir la chambre froide (à chiffrer, hors de la question), décaler une part de la fabrication des produits de fête, en surgelant plus tôt des pâtons dans l'entrepôt des produits finis, si le candidat en relève les contraintes.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T05</code> — Comparer des coûts sans relier la décision à la fiabilité attendue pendant la saison des fêtes.</li>
+<li><code>JUR-P02</code> — Oublier le forfait mensuel de l'entreposeur ou la navette, ou contrôler la capacité de la solution 2 au seul début du mois.</li>
+<li><code>JUR-T02</code> — Préconisations génériques (« mieux négocier avec les fournisseurs ») sans les faits du cas : coopérative à 35 km, programme fixé en décembre, stock de sécurité constant en tonnes.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3, partie 2.3 (l. 814-816 : évaluation des résultats, pilotage des activités hors production)</td>
+<td>coût du planning, comparaison des solutions, préconisations</td>
+<td>[V]</td>
+<td>F06 § 0, § 7, § 8</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23-les-risques-du-beurre-et-du-froid--cartographie-coût-attendu-et-mesures-2-pts">2.3 Les risques du beurre et du froid : cartographie, coût attendu et mesures (2 pts)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>2.5.a</code> — Identifier les risques rencontrés par l'organisation (événements, typologie)</li>
+<li><code>2.5.b</code> — Analyser les risques rencontrés par l'organisation (cotation, criticité, cartographie, coût attendu)</li>
+<li><code>2.5.c</code> — Mettre en œuvre les outils de gestion des risques (mesures, modes de traitement, contrôle interne)</li>
+</ul>
+<p><strong>Barème (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.3-01</td>
+<td>Risques présentés comme des <strong>événements</strong> (cause → conséquence) qui menacent les objectifs du deuxième axe du plan, et classés : <strong>opérationnels</strong> (R1 panne de froid, R4 chaîne du froid chez un transporteur, R6 départ d'un frigoriste, aussi risque humain), <strong>d'approvisionnement</strong> (R2 coopérative, R7 négociant en pointe), <strong>financier</strong> (R3 prix du beurre), <strong>de réputation</strong> (R5 contamination et rappel ; R4 touche aussi la réputation) ; lien avec le planning valorisé : stock de fin de décembre de <strong>− 130 t</strong> si les 360 t des négociants attendues début décembre sont retardées</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.3-02</td>
+<td>Cotation et cartographie : impact de R3 = 1 000 € × 960 t = <strong>960 k€</strong> ; criticités <strong>R1 12, R3 12 (critiques), R2 6, R6 6, R7 6 (majeurs), R4 3, R5 4 (mineurs)</strong> ; matrice probabilité × gravité ; lecture : R5 est mineur par le produit mais de gravité maximale (1 500 k€, 35,71 % du résultat d'exploitation de 2026)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.3-03</td>
+<td>Coût attendu avant mesures : <strong>R1 180, R2 40, R3 240, R4 32, R5 75, R6 60, R7 70 ; 697 k€</strong> ; ordre R3, R1, R5, R7, R6, R2, R4 ; après chaque mesure : <strong>M1 45 (gain net + 75), M2 60 (+ 80), M1 et M2 15 (+ 65), M3 15 et 20 (+ 40), M4 120 (coût 144 k€ ; − 24), M5 15 (+ 30), M6 25 (− 5), M5 et M6 5 (− 15)</strong></td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.3-04</td>
+<td>Appréciation : M2 (prévention) préférable à M1 pour R1, M1 n'apportant plus que 45 k€ pour 60 une fois M2 engagée ; M3 rentable et utile à deux risques ; M5 rentable, <strong>activité de contrôle</strong> au sens du COSO ; M6 (transfert) non rentable, et inutile en coût attendu après M5 (10 k€ de baisse pour 55) ; M4 coûte 24 k€ de plus qu'elle ne rapporte en moyenne mais divise par deux une perte possible de 960 k€ (22,86 % du résultat d'exploitation), sans être une opération sur un marché ; modes de traitement (réduire la probabilité : M2, M5 ; réduire l'impact : M1, M3, M4 ; transférer : M6 ; accepter : R4, R6) ; limites (estimations, une survenance par an, coût attendu qui ignore l'aversion pour les pertes graves)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outils retenus : une <strong>cartographie des risques</strong> (tableau des événements cotés en probabilité et en gravité selon les échelles de l'annexe, criticité, classes, matrice), complétée par le <strong>coût annuel attendu</strong> de chaque risque, qui permet de comparer chaque mesure à son coût.</li>
+<li>Alternatives acceptées : une matrice sans criticité, si les classes sont lues sur les échelles ; une comparaison par le rapport baisse du coût attendu / coût de la mesure (M2 3 ; M1 2,25 ; M3 2,14 ; M5 2 ; M6 0,91 ; M4 0,83) au lieu du gain net ; R4 classé parmi les risques de réputation ou R6 parmi les risques humains, si le classement est justifié. Non accepté : un coût attendu calculé avec les cotations (3 × 4 au lieu de 30 % × 600 k€) ; une simulation ou une loi de probabilité.</li>
+</ul>
+<p><strong>Conventions rappelées</strong> (annexe 2.5)</p>
+<p>Coût attendu = probabilité × impact, une survenance au plus par an ; effets de deux mesures sur un même risque cumulés ; échelles de 1 à 4 ; criticité = P × G ; critique ≥ 12, majeur de 6 à 9, mineur ≤ 4 ; k€.</p>
+<p><strong>Calculs détaillés</strong> (k€)</p>
+<p><em>Impact de R3.</em> Achats annuels aux négociants : 1 920 t ; six mois : 1 920 / 2 = 960 t ; impact = 960 t × 1 000 € = <strong>960 k€</strong>.</p>
+<p><em>Cartographie avant mesures</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque</th>
+<th>Famille</th>
+<th style="text-align: right;">Probabilité</th>
+<th style="text-align: right;">P</th>
+<th style="text-align: right;">Impact</th>
+<th style="text-align: right;">G</th>
+<th style="text-align: right;">Criticité</th>
+<th>Classe</th>
+<th style="text-align: right;">Coût attendu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R1 Panne d'une centrale de froid</td>
+<td>opérationnel</td>
+<td style="text-align: right;">30 %</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">600</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><strong>12</strong></td>
+<td>critique</td>
+<td style="text-align: right;"><strong>180</strong></td>
+</tr>
+<tr class="even">
+<td>R2 Interruption des livraisons de la coopérative</td>
+<td>approvisionnement</td>
+<td style="text-align: right;">10 %</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>6</strong></td>
+<td>majeur</td>
+<td style="text-align: right;"><strong>40</strong></td>
+</tr>
+<tr class="odd">
+<td>R3 Hausse brutale du prix du beurre</td>
+<td>financier</td>
+<td style="text-align: right;">25 %</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">960</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><strong>12</strong></td>
+<td>critique</td>
+<td style="text-align: right;"><strong>240</strong></td>
+</tr>
+<tr class="even">
+<td>R4 Rupture de la chaîne du froid chez un transporteur</td>
+<td>opérationnel (réputation)</td>
+<td style="text-align: right;">40 %</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"><strong>3</strong></td>
+<td>mineur</td>
+<td style="text-align: right;"><strong>32</strong></td>
+</tr>
+<tr class="odd">
+<td>R5 Lot de beurre contaminé, rappel</td>
+<td>réputation (qualité)</td>
+<td style="text-align: right;">5 %</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1 500</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><strong>4</strong></td>
+<td>mineur</td>
+<td style="text-align: right;"><strong>75</strong></td>
+</tr>
+<tr class="even">
+<td>R6 Départ d'un frigoriste</td>
+<td>opérationnel (humain)</td>
+<td style="text-align: right;">30 %</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><strong>6</strong></td>
+<td>majeur</td>
+<td style="text-align: right;"><strong>60</strong></td>
+</tr>
+<tr class="odd">
+<td>R7 Livraison d'un négociant retardée en pointe</td>
+<td>approvisionnement</td>
+<td style="text-align: right;">20 %</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><strong>6</strong></td>
+<td>majeur</td>
+<td style="text-align: right;"><strong>70</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+<td style="text-align: right;"><strong>697</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>Matrice</em> (probabilité en lignes, gravité en colonnes)</p>
+<table>
+<thead>
+<tr class="header">
+<th>P \ G</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>R4 (3)</td>
+<td>R6 (6)</td>
+<td></td>
+<td>R1 (12), R3 (12)</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td></td>
+<td></td>
+<td>R2 (6), R7 (6)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td>R5 (4)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Lien avec le planning.</em> Si les 360 t de négociants attendues début décembre arrivaient début janvier : stock de fin de décembre = 160 + 190 − 480 = <strong>− 130 t</strong> de beurre manquant, au moment des galettes.</p>
+<p><em>Coût attendu après chaque mesure</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Mesure</th>
+<th>Risque</th>
+<th style="text-align: right;">Après mesure</th>
+<th style="text-align: right;">Baisse</th>
+<th style="text-align: right;">Coût de la mesure</th>
+<th style="text-align: right;">Gain net</th>
+<th>Criticité après</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M1 seule</td>
+<td>R1 : 30 % × 150</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">135</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;"><strong>+ 75</strong></td>
+<td>3 × 2 = 6 (majeur)</td>
+</tr>
+<tr class="even">
+<td>M2 seule</td>
+<td>R1 : 10 % × 600</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;"><strong>+ 80</strong></td>
+<td>2 × 4 = 8 (majeur)</td>
+</tr>
+<tr class="odd">
+<td>M1 et M2</td>
+<td>R1 : 10 % × 150</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">165</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;"><strong>+ 65</strong></td>
+<td>2 × 2 = 4 (mineur)</td>
+</tr>
+<tr class="even">
+<td>M3</td>
+<td>R2 : 10 % × 150 ; R7 : 20 % × 100</td>
+<td style="text-align: right;">15 ; 20</td>
+<td style="text-align: right;">25 + 50 = 75</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;"><strong>+ 40</strong></td>
+<td>R2 4 ; R7 4 (mineurs)</td>
+</tr>
+<tr class="odd">
+<td>M4</td>
+<td>R3 : 25 % × 480</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">960 × 150 € = <strong>144</strong></td>
+<td style="text-align: right;"><strong>− 24</strong></td>
+<td>3 × 3 = 9 (majeur)</td>
+</tr>
+<tr class="even">
+<td>M5 seule</td>
+<td>R5 : 1 % × 1 500</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;"><strong>+ 30</strong></td>
+<td>1 × 4 = 4 (mineur)</td>
+</tr>
+<tr class="odd">
+<td>M6 seule</td>
+<td>R5 : 5 % × (100 + 400)</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;"><strong>− 5</strong></td>
+<td>1 × 3 = 3 (mineur)</td>
+</tr>
+<tr class="even">
+<td>M5 et M6</td>
+<td>R5 : 1 % × 500</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;"><strong>− 15</strong></td>
+<td>3 (mineur)</td>
+</tr>
+</tbody>
+</table>
+<p>Mesures marginales : M1 après M2, baisse 60 − 15 = 45 pour 60 de coût (<strong>− 15</strong>) ; M6 après M5, baisse 15 − 5 = 10 pour 55 (<strong>− 45</strong>). Avec M4, le beurre acheté pendant les six mois de hausse est pour moitié à prix fixé : 480 t restent exposées, soit 480 k€.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Concepts.</em> Un risque est un événement incertain qui, s'il survient, compromet l'atteinte d'un objectif ; il s'énonce par sa cause et sa conséquence. La <strong>cartographie</strong> recense les risques, les cote en probabilité et en gravité sur des échelles définies, et les hiérarchise par leur <strong>criticité</strong> (probabilité × gravité). Le <strong>coût attendu</strong> (probabilité × impact) donne une mesure monétaire du risque, comparable au coût d'une mesure. Le traitement d'un risque consiste à l'éviter, à le réduire (prévention, qui agit sur la probabilité ; protection, qui agit sur l'impact), à le transférer ou à l'accepter. Le contrôle interne, au sens du référentiel COSO (2013), organise cette maîtrise en cinq composantes : environnement de contrôle, évaluation des risques, activités de contrôle, information et communication, pilotage. Il vise la maîtrise des processus, quand le contrôle de gestion pilote la performance ; les deux se complètent.</p>
+<p><em>Identification.</em> Les sept événements menacent les objectifs du deuxième axe du plan : continuité de la fabrication, maîtrise du coût du beurre, confiance des clients. Ils relèvent de quatre familles :</p>
+<ul>
+<li><strong>opérationnels</strong> : panne d'une centrale (R1), rupture de la chaîne du froid chez un transporteur (R4), départ d'un frigoriste (R6), qui est aussi un risque humain ;</li>
+<li><strong>d'approvisionnement</strong> : coopérative (R2), négociant en pointe (R7) ;</li>
+<li><strong>financier</strong> : hausse du prix du beurre (R3) ;</li>
+<li><strong>de réputation</strong> : contamination d'un lot et rappel (R5).</li>
+</ul>
+<p><em>Analyse.</em> Deux risques sont <strong>critiques</strong> : la panne de froid (12) et la hausse du prix du beurre (12). Ce sont aussi les deux premiers par le coût attendu (180 et 240 k€, sur 697). Trois sont majeurs. R7 rappelle le planning : si les lots des négociants attendus début décembre arrivaient en janvier, il manquerait 130 t de beurre en pleine pointe. La criticité et le coût attendu ne classent pas les risques de la même façon. R5 est mineur par le produit (4), mais il est troisième par le coût attendu (75 k€), et sa survenance coûterait 1 500 k€, soit 35,71 % du résultat d'exploitation de 2026. Un risque rare et très grave ne se lit pas comme un risque fréquent et bénin.</p>
+<p><em>Appréciation des mesures.</em></p>
+<ul>
+<li><strong>R1 – M2, puis M1.</strong> La maintenance préventive (M2, prévention) est la meilleure mesure (+ 80 k€) : elle réduit aussi les arrêts et les retards de livraison. La centrale de secours (M1, protection) est rentable seule (+ 75), mais, une fois M2 engagée, elle ne réduit plus le coût attendu que de 45 k€ pour 60. On ne la retient que si l'on veut ramener la gravité sous 300 k€ (criticité 4).</li>
+<li><strong>R2 et R7 – M3.</strong> Le troisième fournisseur traite deux risques d'approvisionnement à la fois (+ 40) et donne une solution de repli à la livraison du milieu du mois retenue en 2.2.</li>
+<li><strong>R5 – M5, pas M6.</strong> Le contrôle de chaque lot à la réception (M5, + 30) est une <strong>activité de contrôle</strong> au sens du COSO : il bloque le lot douteux avant la fabrication, alors qu'aujourd'hui « on le découvre quand le client se plaint ». L'assurance (M6) transfère une partie de l'impact, mais coûte plus qu'elle ne rapporte (− 5), et presque rien ne reste à assurer après M5 (− 45). Elle ne couvre pas la marge perdue sur les clients, c'est-à-dire la réputation.</li>
+<li><strong>R3 – M4, à discuter.</strong> L'achat à prix fixé coûte 144 k€ pour réduire le coût attendu de 120 k€ (− 24). Il divise cependant par deux une perte possible de 960 k€, soit 22,86 % du résultat d'exploitation. Il coûte aussi plus cher si les prix baissent, puisque le prix est fixé dans les deux sens. Il s'agit d'une décision d'achat, qui stabilise le coût de la moitié du beurre des négociants, et non d'une opération sur un marché. Sa justification n'est pas le coût attendu, mais la stabilité de la marge, face à des supermarchés qui ne renégocient leurs prix qu'une fois par an.</li>
+<li><strong>R4 et R6 : aucune mesure proposée.</strong> Ces risques sont acceptés en l'état, ou appellent des actions peu coûteuses : exigences de suivi des températures envers les transporteurs pour R4 ; formation d'un troisième frigoriste et description écrite des installations pour R6, qui relèvent de l'environnement de contrôle (compétences).</li>
+</ul>
+<p><em>Limites.</em> Les probabilités et les impacts sont des estimations. L'hypothèse d'une survenance au plus par an sous-estime sans doute les pannes. Le coût attendu traite de la même façon une perte certaine de 75 k€ et une chance sur vingt d'en perdre 1 500. Enfin, les mesures interagissent : leurs gains ne s'additionnent pas.</p>
+<p><strong>Conclusion</strong> : M2, M3 et M5 sont rentables et prioritaires. M4 se décide sur la gravité plus que sur la moyenne. M1 et M6 ne se justifient qu'en complément, si DORNAVAL refuse de garder une perte possible de 600 k€ ou de 1 500 k€.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>M1 retenue avec M2, si le candidat assume un coût net de 15 k€ par an pour ramener la gravité de R1 sous 300 k€ (criticité 4), en relevant les délais de dépannage de février.</li>
+<li>M4 écartée, si le candidat relève son gain net négatif et propose une part à prix fixé plus faible, ou M4 retenue sur le seul argument de la gravité.</li>
+<li>M6 retenue sans M5, si le candidat choisit de transférer plutôt que de prévenir, en relevant qu'elle ne protège pas la réputation.</li>
+<li>Criticités après mesures non calculées, si le coût attendu après chaque mesure est complet.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T03</code> — Recopier le tableau de l'annexe sans classer les risques, ou classer sans lire la différence entre criticité et coût attendu (R5).</li>
+<li><code>JUR-P02</code> — Coût attendu calculé avec les cotations, impact de R3 non calculé, ou effets de deux mesures additionnés au lieu d'être cumulés (M1 et M2 : 180 − 135 − 120 donnerait un coût négatif).</li>
+<li><code>JUR-T02</code> — Risques génériques (« risque fournisseur ») sans les faits du cas : centrales de quinze ans, contrôle sur certificat, dépendance aux négociants en décembre.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3, partie 2.5 (l. 835-841 : cartographie et types de risques, criticité, contrôle interne, principes du COSO) ; guide p. 123</td>
+<td>identification, cotation, cartographie, traitement</td>
+<td>[V]</td>
+<td>F08 § 0, § 1, § 2.1</td>
+</tr>
+<tr class="even">
+<td>COSO, <em>Internal Control—Integrated Framework</em>, 2013</td>
+<td>cinq composantes, activités de contrôle, environnement de contrôle</td>
+<td>[V] (composantes) ; [S] (définition)</td>
+<td>F08 § 3 ; F13</td>
+</tr>
+<tr class="odd">
+<td>Positionnement du contrôle interne par rapport au contrôle de gestion</td>
+<td>maîtrise des processus et pilotage de la performance</td>
+<td>[S]</td>
+<td>F08 § 3.4</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24-note-au-comité-de-direction-20-lignes-au-maximum-2-pts">2.4 Note au comité de direction (20 lignes au maximum) (2 pts)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>2.3.g</code> — Produire une synthèse rédigée et structurée concernant les décisions liées aux processus support (programme d'achats, solution de capacité, organisation)</li>
+<li><code>2.5.d</code> — Élaborer des préconisations permettant de gérer les risques (mesures, risques acceptés, indicateurs, responsables)</li>
+<li><code>2.5.e</code> — Produire une synthèse rédigée et structurée sur la gestion des risques</li>
+</ul>
+<p><strong>Barème (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.4-01</td>
+<td>Programme d'achats retenu (5 commandes, 9 lots de 120 t, aucun mois sous le stock de sécurité), solution de capacité (un lot au milieu du mois en novembre et en décembre, 5 200 €) et coût total (<strong>45 300 €</strong>) ; lien avec la stratégie : la saison des fêtes concentre les risques, et la fiabilité des livraisons et la qualité pur beurre fondent la relation avec les boulangeries et les grossistes</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.4-02</td>
+<td>Organisation recommandée : coopérative comme socle, avec des livraisons plus fréquentes et un programme modulé pour 2028 ; négociants en ajustement, en partie à prix fixé ; stock de sécurité exprimé en jours de consommation ; programme revu chaque mois avec la production</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.4-03</td>
+<td>Dispositif de maîtrise des risques : mesures retenues et motivées (M2, M3, M5 ; M4 sur la gravité), coût (<strong>249 k€</strong> avec M4, ou 105 k€ sans), effet (coût attendu ramené de <strong>697 à 322 k€</strong>, gain net de 126 k€, ou 150 k€ sans M4) ; risques acceptés (R4, R6, avec des actions peu coûteuses ; reste de R1 et de R5 si M1 et M6 ne sont pas retenues) ; articulation du contrôle interne (activités de contrôle, environnement de contrôle) et du contrôle de gestion</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.4-04</td>
+<td>Indicateurs avec formule, cible et sens, et responsables (par exemple : occupation maximale de la chambre froide, M. TASSILLON et la logistique ; couverture du stock en jours, achats ; taux de lots analysés à la réception, Mme MARQUENAC ; nombre de pannes et heures d'arrêt des centrales, responsable de la maintenance et du froid ; part du beurre des négociants à prix fixé et écart de prix au budget, contrôle de gestion) ; note structurée, qui prend position, 20 lignes au maximum</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Calculs détaillés</strong> (k€)</p>
+<p>Dispositif M2, M3, M4 et M5 : coût 40 + 35 + 144 + 30 = <strong>249</strong> ; coûts attendus après mesures R1 60, R2 15, R3 120, R4 32, R5 15, R6 60, R7 20, soit <strong>322</strong> ; baisse 697 − 322 = <strong>375</strong> ; gain net 375 − 249 = <strong>126</strong>. Sans M4 : coût 105, baisse 255, gain net 150. Coût de M4 rapporté au résultat d'exploitation de 2026 : 144 / 4 200 = 3,43 %.</p>
+<p><strong>Réponse attendue</strong> (exemple de note, 20 lignes)</p>
+<blockquote>
+<p><strong>Au comité de direction — Objet : le beurre et le froid pour la saison des fêtes 2027 et le dispositif de maîtrise des risques</strong></p>
+<p><strong>1. Le programme d'achats.</strong> De juillet à janvier, nous consommerons 2 600 t de beurre, dont 480 t en décembre. En plus des 190 t mensuelles de la coopérative, cinq commandes aux négociants (neuf lots de 120 t) maintiennent le stock au-dessus de 120 t. La chambre froide serait dépassée en novembre et en décembre : je retiens un lot livré au milieu de ces deux mois (5 200 €) plutôt qu'un entrepôt extérieur (9 800 €). Coût : 45 300 €, pour une saison où un manque de beurre arrêterait les galettes.</p>
+<p><strong>2. L'organisation.</strong> La coopérative est notre socle : demandons-lui, pour son programme 2028 fixé en décembre, des livraisons hebdomadaires et plus de beurre pendant la pointe. Les négociants ajustent, mois par mois. Le stock de sécurité doit s'exprimer en jours de consommation.</p>
+<p><strong>3. Les risques.</strong> La panne de froid et la hausse du prix du beurre sont critiques. Je propose la maintenance préventive des centrales (40 k€), un troisième fournisseur avec réserve (35 k€), l'analyse de chaque lot de beurre à la réception (30 k€) et l'achat à prix fixé de la moitié du beurre des négociants (144 k€), qui divise par deux une perte possible de 960 k€. Ces mesures (249 k€) ramènent le coût attendu des risques de 697 à 322 k€ par an. Nous acceptons le risque restant de panne et de rappel, ainsi que R4 et R6, avec la formation d'un troisième frigoriste.</p>
+<p><strong>4. Le suivi.</strong> Occupation maximale de la chambre froide = stock après livraison / 600 t × 100, cible ≤ 100 % (M. TASSILLON) ; taux de lots analysés à la réception, cible 100 % (Mme MARQUENAC) ; heures d'arrêt des centrales de froid, à la baisse (responsable de la maintenance et du froid) ; écart du prix moyen du beurre au budget, chaque mois (contrôle de gestion).</p>
+</blockquote>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Dispositif sans M4, avec un gain net de 150 k€, si le candidat assume l'exposition au prix du beurre et propose de la suivre par un indicateur.</li>
+<li>M1 ou M6 ajoutées au dispositif, si le choix de réduire la gravité malgré un gain net négatif est expliqué.</li>
+<li>Autres indicateurs pertinents (couverture du stock en jours de consommation prévue, taux de livraisons des négociants à la date prévue, part du beurre livré par la coopérative pendant la pointe), avec une formule, une cible et un sens.</li>
+<li>Note en trois parties (approvisionnements, risques, suivi), si tous les éléments demandés y figurent.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T05</code> — Note qui présente le planning et les risques sans les relier à la stratégie (deuxième axe du plan, saison des fêtes, exigences des clients).</li>
+<li><code>JUR-T06</code> — Note de plus de 20 lignes, non structurée, ou indicateurs sans formule, cible ni responsable.</li>
+<li><code>JUR-T01</code> — Réciter les composantes du COSO sans les appliquer aux mesures du cas.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3, partie 2.3 (l. 817-820 : synthèse sur les processus support)</td>
+<td>décision argumentée sur les approvisionnements</td>
+<td>[V]</td>
+<td>F06 § 0, § 8</td>
+</tr>
+<tr class="even">
+<td>Programme UE 3, partie 2.5 (l. 839-844 : organisation du contrôle interne, synthèse sur la gestion des risques) ; guide p. 123</td>
+<td>dispositif de maîtrise, responsables, indicateurs de risque</td>
+<td>[V]</td>
+<td>F08 § 0, § 2.1, § 5</td>
+</tr>
+<tr class="odd">
+<td>GEPP (transmission des compétences avant un départ)</td>
+<td>départ d'un frigoriste</td>
+<td>[S]</td>
+<td>F09</td>
+</tr>
+<tr class="even">
+<td>Indicateurs de tableau de bord (formule, cible, sens)</td>
+<td>indicateurs de suivi</td>
+<td>[S]</td>
+<td>F12 § 3</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
