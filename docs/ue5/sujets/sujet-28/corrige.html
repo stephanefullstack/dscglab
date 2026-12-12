@@ -1,0 +1,2067 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Sujet complet n° 28</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Sujet complet</p><p>3 heures</p><p>40 points</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Sujet d'entraînement n° 28</h1><p class="cas">dossier 1, VOXARIANE, organisme de gestion collective des droits de 38 000 auteurs d'œuvres sonores : impact de l'IA générative et des registres distribués sur le modèle de la gestion collective et orientations du SI, relations entre la DSI et les métiers et maturité des processus, architecture cible et propositions fondées sur les registres distribués, méthode, planification et contrat de la refonte du moteur de répartition ; dossier 2, VOXARIANE : référentiel des œuvres et des auteurs et standards d'échange, analyse de l'identification des écoutes et représentation visuelle, demandes de valorisation des données et conservation des relevés, contrôle de gestion du SI et revue du tableau de bord, note de synthèse d'un audit ; dossier 3, VOXARIANE : analyse d'impact d'une erreur de répartition et référentiels, architecture de confiance du portail des membres et gouvernance des systèmes critiques, Green IT des traitements de masse et transition numérique responsable.</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base d'une réglementation au 31/12/2026.</p>
+<p>Textes intégrés : fiches de travail datées et base des référentiels datés.</p>
+<p>Bien que le corrigé mentionne des textes juridiques et normatifs, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte avant tout sur la pertinence et la cohérence des réponses.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dossier</th>
+<th style="text-align: right;">Points</th>
+<th>Questions</th>
+<th>Exercice d'origine</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 – Aligner le système d'information sur « Cap Écoute 2031 » et conduire la refonte de la répartition</td>
+<td style="text-align: right;">14</td>
+<td>1.1 à 1.4</td>
+<td><a href="../../exercices/ex82/sujet.html">VOXARIANE, organisme de gestion collective des droits de 38 000 auteurs d'œuvres sonores : impact de l'IA générative et des registres distribués sur le modèle de la gestion collective et orientations du SI, relations entre la DSI et les métiers et maturité des processus, architecture cible et propositions fondées sur les registres distribués, méthode, planification et contrat de la refonte du moteur de répartition</a></td>
+</tr>
+<tr class="even">
+<td>2 – Organiser, analyser et valoriser les données des œuvres et des écoutes, et piloter le coût du SI</td>
+<td style="text-align: right;">14</td>
+<td>2.1 à 2.5</td>
+<td><a href="../../exercices/ex83/sujet.html">VOXARIANE : référentiel des œuvres et des auteurs et standards d'échange, analyse de l'identification des écoutes et représentation visuelle, demandes de valorisation des données et conservation des relevés, contrôle de gestion du SI et revue du tableau de bord, note de synthèse d'un audit</a></td>
+</tr>
+<tr class="odd">
+<td>3 – Sécuriser les versements aux auteurs et rendre plus sobre le traitement des écoutes</td>
+<td style="text-align: right;">12</td>
+<td>3.1 à 3.3</td>
+<td><a href="../../exercices/ex84/sujet.html">VOXARIANE : analyse d'impact d'une erreur de répartition et référentiels, architecture de confiance du portail des membres et gouvernance des systèmes critiques, Green IT des traitements de masse et transition numérique responsable</a></td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>40</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-1--aligner-le-système-dinformation-sur--cap-écoute-2031--et-conduire-la-refonte-de-la-répartition-14-points">DOSSIER 1 – ALIGNER LE SYSTÈME D'INFORMATION SUR « CAP ÉCOUTE 2031 » ET CONDUIRE LA REFONTE DE LA RÉPARTITION (14 points)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 L'IA générative, les registres distribués et « Cap Écoute 2031 »</td>
+<td><code>1.1.d</code> Outils et méthodes de veille technologique et analyse de l'impact des nouvelles technologies sur les modèles économiques ; <code>1.1.a</code> Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>1.2 Les relations révélées par la répartition de décembre et la maturité des processus</td>
+<td><code>1.2.c</code> Enjeux relationnels entre DSI, direction générale et directions métiers ; <code>1.2.d</code> Méthodologies d'évaluation de la maturité numérique (CMMI, COBIT, etc.)</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>1.3 L'architecture cible et les propositions de TRAMÉLYS</td>
+<td><code>1.3.a</code> Concevoir, cartographier et évaluer l'architecture des systèmes d'information dans une logique d'urbanisation cohérente, en intégrant les technologies émergentes (blockchain, IA, registres distribués,…) ; <code>3.3.c</code> Typologie des applications : traçabilité, certification, finance décentralisée, NFT ; <code>3.3.a</code> Évaluer les opportunités, les risques et le cadre réglementaire associés à la mise en œuvre de solutions fondées sur la blockchain et les cryptoactifs dans les organisations ; <code>3.3.d</code> Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), normes ISO</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>1.4 La refonte du moteur de répartition</td>
+<td><code>1.5.b</code> Méthodologies de gestion de projet (cycle en V, agile, hybride) ; <code>1.5.d</code> Planification des ressources, délais, coûts et qualité ; <code>1.4.b</code> Typologie des contrats de prestation informatique (régie, forfait, infogérance, etc.) : méthodes d'intégration dans la stratégie SI et la gouvernance contractuelle</td>
+<td>3,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Aligner le système d'information sur « Cap Écoute 2031 » et conduire la refonte de la répartition</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (IA générative et apprentissage automatique, modèle économique, maturité et grille, urbanisation, registres distribués et MiCA, méthodes de projet, types de contrats) environ 3 points (items 1.1 a-1, 1.2 b-1, 1.3 a-1, b-1, 1.4 a-1 et c-1, pour la part de définition qu'ils contiennent) ; analyse des annexes et recommandations environ 11 points, soit près de 80 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<p>Aucun droit de la propriété intellectuelle n'est attendu : les règles de répartition, les pouvoirs de l'assemblée générale et du conseil d'administration et les demandes des entreprises d'IA sont des faits donnés par l'énoncé et ne s'analysent pas juridiquement. Aucune règle comptable, aucun régime fiscal et aucune analyse financière de VOXARIANE ne sont attendus.</p>
+<hr />
+<h3 id="11--lia-générative-les-registres-distribués-et--cap-écoute-2031--35-points">1.1 – L'IA générative, les registres distribués et « Cap Écoute 2031 » (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.d</code> « Outils et méthodes de veille technologique et analyse de l'impact des nouvelles technologies sur les modèles économiques » ; <code>1.1.a</code> « Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes ». Limites : « Ne pas confondre alignement stratégique et simple adéquation technique. » « Ne pas se limiter à une veille passive : intégrer l'analyse prospective dans l'évaluation des opportunités SI. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (évolutions de l'écoute, note du directeur des perceptions), 1.1 (gestion collective, activité 2027, « Cap Écoute 2031 ») et 1.6 (modèle économique, apprentissage automatique et IA générative, AI Act, alignement stratégique).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>IA générative distinguée de l'apprentissage automatique, avec un exemple du cas pour chacune ; modèle économique de VOXARIANE rappelé (percevoir, identifier, répartir, se financer par les frais de gestion)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>IA générative : une opportunité (licences d'entraînement, outil au service des auteurs) et une menace (dilution des droits, coût de traitement, imitation des voix) tirées de l'annexe 1.2</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Registres distribués : une opportunité (certification partagée, transparence) et une menace (désintermédiation par les jeunes pousses) tirées de l'annexe 1.2</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Conclusion : ce qui change pour la gestion collective (valeur de VOXARIANE fondée sur la rapidité, la transparence et le coût ; objectif de 8 % menacé si les coûts suivent les volumes)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Trois orientations du SI, chacune reliée à un objectif de « Cap Écoute 2031 » et à un fait de l'annexe 1.2 (0,5 par orientation complète)</td>
+<td>1,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.1 a) – L'impact de l'IA générative et des registres distribués sur le modèle économique</em></p>
+<p>L'<strong>apprentissage automatique</strong> produit, à partir de données passées, un modèle qui prédit, classe ou attribue un score : chez VOXARIANE, il pourrait aider le moteur d'identification à rapprocher une ligne d'écoute d'une œuvre du répertoire en proposant un score de correspondance. L'<strong>IA générative</strong>, une famille de ces techniques, <strong>produit des contenus nouveaux</strong> : ici, des fictions générées et des voix de synthèse mises en ligne par d'autres, mais aussi, en interne, des explications rédigées pour les auteurs (annexe 1.6 ; F13 § 1). Le <strong>modèle économique</strong> de VOXARIANE consiste à autoriser l'exploitation du répertoire, à percevoir les droits (220 M€ en 2027), à identifier les œuvres écoutées, à répartir les sommes et à financer son fonctionnement par les frais de gestion (10 %, environ 22 M€) (0,5 pt).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Technologie</th>
+<th>Opportunité</th>
+<th>Menace</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>IA générative</strong> (0,5 pt)</td>
+<td><strong>Une nouvelle source de perception</strong> : trois entreprises d'IA demandent à utiliser le répertoire pour entraîner leurs modèles ; l'une propose 2 M€, de l'ordre de 1 % des droits perçus en 2027. Encore faut-il une offre, un tarif et la capacité de savoir quelles œuvres sont utilisées pour répartir ces sommes : le résumé des données d'entraînement que l'AI Act impose, en principe, aux fournisseurs de modèles d'IA à usage général depuis le 2 août 2025 devient une donnée à exploiter. En interne, l'IA générative peut aussi expliquer leurs relevés aux auteurs (60 % ne les comprennent pas), sous contrôle humain.</td>
+<td><strong>La dilution des droits et la hausse des coûts</strong> : des catalogues de milliers d'épisodes générés captent une part croissante des écoutes, donc des droits répartis, au détriment des auteurs ; ils multiplient les lignes à faible valeur (une nouvelle œuvre sur dix signalée comme générée ; montant moyen par ligne divisé par deux). VOXARIANE ne sait pas distinguer ces contenus, alors que le marquage des contenus générés, obligatoire en principe depuis le 2 août 2026 (le 2 décembre 2026 pour les systèmes déjà mis sur le marché), pourrait l'y aider. Les voix de synthèse qui imitent des auteurs menacent enfin leur confiance.</td>
+</tr>
+<tr class="even">
+<td><strong>Registres distribués</strong> (0,5 pt)</td>
+<td><strong>Une preuve partagée</strong> : un registre commun aux sociétés sœurs permettrait d'horodater et de certifier les déclarations d'œuvres et de faire apparaître les conflits de déclaration, aujourd'hui réglés par courriel en plusieurs mois ; il peut aussi rendre plus transparent, pour l'auteur, le chemin de ses droits. VOXARIANE peut y tenir le rôle de tiers de confiance qui fonde son modèle.</td>
+<td><strong>La désintermédiation</strong> : quatre jeunes pousses proposent aux auteurs d'horodater leurs œuvres et de les payer directement chaque mois ; 25 % des auteurs de podcasts se disent prêts à confier leurs écoutes à un tel intermédiaire. Chaque départ réduit les droits perçus et la base qui finance des coûts largement fixes. La menace tient moins à la technologie, qui n'identifie aucune écoute par elle-même, qu'à la promesse de rapidité et de transparence que VOXARIANE ne tient pas (neuf mois de délai).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conclusion</strong> (0,5 pt) : les deux technologies ne remplacent pas la gestion collective, mais elles déplacent ce qui fait sa valeur. VOXARIANE ne sera choisie par les auteurs que si elle identifie mieux, verse plus vite et explique mieux que les intermédiaires numériques, et ne restera finançable que si ses coûts cessent de suivre les volumes : avec trois fois plus de lignes qu'en 2023 pour une valeur moyenne divisée par deux, l'objectif de 8 % de frais de gestion est hors d'atteinte sans automatisation. Le système d'information passe d'une fonction de traitement de fichiers à une composante du modèle économique : c'est un enjeu d'alignement, et non un simple choix technique.</p>
+<p><em>1.1 b) – Trois orientations du système d'information</em></p>
+<p>Trois orientations (0,5 pt chacune, si l'objectif et le fait de l'annexe 1.2 sont indiqués) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Orientation</th>
+<th>Objectif de « Cap Écoute 2031 »</th>
+<th>Fait de l'annexe 1.2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Une chaîne de traitement des écoutes en continu</strong> : réception des déclarations par API au lieu de fichiers mensuels, identification automatique enrichie (score de correspondance par apprentissage automatique, repérage des contenus marqués comme générés), traitement des lignes au fil de l'eau</td>
+<td>objectif 1 (95 % d'écoutes identifiées automatiquement, versement à trois mois)</td>
+<td>deux plateformes, 35 % des droits perçus, proposent de déclarer en continu par API et attendent une réponse avant la fin de 2028 ; lignes multipliées par trois depuis 2023</td>
+</tr>
+<tr class="even">
+<td><strong>2. Un portail unique et des relevés transparents</strong> : déclaration des œuvres, suivi des écoutes et relevés détaillés par œuvre et par source au même endroit, avec une aide rédigée par IA générative pour expliquer les relevés, validée et supervisée par la direction des relations avec les auteurs</td>
+<td>objectif 3 (portail unique)</td>
+<td>60 % des auteurs ne comprennent pas leurs relevés ; 25 % des auteurs de podcasts prêts à partir chez un intermédiaire qui paie chaque mois</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Une gestion des droits industrialisée et paramétrable</strong> : moteur de répartition dont les règles sont paramétrées et non programmées, contrats et licences (y compris ceux des entreprises d'IA) gérés dans le SI et non dans des tableurs, coût de traitement par ligne suivi</td>
+<td>objectif 2 (frais de gestion ramenés à 8 %)</td>
+<td>« si nos coûts suivent les volumes, l'objectif de 8 % est hors d'atteinte » ; contrats avec les entreprises d'IA suivis dans un tableur</td>
+</tr>
+</tbody>
+</table>
+<p>Priorité : l'orientation 3 conditionne les deux autres (un versement à trois mois et des relevés détaillés supposent un calcul fiable et rapide) ; l'orientation 1 a une échéance externe (fin de 2028).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Orientation tournée vers l'objectif 4 (traitements de masse plus sobres, versements mieux protégés), si elle est reliée à un fait de l'annexe 1.2 (multiplication des lignes à traiter).</li>
+<li>Orientation fondée sur une expérimentation d'un registre partagé avec les sociétés sœurs, reliée à l'objectif 1 ou 3, si elle est présentée avec ses conditions (question 1.3).</li>
+<li>Opportunité de l'IA générative présentée comme un outil interne (assistance aux auteurs, aide à la documentation) plutôt que comme une source de perception, si elle est appliquée au cas.</li>
+<li>Référence au modèle d'alignement stratégique de Henderson et Venkatraman (1993), en lisant le cas comme une perspective de potentiel concurrentiel (la technologie modifie l'offre), si elle sert l'analyse.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>IA générative confondue avec l'apprentissage automatique</em> (ET-09) ; <em>opportunités sans menaces, ou l'inverse</em> (ET-19).</li>
+<li><em>Registre distribué présenté comme la solution à tout problème de confiance</em>, ou comme capable d'identifier les écoutes (ET-08) ; la donnée inscrite dépend toujours de la déclaration des utilisateurs.</li>
+<li><em>Analyse juridique des droits des auteurs face à l'IA</em> (protection des œuvres, autorisation d'entraînement) ou de l'AI Act au-delà du principe (<code>JUR-T07</code> répondre à la seule question posée) — non demandée.</li>
+<li><em>Analyse concurrentielle au sens de la stratégie générale</em> (forces concurrentielles, stratégie de croissance) — relève de l'UE 3.</li>
+<li><em>Orientations sans objectif ni fait de l'annexe, ou chiffrées</em> ; <em>alignement réduit au remplacement de l'application de 2003</em> (<code>JUR-G02</code> ; ET-06 ; <code>JUR-T08</code> exploiter toutes les annexes).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Apprentissage automatique et IA générative</td>
+<td>distinction, exemples du cas</td>
+<td>F13 § 1 ; ET-09</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>AI Act, modifié par le règlement (UE) 2026/1744</td>
+<td>documentation des modèles d'IA à usage général depuis le 02/08/2025 ; transparence et marquage depuis le 02/08/2026 (02/12/2026 pour les systèmes déjà mis sur le marché), en principe</td>
+<td><code>ai_act</code>, <code>omnibus_numerique_ia</code> / F13 § 5</td>
+<td>en vigueur, application échelonnée [V]</td>
+</tr>
+<tr class="odd">
+<td>Analyse de l'impact des technologies sur le modèle économique ; alignement</td>
+<td>veille prospective, orientations reliées aux objectifs</td>
+<td>F01 § 0, § 1 et § 8</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--les-relations-révélées-par-la-répartition-de-décembre-et-la-maturité-des-processus-3-points">1.2 – Les relations révélées par la répartition de décembre et la maturité des processus (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.c</code> « Enjeux relationnels entre DSI, direction générale et directions métiers » ; <code>1.2.d</code> « Méthodologies d'évaluation de la maturité numérique (CMMI, COBIT, etc.) ». Limite : « Le pilotage ESG est à comprendre dans une logique d'indicateurs intégrés, non isolés. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (note du responsable de la DSI, compte rendu du conseil d'administration, grille et constats), 1.1 (instances, organigramme, effectif de la DSI) et 1.6 (relations entre la DSI et les métiers, maturité, CMMI, COBIT 2019).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Trois enjeux relationnels, chacun tiré de l'annexe 1.3 et situé entre des acteurs nommés (1 pt pour trois enjeux analysés, 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deux mesures reliées aux enjeux (instances et procédure de la règle votée à sa mise en œuvre ; DSI partenaire et règles d'association)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Maturité d'un processus définie (niveaux différenciés, indépendance à l'égard des personnes, cible et progression) ; CMMI et COBIT 2019 cités à bon escient</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Trois processus situés et justifiés : déclaration des œuvres au niveau 3, identification des écoutes au niveau 4, calcul de la répartition au niveau 1</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-3</td>
+<td>Deux priorités, chacune avec le niveau visé, une action et un indicateur complet (formule, source, fréquence, cible, axe)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.2 a) – Trois enjeux relationnels et deux mesures</em></p>
+<p>La répartition de décembre est un <strong>révélateur</strong> : son retard de cinq semaines (prévue le 15 décembre 2027, versée le 19 janvier 2028) ne vient pas d'une panne, mais de relations où chacun décide sans les autres (F01 § 4 ; F02 § 6).</p>
+<p>Trois enjeux (1 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Enjeu</th>
+<th>Acteurs</th>
+<th>Ce que montre l'annexe 1.3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Relier les décisions des instances aux travaux de la DSI</strong></td>
+<td>conseil d'administration, assemblée générale, direction générale, DSI</td>
+<td>une règle votée le 22 juin 2027 n'est parvenue à la DSI que le 8 novembre ; « qui décide de l'informatique ? » ; le conseil n'a « jamais vu un plan du système d'information ni un indicateur » ; aucune instance ne fait le lien ; le SI n'apparaît en comité de direction qu'en « questions diverses » ; pas de schéma directeur depuis 2022</td>
+</tr>
+<tr class="even">
+<td><strong>2. Sortir d'une DSI « atelier » face aux directions métiers</strong></td>
+<td>direction de la documentation et des répartitions, DSI</td>
+<td>la DSI est vue comme « un atelier qui exécute » ; 180 demandes en 2027 sans priorisation, 70 % du temps à maintenir l'existant ; la direction des répartitions corrige des montants dans des tableurs sans informer la DSI : « les tableurs sont notre filet de sécurité » ; défiance réciproque et informatique parallèle</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Associer la DSI aux engagements pris envers les partenaires</strong></td>
+<td>direction des perceptions, DSI, plateformes</td>
+<td>engagement pris en octobre 2027 de recevoir les déclarations par API dès juillet 2028, sans la DSI, qui l'apprend par une plateforme ; « les plateformes n'attendent pas » : l'urgence commerciale prime sur la faisabilité, au risque d'un engagement intenable</td>
+</tr>
+</tbody>
+</table>
+<p>Deux mesures (0,5 pt) :</p>
+<ol type="1">
+<li><strong>Des instances et une procédure qui relient les décisions au SI</strong> : un comité stratégique du numérique présidé par la directrice générale, réunissant les directeurs, vous-même et le responsable de la DSI, chaque trimestre, qui valide un schéma directeur aligné sur « Cap Écoute 2031 » et arbitre les demandes ; une information du conseil d'administration deux fois par an, comme il le demande ; une procédure « de la règle votée à sa mise en œuvre » : tout projet de règle est soumis à une analyse d'impact de la DSI avant son vote en juin, et sa date d'effet tient compte du délai de réalisation.</li>
+<li><strong>Une DSI partenaire des directions</strong> : un correspondant de la DSI pour chaque direction, un guichet unique des demandes arbitrées selon les objectifs de « Cap Écoute 2031 », et une règle simple : aucun engagement à incidence sur le SI envers un utilisateur ou un partenaire sans avis de la DSI ; les tableurs de correction sont recensés et remplacés par des fonctions du nouveau moteur.</li>
+</ol>
+<p><em>1.2 b) – La maturité des trois processus</em></p>
+<p>La <strong>maturité d'un processus</strong> est le degré auquel il est défini, maîtrisé, mesuré et amélioré, de sorte que son résultat ne dépende plus de quelques personnes ; une grille la situe sur des <strong>niveaux différenciés</strong> pour fixer une cible et une progression (annexe 1.6 ; F01 § 5). Le <strong>CMMI</strong> (version 3.0, 2023), référentiel et non norme, décrit cinq niveaux de maturité, de l'initial à l'optimisation ; <strong>COBIT 2019</strong> évalue la capacité des processus de 0 à 5 ; la grille de l'annexe 1.3 s'en inspire (0,5 pt).</p>
+<p>Positionnement (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Processus</th>
+<th>Niveau</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Déclaration des œuvres</td>
+<td><strong>3 – Défini</strong></td>
+<td>procédure écrite et commune depuis 2024, revue chaque année, outillée (contrôles automatiques du portail) ; le délai est mesuré mais sans cible ni analyse des écarts : le niveau 4 n'est pas atteint</td>
+</tr>
+<tr class="even">
+<td>Identification des écoutes</td>
+<td><strong>4 – Mesuré</strong></td>
+<td>cible annuelle (78 % pour 2027, 80 % atteints), mesure mensuelle par utilisateur, écarts analysés chaque trimestre et suivis d'actions ; mais les règles de rapprochement changent au cas par cas, sans démarche organisée d'amélioration : pas de niveau 5</td>
+</tr>
+<tr class="odd">
+<td>Calcul de la répartition</td>
+<td><strong>1 – Initial</strong></td>
+<td>règles connues de deux développeurs, rien d'écrit, aucun calendrier de prise en compte des règles votées, corrections à la main, aucun indicateur : le résultat dépend des personnes, comme l'a montré décembre 2027</td>
+</tr>
+</tbody>
+</table>
+<p>Deux priorités de progrès (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Priorité</th>
+<th>Niveau visé</th>
+<th>Action</th>
+<th>Indicateur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Le calcul de la répartition</strong>, le processus le plus critique et le plus faible</td>
+<td>niveau 2 dès la fin de 2028 (calendrier de prise en compte des règles, responsabilités désignées), niveau 3 à la bascule du nouveau moteur en décembre 2029</td>
+<td>documenter les règles effectivement programmées avant le départ des deux développeurs (lot 1 de la refonte), adopter la procédure « de la règle votée à sa mise en œuvre », supprimer les corrections dans des tableurs</td>
+<td><strong>Part des répartitions versées à la date prévue</strong> = répartitions versées à la date prévue / répartitions prévues × 100 ; source : calendrier des répartitions et dates de versement du progiciel de gestion financière ; fréquence : à chaque répartition, soit trimestrielle ; cible : 100 % ; axe : processus</td>
+</tr>
+<tr class="even">
+<td><strong>2. La déclaration des œuvres</strong>, qui alimente l'identification : une œuvre mal ou tardivement déclarée ne peut pas être identifiée</td>
+<td>niveau 4 en 2029</td>
+<td>fixer une cible de délai de traitement, analyser les écarts chaque mois et orienter les déclarations vers le portail unique (objectif 3)</td>
+<td><strong>Délai moyen de traitement des déclarations d'œuvres</strong> = somme des durées entre la réception et l'enregistrement de chaque déclaration / nombre de déclarations enregistrées ; source : dates de réception du portail et d'enregistrement de l'application de gestion des droits ; fréquence : mensuelle ; cible : 10 jours au plus en 2029 ; axe : client</td>
+</tr>
+</tbody>
+</table>
+<p>L'identification des écoutes, déjà au niveau 4, n'est pas prioritaire au regard de la grille ; son progrès relève de l'orientation 1 de la question 1.1.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Enjeu relationnel entre la direction générale et la DSI (DSI absente des décisions, SI en « questions diverses ») présenté à la place de l'un des trois, s'il est tiré de l'annexe.</li>
+<li>Mesure de rattachement du responsable de la DSI ou de sa participation au comité de direction, si elle est justifiée par l'annexe 1.3.</li>
+<li>Deuxième priorité portant sur l'identification des écoutes (niveau 5 visé), si elle est reliée à l'objectif de 95 % et assortie d'un indicateur complet.</li>
+<li>Indicateurs admis s'ils sont complets : part des montants versés sans correction manuelle hors du moteur (axe processus) ; part des déclarations d'œuvres reçues par le portail (axe client).</li>
+<li>Positionnement de la déclaration des œuvres au niveau 2 ou 3, si le candidat justifie le niveau 2 par les 40 % de déclarations reçues hors du portail ; le niveau 3 reste la lecture attendue (la procédure s'applique à tous les canaux).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Retard de décembre analysé comme un incident technique ou un risque à traiter</em> (<code>JUR-T07</code>) — la question porte sur les relations qu'il révèle.</li>
+<li><em>Analyse juridique des pouvoirs de l'assemblée générale ou du conseil d'administration</em> — non demandée.</li>
+<li><em>Grille appliquée sans justification par les constats, ou niveaux non différenciés</em> (F01 § 8 ; <code>JUR-T03</code> analyser, ne pas décrire).</li>
+<li><em>CMMI présenté comme une certification obligatoire, COBIT 2019 comme une norme ou un logiciel</em> (ET-01 ; <code>JUR-S06</code>).</li>
+<li><em>Indicateurs génériques ou incomplets</em> (ET-18 ; <code>JUR-A02</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Relations entre la DSI, la direction et les métiers</td>
+<td>DSI fournisseur ou partenaire, comitologie</td>
+<td>F01 § 4 ; F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>CMMI, version 3.0 (2023)</td>
+<td>cinq niveaux de maturité, en principe</td>
+<td><code>cmmi_v3</code> / F01 § 5 ; F02 § 5</td>
+<td>en vigueur [S]</td>
+</tr>
+<tr class="odd">
+<td>COBIT 2019 (ISACA)</td>
+<td>capacité des processus de 0 à 5, en principe</td>
+<td><code>cobit_2019</code> / F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--larchitecture-cible-et-les-propositions-de-tramélys-4-points">1.3 – L'architecture cible et les propositions de TRAMÉLYS (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des systèmes d'information : <code>1.3.a</code> « Concevoir, cartographier et évaluer l'architecture des systèmes d'information dans une logique d'urbanisation cohérente, en intégrant les technologies émergentes (blockchain, IA, registres distribués,…) ». Limite : « Ne pas réduire l'urbanisation à une vision strictement technique : elle s'inscrit dans une stratégie globale. »</li>
+<li>§3.3 – Appréhender les usages et les enjeux des technologies de la blockchain et des cryptoactifs : <code>3.3.c</code> « Typologie des applications : traçabilité, certification, finance décentralisée, NFT » ; <code>3.3.a</code> « Évaluer les opportunités, les risques et le cadre réglementaire associés à la mise en œuvre de solutions fondées sur la blockchain et les cryptoactifs dans les organisations » ; <code>3.3.d</code> « Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), normes ISO ». Limites : « La régulation est en évolution rapide, d'où l'importance d'une veille juridique régulière. » « Les effets environnementaux et énergétiques doivent être intégrés dans l'analyse. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (architecture actuelle, remarques de la DSI, note de TRAMÉLYS), 1.1 (système d'information, « Cap Écoute 2031 ») et 1.6 (urbanisation, registre distribué, ISO 22739:2024, MiCA, RGPD).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Urbanisation définie (zones, quartiers, îlots, couplage faible, échanges maîtrisés, démarche au service de la stratégie) et règles d'urbanisme appliquées aux défauts de l'existant</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Architecture cible en quatre à six zones et leurs quartiers, avec des référentiels uniques (auteurs, œuvres), un quartier de la répartition séparé, une zone d'échange à la place des fichiers et des exports nocturnes, et un commentaire (trajectoire) ; quatre zones pertinentes comprenant les référentiels uniques et la zone d'échange suffisent pour la note entière</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Place du registre distribué : îlot périphérique de la zone d'échange, alimenté par le référentiel des œuvres, limité aux empreintes, sans remplacer le référentiel</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Registre distribué défini et distingué d'une base de données partagée ; chaque proposition rattachée à un type d'application (certification et horodatage ; NFT avec contrat autoexécutable en principe ; finance décentralisée (paiement en jeton stable, émetteur identifié))</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Opportunités et risques de chacune des trois propositions, dont l'énergie et les données personnelles</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-3</td>
+<td>MiCA appliqué en principe : il ne concerne pas le registre de la proposition 1 ; les jetons de la proposition 2 relèvent de l'exclusion des crypto-actifs uniques et non fongibles (la réserve sur une série de 1 000 jetons numérotés est valorisée, non exigée) ; émetteur agréé et agrément de PSCA pour la conservation (proposition 3) ; ni comptabilité ni fiscalité</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-4</td>
+<td>Une suite recommandée et justifiée pour chacune (pilote, refus, report)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.3 a) – Une architecture cible urbanisée et la place d'un registre distribué</em></p>
+<p>L'<strong>urbanisation</strong> découpe le système d'information, comme une ville, en <strong>zones</strong> (grands domaines), <strong>quartiers</strong> (sous-domaines) et <strong>îlots</strong> (ensembles de fonctions portés par une application), faiblement couplés et reliés par des échanges maîtrisés, pour le faire évoluer avec la stratégie sans tout reconstruire (annexe 1.6 ; F03 § 1). Ses règles contredisent l'existant de VOXARIANE : une donnée de référence n'a qu'un propriétaire (les auteurs existent dans trois fichiers, certains en double) ; une fonction n'est implantée qu'une fois ; les échanges passent par une zone d'échange et non par des fichiers et des exports nocturnes ; chaque îlot est remplaçable sans toucher les autres (toute règle nouvelle oblige à modifier le cœur de l'application de 2003, qui mêle membres, œuvres, contrats et calcul) (0,5 pt).</p>
+<p>L'architecture cible (1 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Zone</th>
+<th>Quartiers et îlots</th>
+<th>Ce qui change par rapport à l'existant</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Pilotage</strong></td>
+<td>tableaux de bord de « Cap Écoute 2031 » (taux d'identification, délai de versement, taux de frais de gestion) ; pilotage des répartitions</td>
+<td>des indicateurs alimentés par les référentiels, non par des tableurs</td>
+</tr>
+<tr class="even">
+<td><strong>Relations</strong></td>
+<td>quartier <em>auteurs</em> : portail unique et application mobile (déclarations, suivi des écoutes, relevés, coordonnées bancaires) ; quartier <em>utilisateurs</em> : espace de dépôt des déclarations d'écoute et des licences</td>
+<td>le portail n'a plus de base propre : il lit et écrit dans les référentiels</td>
+</tr>
+<tr class="odd">
+<td><strong>Opérations métier</strong></td>
+<td>quartier <em>perception</em> : contrats et licences des utilisateurs, y compris des entreprises d'IA, facturation des droits ; quartier <em>identification</em> : réception des déclarations, moteur d'identification, traitement des écoutes non identifiées ; quartier <em>répartition</em> : référentiel des règles, moteur de calcul, relevés</td>
+<td>le calcul sort de l'application de 2003 et devient un quartier à part, paramétré (refonte, question 1.4) ; les contrats des entreprises d'IA quittent le tableur</td>
+</tr>
+<tr class="even">
+<td><strong>Référentiels</strong></td>
+<td>référentiel unique des auteurs et des ayants droit ; référentiel des œuvres ; référentiel des utilisateurs et des contrats</td>
+<td>une seule source pour chaque donnée de référence, consommée par le portail, le moteur et le progiciel</td>
+</tr>
+<tr class="odd">
+<td><strong>Support</strong></td>
+<td>gestion financière (versements, comptabilité) ; autres fonctions de gestion</td>
+<td>le progiciel reçoit les montants et les coordonnées bancaires par la zone d'échange, plus par fichier importé à la main</td>
+</tr>
+<tr class="even">
+<td><strong>Échanges</strong></td>
+<td>plateforme d'échange : API ouvertes aux plateformes qui déclarent en continu, échanges internes entre quartiers, échanges avec les radios, les éditeurs et les sociétés sœurs ; îlot <em>registre partagé des déclarations</em> (voir ci-dessous)</td>
+<td>fin des exports nocturnes et des fichiers propres à chaque utilisateur</td>
+</tr>
+</tbody>
+</table>
+<p>Commentaire : la cible sépare ce que l'application de 2003 mêlait et donne à chaque donnée un propriétaire. La trajectoire commence par le quartier de la répartition (refonte, avant le départ des développeurs en 2029) et par le référentiel des auteurs, puis par la zone d'échange (API des plateformes attendues avant la fin de 2028) ; le reste de l'application de 2003 est décommissionné ensuite. Un comité d'architecture veille au respect des règles.</p>
+<p><strong>Le registre distribué</strong> (0,5 pt) : un îlot <strong>périphérique</strong> de la zone d'échange, partagé avec les sociétés sœurs, qui reçoit du référentiel des œuvres, par API, l'empreinte horodatée de chaque déclaration. Il <strong>ne remplace pas</strong> le référentiel des œuvres, qui reste la source de vérité de VOXARIANE, ni le moteur d'identification ; il n'y figure aucune donnée personnelle en clair. Il n'a de sens qu'une fois le référentiel unique en place : un registre alimenté par des fiches en double inscrirait durablement des erreurs.</p>
+<p><em>1.3 b) – Les trois propositions de TRAMÉLYS</em></p>
+<p>Un <strong>registre distribué</strong> est partagé entre plusieurs participants, répliqué entre leurs nœuds et mis à jour par consensus, sans administrateur central unique ; il permet à des acteurs qui ne se font pas mutuellement confiance de partager une information horodatée et pratiquement inaltérable. Il se distingue d'une <strong>base de données partagée</strong>, que son administrateur peut modifier (annexe 1.6 ; F11 § 1 ; ET-08). ISO 22739:2024 n'en fixe que le vocabulaire (0,5 pt avec le rattachement ci-dessous).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Proposition</th>
+<th>Type d'application</th>
+<th>Opportunités</th>
+<th>Risques</th>
+<th>MiCA et autres cadres (en principe)</th>
+<th>Suite recommandée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Registre partagé des déclarations avec quatre sociétés sœurs</strong></td>
+<td><strong>certification et horodatage</strong> des déclarations, avec une dimension de <strong>traçabilité</strong> entre sociétés</td>
+<td>plusieurs acteurs écrivent dans le même registre sans tiers de confiance commun et ont besoin d'un horodatage opposable : la grille d'opportunité est favorable ; conflits de déclaration visibles aussitôt au lieu de plusieurs mois de courriels ; consortium à validateurs identifiés, peu consommateur d'énergie ; données gardées par chaque société</td>
+<td>qualité des déclarations inscrites (le registre garantit l'inscription, pas la vérité de la donnée) ; gouvernance du consortium (admission, règles, partage des coûts) ; dépendance à TRAMÉLYS ; intégration à un SI dont les auteurs sont en double ; 250 000 € puis 80 000 € par an pour un gain non mesuré</td>
+<td><strong>hors du champ de MiCA</strong> : aucun crypto-actif n'est émis ni offert ; MiCA ne régit pas toute application d'une chaîne de blocs ; seules des empreintes sont inscrites, ce qui ménage le RGPD</td>
+<td><strong>pilote limité</strong> avec deux ou trois sociétés sœurs, après la mise en place du référentiel unique, avec une charte du consortium, une clause de réversibilité et un indicateur de délai de résolution des conflits ; décision de généralisation à l'issue</td>
+</tr>
+<tr class="even">
+<td><strong>2. Jetons non fongibles d'œuvres vendus aux auditeurs</strong></td>
+<td><strong>NFT</strong>, avec un <strong>contrat autoexécutable</strong> de reversement (en principe) et une vente en crypto-actifs sur une place de marché</td>
+<td>revenu complémentaire pour certains auteurs ; lien direct avec leur public</td>
+<td>hors de la mission de VOXARIANE (gérer les droits d'écoute) et d'aucun objectif de « Cap Écoute 2031 » ; marché spéculatif et revenu incertain ; erreur du contrat autoexécutable irréversible ; chaîne publique : consommation d'énergie selon le consensus, contraire à l'objectif 4 ; adresses et transactions des auteurs publiques ; risque d'image</td>
+<td>les crypto-actifs <strong>uniques et non fongibles</strong> sont exclus de MiCA (annexe 1.6) : les jetons de la proposition 2 en relèvent ; réserve valorisée, non exigée : une collection de 1 000 jetons numérotés d'une même œuvre n'est pas forcément unique, ce qu'une analyse spécialisée devrait vérifier ; MiCA ne règle ni le traitement comptable ni la fiscalité</td>
+<td><strong>ne pas s'engager</strong> : VOXARIANE ne porte pas ce service ; elle informe les auteurs qui le souhaitent qu'ils peuvent agir à titre individuel, et reste en veille</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Paiement des droits en jeton de monnaie électronique</strong></td>
+<td><strong>finance décentralisée</strong>, au sens de la typologie du programme (paiement en crypto-actif stable adossé à l'euro), avec une nuance : l'émetteur est un établissement identifié et agréé, et non un protocole sans intermédiaire</td>
+<td>versement en quelques minutes, sept jours sur sept ; intérêt pour des auteurs étrangers</td>
+<td>le délai de neuf mois vient de l'identification et du calendrier des répartitions, non du virement : la proposition ne sert pas l'objectif 1 ; perte de la clé privée = perte des droits ; adresses des portefeuilles = données personnelles ; nouvelle chaîne de versement à sécuriser et à relier au progiciel ; conversion en euros à la charge des auteurs</td>
+<td>le jeton de monnaie électronique entre dans le champ de MiCA : son émetteur doit être un <strong>établissement de crédit ou de monnaie électronique</strong> ; la <strong>conservation</strong> des jetons pour le compte des auteurs est un service sur crypto-actifs qui exige l'<strong>agrément de PSCA</strong> : la demande de TRAMÉLYS est en cours et, depuis le 02/07/2026, seuls les PSCA agréés peuvent exercer ; ni comptabilité ni fiscalité dans MiCA</td>
+<td><strong>reporter</strong> : ne rien lancer en 2028 ; réexaminer après la refonte si la demande des auteurs se confirme, uniquement avec des prestataires agréés et en option, VOXARIANE continuant de verser en euros</td>
+</tr>
+</tbody>
+</table>
+<p>Synthèse (0,5 pt pour les opportunités et les risques, 0,5 pt pour MiCA, 0,5 pt pour les suites) : seule la proposition 1 répond à un problème réel de VOXARIANE, entre acteurs qui ont besoin d'une preuve commune ; les deux autres répondent à une offre technologique plus qu'à un besoin et exposent VOXARIANE à des risques financiers, énergétiques et réglementaires. Comme la réglementation évolue vite, la veille sur MiCA est confiée à la direction générale (service juridique).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Proposition 1 rattachée à la seule traçabilité, si l'horodatage des déclarations est expliqué.</li>
+<li>Proposition 3 rattachée à la tokenisation ou aux applications financières des crypto-actifs, si le paiement en jeton stable est expliqué.</li>
+<li>Jetons de la proposition 2 présentés comme exclus de MiCA d'après l'annexe 1.6, sans réserve sur la série : réponse admise.</li>
+<li>Refus de la proposition 1 dans l'immédiat, si le candidat le justifie par la qualité des données (auteurs en double) et propose de la réexaminer après la mise en place du référentiel.</li>
+<li>Schéma par couches (relations, applications, données, échanges, hébergement) au lieu d'un tableau, s'il est légendé, commenté, et fait apparaître les référentiels uniques et la zone d'échange.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Urbanisation réduite à une liste de serveurs ou d'outils</em> (ET-20 ; <code>JUR-G07</code>) ; <em>architecture cible sans commentaire ni trajectoire</em> (<code>JUR-T10</code>).</li>
+<li><em>Registre distribué confondu avec une base de données partagée, ou placé au cœur du SI à la place du référentiel</em> (ET-08).</li>
+<li><em>MiCA présenté comme régissant toute chaîne de blocs, ou les NFT sans réserve</em> (ET-35) ; <em>MiCA présenté comme fixant les règles comptables ou fiscales</em> — il n'en fixe aucune.</li>
+<li><em>Oubli de l'énergie et des données personnelles</em> (limite du programme 3.3 ; F11 § 2.3).</li>
+<li><em>Développement technique du registre ou du contrat autoexécutable</em> — hors programme ; <em>analyse du référentiel des œuvres ou des doublons</em> — non demandée ici.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Urbanisation et architecture cible</td>
+<td>zones, quartiers, îlots, règles, trajectoire</td>
+<td>F03 § 1, § 3 et § 6 ; ET-20</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Registres distribués : principes, usages, grille d'opportunité, limites</td>
+<td>consortium, oracle, énergie, RGPD</td>
+<td>F11 § 1 et § 2 ; ET-08</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>ISO 22739:2024</td>
+<td>vocabulaire des chaînes de blocs et des registres distribués</td>
+<td><code>iso_22739_2024</code> / F11 § 3.4</td>
+<td>en vigueur [S]</td>
+</tr>
+<tr class="even">
+<td>MiCA, règlement (UE) 2023/1114</td>
+<td>champ, exclusion des NFT uniques, émetteur de jetons de monnaie électronique, agrément des PSCA, fin de la période transitoire le 01/07/2026</td>
+<td><code>mica</code> / F11 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données des auteurs protégées, en principe</td>
+<td><code>rgpd</code> / F11 § 2.3</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--la-refonte-du-moteur-de-répartition-35-points">1.4 – La refonte du moteur de répartition (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de systèmes d'information : <code>1.5.b</code> « Méthodologies de gestion de projet (cycle en V, agile, hybride) » ; <code>1.5.d</code> « Planification des ressources, délais, coûts et qualité ».</li>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.b</code> « Typologie des contrats de prestation informatique (régie, forfait, infogérance, etc.) : méthodes d'intégration dans la stratégie SI et la gouvernance contractuelle ». Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (note de cadrage, lots, exigences de qualité, propositions de QUERVANT Numérique), 1.1 (application de 2003, répartitions, organigramme) et 1.6 (méthodes de conduite de projet, <em>The Scrum Guide</em>, contrats de prestation).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Cycle en V, agile et hybride distingués ; méthode hybride recommandée, avec la part de chaque approche (prédictive pour la reprise, le socle et la bascule ; itérative pour le calcul et les relevés)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Quatre caractéristiques du projet tirées de l'annexe 1.5 qui justifient le choix (règles qui changent, dates intangibles et calcul en parallèle, reprise dépendante des développeurs, disponibilité des experts, exigence de traçabilité)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Enchaînement des lots et jalons : lot 4 lancé d'emblée, lot 1 puis lot 2 par incréments, lot 3 sur le format des résultats, jalons des deux calculs en parallèle et de la bascule</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Ressources : départs des développeurs, indisponibilité des experts avant chaque répartition, responsable de produit dédié, double charge de la règle de juin 2028</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-3</td>
+<td>Coûts (enveloppe de 2 M€, offres de 1,6 à 1,9 M€, suivi par incrément, sans chiffrage) et qualité (critères d'acceptation, historique repris servant de jeux d'essai)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>c-1</td>
+<td>Trois formules caractérisées (forfait : engagement sur un résultat ; régie : engagement sur les moyens, risque porté par le client) et forfait par lots courts choisi, justifié par le cas</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c-2</td>
+<td>Intégration dans la gouvernance du projet : comités et rôles, décision à chaque incrément, critères d'acceptation, clauses en principe (propriété, réversibilité, transfert de compétences, données personnelles)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>1.4 a) – Une méthode hybride</em></p>
+<p>Le <strong>cycle en V</strong> enchaîne l'expression du besoin, les spécifications, la conception et la réalisation, puis des tests en miroir jusqu'à la recette : il convient à un besoin stable et documenté, au prix d'un effet tunnel. Les <strong>méthodes agiles</strong>, comme Scrum, livrent le produit par itérations courtes (sprints d'un mois au plus) à partir d'un carnet de produit priorisé par un responsable de produit : elles absorbent le changement, mais exigent des métiers disponibles. Une démarche <strong>hybride</strong> combine un cadrage, un socle et une bascule pilotés de façon prédictive avec des modules réalisés par itérations (annexe 1.6 ; F05 § 2). <strong>Elle est recommandée ici</strong> : la reprise de l'historique, le référentiel des règles existantes, les deux calculs en parallèle et la bascule sont conduits de façon prédictive, avec des jalons fixes ; le calcul (par source de droits) et les relevés sont réalisés par incréments, avec Mme Nadège VILLORAUX comme responsable de produit (0,5 pt).</p>
+<p>Quatre caractéristiques qui justifient ce choix (0,5 pt) :</p>
+<ol type="1">
+<li><strong>Des règles qui changent</strong> : l'assemblée générale vote chaque année en juin ; une règle nouvelle est attendue en juin 2028, une autre à l'étude pour juin 2029. Un cycle en V figé en 2028 serait dépassé avant la fin : un carnet de produit priorisé intègre les règles au fil de leur vote.</li>
+<li><strong>Des dates intangibles et une bascule sûre</strong> : quatre répartitions qui ne bougent pas, deux calculs en parallèle (juin et septembre 2029) et une bascule en décembre 2029 imposent des jalons fixes et une recette formelle, en miroir des exigences : c'est la part prédictive.</li>
+<li><strong>Une reprise de l'historique liée à deux personnes</strong> : la connaissance de l'application de 2003 part avec deux développeurs (juin et décembre 2029) ; ce lot, au contenu stable, se planifie tôt et se conduit de façon prédictive.</li>
+<li><strong>Des experts disponibles à mi-temps, jamais dans les quatre semaines qui précèdent une répartition</strong> : les itérations et leurs revues sont calées hors de ces périodes ; un responsable de produit métier tranche les priorités.</li>
+</ol>
+<p>L'exigence de traçabilité (chaque montant relié à la règle et à la date de son vote) impose en outre une documentation des règles que l'agile seul négligerait.</p>
+<p><em>1.4 b) – La planification des quatre lots</em></p>
+<p><strong>Enchaînement et jalons</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>Lot 4 (reprise de l'historique) lancé dès le démarrage</strong>, en juin 2028, en parallèle du lot 1 : ses six mois doivent s'achever bien avant le départ du premier développeur en juin 2029, et l'historique repris sert ensuite de jeux d'essai.</li>
+<li><strong>Lot 1 (référentiel des règles)</strong>, trois mois, condition du lot 2 ; il décrit d'abord les règles des familles de droits traitées en premier, pour que le lot 2 commence sans attendre la fin du lot.</li>
+<li><strong>Lot 2 (calcul)</strong>, huit mois, par incréments successifs, une famille de droits à la fois (par exemple radios, puis éditeurs et sociétés sœurs, puis plateformes, la plus volumineuse) ; il doit être prêt avant le premier calcul en parallèle de juin 2029 : le calendrier ne laisse presque aucune marge, d'où l'intérêt de chevaucher les lots 1 et 2.</li>
+<li><strong>Lot 3 (relevés des auteurs)</strong>, cinq mois, lancé dès que le format des résultats du lot 2 est stable ; maquettes soumises tôt au panel de 30 auteurs ; mise en ligne à la bascule.</li>
+<li><strong>Jalons</strong> : fin de la reprise (avant juin 2029) ; décision d'engager le premier calcul en parallèle (juin 2029) ; bilan des deux calculs en parallèle et décision de bascule (après septembre 2029) ; bascule (répartition de décembre 2029).</li>
+</ul>
+<p><strong>Ressources</strong> (0,5 pt) : les deux développeurs sont la ressource critique : priorité à la reprise et au transfert de leur connaissance des règles programmées, qui alimente le lot 1, alors qu'ils doivent aussi programmer dans l'application de 2003 la règle des livres audio votée en juin 2028 (double charge). Les experts des règles, à mi-temps et absents quatre semaines avant chaque répartition, perdent près d'un mois par trimestre : les revues d'incrément sont planifiées en conséquence. Mme VILLORAUX doit être dégagée de ses autres tâches. L'ESN apporte environ 1 500 des 2 200 jours de travail, l'équipe interne 700 : la connaissance des règles doit rester chez VOXARIANE.</p>
+<p><strong>Coûts et qualité</strong> (0,5 pt) : les offres (1,6 à 1,9 M€) laissent peu de place, dans l'enveloppe de 2 M€, aux avenants ou aux dépassements : la consommation est suivie à chaque incrément en comité de pilotage, sans autre chiffrage. Les exigences de qualité deviennent des <strong>critères d'acceptation</strong> : aucun écart inexpliqué entre les deux moteurs pendant les calculs en parallèle (condition de la bascule) ; traçabilité de chaque montant jusqu'à la règle et à sa date de vote ; calcul en deux jours au plus ; relevés validés par le panel. Le plan qualité prévoit une recette par les experts sur les répartitions passées reprises au lot 4, une gestion des anomalies et une procédure d'intégration des règles nouvelles dans le carnet de produit.</p>
+<p><em>1.4 c) – Le type de contrat et son intégration dans la gouvernance</em></p>
+<p>Au <strong>forfait</strong>, le prestataire s'engage sur un résultat défini, pour un prix et un délai fixés : il s'engage sur le résultat ; en <strong>régie</strong>, il met à disposition des compétences facturées au temps passé, sous la direction du client, qui porte le risque sur le délai et le résultat : le prestataire ne s'engage que sur les moyens (annexe 1.6 ; F04 § 1 ; ET-31).</p>
+<ul>
+<li>La <strong>formule A (forfait global)</strong> suppose un besoin figé : le cahier des charges arrêté en septembre 2028 ignorera les règles votées ensuite, chacune donnant lieu à un avenant ; la protection contre les dépassements est donc en partie illusoire, et l'effet tunnel menace les dates intangibles.</li>
+<li>La <strong>formule B (régie)</strong> laisse le risque à VOXARIANE, qui devrait diriger six à huit consultants alors que la DSI consacre 70 % de son temps à l'existant et que les experts ne sont disponibles qu'à mi-temps ; aucun engagement ne garantit la bascule de décembre 2029.</li>
+<li><strong>La formule C (forfait par lots courts) est retenue</strong> (0,5 pt) : chaque incrément engage l'ESN sur un résultat, tandis que le périmètre fixé au début de chaque incrément intègre les règles nouvelles sans avenant ; VOXARIANE peut réorienter ou arrêter le projet ; la formule épouse la méthode hybride. Sa condition, la disponibilité des experts pour valider chaque incrément, est traitée par la planification.</li>
+</ul>
+<p><strong>Intégration dans la gouvernance</strong> (0,5 pt ; F02 § 6 ; F04 § 5) :</p>
+<ul>
+<li>un <strong>comité de pilotage</strong> mensuel, présidé par vous-même, avec Mme BRESSOLIAC, Mme VILLORAUX, M. CASTELBRUNE et M. OSTRALDE, qui accepte ou refuse chaque incrément au vu des critères d'acceptation, fixe le périmètre du suivant et rend compte au comité stratégique du numérique, donc au conseil d'administration ;</li>
+<li>un <strong>comité de projet</strong> hebdomadaire et les revues d'itération, où les experts valident les résultats ;</li>
+<li>des <strong>clauses</strong>, en principe : critères d'acceptation de chaque incrément tirés des exigences de qualité ; pénalités en cas de retard sur les jalons des calculs en parallèle ; propriété de VOXARIANE sur les paramétrages et la documentation des règles ; transfert de compétences vers l'équipe interne et réversibilité, pour ne pas recréer la dépendance à quelques personnes de l'application de 2003 ; engagements de l'ESN sur les données des auteurs qu'elle traite pour le compte de VOXARIANE (RGPD, en principe).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Méthode agile de bout en bout, si le candidat traite les dates intangibles par des jalons fixes, la reprise par un lot planifié et la bascule par une recette formelle : la démarche décrite est alors hybride.</li>
+<li>Cycle en V pour l'ensemble, si le candidat prévoit une procédure d'intégration des règles votées en cours de projet et en mesure le coût ; la note est limitée pour l'item a-1.</li>
+<li>Formule B (régie) retenue si le candidat prévoit un renforcement du pilotage interne (chef de projet dédié, responsable de produit à plein temps) et en mesure le risque ; la note est limitée pour l'item c-1.</li>
+<li>Planification présentée sous la forme d'un tableau des lots, des jalons et des ressources, sans dates précises.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Régie présentée comme transférant le risque au prestataire</em>, ou forfait et régie inversés (ET-31).</li>
+<li><em>Agile présenté comme une absence de cahier des charges ou de documentation</em> (ET-32) ; <em>rôles Scrum mal nommés</em> (F05 § 9).</li>
+<li><em>Calcul de dates, de marges ou de chemin critique, diagramme non demandé, ou chiffrage du projet</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Méthode récitée sans lien avec les caractéristiques du projet</em> (<code>JUR-T01</code> ; <code>JUR-P02</code> comparer les méthodes dans le contexte).</li>
+<li><em>Analyse juridique du contrat, procédure de choix d'un prestataire ou négociation avec l'ESN</em> — non demandées.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cycle en V, agile, hybride</td>
+<td>critères de choix appliqués au cas</td>
+<td>F05 § 2 ; ET-32</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td><em>The Scrum Guide</em> (novembre 2020)</td>
+<td>responsable de produit, sprint d'un mois au plus, carnet de produit</td>
+<td><code>scrum_guide_2020</code> / F05 § 2.2</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>Planification et qualité</td>
+<td>lots, jalons, ressources, critères d'acceptation, recette</td>
+<td>F05 § 4 et § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Types de contrats et gouvernance de la relation</td>
+<td>régie, forfait, comités, clauses en principe</td>
+<td>F04 § 1, § 4 et § 5 ; ET-31</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-2--organiser-analyser-et-valoriser-les-données-des-œuvres-et-des-écoutes-et-piloter-le-coût-du-si-14-points">DOSSIER 2 – ORGANISER, ANALYSER ET VALORISER LES DONNÉES DES ŒUVRES ET DES ÉCOUTES, ET PILOTER LE COÛT DU SI (14 points)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Le référentiel des œuvres et les échanges</td>
+<td><code>2.1.a</code> Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes ; <code>2.1.d</code> Normes et standards d'interopérabilité (XML, API, formats ouverts)</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.2 L'identification des écoutes</td>
+<td><code>2.2.c</code> Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model ; <code>2.2.e</code> Représentation visuelle des résultats et formulation de diagnostics argumentés</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>2.3 Les demandes sur les données et leur conservation</td>
+<td><code>2.3.e</code> Aspects réglementaires (RGPD, archivage légal) et monétisation des données ; <code>2.3.b</code> Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>2.4 Le coût du système d'information et son tableau de bord</td>
+<td><code>3.1.b</code> Fondamentaux du contrôle de gestion appliqué aux SI ; <code>3.1.e</code> Revue et amélioration continue des dispositifs de pilotage ; <code>3.1.d</code> Construction et suivi de tableaux de bord SI (KPI, équilibrage performance / risques / coûts)</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>2.5 L'audit du traitement des écoutes non identifiées</td>
+<td><code>3.2.d</code> Techniques de rédaction d'un diagnostic d'audit et d'une note de synthèse ; <code>3.2.e</code> Facteurs de succès et points de vigilance spécifiques à l'audit SI</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 2 – Organiser, analyser et valoriser les données des œuvres et des écoutes, et piloter le coût du SI</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (données de référence et référentiel unique, normes et standards d'échange, niveaux d'interopérabilité, méthodes d'analyse descriptive, exploratoire et prédictive, règles de choix d'une représentation, principes du RGPD, stockage et archivage, contrôle de gestion du SI et inducteurs, indicateur à cinq champs, note de synthèse d'audit, facteurs de succès d'un audit) environ 3 points (l'item 2.2 a-1, et la moitié des items 2.1 a-2, 2.1 b-1, 2.2 a-2, 2.2 c-2, 2.3-3, 2.4 a-1, 2.4 b-2, 2.5 a-1 et 2.5 b, qui mêlent définition et application) ; analyse des annexes et recommandations environ 11 points, soit près de 80 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<hr />
+<h3 id="21--le-référentiel-des-œuvres-et-les-échanges-4-points">2.1 – Le référentiel des œuvres et les échanges (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.a</code> « Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes », appliquée au référentiel des œuvres et des auteurs (défauts, identifiant unique, règles de cohérence, rôles) ; <code>2.1.d</code> « Normes et standards d'interopérabilité (XML, API, formats ouverts) », apport des standards et organisation des échanges avec quatre familles de partenaires. Limites : aucun modèle conceptuel ou logique, aucun schéma XML, aucun développement, aucun fonctionnement technique des échanges ; aucun standard réel propre à la profession ; aucun droit de la propriété intellectuelle (les parts des coauteurs sont des données à rendre cohérentes, non des droits à qualifier).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (fiche créée à chaque déclaration sans recherche préalable, 6 % de fiches en double, 41 500 fiches d'auteurs pour 38 000 associés, 30 000 œuvres dont les parts ne font pas 100 %, identifiant international renseigné pour 45 % des œuvres, modifications par trois acteurs sans règle ni responsable ; extraits des fiches de « La Maison des marées » et des « Voix du canal » ; quatre familles de partenaires, formats propres à chacun, 120 programmes de conversion, 14 blocages, 30 % des lignes portant l'identifiant, deux plateformes prêtes à transmettre par API, erreurs signalées par courriel, fichiers mensuels avec les sociétés sœurs) ; annexe 2.2 (93 % d'identification avec l'identifiant, 56 % sans, 12 des 15 M€ en attente sans identifiant) ; annexe 1.1 (1,8 million d'œuvres, 6 milliards de lignes, objectif de 95 % et de trois mois, portail unique).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Trois défauts du référentiel tirés de l'annexe 2.1, chacun avec sa conséquence pour l'identification ou la répartition</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Organisation cible : référentiel unique des œuvres et des auteurs (données de référence), identifiant unique et identifiant international, règles de cohérence bloquantes, rôles (propriétaire, gestionnaires, auteur), reprise de l'existant et diffusion</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Apport des normes et standards (XML, API, formats ouverts) et des niveaux d'interopérabilité, appliqué à VOXARIANE</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Plateformes : API pour celles qui le proposent, format publié par VOXARIANE pour les autres, identifiant international demandé, compte rendu d'identification</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-3</td>
+<td>Radios et éditeurs de livres audio : format ouvert publié, dépôt contrôlé sur un espace des partenaires ou modèle de tableur, contrôles à la réception</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-4</td>
+<td>Sociétés sœurs et gouvernance des échanges : format commun convenu et identifiant international, contrat d'interface, versions, catalogue des flux, responsable</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.1 a) – Les défauts du référentiel et son organisation cible</em></p>
+<p><strong>Trois défauts</strong> (1 pt) parmi :</p>
+<ol type="1">
+<li><strong>Une même œuvre a plusieurs fiches</strong> : chaque déclaration crée une fiche, sans recherche préalable ; 6 % des fiches créées en 2027 portaient sur une œuvre déjà présente ; « La Maison des marées » existe sous trois titres, avec deux genres. <em>Conséquence</em> : le moteur trouve plusieurs œuvres candidates pour une même ligne et ne l'identifie pas automatiquement (une ligne n'est identifiée que si elle se rapproche d'une seule œuvre) ; les écoutes d'une œuvre sont dispersées, et la répartition dépend de la fiche retenue.</li>
+<li><strong>Un même auteur a plusieurs fiches</strong> : 41 500 fiches pour 38 000 associés ; A-10233 et A-31560 sont la même autrice. <em>Conséquence</em> : droits et relevés éclatés entre deux numéros (relevés incompréhensibles, réclamations), parts calculées sur des fiches différentes, et nombre d'auteurs faux pour le pilotage.</li>
+<li><strong>Des données incohérentes acceptées sans contrôle</strong> : la somme des parts n'est pas contrôlée (30 000 œuvres ; 110 % pour « Les Voix du canal », 60/40 puis 50/50 pour « La Maison des marées »). <em>Conséquence</em> : droits bloqués quand la somme dépasse 100 %, reliquat en attente quand elle est inférieure : des droits ne sont pas versés.</li>
+<li><strong>Un identifiant international trop rarement renseigné</strong> : il est renseigné pour 45 % des œuvres du répertoire (champ facultatif), et seules 30 % des lignes reçues le portent elles-mêmes, ce qui oblige à rapprocher les autres par le titre. <em>Conséquence</em> : le rapprochement se fait par le titre, l'auteur et la durée, de façon fragile ; l'annexe 2.2 le confirme : les lignes portant sur des œuvres dont l'identifiant est renseigné dans le répertoire sont identifiées à 93 %, les autres à 56 %, et ces dernières portent 12 des 15 M€ en attente.</li>
+<li><strong>Des règles de saisie sans règles de cohérence ni responsable</strong> : la procédure de 2024 fixe le circuit et les informations obligatoires, que le portail contrôle, mais trois acteurs modifient les fiches sans règle qui dise quelle source fait foi, comment reconnaître une œuvre ou un auteur déjà inscrits, ni qui contrôle doublons et parts ; les corrections suivent les réclamations. <em>Conséquence</em> : une fiche complète n'est pas pour autant cohérente ; la qualité se dégrade à mesure que les déclarations augmentent, et chaque correction peut être défaite par un autre acteur.</li>
+</ol>
+<p><strong>L'organisation cible</strong> (1 pt) :</p>
+<ul>
+<li><strong>Un référentiel unique des œuvres et des auteurs</strong>, géré comme des <strong>données de référence</strong> : données stables partagées par toutes les applications (application de gestion des droits, moteur d'identification, portail, progiciel), tenues une seule fois et diffusées aux applications qui les utilisent (F07 § 1 et 6.2 ; gestion des données de référence, en anglais <em>Master Data Management</em>, à écrire en toutes lettres). C'est une organisation, pas d'abord un logiciel.</li>
+<li><strong>Des identifiants</strong> : un identifiant unique, non signifiant et stable pour chaque œuvre et pour chaque auteur ; le pseudonyme et le nom civil deviennent deux noms d'une même fiche d'auteur ; les titres variants (« Maison des marées (La) ») deviennent des titres secondaires d'une même œuvre. L'<strong>identifiant international</strong> est demandé à chaque déclaration et recherché pour les œuvres anciennes les plus écoutées, car c'est la clé partagée avec les plateformes et les sociétés sœurs.</li>
+<li><strong>Des règles de cohérence</strong>, contrôlées à la saisie et bloquantes : recherche d'une œuvre existante (titre, auteurs, durée) avant toute création ; <strong>somme des parts égale à 100 %</strong>, sans quoi la déclaration n'est pas validée ; champs obligatoires (auteurs, parts, genre, durée, identifiant international s'il existe) ; une seule fiche par auteur, vérifiée à l'inscription. Ces règles traduisent les dimensions de la qualité : unicité, cohérence, complétude, exactitude (F07 § 8.3).</li>
+<li><strong>Des rôles</strong> : un <strong>propriétaire</strong> des données des œuvres et des auteurs, la directrice de la documentation et des répartitions, qui fixe les règles et arbitre ; des <strong>gestionnaires</strong> (intendants) de la documentation qui traitent les doublons et les anomalies ; l'auteur déclare et corrige sur le portail dans le cadre des règles, la direction des relations avec les auteurs relaie les réclamations sans modifier les fiches elle-même ; la DSI met en œuvre les contrôles ; la responsable des données suit des indicateurs de qualité (part de doublons, part d'œuvres avec identifiant, part d'œuvres dont les parts font 100 %).</li>
+<li><strong>La reprise de l'existant</strong>, par priorité : fusion des doublons d'auteurs et d'œuvres (proposés par un traitement, validés par un gestionnaire, tracés), mise en cohérence des 30 000 œuvres aux parts incohérentes avec leurs coauteurs, recherche de l'identifiant pour les œuvres les plus écoutées. La circulation suit : chaque création, modification ou fusion est diffusée à toutes les applications, sans ressaisie.</li>
+</ul>
+<p><em>2.1 b) – Les normes et standards d'échange et l'organisation des échanges</em></p>
+<p><strong>L'apport des normes et des standards</strong> (0,5 pt) (F07 § 7) : l'interopérabilité est la capacité de systèmes différents à échanger des données et à les utiliser sans intervention manuelle ; elle est technique (moyens de transmission, API), syntaxique (formats), sémantique (même sens des données : mêmes définitions, mêmes identifiants) et organisationnelle (responsabilités, contrats d'interface, fréquence, traitement des erreurs).</p>
+<ul>
+<li><strong>XML</strong> (et JSON) : formats structurés et lisibles par une machine, décrits par un schéma qui permet de contrôler automatiquement un fichier à la réception ;</li>
+<li><strong>API</strong> : interface publiée par laquelle une application en appelle une autre selon un contrat stable (données, versions, sécurité), en continu plutôt que par fichiers mensuels ;</li>
+<li><strong>formats ouverts</strong> : spécification publique, utilisable par tous sans dépendre d'un éditeur. Pour VOXARIANE, un format publié remplacerait les 120 programmes de conversion et leurs blocages ; un identifiant commun (l'identifiant international) assurerait l'interopérabilité sémantique, sans laquelle un fichier bien formé reste mal identifié ; des échanges plus fréquents servent l'objectif de verser trois mois après l'écoute.</li>
+</ul>
+<p><strong>L'organisation des échanges</strong> (1,5 pt) :</p>
+<ul>
+<li><strong>Un format de déclaration publié par VOXARIANE</strong>, ouvert, structuré (XML ou JSON) et accompagné d'un dictionnaire des données : champs obligatoires (identifiant international quand il existe, titre, auteurs, durée écoutée, date), contrôles décrits. Il s'impose progressivement à tous les partenaires, dans les contrats qu'ils renouvellent.</li>
+<li><strong>Plateformes</strong> (80 % des lignes) : accepter la transmission <strong>par API</strong> proposée par les deux principales plateformes (35 % des droits perçus), au fil de l'eau ou chaque jour, au format publié ; pour les autres plateformes, le même format par fichier. Leur demander l'identifiant international dans chaque ligne et leur renvoyer un <strong>compte rendu d'identification</strong> (lignes rejetées, lignes non identifiées), pour qu'elles corrigent à la source.</li>
+<li><strong>Radios et éditeurs de livres audio</strong> (petits partenaires, tableurs) : un modèle de tableur conforme au format publié, ou une saisie sur un espace des partenaires qui contrôle le fichier dès son dépôt (colonnes, durée, titres) et le refuse avec un message clair ; à terme, le format publié lui-même.</li>
+<li><strong>Sociétés sœurs</strong> : convenir avec elles d'un <strong>format commun</strong> pour les déclarations d'œuvres et les droits, fondé sur l'identifiant international, plutôt que vingt formats bilatéraux ; un seul fichier du répertoire, au même format pour toutes, avec les titres de référence ; à terme, une API.</li>
+<li><strong>La gouvernance des échanges</strong> : un <strong>contrat d'interface</strong> par flux (qui transmet, quoi, sous quel format, à quelle fréquence, avec quels contrôles, qui traite les erreurs et dans quel délai) ; un <strong>catalogue des flux</strong> tenu par la DSI ; une gestion des <strong>versions</strong> du format, annoncées à l'avance, pour que la modification d'un partenaire ne bloque plus le chargement ; un responsable des échanges à la direction des perceptions, avec la DSI ; des indicateurs (part des lignes au format publié, part des lignes portant l'identifiant, délai entre l'écoute et la réception).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Référentiel porté par l'application de gestion des droits plutôt que par un référentiel distinct, si les règles, les rôles et la diffusion aux autres applications sont prévus.</li>
+<li>Propriétaire placé auprès de la direction de la transformation numérique et des données (responsable des données), si la documentation garde la responsabilité des contrôles au quotidien.</li>
+<li>Défaut « absence de responsable et de règles » combiné avec un autre défaut, s'il est argumenté.</li>
+<li>Échanges avec les sociétés sœurs organisés par une plateforme commune ou un registre partagé, cité comme piste sans en faire le cœur de la réponse, si le format commun et l'identifiant international restent la base.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Référentiel réduit à un outil</em> (<code>JUR-T03</code>) — « acheter un logiciel de référentiel » sans règles, sans rôles ni reprise des doublons.</li>
+<li><em>Interopérabilité seulement technique</em> (<code>ET-36</code>) — tout attendre de l'API, en oubliant l'identifiant commun et le contrat d'interface : une API qui transmet des titres mal orthographiés ne règle rien.</li>
+<li><em>Gestion des données de référence confondue avec la gestion des terminaux mobiles</em> (<code>ET-13</code>) — le sigle doit être écrit en toutes lettres.</li>
+<li><em>Modèle conceptuel, schéma XML ou détail technique des échanges</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Défauts sans conséquence</em> (<code>JUR-T01</code>) — recopier l'annexe sans dire ce que le défaut coûte à l'identification ou à la répartition.</li>
+<li><em>Analyse juridique des parts des coauteurs ou des mandats</em> — hors du sujet : les parts sont des données à rendre cohérentes.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données de référence et référentiel unique</td>
+<td>définitions</td>
+<td>F07 § 1 et 6.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Qualité des données : unicité, cohérence, complétude, exactitude</td>
+<td>règles de cohérence</td>
+<td>F07 § 8.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Propriétaire et gestionnaire (intendant) des données</td>
+<td>rôles</td>
+<td>F07 § 8.1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Interopérabilité, XML, API, formats ouverts</td>
+<td>apport et organisation</td>
+<td>F07 § 7</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--lidentification-des-écoutes-4-points">2.2 – L'identification des écoutes (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.c</code> « Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model », choix justifié de la méthode adaptée à la question de la directrice générale ; <code>2.2.e</code> « Représentation visuelle des résultats et formulation de diagnostics argumentés », constats tirés du rapprochement des tableaux, appréciation critique d'une affirmation, critique d'un graphique et choix d'une représentation. Limites : aucun calcul statistique, aucun algorithme, aucune approche prédictive construite, aucun outil cité ; les chiffres se lisent.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (définitions, mesure en lignes et en euros, limites des données, question de Mme MARCAVEL, affirmation de M. LANTHERMOZ ; évolution de 2024 à 2027 ; tableau par source, genre, ancienneté et identifiant ; graphique présenté au conseil) ; annexe 2.1 (identifiant renseigné pour 45 % des œuvres, doublons, formats) ; annexe 1.1 (droits perçus par source, objectif de 95 %).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Analyses descriptive, exploratoire et prédictive distinguées par leur objet</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Analyse exploratoire choisie, adossée à la description, justifiée par la question (où, pourquoi) et par les données et leurs limites ; prédictive écartée pour ce besoin</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Premier constat tiré du rapprochement d'au moins deux informations et interprété</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Deuxième constat argumenté de même</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-3</td>
+<td>Troisième constat argumenté de même</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-4</td>
+<td>Affirmation de M. LANTHERMOZ appréciée : en partie vraie en volume (effet de structure), fausse comme cause principale (taux des podcasts en hausse, proche de la moyenne, 4 M€ sur 15) ; levier principal ailleurs ; limites et biais</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c-1</td>
+<td>Trois défauts du graphique (secteur à douze parts, regroupements additionnés jusqu'à 45 M€, ni titre ni unité ni date, 3D, taux absent)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>c-2</td>
+<td>Représentation proposée et justifiée par son message (barres horizontales triées par regroupement avec repères de 80 % et de 95 %, ou trajectoire avec cible), titre, unité, source</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.2 a) – La méthode d'analyse</em></p>
+<p><strong>Trois méthodes</strong> (0,5 pt) (F08 § 2) :</p>
+<ul>
+<li>l'<strong>analyse descriptive</strong> dit ce qui s'est passé : totaux, taux, répartitions, évolutions, écart à une cible (80 % en 2027, 78 % en 2024, 15 M€ en attente) ; c'est le niveau du tableau de bord ;</li>
+<li>l'<strong>analyse exploratoire</strong> cherche où et pourquoi : elle croise les données selon plusieurs axes, compare des groupes, repère des concentrations et des motifs inattendus, et formule des explications à vérifier ;</li>
+<li>l'<strong>analyse prédictive</strong> estime ce qui va se passer à partir des données passées (prévision des volumes, probabilité qu'une ligne soit identifiée) ; on en interprète les résultats, sans construire le modèle.</li>
+</ul>
+<p><strong>Le choix</strong> (0,5 pt) : « Où agir pour atteindre 95 % ? » demande de localiser les lignes non identifiées et d'en comprendre les causes : c'est une <strong>analyse exploratoire</strong>, adossée à une description préalable. Le taux global ne dit rien des leviers ; il faut le décomposer par source, par genre, par ancienneté et selon l'identifiant, rapprocher les lignes des euros, et chercher ce qui distingue les lignes non identifiées (identifiant absent, œuvre en double, format du partenaire). Les données le permettent en partie : le moteur et l'application fournissent ces axes, mais le détail des lignes n'est gardé que douze mois, les règles ont changé depuis 2024, le genre est déclaré par l'auteur, et le classement des lignes non identifiées par genre, ancienneté et identifiant est approché (d'après l'œuvre rattachée à la main ou la plus probable) ; les explications sont donc des hypothèses à vérifier, par exemple en croisant l'identifiant et le genre. L'<strong>analyse prédictive</strong> ne répond pas à la question (elle prévoit sans dire où agir) ; elle servira ensuite, par exemple pour estimer si la trajectoire atteint 95 % en 2031.</p>
+<p><em>2.2 b) – Trois constats et l'affirmation de M. LANTHERMOZ</em></p>
+<p><strong>Trois constats</strong> parmi les suivants (0,5 pt chacun : les informations rapprochées, leur interprétation, la conséquence) :</p>
+<ol type="1">
+<li><strong>L'identifiant international est le facteur le plus discriminant.</strong> Les lignes portant sur des œuvres dont l'identifiant est renseigné dans le répertoire sont identifiées à 93 % ; les autres, à 56 %, et ce taux a baissé (60 % en 2024). Les lignes sans identifiant ne font que 35 % des lignes, mais 77 % des lignes non identifiées et 12 des 15 M€ en attente. Or l'identifiant n'est renseigné que pour 45 % des œuvres (annexe 2.1). <em>Conséquence</em> : le premier levier est le référentiel (identifiant demandé à la déclaration et recherché pour les œuvres anciennes, doublons fusionnés : question 2.1), et non un segment d'écoute ; c'est le seul qui, à lui seul, rapproche l'ensemble de l'objectif (si les lignes sans identifiant étaient identifiées comme les autres, le taux approcherait 93 %).</li>
+<li><strong>Le taux progresse trop lentement pendant que le volume à traiter explose.</strong> Le taux passe de 78 % à 80 % en trois ans, alors que les lignes doublent (3 à 6 milliards) et que les droits en attente passent de 10 à 15 M€. <em>Conséquence</em> : à ce rythme, 95 % en 2031 est hors d'atteinte ; un traitement manuel ne peut pas suivre le volume (questions 2.5 et 2.4) : il faut agir à la source.</li>
+<li><strong>Les lignes et les euros ne disent pas la même chose.</strong> Les plateformes font 80 % des lignes et 72 % des non identifiées, mais 7 M€ en attente sur 110 M€ perçus ; les livres audio (genre) font 15 % des lignes mais 6 M€ en attente, autant que les œuvres de 1998 à 2009 ; les sociétés sœurs, 5 % des lignes, 60 % d'identification en baisse et 3 M€ en attente pour 22 M€ perçus. <em>Conséquence</em> : pour l'objectif de 95 % (mesuré en lignes), agir sur les plateformes ; pour les auteurs et les 15 M€, agir aussi sur les livres audio, l'étranger et les œuvres anciennes. Le tableau de bord doit suivre les deux mesures.</li>
+<li><strong>Les œuvres anciennes reculent.</strong> Les œuvres déclarées de 1998 à 2009 ont le plus faible taux (68 %, en baisse depuis 70 %), 32 % des lignes non identifiées et 6 M€ en attente ; elles ont été déclarées sur papier, avant que l'identifiant ne se diffuse. Les œuvres de 2025 à 2027 (83 %) sont moins bien identifiées que celles de 2020 à 2024 (88 %), car une partie est écoutée avant d'être déclarée. <em>Conséquence</em> : une campagne de reprise des œuvres anciennes les plus écoutées, et une déclaration plus rapide des œuvres nouvelles.</li>
+</ol>
+<p><strong>L'affirmation de M. LANTHERMOZ</strong> (0,5 pt) est <strong>en partie vraie, mais fausse comme explication et comme priorité</strong> :</p>
+<ul>
+<li><em>ce qui est vrai</em> : les podcasts sont passés de 30 % à 60 % des lignes, avec un taux plus faible que celui des fictions et des documentaires (87 % et 85 %) en 2024, au niveau de celui des livres audio (70 %) ; leur croissance a donc freiné le taux global (effet de structure), et ils font 63 % des lignes non identifiées ;</li>
+<li><em>ce qui est faux</em> : leur taux est celui qui a le plus progressé (70 % → 79 %, + 9 points) et il est aujourd'hui proche de la moyenne (80 %) ; leurs 63 % de lignes non identifiées correspondent à peu près à leur poids (60 % des lignes) : c'est un <strong>effet de taille</strong>, pas une anomalie ; ils ne pèsent que 4 des 15 M€ en attente, contre 6 M€ pour les livres audio, dont le taux est le plus bas des genres (72 %) ;</li>
+<li><em>la cause probable est ailleurs</em> : l'absence d'identifiant (56 % contre 93 %) traverse tous les genres ; « mal déclarés » vise en réalité la qualité du référentiel et des formats, pas un genre ;</li>
+<li><em>prudence</em> : les règles de rapprochement ont changé depuis 2024, certains podcasts sont déclarés comme des fictions, et le tableau ne croise pas le genre et l'identifiant ; il faudrait ce croisement pour conclure. Retenir l'explication qu'on avait en tête est un <strong>biais de confirmation</strong> ; un lien entre deux chiffres n'est pas une preuve de cause (F08 § 5).</li>
+</ul>
+<p>Conclusion : concentrer les moyens sur les podcasts traiterait un symptôme ; la priorité est l'identifiant international et la qualité du référentiel, puis les formats des partenaires.</p>
+<p><em>2.2 c) – Le graphique et son remplacement</em></p>
+<p><strong>Trois défauts</strong> (0,5 pt) parmi :</p>
+<ul>
+<li>un <strong>secteur à douze parts</strong>, illisible : un secteur ne se lit qu'avec deux à cinq parts, et la 3D déforme les surfaces (F08 § 5) ;</li>
+<li>il <strong>additionne trois regroupements</strong> différents (sources, genres, anciennetés) qui découpent chacun les mêmes 15 M€ : le total affiché est de 45 M€, d'où la question de l'administrateur ; un secteur suppose des parts d'un même tout ;</li>
+<li><strong>ni titre, ni unité, ni date</strong>, ni source : le lecteur ne sait ni ce qui est mesuré (des euros), ni à quelle date ;</li>
+<li>il <strong>ne montre ni le taux, ni la cible, ni l'évolution</strong> : il ne répond pas à la question du conseil (où en est-on de l'objectif de 95 %, où agir ?) ; et il ne montre pas l'identifiant, le facteur le plus discriminant.</li>
+</ul>
+<p><strong>La représentation proposée</strong> (0,5 pt) : des <strong>barres horizontales triées</strong>, une petite série par regroupement (source, genre, ancienneté, identifiant), donnant le taux d'identification de 2027 de chaque segment, avec une <strong>ligne verticale à 80 %</strong> (taux actuel) et une <strong>à 95 %</strong> (cible de « Cap Écoute 2031 ») ; à côté de chaque barre, les droits en attente en M€. Titre explicite (« Où se perdent les écoutes non identifiées en 2027 »), unités (% des lignes, M€), date et source. Message : les lignes sans identifiant (56 %, 12 M€) sont l'écart principal, bien plus que les podcasts. En complément, une <strong>courbe</strong> du taux de 2024 à 2027 prolongée par la trajectoire nécessaire jusqu'à 95 % en 2031 montre le retard. À éviter : secteur, 3D, axe tronqué qui grossirait les écarts.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Analyse descriptive retenue comme méthode, si le candidat la prolonge par des croisements qui relèvent en fait de l'exploration et en tire des pistes d'action.</li>
+<li>Analyse diagnostique, ou analyse prescriptive citée comme étape suivante, si la recherche des causes est au cœur de la réponse.</li>
+<li>Autres constats (radios bien identifiées, 88 %, avec 2 M€ en attente ; sociétés sœurs seules en baisse avec les œuvres anciennes), s'ils rapprochent au moins deux informations et débouchent sur une conséquence.</li>
+<li>Appréciation plus sévère (« l'affirmation est fausse »), si elle s'appuie sur la progression du taux des podcasts et sur leur poids en euros ; appréciation plus favorable, si elle reconnaît l'effet de structure et le compare à l'effet de l'identifiant.</li>
+<li>Carte de chaleur croisant le genre et l'identifiant, proposée comme analyse à produire, si le candidat signale que le tableau ne la permet pas encore.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Valeurs absolues lues au lieu des taux</em> (<code>ET-26</code>) — « les podcasts font 63 % des lignes non identifiées, ils sont donc le problème » sans rapprocher ce chiffre de leurs 60 % de lignes.</li>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>) — attribuer la stagnation aux podcasts parce que leur volume et le taux ont évolué ensemble.</li>
+<li><em>Lignes et euros confondus</em> (<code>JUR-D06</code>) — raisonner sur les droits en attente comme sur le taux, ou l'inverse, sans le dire.</li>
+<li><em>Analyse prédictive choisie pour localiser les causes</em> — prévoir le taux ne dit pas où agir.</li>
+<li><em>Calcul statistique ou algorithme</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Constat sans conséquence</em> (<code>JUR-T03</code>) — décrire le tableau sans dire où agir.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Analyses descriptive, exploratoire, prédictive</td>
+<td>définitions</td>
+<td>F08 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Choix d'une représentation, secteur, 3D, axe tronqué, valeurs absolues et taux</td>
+<td>méthode</td>
+<td>F08 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Biais de confirmation, corrélation et causalité, prudence d'interprétation</td>
+<td>méthode</td>
+<td>F08 § 5 et 7</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--les-demandes-sur-les-données-et-leur-conservation-2-points">2.3 – Les demandes sur les données et leur conservation (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.e</code> « Aspects réglementaires (RGPD, archivage légal) et monétisation des données », appréciation de deux demandes au regard des principes du RGPD donnés par l'annexe 2.6 et d'une approche critique de la monétisation, puis règles de conservation tirées des durées fixées par l'annexe 2.3 et des principes de l'archivage ; <code>2.3.b</code> « Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression », stockage distingué de l'archivage et sort final des données. Limites : RGPD en principe, sans base légale à qualifier, sans droits des personnes, sans formalité ni sanction (UE 1) ; aucune durée légale inventée ; aucune analyse juridique des contrats avec les plateformes ; ni sécurité des coordonnées ni du portail (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (demande de PERVENOR Études, fichier détaillé avec code d'abonné, 150 000 € par an, licence exclusive de trois ans, revente ; demande de SONARELLE ; contrats réservant les déclarations à la perception et à la répartition ; relevés depuis 1998 copiés dans des tableurs ; pièces des versements sans limite ; 2 500 fiches d'auteurs décédés ; aucun tableau des durées ; délégué non consulté ; durées fixées en 2027 ; « le stockage n'est pas cher » ; positions) ; annexe 2.6 (RGPD, anonymisation, monétisation, archivage électronique) ; annexe 1.1 (frais de gestion de 22 M€, droits perçus des plateformes).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Demande de PERVENOR Études appréciée (code d'abonné : donnée pseudonymisée, donc personnelle ; finalité et contrat ; monétisation critique : 150 k€ face à 22 M€ de frais, exclusivité, confiance des plateformes) ; réponse : refus du fichier détaillé, baromètre agrégé et anonymisé possible, sous conditions</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Demande de SONARELLE appréciée (données collectées pour gérer les droits, finalité incompatible, propriété des données, conflit d'intérêts) ; réponse : refus de transmettre, position commune et information des auteurs</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Conservation actuelle appréciée : durée illimitée contraire au principe de conservation limitée, copies en tableurs ouverts, coordonnées des auteurs décédés, aucun tableau des durées ni registre à jour ; stockage distingué de l'archivage</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Deux règles de conservation tirées des durées fixées en 2027 (relevés et pièces : base active puis archivage électronique jusqu'à dix ans, puis destruction tracée, tableurs supprimés ; coordonnées des auteurs décédés supprimées cinq ans après le dernier versement), avec leur mise en œuvre</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La demande de PERVENOR Études</strong> (0,5 pt) :</p>
+<ul>
+<li><em>Appréciation</em> : le fichier détaillé contient le code d'abonné attribué par la plateforme ; des données <strong>pseudonymisées</strong> restent des <strong>données personnelles</strong> (annexe 2.6) : les écoutes de chaque abonné, avec leur heure et leur région, permettent de suivre une personne. Les lignes ont été transmises pour la perception et la répartition (contrats des plateformes) : les vendre serait une <strong>finalité incompatible</strong>, et VOXARIANE n'en est pas libre à l'égard des plateformes. Sur le fond, la monétisation se juge de façon critique : 150 000 € par an pèsent moins de 1 % des 22 M€ de frais de gestion, l'exclusivité de trois ans et la revente échappent à VOXARIANE, et la confiance des plateformes, qui déclarent leurs écoutes à VOXARIANE, et des auteurs vaut davantage.</li>
+<li><em>Réponse</em> : <strong>refuser le fichier détaillé</strong> ; examiner un <strong>baromètre agrégé</strong> (écoutes par genre et par région, chaque mois), calculé par VOXARIANE elle-même et <strong>anonymisé</strong> (aucun code d'abonné, des regroupements assez larges pour qu'on ne puisse isoler personne), après accord des plateformes, avis du délégué à la protection des données et décision du conseil d'administration, sans exclusivité longue ; inscrire ce traitement au registre.</li>
+</ul>
+<p><strong>La demande de SONARELLE</strong> (0,5 pt) :</p>
+<ul>
+<li><em>Appréciation</em> : les coordonnées des auteurs ont été confiées à VOXARIANE pour gérer leurs droits (« pas pour être démarchés ») ; les transmettre à une plateforme pour qu'elle les démarche serait une finalité incompatible ; VOXARIANE n'en est pas propriétaire et ne peut pas en disposer (annexe 2.6 : une personne ne peut pas céder ses données ni renoncer à ses garanties) ; la demande vise de plus à traiter directement avec les auteurs, en concurrence avec la gestion collective.</li>
+<li><em>Réponse</em> : <strong>refuser la transmission</strong>, par écrit, avec l'avis du délégué ; proposer à SONARELLE de présenter son offre par ses propres canaux ; informer les auteurs de podcasts de la demande reçue et de la réponse de VOXARIANE. La crainte de M. LANTHERMOZ se traite par la relation commerciale (API, comptes rendus d'identification : question 2.1), non par la cession de données.</li>
+</ul>
+<p><strong>La conservation actuelle</strong> (0,5 pt) : tout conserver sans limite contredit le principe de <strong>conservation limitée</strong> et la <strong>minimisation</strong> (annexe 2.6) : 1 500 auteurs décédés sans droits depuis plus de cinq ans gardent adresse, téléphone et courriel ; les relevés et les pièces sont <strong>copiés dans des tableurs</strong> ouverts à toute une direction, sans durée ni contrôle ; aucun tableau des durées n'existe et le registre des traitements ne mentionne ni les tableurs ni les durées. L'argument « le stockage n'est pas cher » confond <strong>stockage et archivage</strong> : le stockage garde des données vivantes et modifiables dans les applications ; l'archivage conserve des documents figés, intègres, lisibles dans le temps, tracés et d'accès restreint, pendant une durée définie, puis les détruit ou les conserve définitivement (annexe 2.6 ; F06 § 5 ; F07 § 8.4). Le coût réel tient aux risques (fuite, données inexactes, régularisations impossibles à prouver), non aux disques.</p>
+<p><strong>Deux règles de conservation</strong> (0,5 pt), tirées des durées fixées en 2027 (aucune durée légale n'est à inventer) :</p>
+<ol type="1">
+<li><strong>Relevés de répartition et pièces des versements</strong> : en base active, consultables par l'auteur sur le portail pendant cinq ans ; puis versés dans un <strong>système d'archivage électronique</strong> (intégrité, traçabilité, accès réservé à quelques personnes, conception inspirée de NF Z42-013) jusqu'à dix ans après la répartition ou le versement ; puis <strong>détruits</strong>, avec une trace de la destruction. Les copies dans les tableurs sont supprimées.</li>
+<li><strong>Données des auteurs décédés</strong> : les coordonnées sont supprimées cinq ans après le dernier versement de droits ; l'identité reste attachée aux œuvres dans le référentiel. Mise en œuvre : un tableau des durées par catégorie de données, validé par le secrétariat général et le délégué à la protection des données, reporté dans le registre des traitements ; des purges programmées dans les applications ; un responsable par catégorie (propriétaire des données) ; une revue annuelle.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Baromètre refusé en totalité, si la réponse est argumentée par la finalité, le contrat avec les plateformes et le faible enjeu financier.</li>
+<li>Transmission à SONARELLE envisagée seulement pour les auteurs qui l'auraient expressément demandé, si le candidat en fait une démarche de l'auteur et non une cession par VOXARIANE.</li>
+<li>Autres règles de conservation (tableurs supprimés au profit d'une seule source ; données d'écoute détaillées gardées douze mois), si elles s'appuient sur l'annexe et distinguent stockage et archivage.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Données pseudonymisées présentées comme anonymes</em> — le code d'abonné laisse les données personnelles.</li>
+<li><em>Monétisation présentée sans regard critique</em> (<code>JUR-T03</code>) — accepter les 150 000 € pour le taux de frais de gestion sans voir la finalité, le contrat ni la confiance des partenaires.</li>
+<li><em>Stockage confondu avec l'archivage</em> — « tout garder sur les serveurs, c'est archiver ».</li>
+<li><em>Durée légale inventée</em> — les durées sont celles que l'annexe donne.</li>
+<li><em>Analyse juridique</em> (<code>JUR-T07</code>) — bases légales, droits des personnes, sanctions de l'autorité de contrôle : non demandés (UE 1).</li>
+<li><em>DPO confondu avec le responsable de la sécurité</em> (<code>ET-29</code>) — le délégué conseille et contrôle ; il ne décide pas à la place de la direction.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>RGPD, règlement (UE) 2016/679</td>
+<td>finalités, minimisation, conservation limitée, registre, données pseudonymisées, en principe</td>
+<td><code>rgpd</code> ; annexe 2.6 ; F15 § 1 et 2</td>
+<td>en vigueur depuis le 25/05/2018</td>
+</tr>
+<tr class="even">
+<td>Anonymisation (autorité de contrôle, 19/05/2020)</td>
+<td>trois critères</td>
+<td><code>cnil_anonymisation_2020</code> ; annexe 2.6</td>
+<td>publié</td>
+</tr>
+<tr class="odd">
+<td>Monétisation des données personnelles (autorité de contrôle, 17/11/2025)</td>
+<td>pas de cession de ses données</td>
+<td><code>cnil_monetisation_2025</code> ; annexe 2.6 ; F07 § 8.6</td>
+<td>publié</td>
+</tr>
+<tr class="even">
+<td>NF Z42-013</td>
+<td>archivage électronique, en principe</td>
+<td><code>nf_z42_013</code> ; F06 § 5</td>
+<td>en vigueur, norme volontaire</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--le-coût-du-système-dinformation-et-son-tableau-de-bord-2-points">2.4 – Le coût du système d'information et son tableau de bord (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Mesurer et piloter la performance des systèmes d'information : <code>3.1.b</code> « Fondamentaux du contrôle de gestion appliqué aux SI », centre de coûts, imputation aux missions par des inducteurs, lien avec le taux de frais de gestion, critique d'un ratio par auteur ; <code>3.1.e</code> « Revue et amélioration continue des dispositifs de pilotage », critique et refonte du tableau de bord de 2019 ; <code>3.1.d</code> « Construction et suivi de tableaux de bord SI (KPI, équilibrage performance / risques / coûts) », deux indicateurs nouveaux à cinq champs. Limites : aucun calcul de coût complet, aucune analyse d'écarts, aucun calcul actualisé, aucune règle comptable ; aucune analyse financière de VOXARIANE.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (dépenses par nature, 5 000 k€, hébergement facturé selon les volumes et passé de 450 à 900 k€, un seul centre de coûts, temps de la DSI non suivi, près d'un quart des frais de gestion, taux suivi globalement, question des administrateurs et calcul de 130 € par auteur, moitié des auteurs sous 300 € ; tableau de bord de 2019) ; annexe 1.1 (220 M€, 10 % puis 8 %, 6 milliards de lignes, 80 %, neuf mois puis trois) ; annexe 2.2 (lignes en hausse).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Contrôle de gestion du SI défini et appliqué : du centre de coûts unique à l'imputation aux quatre missions par des inducteurs tirés de l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Lien avec le taux de frais de gestion (près d'un quart des frais, coûts qui suivent les volumes, objectif de 8 %) et réponse argumentée aux administrateurs (moyenne par auteur trompeuse, coût par mission et par ligne identifiée)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Deux améliorations de structure et de revue (indicateurs obsolètes supprimés, indicateurs reliés à « Cap Écoute 2031 » sur les axes du BSC et l'ESG, cibles, responsables, destinataires, revue périodique selon la roue de Deming)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Deux indicateurs nouveaux, chacun avec formule, source, fréquence, cible et axe</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.4 a) – Le contrôle de gestion du SI de VOXARIANE</em></p>
+<p><strong>Les fondamentaux</strong> (0,5 pt) (F09 § 2) : le contrôle de gestion du SI rend la dépense lisible et la relie à la valeur produite : combien coûte le SI, quelles activités le consomment, ce qu'il leur apporte. Il suppose de sortir du seul <strong>centre de coûts</strong> « informatique » suivi par nature, pour <strong>imputer</strong> les dépenses aux activités qui les consomment, grâce à des <strong>inducteurs</strong> (une démarche de type ABC, en principe). À VOXARIANE, les missions sont percevoir, identifier, répartir et servir les auteurs :</p>
+<ul>
+<li>l'<strong>hébergement</strong> des traitements de masse (900 k€), facturé selon les volumes, va à l'<strong>identification</strong>, au prorata des lignes traitées ;</li>
+<li>le <strong>personnel de la DSI</strong> (2 100 k€), par un suivi simple du temps par application et par mission (application de 2003 : répartition et perception ; moteur : identification ; portail : auteurs) ;</li>
+<li>l'<strong>ESN</strong> (700 k€) au portail (auteurs) et à l'application de 2003 ; les <strong>licences du progiciel</strong> aux versements (répartition) ;</li>
+<li>la maintenance et le matériel, mutualisés, au prorata du personnel ou des postes. Le résultat est montré aux directions (refacturation interne en principe, sans écriture), pour qu'elles voient ce que coûtent leurs demandes.</li>
+</ul>
+<p><strong>Le lien avec le taux de frais de gestion et la réponse aux administrateurs</strong> (0,5 pt) : le SI représente près d'un quart des frais de gestion ; l'objectif de 8 % demande de savoir quelle mission les consomme et comment ils évoluent. L'hébergement a doublé avec les lignes (450 k€ en 2024, 900 k€ en 2027) : si les coûts suivent les volumes, l'objectif est hors d'atteinte ; il faut donc suivre un <strong>coût par ligne identifiée</strong>, qui doit baisser, et réduire le traitement manuel (questions 2.2 et 2.5). Aux administrateurs : « 130 € par auteur » est une <strong>moyenne trompeuse</strong> ; les dépenses du SI ne dépendent pas du nombre d'auteurs mais des lignes traitées et des répartitions, et les auteurs sont très inégaux (la moitié perçoit moins de 300 € par an). Mieux vaut leur présenter le <strong>coût du SI par mission</strong>, le <strong>coût par million de lignes identifiées</strong> et la <strong>part des dépenses du SI dans les droits perçus</strong> (5 M€ sur 220 M€, un peu plus de 2 %), suivis dans le temps.</p>
+<p><em>2.4 b) – Trois améliorations du tableau de bord du SI</em></p>
+<p><strong>Trois améliorations</strong> (0,5 pt pour la structure et la revue, 0,5 pt pour les deux indicateurs) (F09 § 4 et 4.3) :</p>
+<ol type="1">
+<li><strong>Faire le tri</strong> : supprimer les indicateurs qui ne sont plus calculés (messagerie, impressions, schéma directeur 2019-2022) et ramener les indicateurs techniques (disques, traitement nocturne, fichiers chargés) au tableau de bord opérationnel de la DSI.</li>
+<li><strong>Relier le tableau de bord à « Cap Écoute 2031 »</strong>, en peu d'indicateurs répartis sur les axes du Balanced Scorecard adapté à la DSI (contribution financière, auteurs et partenaires, processus, apprentissage) et un indicateur environnemental : taux d'identification automatique, délai entre l'écoute et le versement, coût du SI par ligne identifiée, satisfaction des auteurs, qualité du référentiel ; chacun avec cible, seuil d'alerte, responsable et commentaire ; deux niveaux, le comité de direction chaque mois et le conseil d'administration deux fois par an.</li>
+<li><strong>Organiser sa revue</strong> : revue annuelle des indicateurs et des cibles selon la roue de Deming (planifier, faire, vérifier, agir), en comité de direction, avec retrait des indicateurs devenus inutiles ; le contrôleur de gestion et la responsable des données en sont les garants.</li>
+</ol>
+<p><strong>Deux indicateurs nouveaux</strong> parmi :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coût du SI par million de lignes identifiées automatiquement</td>
+<td>dépenses du SI de la période / nombre de millions de lignes identifiées automatiquement</td>
+<td>dépenses suivies par le contrôle de gestion ; moteur d'identification</td>
+<td>trimestrielle, en cumul annuel</td>
+<td>en baisse chaque année (environ 1 000 € en 2027 : 5 M€ pour 4 800 millions de lignes)</td>
+<td>financier</td>
+</tr>
+<tr class="even">
+<td>Taux d'identification automatique des écoutes</td>
+<td>lignes identifiées automatiquement / lignes déclarées × 100</td>
+<td>moteur d'identification</td>
+<td>mensuelle, par source</td>
+<td>95 % en 2031 (80 % en 2027), avec une étape intermédiaire chaque année</td>
+<td>processus</td>
+</tr>
+<tr class="odd">
+<td>Délai moyen entre l'écoute et le versement</td>
+<td>moyenne, pondérée par les montants, du nombre de mois entre la date d'écoute et la date de versement</td>
+<td>application de gestion des droits et progiciel de gestion financière</td>
+<td>à chaque répartition (trimestrielle)</td>
+<td>trois mois en 2031 (neuf en 2027)</td>
+<td>client (auteurs)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Inducteurs différents (nombre de relevés pour la répartition, connexions au portail pour les auteurs), s'ils sont justifiés par l'annexe.</li>
+<li>Indicateur de qualité du référentiel (part des œuvres portant l'identifiant international) ou de satisfaction des auteurs, s'il porte ses cinq champs.</li>
+<li>Indicateur environnemental (énergie ou empreinte des traitements de masse) cité sans chiffre de référence, s'il porte ses cinq champs.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Calcul de coût complet ou analyse d'écarts</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Indicateurs génériques ou seulement techniques</em> (<code>ET-18</code>) — reconduire les indicateurs de 2019 avec une cible.</li>
+<li><em>Indicateur sans formule, source, fréquence, cible ou axe</em> (<code>JUR-A02</code>) — une liste de noms ne suffit pas.</li>
+<li><em>Moyenne par auteur acceptée sans critique</em> (<code>JUR-D06</code>) — elle masque la dispersion et ne correspond à aucun inducteur.</li>
+<li><em>Règle comptable ou analyse financière de VOXARIANE</em> — hors du sujet.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contrôle de gestion du SI : centre de coûts, inducteurs, refacturation interne</td>
+<td>méthode</td>
+<td>F09 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Balanced Scorecard adapté à la DSI (IT Balanced Scorecard, Van Grembergen)</td>
+<td>axes du tableau de bord</td>
+<td><code>van_grembergen_it_bsc</code> ; F09 § 4.1</td>
+<td>publié</td>
+</tr>
+<tr class="odd">
+<td>Indicateur à cinq champs, revue et amélioration continue (roue de Deming)</td>
+<td>méthode</td>
+<td>F08 § 3 ; F09 § 4.2 et 4.3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="25--laudit-du-traitement-des-écoutes-non-identifiées-2-points">2.5 – L'audit du traitement des écoutes non identifiées (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.2 – Auditer, contrôler et évaluer la performance et la conformité des systèmes d'information : <code>3.2.d</code> « Techniques de rédaction d'un diagnostic d'audit et d'une note de synthèse », note bornée, hiérarchisée, adressée au conseil d'administration, tenant compte des réponses des audités ; <code>3.2.e</code> « Facteurs de succès et points de vigilance spécifiques à l'audit SI », appliqués à la seconde phase. Limites : aucun audit légal, aucune règle comptable, aucun test technique, aucune démarche d'audit à décrire.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.5 (mission, périmètre, méthode, passé de l'auditrice, seconde phase ; neuf constats, dont trois bonnes pratiques ; deux constats contestés et la précision de l'auditrice) ; annexe 2.2 (droits en attente de 10 à 15 M€, taux mesuré chaque mois) ; annexe 1.1 (conseil d'administration, objectif de 95 % et de trois mois).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Note adressée au conseil, objet et périmètre, appréciation d'ensemble en une phrase et points forts (procédure, double validation, suivi du taux), vingt lignes au plus</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois constats regroupés et hiérarchisés (règles modifiées sans trace et séparation des tâches ; traitement sans priorité selon les montants ; droits en attente non suivis et traces insuffisantes), chacun avec risque, recommandation, responsable, échéance ; contestations traitées</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>b</td>
+<td>Deux points de vigilance appliqués (indépendance de l'auditrice, accès aux journaux, compétences, adhésion des audités, suivi des recommandations)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.5 a) – La note de synthèse</em> (1,5 pt)</p>
+<p>La note s'organise ainsi (F10 § 5) : objet et périmètre ; appréciation d'ensemble ; points forts ; trois constats hiérarchisés, regroupés à partir des neuf notes (4 et 5 ; 1 ; 6, 7 et 8), chacun avec son risque, sa recommandation, son responsable et son échéance ; prise en compte des deux contestations ; suite. Les deux contestations sont traitées sans être écartées : la première (équité envers les auteurs de podcasts) conduit à une priorité par montant assortie d'un délai garanti pour les petits montants ; la seconde ne tient pas faute de compte rendu, ce qui confirme le constat.</p>
+<!-- note -->
+
+<p>Au conseil d'administration – Audit interne du traitement des écoutes non identifiées (2027) Appréciation : traitement manuel encadré, mais ni ciblé ni tracé : maîtrise insuffisante au regard des 15 M€ en attente. Points forts : procédure écrite à jour, double validation au-delà de 500 €, taux suivi chaque mois et analysé chaque trimestre.</p>
+<ol type="1">
+<li>Priorité 1 – Règles du moteur modifiées sans trace : 35 changements en 2027, sans demande ni validation, par des analystes qui valident aussi des identifications. Risque : erreurs de répartition indétectables, fraude possible. Recommandation : circuit de changement (demande, validation, historique) et séparation des tâches. Responsables : directrice de la documentation et responsable de la DSI ; avant la répartition de juin</li>
+<li>La direction conteste ; aucun compte rendu ne permet de le vérifier.</li>
+<li>Priorité 1 – Traitement sans priorité selon les montants : 70 % des lignes traitées valent moins d'un centime, 5 % des lignes portent 60 % des droits. Risque : droits importants bloqués, coût élevé. Recommandation : traiter d'abord les gros montants, avec un délai garanti pour les petits, regroupés par auteur, ce qui répond à la crainte de la direction d'oublier les petits auteurs. Directrice de la documentation ; septembre 2028.</li>
+<li>Priorité 2 – Attente non suivie par ancienneté (lignes de 2023), tableur sans historique, journaux gardés douze mois. Risque : droits jamais répartis, preuves perdues. Recommandation : suivi par ancienneté et échéances, traces conservées. Responsable des données et DSI ; décembre 2028. Suite : seconde phase de mai à juillet, suivi au conseil.</li>
+</ol>
+<!-- /note -->
+
+<p><em>2.5 b) – Deux points de vigilance pour la seconde phase</em> (0,5 pt) parmi (F10 § 1.2 ; périmètre 3.2.e) :</p>
+<ul>
+<li><strong>L'indépendance</strong> : Mme MONTRAVELLE a été gestionnaire à la direction qu'elle audite jusqu'en 2025, et deux constats sont contestés ; l'exactitude des identifications manuelles faites par ses anciens collègues doit être vérifiée par une autre personne ou avec un appui extérieur, et ses constats étayés par des preuves écrites.</li>
+<li><strong>L'accès aux données</strong> : les journaux du moteur ne sont gardés que douze mois par l'hébergeur ; une partie des journaux de 2027 est déjà perdue ; il faut obtenir dès maintenant l'extraction et la conservation des journaux encore disponibles (depuis le printemps 2027) et de ceux de 2028, ainsi que le tableur des identifications manuelles figé à une date, faute de quoi la seconde phase n'aura plus de preuves.</li>
+<li><strong>Les compétences</strong> : vérifier des règles de rapprochement et des identifications demande des compétences en données et en SI que l'auditrice seule n'a pas ; associer la responsable des données (sans qu'elle audite son propre travail) ou un auditeur SI.</li>
+<li><strong>L'adhésion des audités et le suivi</strong> : faire valider les constats de façon contradictoire avec la direction de la documentation, et présenter au conseil un plan d'action avec responsables et échéances, suivi à chaque séance.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Note structurée autrement (constats regroupés par risque : maîtrise du moteur, efficacité du traitement, suivi de l'attente), si elle reste dans les vingt lignes et donne pour chaque constat le risque, la recommandation, le responsable et l'échéance.</li>
+<li>Hiérarchie différente (traitement par montant en premier, au regard des 15 M€), si elle est justifiée.</li>
+<li>Échéances différentes, si elles sont cohérentes avec le calendrier des répartitions et la seconde phase.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Liste de constats non hiérarchisés, sans risque ni responsable</em> (<code>JUR-T03</code>) — recopier les neuf notes.</li>
+<li><em>Note qui dépasse vingt lignes ou ignore le destinataire</em> (<code>JUR-S07</code>) — le conseil attend une appréciation et des priorités, pas un rapport.</li>
+<li><em>Contestations ignorées ou acceptées sans examen</em> — la note dit ce qu'il en reste.</li>
+<li><em>Audit du SI confondu avec l'audit légal des comptes</em> (<code>ET-34</code>) — aucune règle comptable n'est en jeu.</li>
+<li><em>Points de vigilance génériques</em> (<code>JUR-T01</code>) — citer l'indépendance sans dire pourquoi elle pose question ici.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Note de synthèse d'audit : appréciation, constats, risque, recommandation, responsable, échéance</td>
+<td>méthode</td>
+<td>F10 § 1.2 et 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Séparation des tâches et traçabilité</td>
+<td>constats</td>
+<td>F10 § 3.1 et 3.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Facteurs de succès de l'audit du SI : indépendance, accès aux données, compétences, adhésion, suivi</td>
+<td>vigilance</td>
+<td>F10 § 1.2 ; périmètre 3.2.e</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-3--sécuriser-les-versements-aux-auteurs-et-rendre-plus-sobre-le-traitement-des-écoutes-12-points">DOSSIER 3 – SÉCURISER LES VERSEMENTS AUX AUTEURS ET RENDRE PLUS SOBRE LE TRAITEMENT DES ÉCOUTES (12 points)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3.1 L'analyse d'impact d'une erreur de répartition et les référentiels</td>
+<td><code>4.1.c</code> Méthodes d'analyse d'impact sur les processus, la continuité de service et les états financiers ; <code>4.1.d</code> Référentiels et cadres réglementaires : RGPD, NEP, ISO 27001, etc.</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>3.2 L'architecture de confiance du portail des membres et la gouvernance des systèmes critiques</td>
+<td><code>4.2.c</code> Notions d'architecture de confiance (authentification, chiffrement, segmentation) ; <code>4.2.e</code> Rôles et responsabilités des acteurs dans la gouvernance des systèmes critiques</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>3.3 Le Green IT des traitements de masse et la transition numérique responsable</td>
+<td><code>4.3.d</code> Bonnes pratiques Green IT : éco-conception, mutualisation, cycle de vie des équipements ; <code>4.3.f</code> Stratégies de transition numérique responsable (cloud éthique, datacenters verts, réduction de l'empreinte carbone)</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 3 – Sécuriser les versements aux auteurs et rendre plus sobre le traitement des écoutes</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (analyse d'impact sur l'activité, nature des trois référentiels, architecture de confiance et Zero Trust, Green IT et sobriété : items 3.1 a-1, 3.2 a-1 et 3.3 a-1, en partie appliqués au cas, et une part des items 3.1 b) environ 2 points ; analyse des annexes et recommandations environ 10 points, soit environ 83 %. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<hr />
+<h3 id="31--lanalyse-dimpact-dune-erreur-de-répartition-et-les-référentiels-4-points">3.1 – L'analyse d'impact d'une erreur de répartition et les référentiels (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.1 – Identifier, analyser et gérer les risques liés aux systèmes d'information : <code>4.1.c</code> « Méthodes d'analyse d'impact sur les processus, la continuité de service et les états financiers » ; <code>4.1.d</code> « Référentiels et cadres réglementaires : RGPD, NEP, ISO 27001, etc. ». Limites : l'analyse identifie les processus, les échéances et les postes exposés, sans écriture, sans règle comptable, sans audit légal et sans chiffrage au-delà des montants de l'annexe (la quantification des impacts sur les comptes relève de l'UE 4) ; référentiels en principe, sans démarche de reconnaissance formelle d'une norme ; aucune analyse juridique du RGPD ; aucun droit de la propriété intellectuelle (les règles de répartition sont des faits donnés).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.1 (origine de la note, scénario, remarques du directeur administratif et financier, référentiels évoqués, échelle d'impact), annexe 3.4 (ISO/IEC 27001:2022, ISO 22301:2019, RGPD) et annexe 1.1 (quatre répartitions par an, 220 M€ de droits perçus, frais de gestion d'environ 22 M€, 15 M€ de droits en attente, assemblée générale, conseil d'administration, application de gestion des droits de 2003 et ses deux développeurs).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Analyse d'impact sur l'activité définie (conséquences d'une interruption ou d'une dégradation d'un processus, appréciées sur plusieurs axes et dans le temps, avec une échelle, pour hiérarchiser les processus et fixer les mesures de continuité) et appliquée : ici, une atteinte à l'intégrité des données de répartition, et non une panne</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Axe des processus évalué au niveau 4 et justifié (environ 12 000 auteurs touchés, plus de 10 000 ; processus de répartition, de versement, d'information des auteurs et de relation avec eux touchés ; conseil d'administration saisi)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Axe de la continuité de service évalué au niveau 4 et justifié (répartition de juin fausse, répartition de septembre retardée d'environ trois semaines ; état du calcul non conservé, deux seuls développeurs)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Axe des états financiers évalué au niveau 3 et justifié (environ 4 M€ mal attribués, perte estimée à 0,5 M€ ; avance de trésorerie, dettes par auteur faussées, situation au 30 juin et comptes 2028, coût de la correction supporté par les frais de gestion), sans écriture ni règle comptable</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-5</td>
+<td>Conclusion : niveau 4, critique, le plus élevé des trois axes ; la répartition est un processus critique ; mesures de prévention, de détection avant le versement et de reprise qui en découlent</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>ISO/IEC 27001:2022 : norme d'exigences d'un système de management de la sécurité de l'information ; apport (le risque d'intégrité traité dans une démarche d'appréciation et de traitement des risques, mesures de l'annexe A) et une mesure appliquée (validation à deux des paramètres, séparation des tâches, traçabilité des changements)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>ISO 22301:2019 : norme d'exigences d'un système de management de la continuité d'activité ; apport (analyse d'impact, stratégies et plans de continuité, exercices) et une mesure appliquée (conserver l'état de chaque répartition pour pouvoir la recalculer, procédure de répartition corrective exercée)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-3</td>
+<td>RGPD : règlement européen, qui s'impose ; apport (données des auteurs protégées par des mesures de sécurité appropriées, dont leur intégrité ; registre des violations, notification si risque) et une mesure appliquée (délégué à la protection des données associé, relevés rectifiés et auteurs informés) ; combinaison des trois référentiels</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.1 a) – L'analyse d'impact du scénario redouté</em></p>
+<p>L'<strong>analyse d'impact sur l'activité</strong> (BIA) identifie les processus de l'organisation et apprécie, pour chacun, les conséquences de son interruption ou de sa dégradation, sur plusieurs axes (activité et clients, continuité, finances, conformité, image) et dans le temps, à l'aide d'une échelle partagée ; elle permet de désigner les processus critiques, de fixer les délais et les pertes de données admissibles et de choisir les mesures de continuité et de reprise (F12 § 4). Elle se distingue de l'analyse des risques, qui croise la probabilité et la gravité : ici, seule la gravité de l'impact est demandée. Le scénario de VOXARIANE n'est pas une panne mais une <strong>atteinte à l'intégrité</strong> des données de la répartition : les systèmes fonctionnent, mais ils produisent un résultat faux, versé et diffusé avant d'être découvert (a-1).</p>
+<p><strong>Les trois axes, évalués avec l'échelle de l'annexe 3.1 E</strong> :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Faits de l'annexe</th>
+<th>Niveau</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Processus et auteurs</strong> (a-2)</td>
+<td>environ 3 000 auteurs trop payés et 9 000 lésés, soit environ 12 000 auteurs, plus de 10 000 et deux sur cinq des 30 000 auteurs payés ; relevés faux mis en ligne et envoyés ; processus touchés : calcul de la répartition (documentation et répartitions, DSI), versement (direction administrative et financière, progiciel de gestion financière), information des auteurs (portail, relevés), relation avec les auteurs (appels en plus des quelque 400 habituels par semaine), retenue des trop-perçus sur les répartitions suivantes ; conseil d'administration nécessairement saisi, confiance des associés atteinte</td>
+<td><strong>4 – critique</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Continuité de service</strong> (a-3)</td>
+<td>répartition de juin fausse ; l'état des données et des paramètres au jour du calcul n'est pas conservé, il faut six semaines pour le reconstituer ; la correction ne peut venir qu'avec la répartition de septembre, elle-même retardée d'environ trois semaines ; tout repose sur les deux développeurs de l'application de 2003, mobilisés à la fois par le recalcul et par la préparation de septembre : deux répartitions successives sont touchées</td>
+<td><strong>4 – critique</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>États financiers</strong> (a-4)</td>
+<td>environ 4 M€ mal attribués, entre 1 et 5 M€, sur environ 50 M€ répartis, soit moins d'un dixième ; perte estimée à environ 0,5 M€, entre 0,1 et 1 M€ ; le total des dettes envers les auteurs ne change pas, mais leur détail par auteur est faux ; payer les lésés sans attendre suppose d'avancer environ 4 M€ sur la trésorerie, près d'un cinquième des frais de gestion annuels, avant de récupérer lentement les trop-perçus ; la perte et le coût de la correction (recalcul, appels, relevés refaits) pèsent sur le fonctionnement financé par les frais de gestion, à rebours de l'objectif de 8 % ; échéances touchées : situation au 30 juin présentée au conseil d'administration en septembre, comptes de l'exercice 2028 arrêtés au printemps 2029, dans lesquels les sommes à récupérer et la perte devront être traitées, sans que la règle applicable soit à exposer ici</td>
+<td><strong>3 – grave</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conclusion</strong> (a-5) : le niveau d'impact du scénario est le plus élevé des trois, soit <strong>4, critique</strong>. La répartition est donc un <strong>processus critique</strong> au sens de l'échelle du comité de direction, et le scénario révèle trois faiblesses à traiter :</p>
+<ul>
+<li><strong>prévention</strong> : aucun paramètre ne devrait être utilisé sans avoir été relu et validé par la direction de la documentation et des répartitions, qui connaît les règles votées, distincte du développeur qui le saisit ;</li>
+<li><strong>détection avant le versement</strong> : une comparaison automatique de chaque répartition avec la précédente (écarts de montant par auteur et par source au-delà d'un seuil) aurait signalé des montants dix fois supérieurs à l'habitude avant le 15 juin, au lieu de trois semaines après ; le quasi-incident du 14 mars montre que la détection repose aujourd'hui sur le hasard ;</li>
+<li><strong>reprise</strong> : conserver, pour chaque répartition, les données et les paramètres utilisés, afin de pouvoir la recalculer en quelques jours, et ne plus dépendre de deux personnes. Le temps aggrave l'impact : plus la découverte est tardive, plus les relevés circulent, plus les sommes versées en trop sont dépensées et difficiles à récupérer.</li>
+</ul>
+<p><em>3.1 b) – L'apport des trois référentiels</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référentiel</th>
+<th>Nature</th>
+<th>Apport à la maîtrise du risque</th>
+<th>Mesure à laquelle il conduit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>ISO/IEC 27001:2022</strong> (b-1)</td>
+<td>norme internationale d'exigences, d'application volontaire, pour un système de management de la sécurité de l'information</td>
+<td>traiter l'erreur de répartition comme un risque d'<strong>intégrité</strong> de l'information, dans une démarche continue d'appréciation et de traitement des risques, approuvée par la direction ; s'appuyer sur les mesures de l'annexe A (organisationnelles, liées aux personnes, physiques et technologiques), par exemple la séparation des tâches, la maîtrise des changements et la journalisation</td>
+<td>paramètres saisis par une personne et validés par une autre, de la direction de la documentation et des répartitions ; chaque changement tracé (qui, quand, quelle valeur) ; comparaison automatique avec la répartition précédente avant tout versement</td>
+</tr>
+<tr class="even">
+<td><strong>ISO 22301:2019</strong> (b-2)</td>
+<td>norme internationale d'exigences, d'application volontaire, pour un système de management de la continuité d'activité</td>
+<td>partir de l'analyse d'impact pour désigner la répartition comme activité prioritaire, fixer le délai admissible pour corriger une répartition fausse et la perte de données admissible, prévoir les moyens de reprise et les éprouver par des exercices</td>
+<td>conservation de l'état de chaque répartition (données et paramètres) ; procédure écrite de répartition corrective, avec un délai cible ; au moins deux personnes capables de recalculer ; exercice annuel de recalcul d'une répartition passée</td>
+</tr>
+<tr class="odd">
+<td><strong>RGPD</strong> (b-3)</td>
+<td>règlement européen, applicable directement depuis le 25/05/2018 : une obligation, et non un choix</td>
+<td>les montants dus à chaque auteur, ses relevés et ses coordonnées bancaires sont des données personnelles, protégées par des mesures de sécurité appropriées, qui couvrent aussi leur intégrité ; un incident qui les touche est documenté dans le registre des violations et notifié à l'autorité de contrôle dans les 72 heures s'il présente un risque pour les personnes (annexe 3.4)</td>
+<td>délégué à la protection des données associé dès la découverte, qui apprécie avec la direction les suites à donner ; relevés rectifiés et auteurs informés de l'erreur et de sa correction</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Combinaison</strong> (b-3) : le RGPD est une obligation qui fixe un résultat (des données des auteurs protégées) sans dire comment l'atteindre ; ISO/IEC 27001:2022 fournit le cadre de management des risques de sécurité dans lequel inscrire ce risque et ses mesures ; ISO 22301:2019 y ajoute la préparation à l'incident et la reprise. Les deux normes s'articulent (même logique de système de management, d'amélioration continue et d'engagement de la direction) ; VOXARIANE peut s'en inspirer sans chercher à les faire reconnaître formellement. Aucune ne règle à elle seule le problème : ce sont des normes et un texte, non des solutions.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Niveau 3 pour la continuité si le candidat retient que la répartition de septembre pourrait être versée à temps sans la correction, à condition de le justifier ; le niveau du scénario reste 4.</li>
+<li>Prise en compte, dans l'axe des états financiers, de l'avance de 4 M€ comme montant exposé : niveau 3 maintenu, puisque l'avance porte sur les mêmes 4 M€.</li>
+<li>Présentation de l'analyse d'impact dans le temps (le jour du versement, à la découverte, à la répartition de septembre, à l'arrêté des comptes 2028).</li>
+<li>Autre référentiel juste, cité correctement et appliqué, à la place de l'un des trois si les deux autres sont traités (méthode d'analyse des risques, référentiel de gouvernance du SI).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Analyse d'impact confondue avec l'analyse des risques</em> (probabilité × gravité) ou <em>réduite à une panne</em>, sans voir que le scénario touche l'intégrité des données (<code>JUR-T01</code>).</li>
+<li><em>Échelle non appliquée</em>, niveaux affirmés sans faits de l'annexe, ou niveaux des trois axes additionnés au lieu de retenir le plus élevé (<code>JUR-T08</code>).</li>
+<li><em>Écritures, règles comptables ou chiffrage d'une dépréciation</em> exposés — non attendus ; <em>glissement vers l'audit légal</em> (<code>ET-34</code>).</li>
+<li><em>Norme, référentiel et solution confondus</em> : « installer ISO 27001 », RGPD présenté comme une norme volontaire, ou démarche de reconnaissance formelle décrite (<code>JUR-S06</code>, <code>ET-01</code>).</li>
+<li><em>Analyse juridique du RGPD</em> ou <em>référentiels cités sans mesure appliquée au scénario</em> (<code>JUR-T01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Analyse d'impact sur l'activité, continuité</td>
+<td>BIA, processus critique, reprise, exercices</td>
+<td>F12 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Impact des risques SI sur les états financiers</td>
+<td>postes exposés, échéances, sans calcul comptable</td>
+<td>F10 § 0 et § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Séparation des tâches et traçabilité</td>
+<td>saisie et validation distinctes, journal des changements</td>
+<td>F10 § 3.1 et § 3.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ISO/IEC 27001:2022</td>
+<td>SMSI, appréciation et traitement des risques, 93 mesures</td>
+<td><code>iso_27001_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>ISO 22301:2019</td>
+<td>système de management de la continuité d'activité</td>
+<td><code>iso_22301_2019</code> ; F12 § 4</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>sécurité des données, violation de données, registre, notification en 72 heures</td>
+<td><code>rgpd</code> ; F15 § 6</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="32--larchitecture-de-confiance-du-portail-des-membres-et-la-gouvernance-des-systèmes-critiques-4-points">3.2 – L'architecture de confiance du portail des membres et la gouvernance des systèmes critiques (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.2 – Concevoir, mettre en œuvre et contrôler une politique de sécurité des systèmes d'information : <code>4.2.c</code> « Notions d'architecture de confiance (authentification, chiffrement, segmentation) » ; <code>4.2.e</code> « Rôles et responsabilités des acteurs dans la gouvernance des systèmes critiques ». Limites : aucune mise en œuvre technique, aucun paramétrage d'équipement, aucun essai technique de sécurité ; aucune démarche de reconnaissance formelle d'une norme ; aucune analyse juridique des contrats des prestataires ; NIS 2 n'est pas un thème ; pouvoirs des instances donnés comme des faits ; aucun droit du travail.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.2 (détournements de 2027, constats de la DSI, responsabilités, demande de la directrice générale), annexe 3.4 (RGPD) et annexe 1.1 (portail des membres et application mobile, application de gestion des droits, progiciel de gestion financière, hébergeur en nuage, QUERVANT Numérique, organigramme : Mme Sophie BRESSOLIAC, Mme Camille ORVENNES, M. Pascal TRÉMOUVILLE, M. Julien CASTELBRUNE, comité de direction, conseil d'administration).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Architecture de confiance définie (aucune confiance implicite ; chaque accès authentifié, autorisé selon le moindre privilège et tracé ; données protégées ; zones cloisonnées) ; Zero Trust présenté comme un cadre et non comme un produit ; appliquée à la chaîne des versements</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Authentification : authentification multifacteur pour les auteurs, adaptée aux auteurs âgés et aux téléphones ; vérification renforcée et confirmation hors du portail pour tout changement de coordonnées bancaires, information de l'auteur, prise en compte différée et contrôle des changements avant une répartition ; authentification multifacteur des salariés</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Chiffrement : coordonnées bancaires chiffrées dans l'application de 2003 et dans le fichier des montants à verser, échanges chiffrés, clés gérées à part, affichage masqué ; accès aux coordonnées réservé à ceux qui en ont besoin</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Segmentation : portail exposé séparé des applications internes, flux limités au nécessaire, plus d'accès direct à la base de 2003 ; comptes d'administration nominatifs, protégés et tracés, mots de passe changés, accès de QUERVANT Numérique nominatif et limité dans le temps</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Propriétaires désignés et justifiés : moteur de répartition (directrice de la documentation et des répartitions), portail (directrice des relations avec les auteurs), progiciel (directeur administratif et financier), avec leurs responsabilités et un responsable technique à la DSI</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Responsable de la sécurité : rôle (politique, risques, incidents, contrôle) et rattachement hors de la DSI, justifié (indépendance vis-à-vis de l'exploitation, transversalité) ; temps plein sur la sécurité</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-3</td>
+<td>Direction générale et comité de direction (approbation, arbitrage, suivi des risques des systèmes critiques, information du conseil d'administration) ; responsable de la DSI (mise en œuvre, exploitation) ou délégué à la protection des données (conseil, registre des violations)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-4</td>
+<td>Prestataires (hébergeur en nuage, QUERVANT Numérique) : surveillance, notification des incidents, accès aux données, accès nominatifs et temporaires, sous le contrôle de VOXARIANE, exigences inscrites dans les contrats sans analyse juridique</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.2 a) – L'architecture de confiance du portail des membres et des versements</em></p>
+<p>Une <strong>architecture de confiance</strong> organise le système d'information pour qu'aucune confiance ne soit accordée par défaut, ni à un utilisateur, ni à un terminal, ni à une application, même interne : chaque accès est <strong>authentifié</strong>, <strong>autorisé</strong> selon le moindre privilège et <strong>tracé</strong> ; les données sensibles sont <strong>chiffrées</strong> ; le SI est découpé en <strong>zones</strong> dont les échanges sont limités au nécessaire, pour qu'une compromission ne se propage pas (F12 § 3). Le <strong>Zero Trust</strong> (« ne jamais faire confiance, toujours vérifier ») en est le cadre de référence : c'est un modèle d'architecture, mis en œuvre progressivement, et <strong>non un produit</strong> que l'on achète (a-1). À VOXARIANE, la confiance repose aujourd'hui sur un seul mot de passe et sur un réseau unique : un tiers qui l'obtient change les coordonnées bancaires, et une compromission du portail ouvrirait la base de 2003. Les trois volets portent sur toute la chaîne des versements : portail et application mobile, application de gestion des droits, fichier des montants à verser, progiciel de gestion financière.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Volet</th>
+<th>Constats de l'annexe 3.2</th>
+<th>Mesures proposées</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Authentification</strong> (a-2)</td>
+<td>trois détournements en 2027 (5 000 €, 12 000 € et 8 000 €), par hameçonnage ou mot de passe réutilisé ; identifiant et mot de passe seulement ; même connexion pour lire un relevé et changer de coordonnées bancaires ; 1 500 changements par an, dont 60 % juste avant une répartition, jamais confirmés ; salariés authentifiés par mot de passe seulement</td>
+<td><strong>authentification multifacteur</strong> (au moins deux facteurs de nature différente) pour tous les auteurs, avec des moyens adaptés à ceux qui sont âgés ou peu équipés (code reçu par message, application sur le téléphone, et une solution de secours par le service des auteurs), pour que le portail reste utilisable ; pour tout <strong>changement de coordonnées bancaires</strong>, une nouvelle vérification au moment du changement, un message envoyé à l'auteur sur ses coordonnées connues et sur l'adresse précédente, une prise en compte différée de quelques jours, et un contrôle par la direction des relations avec les auteurs des changements faits dans les deux semaines qui précèdent une répartition ou depuis un lieu inhabituel ; sensibilisation des auteurs à l'hameçonnage ; authentification multifacteur pour les salariés qui accèdent à l'application de 2003 et au progiciel</td>
+</tr>
+<tr class="even">
+<td><strong>Chiffrement</strong> (a-3)</td>
+<td>coordonnées bancaires stockées en clair dans l'application de 2003, lisibles par trois directions ; fichier des montants à verser déposé dans un dossier partagé, puis importé à la main</td>
+<td>coordonnées bancaires <strong>chiffrées</strong> là où elles sont stockées (application de 2003, progiciel) et dans le fichier des montants à verser, qui ne transite plus par un dossier partagé ; échanges chiffrés entre le portail, l'application et le progiciel ; clés de chiffrement gérées à part, hors de portée des utilisateurs de l'application ; coordonnées affichées masquées, en entier pour les seules personnes qui en ont besoin (protection dès la conception, RGPD en principe, annexe 3.4)</td>
+</tr>
+<tr class="odd">
+<td><strong>Segmentation</strong> (a-4)</td>
+<td>portail accessible depuis Internet, application, progiciel et postes sur un même réseau ; accès direct du serveur du portail à la base de 2003 ; trois comptes d'administration partagés par 12 personnes, mots de passe inchangés depuis 2026, utilisés aussi par QUERVANT Numérique sans date de fin ; actions non imputables</td>
+<td><strong>zones</strong> distinctes, en principe et sans paramétrage : le portail exposé à Internet, l'application de gestion des droits, le progiciel de gestion financière, les postes des salariés ; seuls les échanges nécessaires sont permis entre elles (le portail transmet les demandes à l'application, mais n'accède plus directement à sa base) ; <strong>comptes d'administration nominatifs</strong>, avec authentification multifacteur, tracés et revus, mots de passe des comptes partagés changés aussitôt ; accès de QUERVANT Numérique nominatif, limité à ce qu'elle doit étudier, de préférence sur une copie des données, et fermé à une date fixée</td>
+</tr>
+</tbody>
+</table>
+<p>Ces mesures répondent à la demande de la directrice générale : un mot de passe volé ne suffit plus pour détourner un versement, mais la sécurité renforcée porte d'abord sur les opérations sensibles (le changement de coordonnées bancaires), pas sur la simple consultation d'un relevé, et des moyens adaptés sont prévus pour les auteurs âgés. Les trois détournements sont aussi des violations de données (accès non autorisé aux données d'auteurs) : ils auraient dû être portés à la connaissance du délégué à la protection des données, consignés dans le registre des violations et appréciés en vue d'une notification à l'autorité de contrôle (annexe 3.4, en principe).</p>
+<p><em>3.2 b) – Les rôles et les responsabilités dans la gouvernance des systèmes critiques</em></p>
+<p><strong>Les propriétaires des trois systèmes critiques</strong> (b-1) : le propriétaire est le responsable métier qui répond du système devant la direction ; il s'appuie sur un responsable technique à la DSI.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Système critique</th>
+<th>Propriétaire proposé</th>
+<th>Responsabilités</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Moteur de répartition</td>
+<td><strong>Mme Sophie BRESSOLIAC, directrice de la documentation et des répartitions</strong></td>
+<td>elle connaît les règles votées par l'assemblée générale : elle valide chaque paramètre avant son usage (saisie par la DSI, validation par sa direction), approuve les contrôles avant le versement, décide avec la directrice générale d'une répartition corrective</td>
+</tr>
+<tr class="even">
+<td>Portail des membres et application mobile</td>
+<td><strong>Mme Camille ORVENNES, directrice des relations avec les auteurs</strong></td>
+<td>elle valide les évolutions et les règles de connexion, arbitre entre sécurité et facilité d'usage pour les auteurs, organise le contrôle des changements de coordonnées bancaires et l'information des auteurs</td>
+</tr>
+<tr class="odd">
+<td>Progiciel de gestion financière et versements</td>
+<td><strong>M. Pascal TRÉMOUVILLE, directeur administratif et financier</strong></td>
+<td>il valide le fichier des montants à verser avant son import, s'assure que les changements de coordonnées bancaires ont été contrôlés et que la personne qui prépare un versement n'est pas celle qui le valide</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quatre autres acteurs</strong> (b-2 à b-4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Acteur</th>
+<th>Rôle</th>
+<th>Responsabilités appliquées aux systèmes critiques</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Directrice générale et comité de direction</strong> (b-3)</td>
+<td>approuvent et arbitrent</td>
+<td>approuvent la politique de sécurité, la liste des systèmes critiques et leurs propriétaires ; fixent le niveau de risque accepté et donnent les moyens ; suivent chaque trimestre les risques, les incidents et les plans d'action des systèmes critiques, dans un comité de sécurité des versements présidé par vous ; la directrice générale informe le conseil d'administration des risques majeurs et des incidents</td>
+</tr>
+<tr class="even">
+<td><strong>Responsable de la sécurité des systèmes d'information</strong> (b-2)</td>
+<td>définit, conseille et contrôle</td>
+<td>rédige et fait vivre la politique de sécurité, tient la cartographie des risques des systèmes critiques, vérifie l'application des mesures (comptes d'administration, changements de coordonnées bancaires, accès des prestataires), pilote la gestion des incidents et la sensibilisation des salariés et des auteurs ; elle n'administre plus le réseau</td>
+</tr>
+<tr class="odd">
+<td><strong>Responsable de la DSI et ses équipes</strong> (b-3)</td>
+<td>mettent en œuvre et exploitent</td>
+<td>responsable technique de chaque système critique ; mise en œuvre de l'authentification, du chiffrement et des zones ; saisie des paramètres de répartition et conservation de l'état de chaque répartition ; gestion nominative des comptes d'administration ; relation technique avec les prestataires</td>
+</tr>
+<tr class="even">
+<td><strong>Prestataires : l'hébergeur en nuage et QUERVANT Numérique</strong> (b-4)</td>
+<td>agissent selon des engagements définis</td>
+<td>l'hébergeur surveille les traitements de masse, prévient VOXARIANE de tout incident dans un délai fixé, limite et trace l'accès aux données ; QUERVANT Numérique n'utilise que des accès nominatifs, limités dans le temps et à son besoin, et respecte la politique de sécurité ; ces exigences sont inscrites dans leurs contrats et suivies par la DSI et la responsable de la sécurité, sans analyse juridique ; VOXARIANE reste responsable de ses données</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le rattachement de la responsable de la sécurité</strong> (b-2) : Mme LESCAVIN est rattachée au responsable de la DSI, qui exploite les systèmes qu'elle doit contrôler, et elle consacre la moitié de son temps à administrer le réseau : elle est à la fois juge et partie, et la sécurité n'a jamais été présentée au comité de direction. Il est proposé de la rattacher <strong>hors de la DSI</strong>, à la directrice générale, avec une présentation au comité de direction au moins chaque trimestre et un poste à temps plein sur la sécurité : les systèmes critiques relèvent de trois directions métiers, de la DSI et de deux prestataires, et seule une responsable indépendante de l'exploitation, placée près de la direction, peut les faire travailler ensemble et signaler un risque sans conflit d'intérêts (F12 § 1).</p>
+<p>Le <strong>délégué à la protection des données</strong>, juriste au secrétariat général, est aussi un acteur : il conseille sur la protection des données des auteurs, est informé de tout incident qui les touche, tient le registre des violations et prépare, s'il y a lieu, la notification à l'autorité de contrôle. Il ne se confond pas avec la responsable de la sécurité.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Rattachement de la responsable de la sécurité au directeur (à la directrice) de la transformation numérique et des données, à côté du responsable de la DSI et non sous son autorité, avec un accès direct au comité de direction : accepté si l'indépendance vis-à-vis de l'exploitation est justifiée.</li>
+<li>Architecture présentée sous la forme d'un schéma commenté des zones et des échanges, si les trois volets sont justifiés par les constats.</li>
+<li>Autres mesures justes : coordonnées bancaires d'un nouvel auteur vérifiées par un justificatif ; alerte sur les connexions inhabituelles ; revue semestrielle des droits d'accès des salariés ; authentification sans mot de passe pour les auteurs.</li>
+<li>Propriétaire du portail confié à la direction de la transformation numérique et des données, si la responsabilité métier de la direction des relations avec les auteurs est maintenue pour les règles d'usage ; tableau sous forme de matrice des responsabilités (qui réalise, qui approuve, qui est consulté, qui est informé).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Zero Trust présenté comme un produit</em> ou une solution à acheter (<code>JUR-S03</code>, <code>ET-04</code>).</li>
+<li><em>Authentification multifacteur confondue avec un mot de passe complexe</em>, ou identification, authentification et autorisation confondues (<code>ET-28</code>).</li>
+<li><em>Mesures techniques détaillées</em> (paramétrage d'équipements, produits nommés) — non attendues (<code>JUR-T12</code>) ; <em>mesures sans lien avec les constats</em> (<code>JUR-T08</code>).</li>
+<li><em>Segmentation réseau confondue avec la séparation des droits dans une application</em> (<code>ET-14</code>).</li>
+<li><em>Responsable de la sécurité présentée comme une technicienne subordonnée au DSI</em> (<code>ET-15</code>) ; <em>délégué à la protection des données confondu avec elle</em> (<code>ET-29</code>).</li>
+<li><em>Rôles génériques</em> (« la direction est responsable ») sans propriétaire désigné pour chaque système (<code>JUR-T01</code>) ; <em>analyse juridique des contrats des prestataires</em> — hors sujet.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Architecture de confiance, Zero Trust, IAM et MFA, micro-segmentation</td>
+<td>principes, mesures, comptes à privilèges</td>
+<td>F12 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Fraude aux coordonnées bancaires</td>
+<td>changement frauduleux, contre-appel</td>
+<td>F12 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Acteurs de la sécurité</td>
+<td>direction, responsable de la sécurité, délégué à la protection des données, DSI, prestataires</td>
+<td>F12 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Séparation des tâches</td>
+<td>préparation et validation des versements</td>
+<td>F10 § 3.1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>sécurité des données, protection dès la conception, violation de données</td>
+<td><code>rgpd</code> ; F15 § 1, § 4 et § 6</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="33--le-green-it-des-traitements-de-masse-et-la-transition-numérique-responsable-4-points">3.3 – Le Green IT des traitements de masse et la transition numérique responsable (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.3 – Intégrer les enjeux de durabilité et de sobriété numérique dans le management des SI : <code>4.3.d</code> « Bonnes pratiques Green IT : éco-conception, mutualisation, cycle de vie des équipements » ; <code>4.3.f</code> « Stratégies de transition numérique responsable (cloud éthique, datacenters verts, réduction de l'empreinte carbone) ». Limites : aucun calcul d'empreinte, aucun chiffre de l'étude de l'ADEME et de l'Arcep, aucun cadre de durabilité appliqué à VOXARIANE ; aucune question de souveraineté ; aucun choix de prestataire ; aucune expertise des infrastructures ; aucune durée de conservation à fixer pour les données des auteurs.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.3 (note du responsable de la DSI), annexe 3.4 (RGESN, loi REEN) et annexe 1.1 (quatrième objectif de « Cap Écoute 2031 », versement trois mois après l'écoute, 6 milliards de lignes d'écoute en 2027, moteur d'identification exécuté chez un hébergeur en nuage, portail et application mobile, salle informatique du siège).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Green IT et sobriété numérique distingués et appliqués au cas ; bonne pratique d'écoconception des traitements de masse : suppression du retraitement complet de l'historique (près de 30 milliards de lignes avant chaque répartition) : seules les lignes encore non identifiées sont rapprochées des œuvres nouvelles, les résultats acquis étant gardés</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Écoconception du portail : page allégée (vidéo et animations supprimées, graphiques calculés une fois par répartition), utilisable sur des téléphones anciens, RGESN</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Mutualisation des serveurs du siège : extinction de la dizaine de serveurs inutiles, regroupement des autres sur moins de machines par la virtualisation, climatisation réduite</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Cycle de vie des postes : renouvellement selon l'état, durée portée à cinq ans (environ 80 achats par an ramenés à environ 50), réemploi et reconditionnement tracés, critères d'achat</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Stratégie qui répond à l'avis du responsable de la DSI : la sobriété d'abord (traitements incrémentaux avant le rythme hebdomadaire, copies réduites, archivage des fichiers anciens distinct du stockage courant), avant de déplacer ou d'accroître la puissance</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Hébergement : région à l'électricité moins carbonée, mesures de consommation et d'émissions exigées de l'hébergeur, première mesure de référence, trajectoire jusqu'en 2031, intégration à la gouvernance du SI et à « Cap Écoute 2031 »</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-3</td>
+<td>Trois limites (empreinte déplacée et non mesurée, effet rebond du rythme hebdomadaire, électricité moins carbonée sans effet sur la fabrication des équipements ni sur les volumes, dépendance aux déclarations de l'hébergeur)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-4</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe), reliés à la stratégie</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.3 a) – Quatre bonnes pratiques Green IT</em></p>
+<p>Le <strong>Green IT</strong> réduit l'empreinte environnementale du système d'information lui-même — équipements, centres de données, logiciels et usages — en le concevant, en l'achetant, en l'utilisant et en le faisant durer de façon plus économe ; la <strong>sobriété numérique</strong> questionne d'abord le besoin : renoncer à ce qui n'est pas utile, dimensionner les usages au juste besoin, avant de chercher l'efficacité (F14 § 3). La sobriété ne se réduit pas à économiser l'énergie : recalculer chaque trimestre des milliards de lignes qui ne changent pas, garder quatre copies de fichiers que personne n'ouvre ou lancer une vidéo à chaque connexion sont d'abord des usages inutiles (a-1).</p>
+<ol type="1">
+<li><strong>Écoconcevoir les traitements de masse</strong> (a-1) : chaque mois, le moteur traite les lignes du mois (environ 0,5 milliard) ; mais avant chaque répartition, il retraite près de 30 milliards de lignes, dont environ 1,5 milliard de nouvelles du trimestre, soit une ligne nouvelle sur vingt, et recalcule des lignes déjà identifiées qui ne changent pas. Il faut le transformer en <strong>traitement incrémental</strong> : supprimer le retraitement complet de l'historique, garder les résultats déjà acquis et ne plus rapprocher des œuvres déclarées depuis le traitement précédent que les lignes encore non identifiées. C'est la condition pour passer à un rythme hebdomadaire sans multiplier par environ treize les calculs.</li>
+<li><strong>Écoconcevoir le portail des membres</strong> (a-2) : la page d'accueil pèse environ 10 Mo, lance une vidéo et affiche des graphiques animés recalculés à chaque connexion, alors que la moitié des auteurs se connectent depuis leur téléphone. Il faut supprimer la vidéo lancée d'office et les animations, calculer les graphiques une fois par répartition au lieu de chaque connexion, alléger la page et la rendre utilisable sur des téléphones anciens, comme le prévoit le RGESN (annexe 3.4). Le gain est double : moins de données transférées et de calculs, et un portail plus accessible aux auteurs âgés ou peu équipés.</li>
+<li><strong>Mutualiser les serveurs du siège</strong> (a-3) : 40 serveurs allumés jour et nuit, utilisés à environ 10 % de leur capacité, dont une dizaine sans application utilisée. Il faut éteindre puis retirer les serveurs inutiles, regrouper les applications restantes sur un petit nombre de machines par la virtualisation, ce qui réduit aussi les besoins de climatisation d'une salle refroidie toute l'année, puis décider de l'avenir de la salle avec la stratégie d'hébergement.</li>
+<li><strong>Allonger le cycle de vie des postes de travail</strong> (a-4) : 240 postes renouvelés tous les trois ans, par lots entiers, quel que soit leur état, soit environ 80 achats par an. Renouveler selon l'état et viser cinq ans ramènerait les achats à environ 50 par an, soit environ 40 % de moins ; c'est le premier levier, car la fabrication pèse le plus dans l'empreinte des équipements. Les postes sortis sont réemployés en interne ou reconditionnés par une filière qui en rend compte, et non cédés sans suivi ; les nouveaux postes sont choisis aussi sur leur durée de vie, leur réparabilité et leur reprise. La loi REEN, en principe, va dans ce sens (limitation du renouvellement des terminaux).</li>
+</ol>
+<p><em>3.3 b) – La stratégie de transition numérique responsable de l'hébergement des calculs</em></p>
+<p><strong>Réponse à l'avis du responsable de la DSI</strong> (b-1) : déplacer les traitements vers une région à l'électricité moins carbonée est utile, mais louer davantage de puissance pour garder un recalcul complet chaque semaine multiplierait les retraitements par environ treize (treize semaines par trimestre) : le gain de la région serait effacé par la hausse des volumes. « Le reste » n'est pas secondaire, il vient en premier. La stratégie suit l'ordre de la sobriété : réduire le besoin, puis l'héberger mieux, puis mesurer.</p>
+<p><strong>La stratégie</strong> :</p>
+<ol type="1">
+<li><em>Réduire les calculs avant d'accélérer le rythme</em> (b-1) : traitement incrémental mis en service avant le passage au rythme hebdomadaire, qui en devient la condition ; la puissance louée n'est augmentée que si une mesure le justifie.</li>
+<li><em>Réduire les données stockées</em> (b-1) : une seule copie de travail des fichiers bruts et une sauvegarde, au lieu de quatre copies, dont une sur les disques d'une équipe ; les fichiers des années anciennes, presque jamais ouverts, sont <strong>archivés</strong>, c'est-à-dire conservés à part, sur un support moins consommateur, sans être accessibles immédiatement : l'archivage n'est pas le stockage courant. Les durées de conservation sont fixées par les directions concernées avec le délégué à la protection des données, sans être décidées par la DSI seule.</li>
+<li><em>Choisir la région la moins carbonée</em> (b-2) parmi les trois proposées, toutes dans l'Union européenne, et y planifier les traitements, sans changer d'hébergeur.</li>
+<li><em>Exiger la transparence</em> (b-2) : demander à l'hébergeur des données de consommation et d'émissions propres aux traitements de VOXARIANE, et en faire une condition du renouvellement de son contrat ; établir en 2028 une première mesure de l'empreinte du numérique de VOXARIANE, qui servira de référence.</li>
+<li><em>Piloter et intégrer</em> (b-2) : une trajectoire jusqu'en 2031, au service du quatrième objectif de « Cap Écoute 2031 », suivie par le comité de direction avec les autres objectifs du plan ; la sobriété est une exigence de tout projet (moteur d'identification, portail unique) et non un ajout.</li>
+</ol>
+<p><strong>Trois limites</strong> (b-3) :</p>
+<ul>
+<li><em>Une empreinte déplacée et mal connue</em> : l'hébergeur ne fournit aucun chiffre propre à VOXARIANE ; sans mesure, le gain annoncé d'une région moins carbonée ne peut pas être vérifié, et l'empreinte des serveurs de l'hébergeur reste celle de VOXARIANE, même comptée ailleurs.</li>
+<li><em>L'effet rebond</em> : un traitement plus efficace et plus rapide pousse à traiter plus souvent ; le rythme hebdomadaire voulu par « Cap Écoute 2031 » et la hausse des lignes d'écoute (6 milliards en 2027) peuvent annuler les gains.</li>
+<li><em>Une électricité moins carbonée ne règle pas tout</em> : elle réduit les émissions liées à l'électricité, mais pas la fabrication des équipements, ni les volumes de données, ni l'empreinte des postes et des téléphones des auteurs ; et la stratégie dépend des engagements de l'hébergeur, que VOXARIANE ne maîtrise pas.</li>
+</ul>
+<p><strong>Deux indicateurs de suivi</strong> (b-4), à retenir parmi les suivants :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lignes traitées par ligne nouvelle</td>
+<td>nombre de lignes traitées par le moteur d'identification / nombre de lignes nouvelles reçues sur la période</td>
+<td>journaux de traitement du moteur et relevés de l'hébergeur</td>
+<td>à chaque traitement, consolidé chaque trimestre</td>
+<td>divisé par au moins quatre d'ici la fin de 2029 (moins de 5, contre environ 20 aujourd'hui), seules les lignes nouvelles et les lignes encore non identifiées étant traitées</td>
+<td>environnement</td>
+</tr>
+<tr class="even">
+<td>Volume des fichiers des déclarations sur stockage immédiatement accessible</td>
+<td>somme des volumes, copies comprises, des fichiers bruts conservés sur un stockage immédiatement accessible</td>
+<td>relevés de stockage de l'hébergeur et de la salle du siège</td>
+<td>trimestrielle</td>
+<td>moins de 400 To à la fin de 2029, contre environ 800 To</td>
+<td>environnement</td>
+</tr>
+<tr class="odd">
+<td>Émissions des traitements de masse par milliard de lignes nouvelles</td>
+<td>émissions de gaz à effet de serre des traitements, en tonnes équivalent CO2 / nombre de milliards de lignes nouvelles traitées</td>
+<td>données d'émissions fournies par l'hébergeur</td>
+<td>trimestrielle</td>
+<td>première mesure dès que l'hébergeur fournit ses données, au plus tard en 2029, puis baisse de moitié en 2031 par rapport à cette référence</td>
+<td>environnement</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres bonnes pratiques justes pour l'un des quatre thèmes : extinction programmée des serveurs de test la nuit ; cession des postes à une entreprise de réemploi ou à une association ; mesure de la page du portail par l'EcoIndex, sans indicateur détaillé.</li>
+<li>Durée cible des postes de quatre à six ans, si l'effet sur les achats est expliqué.</li>
+<li>Recommandation d'attendre la première mesure avant de changer de région, si la sobriété des traitements est engagée aussitôt.</li>
+<li>Autres limites justes : coût et délai de la transformation du moteur, qui concurrencent la refonte de la répartition ; données de l'hébergeur non vérifiables.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Sobriété confondue avec l'économie d'énergie</em>, ou Green IT et sobriété confondus (<code>ET-12</code>).</li>
+<li><em>Empreinte réduite à l'électricité</em> : changer de région présenté comme suffisant, sans la fabrication des équipements ni les volumes (<code>ET-38</code>).</li>
+<li><em>« Le cloud est vert »</em> : hébergement présenté comme sans empreinte, effet rebond ignoré ; <em>stockage et archivage confondus</em>.</li>
+<li><em>Chiffres de l'empreinte du numérique cités sans source datée</em>, ou <em>calcul d'empreinte</em> — non attendus.</li>
+<li><em>Indicateurs incomplets</em> (sans formule, source, fréquence, cible ou axe) ou génériques (<code>ET-18</code>).</li>
+<li><em>Durabilité traitée comme un ajout marginal</em>, hors des projets et de la gouvernance du SI (<code>JUR-T11</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Green IT et sobriété</td>
+<td>distinction et application, actions par domaine</td>
+<td>F14 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Empreinte du numérique</td>
+<td>fabrication des équipements, effet rebond</td>
+<td>F14 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Indicateurs</td>
+<td>volume stocké, durée de vie, émissions</td>
+<td>F14 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Cloud et centres de données</td>
+<td>mutualisation, localisation et mix électrique, empreinte déplacée, transparence</td>
+<td>F14 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGESN, version 2 (2024)</td>
+<td>écoconception des services numériques, usage sur des équipements anciens</td>
+<td><code>rgesn_2024</code> ; F14 § 2</td>
+<td>publié le 17/05/2024</td>
+</tr>
+<tr class="even">
+<td>Loi REEN</td>
+<td>limitation du renouvellement des terminaux, écoconception, centres de données</td>
+<td><code>loi_reen</code> ; F14 § 2</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

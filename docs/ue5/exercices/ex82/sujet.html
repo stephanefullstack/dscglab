@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aligner le système d'information sur « Cap Écoute 2031 » et conduire la refonte de la répartition : VOXARIANE, organisme de gestion collective des droits de 38 000 auteurs d'œuvres sonores : impact de l'IA générative et des registres distribués sur le modèle de la gestion collective et orientations du SI, relations entre la DSI et les métiers et maturité des processus, architecture cible et propositions fondées sur les registres distribués, méthode, planification et contrat de la refonte du moteur de répartition</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Aligner le système d'information sur « Cap Écoute 2031 » et conduire la refonte de la répartition</h1><p class="cas">VOXARIANE, organisme de gestion collective des droits de 38 000 auteurs d'œuvres sonores : impact de l'IA générative et des registres distribués sur le modèle de la gestion collective et orientations du SI, relations entre la DSI et les métiers et maturité des processus, architecture cible et propositions fondées sur les registres distribués, méthode, planification et contrat de la refonte du moteur de répartition</p><p><strong>DOSSIER 1 – ALIGNER LE SYSTÈME D'INFORMATION SUR « CAP ÉCOUTE 2031 » ET CONDUIRE LA REFONTE DE LA RÉPARTITION (14 points)</strong></p>
+<p>Durée conseillée : 1 h 03 (14 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 28, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en avril 2028. VOXARIANE est une société civile créée en 1998 à Ravelnay, une grande ville de l'Ouest. Organisme de gestion collective, elle gère les droits de 38 000 auteurs d'œuvres sonores, qui en sont les associés : auteurs de fictions et de documentaires sonores, de podcasts et de livres audio, adaptateurs et traducteurs. Elle perçoit les droits auprès des radios, des plateformes d'écoute en ligne, des éditeurs de livres audio et de sociétés sœurs étrangères, identifie les œuvres écoutées, puis répartit les sommes aux auteurs quatre fois par an, après une retenue pour frais de gestion. En 2027, VOXARIANE a perçu 220 M€ de droits, traité 6 milliards de lignes d'écoute déclarées et employé 210 salariés. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « Cap Écoute 2031 », adopté en décembre 2027, fixe quatre objectifs. Le premier est de porter de 80 % à 95 % la part des écoutes identifiées automatiquement et de répartir les droits trois mois après l'écoute, contre neuf aujourd'hui. Le deuxième est de ramener le taux de frais de gestion de 10 % à 8 % des droits perçus. Le troisième est d'offrir aux auteurs un portail unique pour déclarer leurs œuvres, suivre leurs écoutes et recevoir leurs droits. Le quatrième est de réduire l'empreinte environnementale du numérique et de mieux protéger les données et les versements. Le système d'information reste ancien : une application de gestion des droits développée en interne en 2003, un moteur d'identification des écoutes, un portail des membres, un progiciel de gestion financière et de nombreux tableurs.</p>
+<p>Vous êtes directeur (directrice) de la transformation numérique et des données de VOXARIANE depuis janvier 2028, membre du comité de direction, et vous avez autorité sur la direction des systèmes d'information. Vous rendez compte à la directrice générale, Mme Héloïse MARCAVEL. Elle vous demande trois travaux : aligner le système d'information sur « Cap Écoute 2031 » et conduire la refonte de la répartition (dossier 1) ; organiser, analyser et valoriser les données des œuvres et des écoutes, et piloter le coût du SI (dossier 2) ; sécuriser les versements aux auteurs et rendre plus sobre le traitement des écoutes (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-voxariane-et-chiffres-clés">ANNEXE 1.1 – Présentation de VOXARIANE et chiffres clés</h3>
+<p>VOXARIANE est une société civile créée en 1998 à Ravelnay, une grande ville de l'Ouest, où se trouvent son siège et sa salle informatique. Organisme de gestion collective, elle gère pour le compte de ses associés, les auteurs, les droits dus lorsque leurs œuvres sonores sont diffusées ou écoutées. L'exercice coïncide avec l'année civile : l'exercice 2027 est le dernier exercice clos.</p>
+<p><strong>La gestion collective en quelques lignes</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Ce que fait VOXARIANE</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Percevoir</td>
+<td>elle autorise les radios, les plateformes d'écoute en ligne et les éditeurs de livres audio à exploiter les œuvres de son répertoire et perçoit auprès d'eux les droits prévus par les contrats ; elle perçoit aussi les droits collectés à l'étranger par des sociétés sœurs pour les œuvres de ses auteurs</td>
+</tr>
+<tr class="even">
+<td>Identifier</td>
+<td>les utilisateurs (radios, plateformes, éditeurs) déclarent les œuvres diffusées ou écoutées sous forme de lignes d'écoute ; VOXARIANE rapproche chaque ligne d'une œuvre de son répertoire pour savoir à quels auteurs revient le droit</td>
+</tr>
+<tr class="odd">
+<td>Répartir</td>
+<td>quatre fois par an, elle calcule la part de chaque auteur selon les règles de répartition votées par l'assemblée générale, retient les frais de gestion, verse les droits et adresse à chaque auteur un relevé</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les auteurs et le répertoire</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Auteurs associés</td>
+<td>38 000 : environ 15 000 auteurs de podcasts, 12 000 auteurs de fictions et de documentaires sonores, 7 000 auteurs de livres audio, 4 000 adaptateurs et traducteurs</td>
+</tr>
+<tr class="even">
+<td>Répertoire</td>
+<td>1,8 million d'œuvres déclarées par les auteurs</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'activité en 2027</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Droits perçus</td>
+<td>220 M€ : plateformes d'écoute en ligne 110 M€ (50 %), radios 66 M€ (30 %), éditeurs de livres audio 22 M€ (10 %), sociétés sœurs étrangères 22 M€ (10 %)</td>
+</tr>
+<tr class="even">
+<td>Frais de gestion</td>
+<td>10 % des droits perçus, soit environ 22 M€, qui financent le fonctionnement de VOXARIANE</td>
+</tr>
+<tr class="odd">
+<td>Répartitions</td>
+<td>quatre par an, en mars, juin, septembre et décembre</td>
+</tr>
+<tr class="even">
+<td>Lignes d'écoute déclarées par les utilisateurs</td>
+<td>6 milliards</td>
+</tr>
+<tr class="odd">
+<td>Part des écoutes identifiées automatiquement</td>
+<td>80 %</td>
+</tr>
+<tr class="even">
+<td>Délai moyen entre l'écoute et le versement des droits à l'auteur</td>
+<td>neuf mois</td>
+</tr>
+<tr class="odd">
+<td>Droits en attente d'identification à la fin de 2027</td>
+<td>environ 15 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les instances</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance</th>
+<th>Composition et rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Assemblée générale des associés</td>
+<td>les 38 000 auteurs ; elle se réunit chaque année en juin et vote notamment les règles de répartition</td>
+</tr>
+<tr class="even">
+<td>Conseil d'administration</td>
+<td>18 auteurs élus par l'assemblée générale ; il est présidé par M. Bastien CORVALENNE, auteur de documentaires sonores</td>
+</tr>
+<tr class="odd">
+<td>Directrice générale</td>
+<td>Mme Héloïse MARCAVEL ; elle dirige VOXARIANE et rend compte au conseil d'administration</td>
+</tr>
+<tr class="even">
+<td>Comité de direction</td>
+<td>la directrice générale et les cinq directeurs (directrices) de l'organigramme ci-dessous ; il se réunit chaque semaine</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'effectif au 31/12/2027 (210 salariés)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Direction</th>
+<th>Effectif</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Direction générale (secrétariat général, juridique, communication)</td>
+<td>20</td>
+</tr>
+<tr class="even">
+<td>Direction des perceptions</td>
+<td>35</td>
+</tr>
+<tr class="odd">
+<td>Direction de la documentation et des répartitions</td>
+<td>70</td>
+</tr>
+<tr class="even">
+<td>Direction des relations avec les auteurs</td>
+<td>30</td>
+</tr>
+<tr class="odd">
+<td>Direction administrative et financière</td>
+<td>25</td>
+</tr>
+<tr class="even">
+<td>Direction de la transformation numérique et des données</td>
+<td>30, dont la direction des systèmes d'information (DSI) : 26 personnes</td>
+</tr>
+</tbody>
+</table>
+<p>Les dépenses du système d'information se sont élevées à environ 5 M€ en 2027.</p>
+<p><strong>Organigramme simplifié (avril 2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Rattachement</th>
+<th>Fonction</th>
+<th>Titulaire</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>—</td>
+<td>direction générale</td>
+<td>Mme Héloïse MARCAVEL, directrice générale</td>
+</tr>
+<tr class="even">
+<td>Directrice générale</td>
+<td>direction des perceptions (relations avec les radios, les plateformes, les éditeurs et les sociétés sœurs)</td>
+<td>M. Fabrice LANTHERMOZ</td>
+</tr>
+<tr class="odd">
+<td>Directrice générale</td>
+<td>direction de la documentation et des répartitions</td>
+<td>Mme Sophie BRESSOLIAC</td>
+</tr>
+<tr class="even">
+<td>Directrice générale</td>
+<td>direction des relations avec les auteurs</td>
+<td>Mme Camille ORVENNES</td>
+</tr>
+<tr class="odd">
+<td>Directrice générale</td>
+<td>direction administrative et financière</td>
+<td>M. Pascal TRÉMOUVILLE</td>
+</tr>
+<tr class="even">
+<td>Directrice générale</td>
+<td>direction de la transformation numérique et des données</td>
+<td>vous, depuis janvier 2028 ; sous votre autorité, la DSI (26 personnes), dirigée par M. Julien CASTELBRUNE, responsable de la DSI</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li><strong>Application de gestion des droits</strong> : développée en interne en 2003 ; elle gère les membres, les œuvres, les contrats avec les utilisateurs et le calcul de la répartition ; elle est maintenue par une petite équipe, dont deux développeurs partent à la retraite en 2029.</li>
+<li><strong>Moteur d'identification des écoutes</strong> : il rapproche les lignes d'écoute déclarées du répertoire ; les traitements de masse sont exécutés chez un hébergeur en nuage.</li>
+<li><strong>Portail des membres et application mobile</strong> : déclaration des œuvres, relevés de droits, coordonnées bancaires des auteurs.</li>
+<li><strong>Progiciel de gestion financière</strong> : versements aux auteurs et comptabilité.</li>
+<li><strong>Échanges avec l'extérieur</strong> : fichiers échangés avec les utilisateurs et les sociétés sœurs.</li>
+<li><strong>Autres</strong> : une salle informatique au siège ; de nombreux tableurs.</li>
+<li><strong>Projet</strong> : refonte du moteur de répartition, préparée avec l'ESN QUERVANT Numérique.</li>
+</ul>
+<p><strong>Le plan « Cap Écoute 2031 » (décembre 2027)</strong></p>
+<ol type="1">
+<li>Porter de 80 % à 95 % la part des écoutes identifiées automatiquement et verser les droits trois mois après l'écoute, contre neuf mois en 2027.</li>
+<li>Ramener le taux de frais de gestion de 10 % à 8 % des droits perçus.</li>
+<li>Offrir aux auteurs un portail unique pour déclarer leurs œuvres, suivre leurs écoutes et recevoir leurs droits.</li>
+<li>Réduire l'empreinte environnementale du numérique et mieux protéger les données et les versements.</li>
+</ol>
+<h3 id="annexe-12--ce-qui-change-pour-la-gestion-collective-extraits-de--cap-écoute-2031--et-note-de-m-fabrice-lanthermoz-directeur-des-perceptions-février-2028">ANNEXE 1.2 – Ce qui change pour la gestion collective (extraits de « Cap Écoute 2031 » et note de M. Fabrice LANTHERMOZ, directeur des perceptions, février 2028)</h3>
+<p><strong>A. Les évolutions de l'écoute (extrait de « Cap Écoute 2031 »)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>2023</th>
+<th>2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lignes d'écoute déclarées par les utilisateurs</td>
+<td>2 milliards</td>
+<td>6 milliards</td>
+</tr>
+<tr class="even">
+<td>Part des plateformes d'écoute en ligne dans les droits perçus</td>
+<td>35 %</td>
+<td>50 %</td>
+</tr>
+<tr class="odd">
+<td>Part des écoutes portant sur des épisodes de moins de dix minutes</td>
+<td>20 %</td>
+<td>45 %</td>
+</tr>
+<tr class="even">
+<td>Montant moyen des droits par ligne d'écoute déclarée par les plateformes</td>
+<td>indice 100</td>
+<td>indice 50</td>
+</tr>
+<tr class="odd">
+<td>Part des nouvelles œuvres mises en ligne par les plateformes et signalées par elles comme produites par IA générative (fictions générées, voix de synthèse)</td>
+<td>presque nulle</td>
+<td>environ une sur dix</td>
+</tr>
+</tbody>
+</table>
+<p>« L'écoute se fragmente : des millions d'épisodes courts, écoutés quelques minutes, produisent beaucoup de lignes et peu de droits par ligne. Chaque ligne coûte pourtant à traiter. Si nos coûts suivent les volumes, l'objectif de 8 % de frais de gestion est hors d'atteinte. »</p>
+<p><strong>B. Note du directeur des perceptions à la directrice générale</strong></p>
+<ul>
+<li><strong>Les entreprises d'IA générative</strong> : en 2027, trois entreprises qui conçoivent des modèles de génération de voix et de fictions sonores nous ont demandé l'autorisation d'utiliser les œuvres de notre répertoire pour entraîner leurs modèles. L'une propose une somme forfaitaire de 2 M€ pour tout le répertoire. Nous n'avons ni offre type, ni tarif, ni moyen de savoir quelles œuvres seraient utilisées, ni de suivre ce qui serait ensuite produit. Les contrats en discussion sont suivis dans un tableur.</li>
+<li><strong>Les œuvres produites par IA générative</strong> : des catalogues de plusieurs milliers d'épisodes générés automatiquement apparaissent sur les plateformes et captent une part croissante des écoutes. Certains de leurs producteurs nous déclarent ces épisodes comme des œuvres. Des auteurs signalent aussi des voix de synthèse qui imitent la leur. Nous ne savons pas distinguer ces contenus dans nos traitements.</li>
+<li><strong>Les plateformes</strong> : deux des trois principales plateformes, qui représentent ensemble 35 % de nos droits perçus, proposent de nous déclarer les écoutes en continu, par API, au lieu des fichiers mensuels actuels. Elles attendent une réponse avant la fin de 2028.</li>
+<li><strong>Les registres distribués</strong> : quatre jeunes pousses ont démarché nos auteurs en 2027. Elles proposent d'horodater leurs œuvres dans un registre distribué et de les payer directement, chaque mois, pour les écoutes de leurs podcasts. L'une d'elles, TRAMÉLYS, nous a adressé des propositions (annexe 1.4).</li>
+<li><strong>Les auteurs</strong> : dans notre enquête de décembre 2027 (4 000 répondants), 70 % des auteurs jugent le délai de versement trop long, 60 % disent ne pas comprendre leurs relevés et 25 % des auteurs de podcasts se disent prêts à confier la gestion de leurs écoutes en ligne à un intermédiaire numérique qui les paierait chaque mois. « Une plateforme me paie mes autres revenus chaque mois ; VOXARIANE me paie neuf mois plus tard, sans que je sache pour quelles écoutes », écrit un auteur de podcasts.</li>
+</ul>
+<h3 id="annexe-13--la-répartition-de-décembre-2027-note-de-m-julien-castelbrune-responsable-de-la-dsi-extraits-du-compte-rendu-du-conseil-dadministration-et-grille-dévaluation-janvier-et-février-2028">ANNEXE 1.3 – La répartition de décembre 2027 (note de M. Julien CASTELBRUNE, responsable de la DSI, extraits du compte rendu du conseil d'administration et grille d'évaluation, janvier et février 2028)</h3>
+<p><strong>A. Note du responsable de la DSI (janvier 2028)</strong></p>
+<ul>
+<li><strong>Une règle votée en juin, découverte en novembre</strong> : l'assemblée générale du 22 juin 2027 a voté une nouvelle règle de répartition des droits des podcasts, qui tient compte de la durée réellement écoutée et non plus du seul nombre d'écoutes, applicable dès la répartition de décembre. La direction de la documentation et des répartitions en a rédigé la note d'application en septembre ; la DSI ne l'a reçue que le 8 novembre 2027.</li>
+<li><strong>Une modification en urgence</strong> : la règle a été programmée en trois semaines dans l'application de 2003, par les deux seuls développeurs qui en connaissent le code, et testée en trois jours. La répartition, prévue le 15 décembre 2027, a été versée le 19 janvier 2028, soit avec cinq semaines de retard.</li>
+<li><strong>Les tableurs</strong> : avant le versement, la direction de la documentation et des répartitions a corrigé à la main, dans des tableurs, les montants de certains auteurs qu'elle jugeait anormaux, sans en informer la DSI.</li>
+<li><strong>Les demandes</strong> : la DSI a reçu 180 demandes d'évolution en 2027, par courriel ou par téléphone, sans aucune priorisation ; elle consacre environ 70 % de son temps à maintenir l'existant. Le dernier schéma directeur couvrait les années 2019 à 2022 et n'a pas été renouvelé.</li>
+<li><strong>Les plateformes</strong> : en octobre 2027, le directeur des perceptions s'est engagé auprès de deux plateformes à recevoir leurs déclarations par API à partir de juillet 2028, sans associer la DSI. Celle-ci l'a appris en décembre par le courriel d'une plateforme qui lui demandait les spécifications techniques.</li>
+<li><strong>Les instances</strong> : le système d'information n'est abordé en comité de direction qu'en « questions diverses » (trois fois en 2027) ; aucune instance ne relie les décisions de l'assemblée générale et du conseil d'administration aux travaux de la DSI.</li>
+</ul>
+<p><strong>B. Extraits du compte rendu du conseil d'administration du 24 janvier 2028</strong></p>
+<ul>
+<li><strong>Mme Lucie ARMANSAC, administratrice, autrice de fictions sonores</strong> : « Qui décide de l'informatique, ici ? L'assemblée générale vote des règles, et nous apprenons six mois plus tard qu'on ne sait pas les appliquer. »</li>
+<li><strong>M. Bastien CORVALENNE, président</strong> : « Les auteurs ont attendu leurs droits de décembre jusqu'à la fin de janvier. Le conseil n'a jamais vu ni un plan du système d'information ni un suivi de ses projets. »</li>
+<li><strong>Mme Héloïse MARCAVEL, directrice générale</strong> : « La DSI n'était pas dans la boucle. Les directions la considèrent comme un atelier qui exécute leurs demandes. »</li>
+<li><strong>Mme Sophie BRESSOLIAC, directrice de la documentation et des répartitions</strong> : « Nous ne pouvons pas attendre la DSI : les tableurs sont notre filet de sécurité. »</li>
+<li><strong>M. Fabrice LANTHERMOZ, directeur des perceptions</strong> : « Les plateformes n'attendent pas. Si je ne m'engage pas, elles traiteront directement avec les auteurs. »</li>
+<li><strong>Décision</strong> : le conseil demande à la directrice générale de lui présenter en juin 2028 l'organisation des décisions relatives au système d'information et souhaite en être informé deux fois par an.</li>
+</ul>
+<p><strong>C. Grille simplifiée d'évaluation de la capacité des processus et constats (DSI, février 2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Niveau</th>
+<th>Descriptif</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 – Initial</td>
+<td>le processus est réalisé au cas par cas ; son résultat dépend de quelques personnes ; rien n'est écrit ni planifié</td>
+</tr>
+<tr class="even">
+<td>2 – Géré</td>
+<td>le processus est planifié et suivi par l'équipe qui le réalise ; les responsabilités sont désignées ; la documentation est partielle</td>
+</tr>
+<tr class="odd">
+<td>3 – Défini</td>
+<td>le processus est décrit par une procédure écrite, commune à toute l'organisation, outillée et revue périodiquement</td>
+</tr>
+<tr class="even">
+<td>4 – Mesuré</td>
+<td>le processus est piloté par des indicateurs assortis de cibles ; les écarts sont analysés et donnent lieu à des actions</td>
+</tr>
+<tr class="odd">
+<td>5 – En optimisation</td>
+<td>le processus est amélioré en continu, à partir des mesures et des innovations, selon une démarche organisée</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Processus</th>
+<th>Constats</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Déclaration des œuvres</td>
+<td>Une procédure écrite, commune à tous les canaux de réception et à toutes les équipes qui traitent des déclarations, s'applique depuis 2024 et est revue chaque année. 60 % des déclarations arrivent par le portail, qui contrôle automatiquement qu'aucune information obligatoire ne manque ; les autres arrivent par formulaire papier ou par courriel et sont saisies par la documentation selon la même procédure. Le délai de traitement des déclarations est mesuré chaque mois, sans cible ni analyse des écarts.</td>
+</tr>
+<tr class="even">
+<td>Identification des écoutes</td>
+<td>Le moteur d'identification traite toutes les lignes d'écoute selon une procédure écrite et commune, revue chaque année. La direction fixe chaque année une cible de taux d'identification automatique (78 % pour 2027 ; 80 % atteints). Le taux est mesuré chaque mois, par utilisateur ; les écarts sont analysés chaque trimestre en comité de documentation et donnent lieu à des actions. Les règles de rapprochement sont modifiées au cas par cas, sans démarche organisée d'amélioration.</td>
+</tr>
+<tr class="odd">
+<td>Calcul de la répartition</td>
+<td>Les règles de répartition sont programmées dans l'application de 2003 ; aucune documentation ne décrit les règles effectivement programmées, que seuls deux développeurs connaissent. Aucun calendrier de prise en compte des règles votées n'existe. Des montants sont corrigés à la main dans des tableurs. Aucun indicateur n'est suivi.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="annexe-14--larchitecture-actuelle-et-les-propositions-de-la-jeune-pousse-tramélys-schéma-établi-par-la-dsi-et-note-de-tramélys-mars-2028">ANNEXE 1.4 – L'architecture actuelle et les propositions de la jeune pousse TRAMÉLYS (schéma établi par la DSI et note de TRAMÉLYS, mars 2028)</h3>
+<p><strong>A. L'architecture actuelle (schéma établi par la DSI)</strong></p>
+<pre><code>   Utilisateurs (radios, plateformes, éditeurs)        Sociétés sœurs étrangères
+                 |  fichiers mensuels, un format par utilisateur      |  fichiers
+                 v                                                    v
+   +--------------------------------------+        +-----------------------------+
+   | Moteur d&#39;identification des écoutes  | &lt;----- | copie du répertoire des     |
+   | (hébergeur en nuage)                 |  hebdo | œuvres extraite chaque      |
+   +--------------------------------------+        | semaine de l&#39;application    |
+                 |  écoutes identifiées, fichier mensuel             +-------------+
+                 v
+   +---------------------------------------------------------------+
+   | Application de gestion des droits (2003, salle informatique)  |
+   | membres + œuvres + contrats avec les utilisateurs + calcul    |
+   | de la répartition, dans une même base                         |
+   +---------------------------------------------------------------+
+        ^  exports et imports nocturnes          |  fichier des montants à verser,
+        v                                        v  importé à la main
+   +---------------------------+        +-------------------------------+
+   | Portail des membres et    |        | Progiciel de gestion          |
+   | application mobile (base  |        | financière (versements,       |
+   | propre des membres et des |        | comptabilité ; fichier propre |
+   | déclarations)             |        | des auteurs et de leurs RIB)  |
+   +---------------------------+        +-------------------------------+
+
+   Hors schéma : plus de 200 tableurs (corrections de la répartition, suivi des contrats
+   avec les entreprises d&#39;IA, conflits de déclaration avec les sociétés sœurs).</code></pre>
+<p>Remarques de la DSI :</p>
+<ul>
+<li>Toute nouvelle règle de répartition oblige à modifier le code de l'application de 2003.</li>
+<li>Les auteurs existent dans trois fichiers (application, portail, progiciel), mis à jour à des moments différents ; certains auteurs sont enregistrés deux fois.</li>
+<li>Une déclaration d'œuvre faite sur le portail un lundi n'apparaît dans l'application que le mardi, puis dans le moteur d'identification la semaine suivante.</li>
+<li>Les conflits de déclaration avec les sociétés sœurs (une même œuvre déclarée auprès de deux sociétés) se règlent par courriel, en plusieurs mois.</li>
+</ul>
+<p><strong>B. Note de Mme Inès ZABORELLE, fondatrice de TRAMÉLYS</strong></p>
+<p>« Nous proposons à VOXARIANE trois services fondés sur les registres distribués.</p>
+<ol type="1">
+<li><strong>Un registre partagé des déclarations d'œuvres avec des sociétés sœurs.</strong> VOXARIANE et quatre sociétés sœurs européennes, qui se sont dites intéressées, formeraient un consortium. Chaque déclaration d'œuvre reçue par l'une d'elles serait inscrite dans un registre distribué sous forme d'empreinte, horodatée et signée par la société qui la reçoit ; les données elles-mêmes resteraient chez chaque société. Seuls les membres du consortium, identifiés, valideraient les inscriptions, par un mécanisme de consensus peu consommateur d'énergie. Les déclarations concurrentes d'une même œuvre apparaîtraient aussitôt. Coût : 250 000 € de mise en place, puis 80 000 € par an.</li>
+<li><strong>Des jetons non fongibles d'œuvres vendus aux auditeurs.</strong> Pour chaque fiction sonore volontaire, nous émettrions une collection de 1 000 jetons numérotés, inscrits sur une chaîne de blocs publique et vendus aux auditeurs en crypto-actifs sur une place de marché ouverte. À chaque revente, un contrat autoexécutable reverserait automatiquement 10 % du prix à l'auteur et 2 % à VOXARIANE. Un nouveau revenu, sans attendre la répartition !</li>
+<li><strong>Le paiement des droits en jeton de monnaie électronique.</strong> Les auteurs qui le souhaitent recevraient leurs droits en jetons de monnaie électronique adossés à l'euro, émis par un établissement de monnaie électronique partenaire, sur leur portefeuille électronique, en quelques minutes, sept jours sur sept. TRAMÉLYS conserverait les jetons des auteurs qui n'ont pas de portefeuille ; notre demande d'agrément de prestataire de services sur crypto-actifs est en cours d'instruction. Des auteurs étrangers nous disent attendre ce service. »</li>
+</ol>
+<h3 id="annexe-15--la-refonte-du-moteur-de-répartition-note-de-cadrage-et-propositions-de-lesn-quervant-numérique-mars-2028">ANNEXE 1.5 – La refonte du moteur de répartition (note de cadrage et propositions de l'ESN QUERVANT Numérique, mars 2028)</h3>
+<p><strong>A. Note de cadrage (direction de la transformation numérique et des données, mars 2028)</strong></p>
+<ul>
+<li><strong>Objet</strong> : remplacer le calcul de la répartition de l'application de 2003 par un nouveau moteur de répartition, dans lequel les règles votées par l'assemblée générale sont décrites et paramétrées, et non plus programmées. Le reste de l'application de 2003 n'est pas concerné par ce projet.</li>
+<li><strong>Des règles qui changent</strong> : l'assemblée générale vote chaque année en juin les règles applicables aux répartitions suivantes. Celle de juin 2028 doit voter une règle nouvelle pour les livres audio ; une autre, pour les œuvres produites avec l'aide de l'IA générative, est à l'étude pour juin 2029.</li>
+<li><strong>Des dates intangibles</strong> : les quatre répartitions (15 mars, 15 juin, 15 septembre, 15 décembre) ne peuvent pas être déplacées.</li>
+<li><strong>Le calendrier</strong> : le projet démarre en juin 2028, après le choix de la formule contractuelle.</li>
+<li><strong>Une bascule sûre</strong> : l'ancien et le nouveau moteur calculeront en parallèle les répartitions de juin 2029 et de septembre 2029 ; le nouveau moteur sera seul utilisé à partir de la répartition de décembre 2029.</li>
+<li><strong>Les ressources internes</strong> : une cheffe de projet de la direction de la documentation et des répartitions, Mme Nadège VILLORAUX ; trois experts des règles de répartition, disponibles à mi-temps, sauf pendant les quatre semaines qui précèdent chaque répartition, où ils ne sont pas disponibles ; à la DSI, un chef de projet et un architecte ; les deux développeurs de l'application de 2003, dont l'un part à la retraite en juin 2029 et l'autre en décembre 2029.</li>
+<li><strong>L'enveloppe</strong> : le conseil d'administration a autorisé une enveloppe de 2 M€ pour l'ensemble du projet. Aucun autre chiffrage n'est disponible.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Lot</th>
+<th>Contenu</th>
+<th>Durée estimée</th>
+<th>Charge estimée</th>
+<th>Dépendances</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Référentiel des règles</td>
+<td>inventaire et description des règles de répartition en vigueur et passées, avec leur date de vote et leur date d'effet ; paramétrage dans le nouveau moteur</td>
+<td>3 mois</td>
+<td>300 jours de travail</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>2. Calcul</td>
+<td>moteur de calcul des parts de chaque auteur, par source de droits (plateformes, radios, éditeurs, sociétés sœurs)</td>
+<td>8 mois</td>
+<td>1 200 jours de travail</td>
+<td>règles du lot 1 décrites</td>
+</tr>
+<tr class="odd">
+<td>3. Relevés des auteurs</td>
+<td>relevé détaillé par œuvre, par source et par période, consultable sur le portail</td>
+<td>5 mois</td>
+<td>400 jours de travail</td>
+<td>format des résultats du lot 2</td>
+</tr>
+<tr class="even">
+<td>4. Reprise de l'historique</td>
+<td>reprise des répartitions des dix dernières années, nécessaires aux régularisations</td>
+<td>6 mois</td>
+<td>300 jours de travail</td>
+<td>connaissance de l'application de 2003</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td><strong>2 200 jours de travail</strong>, dont environ 1 500 pour l'ESN et 700 pour l'équipe interne</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Exigences de qualité</strong> :</p>
+<ul>
+<li>pendant les deux répartitions calculées en parallèle, aucun écart entre l'ancien et le nouveau moteur ne reste inexpliqué ;</li>
+<li>chaque montant versé peut être relié à la règle appliquée et à la date de son vote ;</li>
+<li>une répartition est calculée en deux jours au plus, contre cinq aujourd'hui ;</li>
+<li>les nouveaux relevés sont validés par un panel de 30 auteurs avant leur mise en ligne.</li>
+</ul>
+<p><strong>B. Propositions de QUERVANT Numérique (M. Thomas OSTRALDE, directeur de compte)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Formule</th>
+<th>Contenu</th>
+<th>Prix annoncé</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A. Forfait global</td>
+<td>les quatre lots réalisés par QUERVANT Numérique pour un prix et une date de livraison fixés, sur un cahier des charges figé en septembre 2028 ; toute règle nouvelle votée après cette date fait l'objet d'un avenant</td>
+<td>1,9 M€ ferme</td>
+</tr>
+<tr class="even">
+<td>B. Régie</td>
+<td>six à huit consultants mis à disposition et facturés au temps passé, travaillant sous la direction des équipes de VOXARIANE, sans engagement sur le résultat</td>
+<td>environ 1,6 M€ selon l'estimation de l'ESN</td>
+</tr>
+<tr class="odd">
+<td>C. Forfait par lots courts</td>
+<td>le projet découpé en incréments de trois mois ; chaque incrément est réalisé au forfait sur un périmètre fixé au début de l'incrément ; VOXARIANE peut réorienter ou arrêter le projet à la fin de chaque incrément</td>
+<td>environ 1,8 M€ au total, prix fixé incrément par incrément</td>
+</tr>
+</tbody>
+</table>
+<p>M. OSTRALDE précise : « La formule A vous protège des dépassements ; la formule B vous donne toute souplesse ; la formule C combine les deux, à condition que vos experts soient disponibles pour valider chaque incrément. »</p>
+<h3 id="annexe-16--repères-au-31122026">ANNEXE 1.6 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alignement stratégique du système d'information</td>
+<td>notion de cours</td>
+<td>mise en cohérence permanente de la stratégie du système d'information avec celle de l'organisation ; il se refait à chaque changement de stratégie et ne se réduit pas à un choix technique</td>
+</tr>
+<tr class="even">
+<td>Modèle économique</td>
+<td>notion de cours</td>
+<td>manière dont une organisation crée de la valeur pour ses parties prenantes et couvre ses coûts ; pour un organisme de gestion collective : percevoir, identifier, répartir, et financer son fonctionnement par les frais de gestion</td>
+</tr>
+<tr class="odd">
+<td>Apprentissage automatique et IA générative</td>
+<td>notions de cours</td>
+<td>l'apprentissage automatique produit, à partir de données passées, un modèle qui prédit, classe ou attribue un score ; l'IA générative, une famille de ces techniques, produit des contenus nouveaux (textes, voix, images)</td>
+</tr>
+<tr class="even">
+<td>Règlement sur l'intelligence artificielle</td>
+<td>Règlement (UE) 2024/1689 du 13 juin 2024 (AI Act), modifié par le règlement (UE) 2026/1744</td>
+<td>approche par les risques ; depuis le 2 août 2025, les fournisseurs de modèles d'IA à usage général ont des obligations de documentation, dont un résumé des données utilisées pour l'entraînement ; depuis le 2 août 2026 (le 2 décembre 2026 pour les systèmes déjà mis sur le marché), des obligations de transparence s'appliquent, dont le marquage des contenus générés par une IA</td>
+</tr>
+<tr class="odd">
+<td>Relations entre la DSI, la direction générale et les métiers</td>
+<td>notion de cours</td>
+<td>la DSI peut être vue comme un fournisseur qui exécute des demandes ou comme un partenaire associé aux décisions ; des instances (comité stratégique du SI, comité d'arbitrage des demandes, comité de pilotage des projets) organisent les décisions</td>
+</tr>
+<tr class="even">
+<td>Maturité et capacité des processus</td>
+<td>notions de cours ; CMMI (<em>Capability Maturity Model Integration</em>), CMMI Institute (ISACA), version 3.0 (2023) ; COBIT 2019 (ISACA)</td>
+<td>une grille de maturité situe des processus sur des niveaux différenciés pour fixer une cible et un plan de progression ; le CMMI décrit cinq niveaux de maturité, de l'initial à l'optimisation ; COBIT 2019, référentiel de gouvernance et de management du système d'information, évalue la capacité des processus de 0 à 5</td>
+</tr>
+<tr class="odd">
+<td>Urbanisation du système d'information</td>
+<td>notion de cours</td>
+<td>démarche qui découpe le système d'information, comme une ville, en zones, quartiers et îlots faiblement couplés, reliés par des échanges maîtrisés, pour le faire évoluer avec la stratégie sans tout reconstruire</td>
+</tr>
+<tr class="even">
+<td>Registre distribué</td>
+<td>notion de cours ; ISO 22739:2024</td>
+<td>registre partagé entre plusieurs participants, répliqué entre leurs nœuds et mis à jour selon un mécanisme de consensus, sans administrateur central unique ; la chaîne de blocs en est une forme ; ISO 22739:2024 est une norme de vocabulaire des chaînes de blocs et des technologies de registres distribués, et non une norme d'exigences</td>
+</tr>
+<tr class="odd">
+<td>Règlement sur les marchés de crypto-actifs</td>
+<td>Règlement (UE) 2023/1114 du 31 mai 2023 (« MiCA »), applicable depuis le 30/12/2024 ; dispositions relatives aux jetons stables applicables depuis le 30/06/2024</td>
+<td>encadre l'offre au public de crypto-actifs, l'émission des jetons qui visent une valeur stable (les jetons de monnaie électronique, qui se réfèrent à une seule monnaie officielle, ne peuvent être émis que par un établissement de crédit ou un établissement de monnaie électronique) et l'agrément des prestataires de services sur crypto-actifs (PSCA), dont la conservation de crypto-actifs pour le compte de clients ; depuis le 02/07/2026, seuls les PSCA agréés peuvent exercer ; sont exclus de son champ les crypto-actifs uniques et non fongibles avec d'autres crypto-actifs ; il ne fixe ni traitement comptable ni régime fiscal</td>
+</tr>
+<tr class="even">
+<td>Règlement général sur la protection des données</td>
+<td>Règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des auteurs (identité, coordonnées bancaires, adresse d'un portefeuille électronique) sont protégées ; VOXARIANE répond de leur traitement</td>
+</tr>
+<tr class="odd">
+<td>Méthodes de conduite de projet</td>
+<td>notions de cours ; <em>The Scrum Guide</em> (Schwaber et Sutherland, novembre 2020)</td>
+<td>le cycle en V enchaîne spécification, conception et réalisation, puis des tests en miroir ; les méthodes agiles, comme Scrum, livrent le produit par itérations courtes à partir d'un carnet de produit priorisé par un responsable de produit ; une démarche hybride combine les deux</td>
+</tr>
+<tr class="even">
+<td>Contrats de prestation informatique</td>
+<td>notions de cours</td>
+<td>en régie, le prestataire met à disposition des compétences facturées au temps passé, sous la direction du client ; au forfait, il s'engage à livrer un résultat défini pour un prix et un délai fixés</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>« Cap Écoute 2031 » demande au système d'information d'identifier plus d'écoutes, de verser les droits plus vite, à moindre coût, et d'offrir aux auteurs un portail unique. Or l'IA générative et les registres distribués bousculent la gestion collective, la répartition de décembre 2027 a révélé que personne ne relie les décisions des instances aux travaux de la DSI, l'architecture repose sur une application de 2003 qui mêle tout, une jeune pousse propose trois services fondés sur les registres distribués, et le moteur de répartition doit être refondu avant le départ de ses deux derniers connaisseurs. Mme MARCAVEL vous demande d'analyser ce qui change pour VOXARIANE et d'en tirer des orientations, d'analyser les relations révélées par la répartition de décembre et la maturité des processus, de proposer une architecture cible et une suite aux propositions de TRAMÉLYS, puis de conduire la refonte du moteur de répartition. Vous mobiliserez pour cela les annexes 1.1 à 1.6 ainsi que vos connaissances professionnelles.</p>
+<p><strong>1.1 – L'IA générative, les registres distribués et « Cap Écoute 2031 » (3,5 points)</strong></p>
+<p>a) Après avoir distingué l'IA générative de l'apprentissage automatique, analysez, à partir de l'annexe 1.2, l'impact de l'IA générative et des registres distribués sur le modèle économique de VOXARIANE : pour chacune de ces deux technologies, une opportunité et une menace, puis une conclusion sur ce qui change pour la gestion collective. Aucune analyse juridique des droits des auteurs n'est attendue ; l'AI Act n'est à citer qu'en principe.</p>
+<p>b) Proposez trois orientations du système d'information, chacune reliée à un objectif de « Cap Écoute 2031 » et à un fait de l'annexe 1.2. Aucun chiffrage n'est demandé.</p>
+<p><strong>1.2 – Les relations révélées par la répartition de décembre et la maturité des processus (3 points)</strong></p>
+<p>a) Analysez, à partir de l'annexe 1.3, trois enjeux relationnels entre la DSI, la direction générale, les directions métiers et le conseil d'administration révélés par la répartition de décembre 2027, puis proposez deux mesures pour les traiter. Aucune analyse juridique des pouvoirs des instances n'est attendue.</p>
+<p>b) Après avoir défini la maturité d'un processus, situez avec la grille de l'annexe 1.3 chacun des trois processus en justifiant le niveau retenu, puis proposez deux priorités de progrès, chacune précisée par le niveau visé, une action et un indicateur (formule, source, fréquence, cible et axe).</p>
+<p><strong>1.3 – L'architecture cible et les propositions de TRAMÉLYS (4 points)</strong></p>
+<p>a) Après avoir défini l'urbanisation du système d'information, proposez, à partir de l'annexe 1.4, une architecture cible urbanisée du système d'information de gestion des droits, en quatre à six zones et leurs quartiers, sous la forme d'un schéma ou d'un tableau commenté, et précisez la place qu'y prendrait un registre distribué.</p>
+<p>b) Rattachez chacune des trois propositions de TRAMÉLYS à un type d'application des registres distribués, appréciez pour chacune ses opportunités et ses risques pour VOXARIANE, y compris ce que le règlement MiCA régit ou ne régit pas, puis recommandez une suite pour chacune. Aucune règle comptable ni aucun régime fiscal ne sont attendus, et aucun développement de chaîne de blocs n'est demandé.</p>
+<p><strong>1.4 – La refonte du moteur de répartition (3,5 points)</strong></p>
+<p>a) Recommandez, à partir de l'annexe 1.5, une méthode de conduite de la refonte du moteur de répartition (cycle en V, agile ou hybride), en la justifiant par quatre caractéristiques du projet.</p>
+<p>b) Présentez la planification des quatre lots au regard des ressources, des délais, des coûts et de la qualité : enchaînement des lots et jalons, contraintes de ressources, coûts et critères de qualité. Aucun calcul de dates ni aucun diagramme n'est demandé.</p>
+<p>c) Choisissez, parmi les trois formules de QUERVANT Numérique, le type de contrat adapté, puis précisez son intégration dans la gouvernance du projet. Aucune analyse juridique du contrat n'est attendue, et aucune procédure de choix d'un prestataire n'est à organiser.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
