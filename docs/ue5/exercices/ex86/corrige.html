@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Organiser, analyser et gouverner les données des ouvrages et des affaires : ARCAVÈNE Ingénierie : modèle des données des inspections d'ouvrages, dépassements d'heures et outil décisionnel, gouvernance stratégique des données des ouvrages, tableau de bord du SI</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, analyser et gouverner les données des ouvrages et des affaires</h1><p class="cas">ARCAVÈNE Ingénierie : modèle des données des inspections d'ouvrages, dépassements d'heures et outil décisionnel, gouvernance stratégique des données des ouvrages, tableau de bord du SI</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1 à 4, modèle conceptuel, cardinalités et règles de passage ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité ; § 8.4, cycle de vie ; § 8.6, valeur des données), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 3, indicateurs ; § 5, biais de lecture ; § 6, outils décisionnels ; § 7, pièges), F09 performance du SI (§ 4, tableau de bord et indicateurs à cinq champs), F15 RGPD opérationnel (§ 2, registre ; § 4, protection des données dès la conception), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les inspections d'ouvrages</td>
+<td><code>2.1.b</code> Modélisation des données (modèles conceptuels, logiques et physiques)</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>2.2 Les dépassements d'heures</td>
+<td><code>2.2.a</code> Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation ; <code>2.2.d</code> Outils décisionnels : Excel avancé, Power BI, Tableau, etc.</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>2.3 La gouvernance des données des ouvrages</td>
+<td><code>2.3.a</code> Mettre en place une gouvernance stratégique de la donnée intégrant les enjeux de qualité, de conformité, de sécurité, de valorisation et de cycle de vie des actifs numériques ; <code>2.3.c</code> Gouvernance de l'information : rôles, responsabilités, référentiels (ex. : DAMA-DMBOK)</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.4 Le tableau de bord du système d'information</td>
+<td><code>3.1.d</code> Construction et suivi de tableaux de bord SI (KPI, équilibrage performance / risques / coûts)</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Organiser, analyser et gouverner les données des ouvrages et des affaires</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (modèle conceptuel, cardinalités et règles de passage, informatique décisionnelle comme démarche, gouvernance des données et ses rôles, DAMA-DMBOK, cycle de vie, principes du RGPD, tableau de bord et indicateur à cinq champs) environ 2,75 points (la moitié des items 2.1 a-1, a-2 et a-5, 2.2 b-2, 2.3 a-1, 2.3 b-1 et 2.3 b-2, et la moitié des quatre items de 2.4, qui mêlent définition et application) ; analyse des annexes et recommandations environ 9,25 points, soit 77 %. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<hr />
+<h3 id="21--les-inspections-douvrages-35-points">2.1 – Les inspections d'ouvrages (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.b</code> « Modélisation des données (modèles conceptuels, logiques et physiques) », modèle conceptuel et modèle logique faits à la main à partir de règles de gestion écrites (sept entités, huit associations, dont deux associations plusieurs à plusieurs, l'une porteuse de données, et deux associations distinctes entre les mêmes entités), puis usage du modèle pour répondre à deux besoins métier. Aucune requête ; modèle physique seulement nommé ; ni type, ni matériau, ni agence, ni qualification en entités.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (constats et besoins de M. SALANÇON ; règles de gestion RG1 à RG8) ; annexe 1.1 (1 800 ouvrages inspectés, OUVRASCOPE, GESTARC, troisième objectif d'« ARCAVÈNE 2032 ») ; annexe 2.3 A (9 600 fiches pour environ 7 000 ouvrages, catégories et échelles de gravité différentes avant 2027).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Sept entités, avec leur identifiant et des attributs élémentaires tirés de RG1 à RG7 ; note globale et date de remise du rapport portées par l'inspection, et non par l'ouvrage ; rapport non érigé en entité (RG5)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Associations hiérarchiques posséder, porter sur, rattacher, affecter et classer, avec leurs cardinalités lues dans les deux sens, dont les cardinalités minimales nulles (ouvrage jamais inspecté, affaire de conception, catégorie sans désordre)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux associations entre l'ingénieur et l'inspection : participer (plusieurs à plusieurs) et diriger (une inspection a un seul responsable) ; règle « le responsable fait partie des participants », à contrôler à la saisie</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Association constater entre l'inspection et le désordre, porteuse de la note de gravité et de l'observation, justifiée : la gravité dépend du couple (désordre, inspection)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-5</td>
+<td>Règles de passage énoncées et appliquées : neuf tables, clés primaires, clés étrangères (#), tables Participation et Constat à clé composée</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Chemin du suivi de la gravité d'un désordre et chemin de la liste des ouvrages d'un maître d'ouvrage avec la dernière note et les désordres graves</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Une condition de fiabilité tirée des annexes (code d'ouvrage unique et dédoublonnage des 9 600 fiches, catégories et échelle communes, revue de chaque désordre à chaque inspection)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.1 a) – Le modèle conceptuel et le modèle logique</em></p>
+<p><strong>Le modèle conceptuel</strong> (0,5 pt pour les entités, 0,5 pt pour les associations hiérarchiques, 0,5 pt pour les deux associations entre l'ingénieur et l'inspection, 0,5 pt pour l'association constater) représente les objets de gestion (entités), leurs propriétés et leurs liens (associations), avec des cardinalités qui traduisent les règles de gestion, indépendamment de toute technique (annexe 2.5 ; F07 § 1 et 2). Les identifiants sont soulignés.</p>
+<p>Entités et attributs :</p>
+<ul>
+<li><strong>Maître d'ouvrage</strong> (<u>code_mo</u>, nom_mo, type_mo, ville) (RG1) ;</li>
+<li><strong>Ouvrage</strong> (<u>code_ouvrage</u>, nom_ouvrage, type_ouvrage, materiau, annee_construction, commune) (RG2) ;</li>
+<li><strong>Affaire</strong> (<u>num_affaire</u>, intitule, agence, date_ouverture) (RG3) ;</li>
+<li><strong>Ingénieur</strong> (<u>matricule</u>, nom, prenom, agence, niveau_qualification) (RG4) ;</li>
+<li><strong>Inspection</strong> (<u>num_inspection</u>, date_inspection, type_inspection, note_globale, date_remise_rapport) (RG5) ;</li>
+<li><strong>Désordre</strong> (<u>num_desordre</u>, partie_ouvrage, description) (RG7) ;</li>
+<li><strong>Catégorie</strong> (<u>code_categorie</u>, libelle_categorie) (RG7).</li>
+</ul>
+<p>Quatre choix font la qualité du modèle :</p>
+<ul>
+<li>la <strong>note globale est un attribut de l'inspection</strong>, et non de l'ouvrage : c'est la note attribuée à l'issue d'une inspection donnée ; la placer dans l'ouvrage reproduirait le défaut d'OUVRASCOPE, qui écrase la note précédente (annexe 2.1 A) ;</li>
+<li>le <strong>rapport n'est pas une entité</strong> : chaque inspection donne lieu à un seul rapport, qui n'existe pas sans elle (RG5) ; ses propriétés (date de remise) sont portées par l'inspection ;</li>
+<li>le <strong>désordre est une entité distincte de son constat</strong> : il existe d'une inspection à l'autre (une même fissure), alors que sa gravité change à chaque inspection ; c'est ce qui permet d'en suivre l'évolution ;</li>
+<li>les <strong>agences, les types et les matériaux restent des attributs</strong>, conformément à la consigne de l'annexe ; la date du premier constat d'un désordre n'est pas stockée : elle se déduit de la première inspection qui le constate.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Association</th>
+<th>Entités et cardinalités</th>
+<th>Lecture (règle de gestion)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>posséder</td>
+<td>Ouvrage <strong>1,1</strong> — Maître d'ouvrage <strong>1,n</strong></td>
+<td>un ouvrage appartient à un seul maître d'ouvrage ; un maître d'ouvrage enregistré possède au moins un ouvrage (RG1, RG2)</td>
+</tr>
+<tr class="even">
+<td>porter_sur</td>
+<td>Inspection <strong>1,1</strong> — Ouvrage <strong>0,n</strong></td>
+<td>une inspection porte sur un seul ouvrage ; un ouvrage peut être inspecté de nombreuses fois, ou jamais s'il vient d'être conçu par ARCAVÈNE (RG2, RG5)</td>
+</tr>
+<tr class="odd">
+<td>rattacher</td>
+<td>Inspection <strong>1,1</strong> — Affaire <strong>0,n</strong></td>
+<td>une inspection est rattachée à une seule affaire ; une affaire d'inspection en comprend de nombreuses, une affaire de conception aucune (RG3, RG5)</td>
+</tr>
+<tr class="even">
+<td>diriger</td>
+<td>Inspection <strong>1,1</strong> — Ingénieur <strong>0,n</strong></td>
+<td>une inspection a un seul ingénieur responsable ; un ingénieur peut n'avoir jamais été responsable (RG6)</td>
+</tr>
+<tr class="odd">
+<td>participer</td>
+<td>Ingénieur <strong>0,n</strong> — Inspection <strong>1,n</strong></td>
+<td>une inspection est conduite par un ou plusieurs ingénieurs ; un ingénieur participe à de nombreuses inspections, ou à aucune (RG6)</td>
+</tr>
+<tr class="even">
+<td>affecter</td>
+<td>Désordre <strong>1,1</strong> — Ouvrage <strong>0,n</strong></td>
+<td>un désordre affecte un seul ouvrage ; un ouvrage peut n'en présenter aucun (RG7)</td>
+</tr>
+<tr class="odd">
+<td>classer</td>
+<td>Désordre <strong>1,1</strong> — Catégorie <strong>0,n</strong></td>
+<td>un désordre relève d'une seule catégorie ; une catégorie peut n'être encore associée à aucun désordre (RG7)</td>
+</tr>
+<tr class="even">
+<td>constater (note_gravite, observation)</td>
+<td>Inspection <strong>0,n</strong> — Désordre <strong>1,n</strong></td>
+<td>une inspection constate plusieurs désordres, ou aucun ; un désordre est constaté par au moins une inspection, puis revu à chaque inspection suivante, avec une note de gravité et une observation (RG8)</td>
+</tr>
+</tbody>
+</table>
+<p>Deux points demandent une justification :</p>
+<ul>
+<li><strong>participer et diriger</strong> relient les mêmes entités, mais traduisent deux règles différentes : l'équipe de l'inspection (plusieurs à plusieurs) et son responsable unique, qui signe le rapport (un à plusieurs). Le responsable doit aussi figurer parmi les participants : cette règle ne se lit pas sur les cardinalités et se contrôle à la saisie ;</li>
+<li><strong>constater porte des données</strong> : la note de gravité et l'observation ne dépendent ni du seul désordre (sa gravité change dans le temps), ni de la seule inspection (elle constate plusieurs désordres), mais du couple (désordre, inspection). C'est la règle RG8 qui impose cette association porteuse de données.</li>
+</ul>
+<p><strong>Le modèle logique</strong> (0,5 pt pour les règles de passage et les tables) s'obtient par les règles de passage (F07 § 4) :</p>
+<ol type="1">
+<li>chaque entité devient une table, dont l'identifiant devient la clé primaire et dont les attributs deviennent des colonnes ;</li>
+<li>pour une association binaire dont une patte a une cardinalité maximale 1 (posséder, porter_sur, rattacher, diriger, affecter, classer), l'identifiant de l'entité de l'autre côté migre comme clé étrangère, obligatoire, dans la table de l'entité du côté 1,1 ;</li>
+<li>une association dont les deux pattes ont une cardinalité maximale n (participer, constater) devient une table dont la clé primaire est composée des identifiants des deux entités, chacun étant aussi clé étrangère ; les attributs de l'association (note_gravite, observation) deviennent ses colonnes.</li>
+</ol>
+<ul>
+<li>MaitreOuvrage (<u>code_mo</u>, nom_mo, type_mo, ville)</li>
+<li>Ouvrage (<u>code_ouvrage</u>, nom_ouvrage, type_ouvrage, materiau, annee_construction, commune, #code_mo)</li>
+<li>Affaire (<u>num_affaire</u>, intitule, agence, date_ouverture)</li>
+<li>Ingenieur (<u>matricule</u>, nom, prenom, agence, niveau_qualification)</li>
+<li>Inspection (<u>num_inspection</u>, date_inspection, type_inspection, note_globale, date_remise_rapport, #code_ouvrage, #num_affaire, #matricule)</li>
+<li>Participation (<u>#matricule, #num_inspection</u>)</li>
+<li>Categorie (<u>code_categorie</u>, libelle_categorie)</li>
+<li>Desordre (<u>num_desordre</u>, partie_ouvrage, description, #code_ouvrage, #code_categorie)</li>
+<li>Constat (<u>#num_inspection, #num_desordre</u>, note_gravite, observation)</li>
+</ul>
+<p>La clé étrangère #matricule de la table Inspection désigne le responsable ; les participants sont dans la table Participation. Les cardinalités minimales 1 (une inspection a au moins un participant, un désordre est constaté au moins une fois) ne se traduisent pas par une clé et se contrôlent à la saisie, comme deux règles de cohérence : le responsable figure parmi les participants, et un désordre n'est constaté que par une inspection du même ouvrage. Le numéro d'affaire est celui de GESTARC (RG3), ce qui relie enfin une inspection à son affaire et à ses heures. Le modèle physique (types, index sur #code_ouvrage et #num_desordre) se déduirait du modèle logique ; il n'est pas demandé.</p>
+<p><em>2.1 b) – La réponse aux besoins de M. SALANÇON</em></p>
+<p><strong>Les deux chemins</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>L'évolution de la gravité de chaque désordre</strong> : pour un ouvrage, on retrouve ses désordres (Desordre, #code_ouvrage), puis, pour chacun, ses constats (Constat, #num_desordre), classés par date de l'inspection (Inspection, date_inspection). On lit ainsi la suite des notes de gravité et des observations : par exemple, la fissure relevée en 2021 que cite M. SALANÇON, notée 2 alors et 3 en 2027, s'aggrave ; un désordre constaté pour la première fois apparaît sans constat antérieur. La note globale de chaque inspection est conservée, ce qui donne aussi l'évolution de l'état de l'ouvrage.</li>
+<li><strong>La liste des ouvrages d'un maître d'ouvrage</strong> : à partir du maître d'ouvrage, on retrouve ses ouvrages (Ouvrage, #code_mo), puis, pour chacun, sa dernière inspection (Inspection, #code_ouvrage, date la plus récente), qui donne la dernière note globale ; les constats de cette inspection dont la note de gravité est 3 ou 4 (Constat, puis Desordre et Categorie) donnent les désordres les plus graves, avec leur catégorie et leur emplacement. Un ouvrage jamais inspecté apparaît sans note, grâce à la cardinalité minimale nulle. C'est la base du suivi numérique promis par « ARCAVÈNE 2032 ».</li>
+</ul>
+<p><strong>Une condition</strong> de fiabilité parmi (0,5 pt) :</p>
+<ul>
+<li>un <strong>code d'ouvrage unique pour toute l'entreprise</strong> (RG2) et, avant de remplir le modèle, le <strong>dédoublonnage des fiches existantes</strong> : 9 600 fiches pour environ 7 000 ouvrages (annexe 2.3 A) ; sinon un maître d'ouvrage verrait un même viaduc trois fois, avec trois notes différentes ;</li>
+<li>des <strong>catégories et une échelle de gravité communes</strong>, appliquées par toutes les agences : les relevés antérieurs à 2027, notés de 1 à 3 ou de 1 à 4 avec des listes de catégories différentes, sont à convertir ou à signaler comme non comparables ;</li>
+<li>la <strong>revue de chaque désordre déjà connu à chaque inspection</strong> (RG8), avec une note, faute de quoi un désordre non revu paraîtrait stable ;</li>
+<li>la saisie sur tablette au moment de l'inspection, et non une ressaisie depuis le rapport.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Une seule association participer, porteuse d'un attribut « rôle » (responsable ou équipier), à la place de participer et diriger, si le candidat indique que l'unicité du responsable se contrôle à la saisie.</li>
+<li>Rapport traité comme une entité reliée à l'inspection par une association 1,1 — 1,1, si le candidat justifie ce choix (par exemple pour gérer des versions) ; une table de plus.</li>
+<li>Désordre relié au seul constat, sans association affecter avec l'ouvrage, si le candidat montre que l'ouvrage se retrouve par l'inspection.</li>
+<li>Cardinalité 0,n du côté du maître d'ouvrage, si le candidat pose l'hypothèse qu'un client est enregistré avant ses ouvrages.</li>
+<li>Notation Merise ou « pattes de corbeau », si elle est lisible (<code>JUR-T10</code>).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Modèle conceptuel et modèle logique confondus</em> (<code>ET-23</code>) — clés étrangères dans le modèle conceptuel, ou modèle logique non dérivé du modèle conceptuel.</li>
+<li><em>Note de gravité placée dans le désordre ou note globale placée dans l'ouvrage</em> — l'historique est perdu, ce qui est le défaut même d'OUVRASCOPE.</li>
+<li><em>Table d'association oubliée</em> — participer ou constater traduite par une clé étrangère, qui ne permet qu'un ingénieur par inspection ou qu'un constat par désordre.</li>
+<li><em>Responsable déduit de l'équipe sans règle</em> — le modèle ne dit plus qui signe le rapport.</li>
+<li><em>Agence, type d'ouvrage ou matériau traités en entités</em> — contraire à la consigne de l'annexe 2.1.</li>
+<li><em>Requête écrite</em> (<code>JUR-T07</code>) — aucune requête n'est demandée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle conceptuel, cardinalités, association porteuse de données, règles de passage, modèle logique</td>
+<td>définitions et méthode</td>
+<td>F07 § 1 à 4 ; annexe 2.5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Qualité des données : unicité, cohérence</td>
+<td>méthode</td>
+<td>F07 § 8.3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--les-dépassements-dheures-4-points">2.2 – Les dépassements d'heures (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.a</code> « Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation », constats tirés du rapprochement des tableaux, appréciation critique d'une affirmation et conséquences pour la décision ; <code>2.2.d</code> « Outils décisionnels : Excel avancé, Power BI, Tableau, etc. », rôle et limites des tableurs et d'un outil décisionnel, informatique décisionnelle comme démarche. Limites : aucun calcul statistique, aucun algorithme, aucune marque imposée, aucune manipulation d'outil ; aucune analyse d'écarts, aucun calcul de coût ; la fiabilité de la saisie des temps n'est pas à auditer ; les chiffres se lisent.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (définitions ; tableaux par activité, par taille, selon l'évolution de la mission, par agence et depuis 2024 ; tableurs d'agence ; positions de M. DORSANGE, de Mme BERVANCHE et de Mme ORTALIVE) ; annexe 1.1 (2 400 affaires, 620 000 heures, 30 % en dépassement, objectif de 15 %, GESTARC) ; annexe 2.5 (informatique décisionnelle).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Premier constat tiré du rapprochement d'au moins deux informations, interprété et assorti de sa conséquence</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deuxième constat argumenté de même</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Troisième constat argumenté de même</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Affirmation de M. DORSANGE appréciée : vraie en fréquence pour les petites affaires, fausse en heures et pour l'inspection dans son ensemble ; deux dimensions non croisées par les tableaux ; prudence sur les données</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-5</td>
+<td>Conséquences pour la décision : agir sur les missions modifiées et les grandes affaires ; objectif compté en affaires à compléter par un indicateur en heures ; définition commune</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Tableurs d'agence appréciés : trois défauts au moins (consolidation manuelle et tardive, versions et définitions divergentes, erreurs de macros, aucune vue commune)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Outil décisionnel recommandé comme démarche : source unique GESTARC, préparation et définitions communes, contenu par entreprise, agence et affaire avec seuils d'alerte, actualisation hebdomadaire, droits par profil</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-3</td>
+<td>Deux limites de l'outil, appliquées au cas</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>La question est dense pour 4 points : une réponse brève, qui contient les éléments du barème, obtient tous les points.</p>
+<p><em>2.2 a) – Trois constats, l'affirmation de M. DORSANGE et les conséquences pour la décision</em></p>
+<p><strong>Trois constats</strong> parmi les suivants (0,5 pt chacun : les informations rapprochées, leur interprétation, la conséquence) :</p>
+<ol type="1">
+<li><strong>En heures, les dépassements se concentrent sur les grandes affaires et sur la conception.</strong> Les affaires de plus de 500 h, soit un sixième des affaires (400 sur 2 400), font 60 % des heures de dépassement ; une affaire de cette taille en dépassement consomme en moyenne 350 h de trop, contre 15 h pour une affaire de moins de 100 h. La conception d'ouvrages neufs fait 25 % des affaires et 55 % des heures produites, mais 70 % des heures de dépassement, avec 40 % de ses affaires en dépassement. <em>Conséquence</em> : c'est sur les grandes affaires de conception que se jouent la plupart des quelque 47 000 heures perdues.</li>
+<li><strong>Les missions modifiées sans révision du budget sont le premier foyer de dépassement, et il grandit.</strong> Elles représentent 21 % des affaires en 2027, mais 72 % d'entre elles sont en dépassement et elles font 65 % des heures de dépassement ; quand la mission est modifiée et le budget revu avec l'accord du client, seules 15 % des affaires dépassent, moins que les missions inchangées (20 %). Depuis 2024, la part des missions modifiées sans révision est passée de 12 % à 21 %, pendant que la part des affaires en dépassement passait de 22 % à 30 %. <em>Conséquence</em> : le levier principal est la révision du budget (et de la mission facturée) dès que le client modifie sa demande ; le parallèle des deux courbes suggère un lien, sans le prouver.</li>
+<li><strong>Les écarts entre agences existent, mais leurs tableaux de bord les masquent.</strong> Selon GESTARC, la part des affaires en dépassement va de 24 % (agence n° 2) à 40 % (agences n° 4 et n° 6) ; or ce sont les agences les plus en dépassement dont le tableau de bord s'écarte le plus de GESTARC (agence n° 4 : 25 % contre 40 % ; n° 6 : 30 % contre 40 % ; n° 7 : 20 % contre 36 %), parce que les agences n'appliquent pas la même définition (affaires de l'année exclues à l'agence n° 1, budget revu sans accord du client, affaires terminées seules, seuil de 10 %), et deux agences ne calculent rien. <em>Conséquence</em> : aucune comparaison entre agences n'est possible sans une définition commune, appliquée à une source unique ; c'est la réponse à l'incompréhension de Mme BERVANCHE.</li>
+<li><strong>Les petites affaires dépassent souvent, mais de peu.</strong> Les affaires de moins de 100 h sont les plus souvent en dépassement (36 %), avec le plus fort dépassement en part du budget (30 %), mais ce dépassement représente 15 h par affaire et 10 % seulement des heures de dépassement.</li>
+</ol>
+<p><strong>L'affirmation de M. DORSANGE</strong> (0,5 pt) n'est que <strong>partiellement fondée</strong> :</p>
+<ul>
+<li>elle est <strong>vraie en fréquence pour les petites affaires</strong> : les affaires de moins de 100 h, aux trois quarts des affaires d'inspection, sont les plus souvent en dépassement (36 %) ;</li>
+<li>elle est <strong>fausse en heures et pour l'inspection prise dans son ensemble</strong> : l'inspection et le diagnostic sont dans la moyenne (30 % d'affaires en dépassement, contre 40 % en conception), avec un dépassement moyen de 30 h ; ils font 30 % des heures produites mais 25 % seulement des heures de dépassement ; les petites affaires ne pèsent que 10 % des heures perdues ;</li>
+<li>les tableaux <strong>ne croisent pas la taille et l'activité</strong> : on ne connaît pas le taux de dépassement des seules petites affaires d'inspection ; l'affirmation rapproche deux informations que les données ne relient pas. La retenir d'emblée serait un <strong>biais de confirmation</strong> (F08 § 5) ;</li>
+<li><strong>prudence</strong> : le relevé des modifications de mission peut être incomplet ; GESTARC compare les heures au dernier budget enregistré, ce qui flatte les affaires dont le budget a été revu ; un lien entre deux chiffres n'est pas une preuve de cause.</li>
+</ul>
+<p><strong>Ce que les constats changent pour la décision</strong> (0,5 pt) :</p>
+<ul>
+<li>« serrer la vis sur les inspections » viserait le mauvais levier : il faut d'abord <strong>organiser la révision du budget à chaque modification de mission</strong> (avenant proposé au client, budget revu dans GESTARC par une personne habilitée, et non par l'agence seule comme à l'agence n° 4) et <strong>suivre de près les grandes affaires de conception</strong> (revue hebdomadaire des affaires de plus de 500 h) ;</li>
+<li>l'objectif d'« ARCAVÈNE 2032 » est compté <strong>en nombre d'affaires</strong> : supprimer les dépassements des seules petites affaires (360 affaires, soit 15 % des 2 400) suffirait à l'atteindre, alors qu'il resterait 90 % des heures perdues. Il faut donc le compléter par un indicateur <strong>en heures</strong> (heures de dépassement rapportées aux heures produites, près de 8 % aujourd'hui) ;</li>
+<li>une <strong>définition commune</strong> du dépassement (heures saisies dans GESTARC comparées au budget initial et au budget revu avec l'accord du client) est la condition de toute comparaison et de tout pilotage.</li>
+</ul>
+<p><em>2.2 b) – Les tableurs d'agence et l'outil décisionnel</em></p>
+<p><strong>L'appréciation des tableurs</strong> (0,5 pt) : le tableur est un outil souple et maîtrisé par les agences, utile pour une analyse ponctuelle (F08 § 6), mais il ne convient pas à un suivi partagé :</p>
+<ul>
+<li><strong>une consolidation manuelle et tardive</strong> : extraction mensuelle de GESTARC, copier-coller, macros, envoi au siège, quatre jours de consolidation ; les chiffres d'un mois sont connus vers le 20 du mois suivant, quand les heures sont déjà consommées ;</li>
+<li><strong>des versions et des définitions divergentes</strong> : copies complétées à la main par les chefs de projet, neuf tableurs aux colonnes et aux définitions différentes (tableau E) ; personne ne regarde les mêmes chiffres ;</li>
+<li><strong>des erreurs non détectées</strong> : une macro a compté deux fois les heures de l'agence n° 2, erreur découverte au comité de direction ; aucune traçabilité des calculs ;</li>
+<li><strong>aucune vue commune ni aucun croisement</strong> : impossible de suivre une affaire chaque semaine ou de croiser la taille et l'activité, ce qui laisse sans réponse l'affirmation de M. DORSANGE.</li>
+</ul>
+<p><strong>L'outil recommandé</strong> (0,5 pt) : l'<strong>informatique décisionnelle</strong> est une démarche, et non un outil (annexe 2.5 ; F08 § 1) ; elle se traduit ici par un tableau de bord partagé des heures des affaires :</p>
+<ul>
+<li><em>sources et préparation</em> : GESTARC, source unique des temps et des budgets, extrait automatiquement chaque semaine après la saisie des temps ; les données sont préparées dans une base de données de pilotage des affaires (un petit entrepôt), avec la <strong>définition commune</strong> du dépassement, inscrite dans un dictionnaire et validée par le comité de direction, et l'indication de la modification de la mission, saisie dans GESTARC et non plus dans les comptes rendus ;</li>
+<li><em>contenu</em> : une page pour l'entreprise (part des affaires et part des heures en dépassement, évolution, comparaison des agences), une page par agence, une page par affaire (heures consommées et budget initial et revu) ; <strong>alertes</strong> dès qu'une affaire atteint un seuil (par exemple 80 % de son budget) ; filtres par activité, taille, client et modification de mission, qui permettent enfin les croisements ;</li>
+<li><em>fréquence</em> : actualisation hebdomadaire, comme le demande Mme ORTALIVE ;</li>
+<li><em>destinataires et droits</em> : la PDG et le comité de direction voient toutes les agences, chaque directeur d'agence et chaque chef de projet voient leurs affaires ; consultation en ligne, sans copie ;</li>
+<li>un outil de BI du marché ou le module décisionnel de GESTARC peut convenir : le choix se fait sur la connexion à GESTARC, l'autonomie des utilisateurs et la sécurité, aucune marque n'est attendue.</li>
+</ul>
+<p><strong>Deux limites</strong> parmi (0,5 pt) :</p>
+<ul>
+<li><strong>l'outil ne vaut que ce que valent les données</strong> : il affiche les heures et les budgets saisis dans GESTARC ; si une modification de mission n'est pas enregistrée ou si un budget est revu sans accord du client, le tableau de bord sera faux, mais plus vite ; la qualité des données de GESTARC reste une condition, hors du champ de cette question ;</li>
+<li><strong>un outil ne fait pas une démarche</strong> : sans définitions communes, sans propriétaire des indicateurs, sans formation des directeurs d'agence et sans revue hebdomadaire des alertes, il deviendra un tableau de plus (<code>JUR-D02</code>) ;</li>
+<li><strong>il montre des corrélations, pas des causes</strong> : il dira quelles affaires dérapent, pas pourquoi ; l'explication reste une analyse à conduire avec les chefs de projet ;</li>
+<li><strong>des tableaux qui prolifèrent</strong> : en libre-service, chaque agence risque de recréer ses propres pages et ses propres définitions ; une gouvernance de l'outil (qui publie, qui valide) est nécessaire ;</li>
+<li><strong>un coût et une dépendance</strong> : abonnement ou licences, compétences à acquérir ; aucun calcul n'est attendu.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres constats (évolution du nombre d'affaires, structures de bâtiments les moins exposées, missions revues mieux tenues que les missions inchangées), s'ils rapprochent au moins deux informations et débouchent sur une conséquence.</li>
+<li>Affirmation jugée « non fondée » sans nuance, si l'argument en heures et en activité est donné.</li>
+<li>Tableur avancé partagé, alimenté automatiquement depuis GESTARC, retenu comme première étape, si le candidat traite la source unique, la définition commune et la fréquence hebdomadaire.</li>
+<li>Intégration directe des tableaux de bord dans GESTARC, si le candidat traite les mêmes conditions.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Fréquence lue sans les heures</em> (F08 § 5, valeurs absolues et taux) — « 36 % des petites affaires dépassent, donc ce sont elles qui coûtent ».</li>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>) — « les modifications de mission expliquent la hausse » sans réserve.</li>
+<li><em>BI réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>) — « acheter un logiciel de tableaux de bord » sans source unique, définitions ni gouvernance.</li>
+<li><em>Analyse d'écarts budgétaires ou calcul du coût des heures perdues</em> — non demandés, hors programme de l'UE 5.</li>
+<li><em>Audit de la saisie des temps</em> — hors de la question, qui analyse les dépassements.</li>
+<li><em>Constat sans conséquence</em> (<code>JUR-T03</code>) — décrire le tableau sans dire ce qu'il implique pour la décision.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne décisionnelle (collecte, préparation, stockage, restitution), BI comme démarche</td>
+<td>définitions</td>
+<td>F08 § 1 ; annexe 2.5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Fréquence et valeur absolue, biais de confirmation, corrélation et causalité</td>
+<td>méthode</td>
+<td>F08 § 5 et 7</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Tableur avancé et outils de BI : rôle, limites, critères de choix</td>
+<td>méthode</td>
+<td>F08 § 6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--la-gouvernance-des-données-des-ouvrages-25-points">2.3 – La gouvernance des données des ouvrages (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.a</code> « Mettre en place une gouvernance stratégique de la donnée intégrant les enjeux de qualité, de conformité, de sécurité, de valorisation et de cycle de vie des actifs numériques », appliquée aux données des ouvrages confiées par les maîtres d'ouvrage ou produites par ARCAVÈNE ; <code>2.3.c</code> « Gouvernance de l'information : rôles, responsabilités, référentiels (ex. : DAMA-DMBOK) ». Limites : RGPD en principe d'après l'annexe 2.5 ; aucune analyse juridique, les contrats et les durées de conservation étant des faits donnés ; aucun droit de la propriété intellectuelle ; ni souveraineté, ni patrimoine, ni demande de valorisation par un tiers ; organisation de la gouvernance illustrative et non normative.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (données reçues et produites, doublons, qualité inégale, absence de responsable, accès, données personnelles, durées de conservation non appliquées, valorisation possible ; courriels de CORVALIÈRE Agglomération et de SORNAVIA) ; annexe 2.5 (gouvernance des données, DAMA-DMBOK, cycle de vie, RGPD) ; annexe 2.1 (code d'ouvrage unique, catégories et échelle communes) ; annexe 1.1 (comité de direction, OUVRASCOPE, troisième objectif d'« ARCAVÈNE 2032 »).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Gouvernance stratégique définie ; principes de qualité (référentiel unique des ouvrages, catégories et échelle communes, correction à la source) et de cycle de vie (application des durées de l'annexe, restitution des documents confiés) appliqués aux faits</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Principes de conformité (règles des contrats, données personnelles en principe), de sécurité (accès par affaire) et de valorisation, appliqués aux faits</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Suite motivée aux courriels de CORVALIÈRE Agglomération (export complet en format ouvert, conservation annoncée) et de SORNAVIA (retrait, règle d'accord écrit avant toute réutilisation)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>DAMA-DMBOK présenté comme référentiel ; propriétaires et intendants des données définis et désignés chez ARCAVÈNE</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Comité de gouvernance des données (composition, fréquence, décisions) ; DSI dépositaire, place des directeurs d'agence</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>La question est dense pour 2,5 points : une réponse brève, qui contient les éléments du barème, obtient tous les points.</p>
+<p><em>2.3 a) – Les principes de la gouvernance des données des ouvrages</em></p>
+<p>La <strong>gouvernance des données</strong> est l'ensemble des règles, des rôles et des instances par lesquels l'entreprise décide de ce que ses données doivent être (qualité), de ce qui peut en être fait (conformité, sécurité, valorisation) et de leur durée de vie (annexe 2.5 ; F07 § 8). Elle est <strong>stratégique</strong> chez ARCAVÈNE parce que les données des ouvrages sont, selon la directrice technique, « notre premier actif », qu'elles fondent le suivi numérique promis par « ARCAVÈNE 2032 » et que leur mauvais usage engage la confiance des maîtres d'ouvrage. Elle n'est ni un outil, ni l'affaire de la seule DSI.</p>
+<p><strong>Qualité et cycle de vie</strong> (0,5 pt) :</p>
+<ul>
+<li>un <strong>référentiel unique des ouvrages</strong>, avec un code commun à toute l'entreprise (question 2.1) ; les 9 600 fiches sont dédoublonnées (environ 7 000 ouvrages) avant la reprise, en fixant une fiche de référence par ouvrage ; les fiches incomplètes (année de construction absente sur 40 %) sont complétées à partir des plans reçus ;</li>
+<li>des <strong>définitions communes</strong> : liste des catégories de désordres et échelle de gravité de 2027 appliquées partout ; les relevés antérieurs sont convertis ou signalés comme non comparables ; les données sont corrigées à la source, par l'agence qui inspecte, selon des règles écrites, et non par la DSI ;</li>
+<li>le <strong>cycle de vie</strong> : appliquer les durées fixées par la direction technique (annexe 2.3), par une purge programmée et tracée : photos non retenues détruites cinq ans après le rapport, versions intermédiaires des maquettes deux ans après la fin de l'affaire ; <strong>documents confiés par un maître d'ouvrage restitués ou détruits à la fin de l'affaire</strong>, sauf accord écrit ; fiches, rapports et relevés archivés tant que l'ouvrage est suivi, puis trente ans. Les durées sont données ; aucune durée légale n'est à inventer.</li>
+</ul>
+<p><strong>Conformité, sécurité et valorisation</strong> (0,5 pt) :</p>
+<ul>
+<li><em>conformité</em> : chaque donnée confiée porte les règles de son contrat (communication à un tiers interdite sans accord, remise des données en fin de contrat), enregistrées avec l'affaire et connues de ceux qui l'utilisent ; les <strong>données personnelles</strong> (noms et signatures des inspecteurs, contacts des maîtres d'ouvrage, passants et plaques lisibles sur les photos) sont traitées selon les principes du RGPD rappelés à l'annexe 2.5 : finalité déterminée, minimisation (flouter visages et plaques sur les photos qui sortent de l'entreprise), conservation limitée, sécurité ; un fichier unique des contacts remplace les fichiers d'agence ; aucune analyse juridique n'est attendue ;</li>
+<li><em>sécurité</em> : accès accordés <strong>selon l'affaire</strong>, et non à tout salarié de l'agence ; plans protégés à la demande du gestionnaire (ouvrages ferroviaires) partagés dans un espace contrôlé, et non par la messagerie ; les mesures techniques relèvent de la politique de sécurité et ne sont pas à détailler ici ;</li>
+<li><em>valorisation</em> : les relevés comparables de quarante ans d'inspections ont une valeur d'usage (connaissance du vieillissement des ouvrages, offre de suivi numérique) ; toute réutilisation hors de l'affaire (étude interne, communication commerciale) est <strong>autorisée au préalable</strong> par le propriétaire des données, dans le respect du contrat ; une réutilisation commerciale des données d'un client n'est jamais présumée.</li>
+</ul>
+<p><strong>La suite à donner aux deux courriels</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>CORVALIÈRE Agglomération</strong> : <strong>accord</strong>, puisque le contrat prévoit la remise des données. ARCAVÈNE prépare, avant décembre 2028, un export complet des fiches, des inspections, des relevés de désordres, des notes et des photos de ses 140 ponts dans un <strong>format ouvert et documenté</strong> (par exemple un format tabulaire décrit par un dictionnaire de données, avec les photos et les rapports liés par le code de l'ouvrage), testé avec son logiciel ; elle lui indique ce qu'elle conservera après le contrat, selon les durées de l'annexe 2.3 (fiches, rapports et relevés archivés ; documents confiés restitués). Cette demande montre l'intérêt du modèle de la question 2.1 : sans lui, seuls des PDF peuvent être remis.</li>
+<li><strong>SORNAVIA</strong> : <strong>retrait immédiat de la plaquette</strong>, réponse écrite et excuses ; ARCAVÈNE lui communique les règles qu'elle applique désormais : aucune donnée, photo ou extrait de plan d'un client n'est réutilisé hors de son affaire sans l'accord écrit du client, enregistré avec l'affaire ; les photos utilisables pour la communication sont repérées dans la photothèque. La cause est un défaut de gouvernance : la directrice de l'agence n° 7 a puisé dans le serveur de l'agence « sans savoir à quel client elles se rapportaient ». La propriété des photos n'est pas à analyser.</li>
+</ul>
+<p><em>2.3 b) – Les rôles et les responsabilités</em></p>
+<p><strong>Le référentiel et les rôles de terrain</strong> (0,5 pt) : le <strong>DAMA-DMBOK</strong> (DAMA International, 2e édition de 2017, révisée à partir de 2024) est un <strong>référentiel de bonnes pratiques</strong>, et non une norme ni un logiciel : il organise la gestion des données en onze domaines autour de la gouvernance (qualité, données de référence, sécurité, documents et contenus, métadonnées…) et en décrit les rôles (F07 § 8.2). Les rôles qui suivent sont illustratifs : leur organisation n'est pas imposée.</p>
+<ul>
+<li><strong>Propriétaires des données</strong> (responsables métier d'un domaine : définitions, qualité attendue, règles d'accès, de conservation et de réutilisation) : la <strong>directrice technique</strong> pour le référentiel des ouvrages, les catégories de désordres et l'échelle de gravité, et pour les règles de réutilisation ; le <strong>responsable de l'activité d'inspection</strong> pour les inspections et les relevés de désordres ; le <strong>directeur des agences</strong> pour les données des affaires et des contacts des maîtres d'ouvrage.</li>
+<li><strong>Intendants des données</strong> (ils font appliquer les règles au quotidien : contrôles de qualité, dédoublonnage, corrections, réponses aux questions) : un <strong>référent des données d'inspection par agence</strong>, inspecteur expérimenté, et un intendant au siège qui tient le référentiel des ouvrages et prépare les exports demandés par les maîtres d'ouvrage.</li>
+<li><strong>Directeurs d'agence et chefs de projet</strong> : ils appliquent les règles des contrats à leurs affaires et demandent l'accord du propriétaire avant toute réutilisation.</li>
+</ul>
+<p><strong>Le comité et la DSI</strong> (0,5 pt) :</p>
+<ul>
+<li><em>Comité de gouvernance des données</em> : présidé par la directrice technique ; il réunit le directeur des agences, le responsable de l'inspection, le directeur (la directrice) des systèmes d'information, la directrice administrative et financière (contrats) et, pour les données personnelles, la personne chargée de la protection des données ; il se réunit chaque trimestre, et à la demande pour une réutilisation ou une demande de maître d'ouvrage ; il adopte les définitions communes et les règles d'accès et de réutilisation, fait appliquer les durées de conservation, arbitre les doublons, valide les formats d'export, suit des indicateurs de qualité (part de fiches en double, fiches complètes) et rend compte au comité de direction.</li>
+<li><em>DSI</em> : <strong>dépositaire</strong> technique ; elle exploite OUVRASCOPE et le futur référentiel, applique les droits décidés par les propriétaires, exécute les purges et les exports ; elle ne décide plus seule du sens ni de l'usage des données.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Délégué ou administrateur général des données (Chief Data Officer) proposé pour animer la gouvernance, s'il est présenté comme un choix d'organisation et non comme une obligation.</li>
+<li>Propriétaire unique (la directrice technique) pour toutes les données des ouvrages, si les intendants sont désignés par agence.</li>
+<li>Comité intégré au comité de direction, si ses décisions sont précisées.</li>
+<li>Accord sous conditions de SORNAVIA pour une réutilisation future, si le retrait et la règle d'accord écrit sont posés.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gouvernance confiée à la DSI</em> — la DSI est dépositaire, pas propriétaire des données des ouvrages.</li>
+<li><em>DAMA-DMBOK présenté comme une norme ou un logiciel</em> (<code>ET-01</code>).</li>
+<li><em>Analyse juridique</em> (propriété des photos et des plans, responsabilité contractuelle) — non demandée, exclue par l'énoncé.</li>
+<li><em>Durée de conservation inventée ou présentée comme légale</em> — les durées sont données par l'annexe 2.3.</li>
+<li><em>Stockage confondu avec archivage</em> — conserver tout sur les serveurs n'est pas archiver.</li>
+<li><em>Liste de principes sans application aux faits</em> (<code>JUR-T01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>principes : données personnelles, finalités, minimisation, conservation limitée, sécurité, en principe</td>
+<td><code>rgpd</code> ; F15 § 2 et 4 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>référentiel de gestion des données, onze domaines, rôles</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Propriétaire, intendant, comité, CDO</td>
+<td>rôles illustratifs</td>
+<td>F07 § 8.1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Qualité, cycle de vie, valeur d'usage</td>
+<td>définitions</td>
+<td>F07 § 8.3, 8.4 et 8.6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--le-tableau-de-bord-du-système-dinformation-2-points">2.4 – Le tableau de bord du système d'information (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.d</code> « Construction et suivi de tableaux de bord SI (KPI, équilibrage performance / risques / coûts) », quatre indicateurs à cinq champs pour le conseil d'administration, reliés aux faits de l'annexe et aux objectifs d'« ARCAVÈNE 2032 ». Limites : pas de revue d'un tableau de bord existant ; aucun coût complet, aucune analyse d'écarts, aucun calcul actualisé.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (demande du conseil d'administration ; licences et relevé d'un éditeur ; demandes d'assistance non enregistrées ; interruptions des serveurs de calcul ; projets en retard ; aucun maître d'ouvrage en ligne ; enquête de satisfaction ; position d'un administrateur) ; annexe 1.1 (3 M€ de dépenses du SI, objectifs d'« ARCAVÈNE 2032 ») ; annexe 2.2 (projet de suivi partagé des heures).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Un indicateur de contribution aux objectifs (« ce que rapporte ») avec ses cinq champs, relié à un fait de l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Un indicateur de performance opérationnelle (disponibilité des serveurs de calcul ou équivalent) avec ses cinq champs</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Un indicateur de risque (projets dans les délais ou équivalent) avec ses cinq champs</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Un indicateur de coût (taux d'utilisation des licences ou équivalent) avec ses cinq champs, cible reliée au relevé de l'annexe</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>Un <strong>tableau de bord</strong> réunit un petit nombre d'indicateurs reliés aux objectifs, chacun défini par sa formule, sa source, sa fréquence, sa cible et son axe, pour décider et non pour décrire (F09 § 4 ; F08 § 3). Celui du conseil d'administration répond à sa demande (« voir en une page ce que rapporte, ce que coûte et ce que risque l'informatique ») en équilibrant <strong>performance</strong>, <strong>risques</strong> et <strong>coûts</strong>, sur les axes du tableau de bord prospectif. Quatre indicateurs (0,5 pt chacun) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Part des maîtres d'ouvrage clients qui suivent leurs ouvrages en ligne</strong> (ce que rapporte l'informatique)</td>
+<td>maîtres d'ouvrage ayant accès en ligne aux fiches, aux rapports et aux désordres de leurs ouvrages / maîtres d'ouvrage dont ARCAVÈNE a inspecté au moins un ouvrage dans les trois dernières années × 100</td>
+<td>référentiel des ouvrages et des inspections (OUVRASCOPE) ; comptes d'accès des maîtres d'ouvrage</td>
+<td>trimestrielle</td>
+<td>0 % aujourd'hui ; au moins 30 % fin 2029, 100 % en 2032 (troisième objectif d'« ARCAVÈNE 2032 »)</td>
+<td>client</td>
+</tr>
+<tr class="even">
+<td><strong>Taux de disponibilité des serveurs de calcul</strong> (performance)</td>
+<td>heures de fonctionnement des deux serveurs / heures de service prévues (24 h sur 24, 7 jours sur 7, hors maintenance programmée) × 100</td>
+<td>outil de supervision des serveurs, à installer ; journal des interruptions</td>
+<td>mensuelle, présentée chaque trimestre</td>
+<td>au moins 99,5 % chaque mois et aucune interruption de plus de 4 h (deux jours d'arrêt en novembre 2027, une offre décalée)</td>
+<td>processus</td>
+</tr>
+<tr class="odd">
+<td><strong>Part des projets du SI qui respectent leur calendrier</strong> (risque)</td>
+<td>projets du portefeuille dont le dernier jalon prévu a été tenu à moins d'un mois près / projets en cours × 100</td>
+<td>fiche mensuelle de suivi de chaque projet, consolidée par la DSI</td>
+<td>mensuelle, présentée chaque trimestre</td>
+<td>au moins 80 % fin 2028, contre quatre projets sur sept aujourd'hui ; chaque retard présenté avec ses conséquences et un plan d'action</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td><strong>Taux d'utilisation des licences de calcul et de maquette numérique</strong> (coût)</td>
+<td>licences ouvertes au moins une fois au cours des trois derniers mois / licences détenues × 100, par logiciel</td>
+<td>journaux des serveurs de licences et relevés des éditeurs ; inventaire des licences tenu par la DSI</td>
+<td>mensuelle, présentée chaque trimestre</td>
+<td>au moins 90 % fin 2029, contre environ 70 % chez l'éditeur relevé en mars 2028 ; licences inutilisées depuis trois mois rendues ou réaffectées</td>
+<td>financier</td>
+</tr>
+</tbody>
+</table>
+<p>Ces indicateurs se lisent ensemble, sur une page : pour chacun, la valeur, la cible, la tendance et un commentaire avec la décision proposée. Les licences pèsent près de la moitié des 3 M€ : leur taux d'utilisation dit si l'informatique « coûte ce qu'elle doit coûter », sans calcul de coût complet. Plusieurs indicateurs supposent d'abord de <strong>mesurer</strong> (supervision des serveurs, enregistrement des demandes d'assistance, fiche de suivi des projets) : la première présentation au conseil peut indiquer « mesure en cours » et la date de la première valeur. Chaque indicateur a un <strong>responsable</strong> (DSI, directrice technique pour le suivi en ligne) et une <strong>action</strong> prévue en cas d'écart à la cible.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Délai moyen de résolution des demandes d'assistance, ou nombre d'incidents bloquants, comme indicateur de performance ou de risque, s'il porte ses cinq champs et prévoit l'enregistrement des demandes (aujourd'hui 300 par mois non enregistrées).</li>
+<li>Taux de satisfaction des utilisateurs (52 % en 2027) comme indicateur de contribution, axe client, avec une cible.</li>
+<li>Part des affaires suivies chaque semaine dans le tableau de bord partagé des heures (question 2.2) comme indicateur de contribution au deuxième objectif.</li>
+<li>Coût des licences par ingénieur ou part des dépenses du SI dans le chiffre d'affaires comme indicateur de coût, s'il est assorti d'une cible et lu sans calcul de coût complet.</li>
+<li>Axe « apprentissage » pour les projets, s'il est justifié.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Indicateurs génériques ou sans cible ni source</em> (<code>ET-18</code>, <code>JUR-A02</code>) — « qualité de l'informatique » sans formule.</li>
+<li><em>Tableau de bord réduit aux coûts ou aux indicateurs techniques</em> — il doit équilibrer contribution, performance, risques et coûts (<code>ET-18</code>).</li>
+<li><em>Coût complet, coûts cachés ou retour sur investissement chiffré</em> — non demandés.</li>
+<li><em>Analyse d'écarts ou procédure budgétaire</em> — hors programme de l'UE 5.</li>
+<li><em>Trop d'indicateurs pour une page</em> — le conseil a demandé une page.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tableau de bord, indicateur à cinq champs, axes du tableau de bord prospectif</td>
+<td>définitions et méthode</td>
+<td>F09 § 4 ; F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Disponibilité, projets, coûts des licences</td>
+<td>exemples d'indicateurs</td>
+<td>F09 § 4.2</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

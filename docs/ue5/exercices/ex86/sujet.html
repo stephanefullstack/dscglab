@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organiser, analyser et gouverner les données des ouvrages et des affaires : ARCAVÈNE Ingénierie : modèle des données des inspections d'ouvrages, dépassements d'heures et outil décisionnel, gouvernance stratégique des données des ouvrages, tableau de bord du SI</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, analyser et gouverner les données des ouvrages et des affaires</h1><p class="cas">ARCAVÈNE Ingénierie : modèle des données des inspections d'ouvrages, dépassements d'heures et outil décisionnel, gouvernance stratégique des données des ouvrages, tableau de bord du SI</p><p><strong>DOSSIER 2 – ORGANISER, ANALYSER ET GOUVERNER LES DONNÉES DES OUVRAGES ET DES AFFAIRES (12 points)</strong></p>
+<p>Durée conseillée : 54 min (12 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 29, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en mai 2028. ARCAVÈNE Ingénierie est une société coopérative de production (SCOP) constituée en société anonyme, créée en 1979 par douze ingénieurs à Brécéval, une métropole du Sud-Est. Ses salariés associés détiennent la majorité du capital et élisent le conseil d'administration. Bureau d'études spécialisé dans les structures et les ouvrages d'art, elle conçoit des ponts, des passerelles, des murs de soutènement et des structures de bâtiments, et elle inspecte et diagnostique des ouvrages existants pour des collectivités, des gestionnaires de réseaux et des promoteurs. En 2027, ARCAVÈNE a réalisé un chiffre d'affaires de 58 M€ sur 2 400 affaires et employé 480 salariés, dont 310 associés, au siège et dans neuf agences. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « ARCAVÈNE 2032 », adopté par l'assemblée générale des associés en décembre 2027, fixe quatre objectifs. Le premier est de transmettre les savoirs des soixante ingénieurs seniors qui partiront à la retraite d'ici 2032. Le deuxième est de ramener de 30 % à 15 % la part des affaires dont les heures dépassent le budget. Le troisième est d'offrir aux maîtres d'ouvrage un suivi numérique de leurs ouvrages, maquettes et rapports d'inspection compris. Le quatrième est de sécuriser le système d'information et d'en réduire l'empreinte environnementale. Le système d'information s'est construit agence par agence : un progiciel de gestion des affaires commun, des logiciels de calcul et de maquette numérique, une application d'inspection sur tablette, des serveurs de fichiers dans chaque agence et de nombreux tableurs.</p>
+<p>Vous êtes directeur (directrice) des systèmes d'information d'ARCAVÈNE depuis janvier 2028, chargé(e) de créer une direction des systèmes d'information commune au siège et aux agences. Vous rendez compte à la présidente-directrice générale, Mme Clémence ORTALIVE. Elle vous demande trois travaux : planifier le SI, l'organiser et préserver les savoirs de l'entreprise (dossier 1) ; organiser, analyser et gouverner les données des ouvrages et des affaires (dossier 2) ; auditer, sécuriser et rendre plus responsable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-darcavène-ingénierie-et-chiffres-clés">ANNEXE 1.1 – Présentation d'ARCAVÈNE Ingénierie et chiffres clés</h3>
+<p>ARCAVÈNE Ingénierie est une société coopérative de production (SCOP) constituée en société anonyme, créée en 1979 par douze ingénieurs à Brécéval, une métropole du Sud-Est. Les salariés associés détiennent la majorité du capital ; chaque associé dispose d'une voix à l'assemblée générale des associés, quel que soit le capital qu'il détient. Le siège est à Brécéval ; les neuf agences, désignées « agence n° 1 » à « agence n° 9 », sont implantées dans le quart sud-est du pays. L'exercice coïncide avec l'année civile : l'exercice 2027 est le dernier exercice clos.</p>
+<p><strong>Les instances</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance</th>
+<th>Composition et rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Assemblée générale des associés</td>
+<td>les 310 salariés associés, selon le principe « une personne, une voix » ; elle a adopté le plan « ARCAVÈNE 2032 » en décembre 2027</td>
+</tr>
+<tr class="even">
+<td>Conseil d'administration</td>
+<td>12 membres élus par les associés</td>
+</tr>
+<tr class="odd">
+<td>Présidente-directrice générale</td>
+<td>Mme Clémence ORTALIVE, ingénieure, élue en 2024</td>
+</tr>
+<tr class="even">
+<td>Comité de direction</td>
+<td>la présidente-directrice générale ; Mme Hélène CASTRAVEL, directrice technique ; M. Raphaël DORSANGE, directeur des agences ; Mme Sylvie MONTRABEL, directrice administrative et financière ; M. Patrice LORVEZAN, directeur des ressources humaines ; le directeur (la directrice) des systèmes d'information, depuis janvier 2028</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les métiers et les clients</strong></p>
+<ul>
+<li><strong>Conception d'ouvrages neufs</strong> : ponts, passerelles et murs de soutènement (études, calculs, plans, maquettes numériques, suivi des travaux).</li>
+<li><strong>Inspection et diagnostic d'ouvrages existants</strong> : visites, relevés des désordres, rapports d'inspection, diagnostics, projets de réparation.</li>
+<li><strong>Structures de bâtiments</strong> : calcul et plans des structures de bâtiments.</li>
+<li><strong>Clients</strong> : des collectivités, des gestionnaires de réseaux (routes, voies ferrées, voies d'eau), des promoteurs et des entreprises.</li>
+</ul>
+<p><strong>L'activité en 2027</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chiffre d'affaires</td>
+<td>58 M€</td>
+</tr>
+<tr class="even">
+<td>Répartition du chiffre d'affaires par activité</td>
+<td>conception d'ouvrages neufs 55 % ; inspection et diagnostic d'ouvrages existants 30 % ; structures de bâtiments 15 %</td>
+</tr>
+<tr class="odd">
+<td>Répartition du chiffre d'affaires par client</td>
+<td>collectivités 50 % ; gestionnaires de réseaux 30 % ; promoteurs et entreprises 20 %</td>
+</tr>
+<tr class="even">
+<td>Affaires en cours ou terminées dans l'année</td>
+<td>2 400</td>
+</tr>
+<tr class="odd">
+<td>Ouvrages inspectés</td>
+<td>1 800</td>
+</tr>
+<tr class="even">
+<td>Heures produites</td>
+<td>620 000</td>
+</tr>
+<tr class="odd">
+<td>Part des affaires dont les heures ont dépassé le budget</td>
+<td>30 %</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'effectif au 31/12/2027</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Salariés</td>
+<td>480, dont 310 associés</td>
+</tr>
+<tr class="even">
+<td>Ingénieurs et techniciens (projeteurs compris)</td>
+<td>400</td>
+</tr>
+<tr class="odd">
+<td>Fonctions administratives et de support</td>
+<td>80, dont 12 informaticiens</td>
+</tr>
+<tr class="even">
+<td>Ingénieurs seniors qui partiront à la retraite d'ici 2032</td>
+<td>60</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'informatique</strong></p>
+<ul>
+<li><strong>Douze informaticiens</strong> : huit au siège ; quatre dans les agences n° 1, n° 3, n° 5 et n° 8, rattachés aux directeurs de ces agences.</li>
+<li><strong>Un référent informatique volontaire</strong> dans chacune des neuf agences : un ingénieur ou un technicien qui aide ses collègues en plus de son travail.</li>
+<li><strong>Dépenses du système d'information en 2027</strong> : environ 3 M€, dont près de la moitié en licences de logiciels de calcul et de maquette numérique.</li>
+</ul>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li><strong>Gestion des affaires</strong> : le progiciel GESTARC, commun depuis 2016 (temps passés, budgets d'heures, facturation, liaison avec la comptabilité).</li>
+<li><strong>Conception</strong> : des logiciels de calcul de structures et de maquette numérique, sous licences, installés sur des stations graphiques ; deux serveurs de calcul au siège.</li>
+<li><strong>Inspection</strong> : l'application OUVRASCOPE, sur tablette, développée en 2015 par un prestataire, qui produit les rapports d'inspection.</li>
+<li><strong>Documents</strong> : un serveur de fichiers au siège et dans chaque agence (plans, notes de calcul, rapports, photos), sans gestion électronique des documents.</li>
+<li><strong>Bureautique</strong> : messagerie et bureautique en nuage ; de nombreux tableurs d'agence.</li>
+<li><strong>Infrastructures</strong> : une salle informatique au siège.</li>
+<li>Les agences ont acheté seules une partie de leurs outils.</li>
+</ul>
+<p><strong>Le plan « ARCAVÈNE 2032 » (décembre 2027)</strong></p>
+<ol type="1">
+<li>Transmettre les savoirs des 60 ingénieurs seniors qui partiront à la retraite d'ici 2032.</li>
+<li>Ramener de 30 % à 15 % la part des affaires dont les heures dépassent le budget.</li>
+<li>Offrir aux maîtres d'ouvrage un suivi numérique de leurs ouvrages, maquettes et rapports d'inspection compris.</li>
+<li>Sécuriser le système d'information et en réduire l'empreinte environnementale.</li>
+</ol>
+<h3 id="annexe-21--les-inspections-douvrages-note-de-m-thibault-salançon-responsable-de-lactivité-dinspection-et-de-diagnostic-avril-2028">ANNEXE 2.1 – Les inspections d'ouvrages (note de M. Thibault SALANÇON, responsable de l'activité d'inspection et de diagnostic, avril 2028)</h3>
+<p><strong>A. Ce dont l'activité d'inspection a besoin</strong></p>
+<ul>
+<li>En 2027, nos inspecteurs ont inspecté 1 800 ouvrages : des ponts, des passerelles et des murs de soutènement appartenant à des collectivités, à des gestionnaires de réseaux et à des entreprises. Chaque inspection est saisie sur tablette dans l'application OUVRASCOPE, qui produit le rapport d'inspection.</li>
+<li>OUVRASCOPE tient une fiche par ouvrage, mais chaque agence crée ses propres fiches : un même pont, inspecté successivement par deux agences, peut avoir deux fiches sous deux noms différents.</li>
+<li>La note globale de l'ouvrage (de 1, bon état, à 4, état critique) est remplacée dans la fiche à chaque inspection : la note précédente ne se retrouve que dans les anciens rapports.</li>
+<li>Les désordres (fissures, corrosion des armatures, affouillement des fondations, éclatement du béton, infiltrations…) sont décrits en texte libre dans le rapport. Pour savoir si une fissure relevée en 2021 s'est aggravée en 2027, il faut relire tous les rapports de l'ouvrage.</li>
+<li>Une inspection n'est reliée à aucune affaire de GESTARC : on ne sait pas, à partir d'OUVRASCOPE, sur quelle affaire elle a été réalisée.</li>
+<li>Je demande deux choses : <strong>suivre, pour chaque ouvrage, l'évolution de la gravité de chaque désordre d'une inspection à l'autre</strong>, et <strong>fournir à chaque maître d'ouvrage la liste de ses ouvrages, avec la dernière note globale et les désordres les plus graves</strong>, comme le prévoit le troisième objectif d'« ARCAVÈNE 2032 ». Je souhaite que le modèle des données soit établi et validé par les inspecteurs avant toute nouvelle version de l'application.</li>
+</ul>
+<p><strong>B. Les règles de gestion</strong></p>
+<ul>
+<li><strong>RG1</strong> – Un maître d'ouvrage est identifié par un code ; on connaît son nom, son type (collectivité, gestionnaire de réseau, promoteur ou entreprise) et sa ville. Un maître d'ouvrage enregistré possède au moins un ouvrage.</li>
+<li><strong>RG2</strong> – Un ouvrage est identifié par un code unique pour toute l'entreprise ; on connaît son nom, son type (pont, passerelle, mur de soutènement), son matériau principal, son année de construction et sa commune. Il appartient à un seul maître d'ouvrage. Un ouvrage peut être inspecté de nombreuses fois ; un ouvrage conçu par ARCAVÈNE peut n'avoir encore jamais été inspecté.</li>
+<li><strong>RG3</strong> – Une affaire est identifiée par le numéro que lui attribue GESTARC ; on connaît son intitulé, l'agence qui la conduit et sa date d'ouverture. Une affaire d'inspection peut comprendre de nombreuses inspections, par exemple celles de tous les ponts d'une collectivité ; une affaire de conception n'en comprend aucune.</li>
+<li><strong>RG4</strong> – Un ingénieur est identifié par son matricule ; on connaît son nom, son prénom, son agence et son niveau de qualification en inspection.</li>
+<li><strong>RG5</strong> – Une inspection est identifiée par un numéro ; on connaît sa date, son type (visite annuelle, inspection détaillée), la note globale attribuée à l'ouvrage à l'issue de l'inspection et la date de remise du rapport. Elle porte sur un seul ouvrage et elle est rattachée à une seule affaire. Chaque inspection donne lieu à un seul rapport, qui n'existe pas sans elle.</li>
+<li><strong>RG6</strong> – Une inspection est conduite par un ou plusieurs ingénieurs ; l'un d'eux en est le responsable et signe le rapport. Un ingénieur peut participer à de nombreuses inspections, ou à aucune s'il travaille seulement en conception ; il peut n'avoir jamais été responsable d'une inspection.</li>
+<li><strong>RG7</strong> – Un désordre est identifié par un numéro ; on connaît la partie de l'ouvrage où il se trouve (pile, culée, tablier, voûte, parement…) et sa description. Il affecte un seul ouvrage, qui peut n'en présenter aucun. Il relève d'une seule catégorie (fissuration, corrosion des armatures, affouillement, éclatement du béton, infiltration…), identifiée par un code et décrite par un libellé ; la liste des catégories est commune à toutes les agences depuis 2027, et une catégorie peut n'être encore associée à aucun désordre.</li>
+<li><strong>RG8</strong> – Un désordre est enregistré à la première inspection qui le constate, puis il est revu à chaque inspection suivante de l'ouvrage : à chaque inspection, l'inspecteur lui attribue une note de gravité, selon l'échelle commune adoptée en 2027 (de 1, sans gravité, à 4, intervention urgente), et peut ajouter une observation. Une inspection peut ne constater aucun désordre.</li>
+</ul>
+<p>Les types de maîtres d'ouvrage, d'ouvrages et d'inspections, les matériaux, les agences et les niveaux de qualification ne sont pas à modéliser en entités.</p>
+<h3 id="annexe-22--les-dépassements-dheures-en-2027-note-de-mme-gaëlle-vernousse-contrôleuse-de-gestion-avril-2028">ANNEXE 2.2 – Les dépassements d'heures en 2027 (note de Mme Gaëlle VERNOUSSE, contrôleuse de gestion, avril 2028)</h3>
+<p><strong>A. Définitions et source</strong></p>
+<ul>
+<li>Les salariés saisissent leurs temps chaque semaine dans GESTARC, affaire par affaire. Une affaire est <strong>en dépassement</strong> quand les heures saisies dépassent son budget d'heures. GESTARC compare les heures au <strong>dernier budget enregistré</strong> : le budget initial, ou le budget revu quand la mission a été modifiée et que la modification a été acceptée par le client.</li>
+<li>Une mission est <strong>modifiée</strong> quand le client demande en cours d'affaire une variante, un calcul, une visite ou une réunion supplémentaires. Les modifications ont été relevées à partir des comptes rendus de réunion d'affaire : ce relevé peut être incomplet.</li>
+<li>En 2027, les heures de dépassement atteignent environ 47 000, soit près de 8 % des 620 000 heures produites.</li>
+<li>Les tableaux portent sur les 2 400 affaires de 2027. Les parts et les heures sont arrondies et données ; aucun calcul n'est nécessaire.</li>
+</ul>
+<p><strong>B. Les dépassements selon l'activité</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Activité</th>
+<th>Affaires</th>
+<th>Part des heures produites</th>
+<th>Part des affaires en dépassement</th>
+<th>Dépassement moyen d'une affaire en dépassement</th>
+<th>Part des heures de dépassement de l'entreprise</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conception d'ouvrages neufs</td>
+<td>600</td>
+<td>55 %</td>
+<td>40 %</td>
+<td>135 h</td>
+<td>70 %</td>
+</tr>
+<tr class="even">
+<td>Inspection et diagnostic</td>
+<td>1 400</td>
+<td>30 %</td>
+<td>30 %</td>
+<td>30 h</td>
+<td>25 %</td>
+</tr>
+<tr class="odd">
+<td>Structures de bâtiments</td>
+<td>400</td>
+<td>15 %</td>
+<td>15 %</td>
+<td>40 h</td>
+<td>5 %</td>
+</tr>
+<tr class="even">
+<td><strong>Ensemble</strong></td>
+<td><strong>2 400</strong></td>
+<td><strong>100 %</strong></td>
+<td><strong>30 %</strong></td>
+<td><strong>65 h</strong></td>
+<td><strong>100 %</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Les dépassements selon la taille de l'affaire (budget d'heures initial)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Taille</th>
+<th>Affaires</th>
+<th>Part des affaires en dépassement</th>
+<th>Dépassement moyen d'une affaire en dépassement</th>
+<th>Dépassement moyen, en part du budget</th>
+<th>Part des heures de dépassement de l'entreprise</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Moins de 100 h</td>
+<td>1 000, dont 750 affaires d'inspection</td>
+<td>36 %</td>
+<td>15 h</td>
+<td>30 %</td>
+<td>10 %</td>
+</tr>
+<tr class="even">
+<td>De 100 à 500 h</td>
+<td>1 000</td>
+<td>28 %</td>
+<td>50 h</td>
+<td>20 %</td>
+<td>30 %</td>
+</tr>
+<tr class="odd">
+<td>Plus de 500 h</td>
+<td>400</td>
+<td>20 %</td>
+<td>350 h</td>
+<td>25 %</td>
+<td>60 %</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Les dépassements selon l'évolution de la mission en cours d'affaire</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Mission</th>
+<th>Affaires</th>
+<th>Part des affaires en dépassement</th>
+<th>Dépassement moyen d'une affaire en dépassement</th>
+<th>Part des heures de dépassement de l'entreprise</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mission inchangée</td>
+<td>1 500</td>
+<td>20 %</td>
+<td>45 h</td>
+<td>30 %</td>
+</tr>
+<tr class="even">
+<td>Mission modifiée, budget d'heures revu</td>
+<td>400</td>
+<td>15 %</td>
+<td>40 h</td>
+<td>5 %</td>
+</tr>
+<tr class="odd">
+<td>Mission modifiée, budget d'heures non revu</td>
+<td>500</td>
+<td>72 %</td>
+<td>85 h</td>
+<td>65 %</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E. La part des affaires en dépassement selon l'agence</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Agence</th>
+<th>n° 1</th>
+<th>n° 2</th>
+<th>n° 3</th>
+<th>n° 4</th>
+<th>n° 5</th>
+<th>n° 6</th>
+<th>n° 7</th>
+<th>n° 8</th>
+<th>n° 9</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Affaires</td>
+<td>400</td>
+<td>250</td>
+<td>300</td>
+<td>250</td>
+<td>250</td>
+<td>200</td>
+<td>250</td>
+<td>300</td>
+<td>200</td>
+</tr>
+<tr class="even">
+<td>Selon GESTARC</td>
+<td>25 %</td>
+<td>24 %</td>
+<td>30 %</td>
+<td>40 %</td>
+<td>30 %</td>
+<td>40 %</td>
+<td>36 %</td>
+<td>25 %</td>
+<td>25 %</td>
+</tr>
+<tr class="odd">
+<td>Selon le tableau de bord de l'agence</td>
+<td>22 %</td>
+<td>24 %</td>
+<td>non calculée</td>
+<td>25 %</td>
+<td>30 %</td>
+<td>30 %</td>
+<td>20 %</td>
+<td>25 %</td>
+<td>non calculée</td>
+</tr>
+</tbody>
+</table>
+<p>Les tableaux de bord des agences n'appliquent pas tous la même définition : l'agence n° 1 exclut les affaires ouvertes dans l'année ; l'agence n° 4 compare les heures au budget qu'elle a revu elle-même, sans accord du client ; l'agence n° 6 ne compte que les affaires terminées ; l'agence n° 7 ne compte que les dépassements de plus de 10 % du budget ; les agences n° 3 et n° 9 suivent des heures, et non des affaires.</p>
+<p><strong>F. L'évolution depuis 2024</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Année</th>
+<th>2024</th>
+<th>2025</th>
+<th>2026</th>
+<th>2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Affaires</td>
+<td>2 200</td>
+<td>2 250</td>
+<td>2 300</td>
+<td>2 400</td>
+</tr>
+<tr class="even">
+<td>Part des affaires en dépassement</td>
+<td>22 %</td>
+<td>24 %</td>
+<td>27 %</td>
+<td>30 %</td>
+</tr>
+<tr class="odd">
+<td>Heures de dépassement</td>
+<td>30 000</td>
+<td>35 000</td>
+<td>41 000</td>
+<td>47 000</td>
+</tr>
+<tr class="even">
+<td>Part des affaires dont la mission a été modifiée sans que le budget d'heures soit revu</td>
+<td>12 %</td>
+<td>14 %</td>
+<td>17 %</td>
+<td>21 %</td>
+</tr>
+</tbody>
+</table>
+<p><strong>G. Le suivi actuel des heures dans les agences</strong></p>
+<ul>
+<li>Chaque agence suit ses affaires dans son propre tableur : au début de chaque mois, elle extrait les heures du mois précédent de GESTARC, les colle dans son tableur, que des macros mettent en forme, puis elle l'envoie au siège.</li>
+<li>Il circule plusieurs versions de chaque tableur : des chefs de projet en gardent une copie qu'ils complètent à la main. Les neuf tableurs n'ont ni les mêmes colonnes ni les mêmes définitions (tableau E).</li>
+<li>Je consolide les neuf tableurs en quatre jours environ. Les chiffres d'un mois sont connus vers le 20 du mois suivant : quand un dépassement apparaît, les heures sont déjà consommées.</li>
+<li>En mars 2028, une macro a compté deux fois les heures de l'agence n° 2 : l'erreur n'a été vue qu'au comité de direction.</li>
+</ul>
+<p><strong>H. Les positions</strong></p>
+<ul>
+<li><strong>M. Raphaël DORSANGE, directeur des agences</strong> : « Ce sont les petites affaires d'inspection qui dérapent. Il faut serrer la vis sur les inspections. »</li>
+<li><strong>Mme Agnès BERVANCHE, directrice de l'agence n° 7</strong> : « Mon tableau de bord affiche 20 % d'affaires en dépassement ; je ne comprends pas les 36 % du siège. »</li>
+<li><strong>Mme Clémence ORTALIVE, présidente-directrice générale</strong> : « Je veux voir chaque semaine, agence par agence et affaire par affaire, les heures consommées par rapport au budget, et que tout le monde regarde les mêmes chiffres. »</li>
+</ul>
+<h3 id="annexe-23--les-données-des-ouvrages-note-de-mme-hélène-castravel-directrice-technique-et-deux-courriels-reçus-mars-et-avril-2028">ANNEXE 2.3 – Les données des ouvrages (note de Mme Hélène CASTRAVEL, directrice technique, et deux courriels reçus, mars et avril 2028)</h3>
+<p><strong>A. Note de la directrice technique</strong></p>
+<ul>
+<li><strong>Ce que nous recevons</strong> : pour inspecter ou réparer un ouvrage, les maîtres d'ouvrage nous confient leurs plans d'origine (souvent anciens, numérisés en image), les rapports d'inspection établis par d'autres bureaux d'études et leurs données de surveillance. Ces documents arrivent par la messagerie ou sur clé USB et sont rangés sur le serveur de fichiers de l'agence qui conduit l'affaire.</li>
+<li><strong>Ce que nous produisons</strong> : des fiches d'ouvrages, des rapports d'inspection, des relevés de désordres, environ 350 000 photos d'inspection par an, des notes de calcul et des maquettes numériques. Les fiches et les rapports sont dans OUVRASCOPE, les photos sur les serveurs des agences, où elles sont copiées depuis les tablettes ; les maquettes sont sur les stations de leurs auteurs.</li>
+<li><strong>Des doublons</strong> : OUVRASCOPE contient 9 600 fiches d'ouvrages, pour environ 7 000 ouvrages distincts selon nos inspecteurs. Un viaduc ferroviaire a trois fiches, ouvertes par trois agences, avec trois notes globales différentes.</li>
+<li><strong>Une qualité inégale</strong> : l'année de construction manque sur 40 % des fiches ; jusqu'en 2027, chaque agence avait sa liste de catégories de désordres (de 8 à 15 catégories) et trois agences notaient la gravité de 1 à 3, les autres de 1 à 4. Les relevés antérieurs à 2027 ne sont donc pas comparables d'une agence à l'autre.</li>
+<li><strong>Personne n'en répond</strong> : chaque agence crée et corrige ses fiches à sa façon ; la DSI administre OUVRASCOPE sans connaître le sens des notes ; aucun salarié n'est chargé de la qualité des données des ouvrages.</li>
+<li><strong>Les accès</strong> : tout salarié d'une agence accède à tous les dossiers du serveur de son agence, quelle que soit l'affaire ; les plans d'ouvrages ferroviaires, que le gestionnaire du réseau demande de protéger, circulent par la messagerie.</li>
+<li><strong>Les personnes</strong> : les rapports portent le nom et la signature des inspecteurs ; des photos montrent des passants et des véhicules dont la plaque est lisible ; les agences tiennent leurs propres fichiers de contacts chez les maîtres d'ouvrage.</li>
+<li><strong>La conservation</strong> : la direction technique a fixé en 2027 les durées suivantes, compatibles avec nos contrats ; elles sont à appliquer telles quelles :</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Données</th>
+<th>Durée de conservation</th>
+<th>Sort final</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fiches d'ouvrages, rapports d'inspection, relevés de désordres</td>
+<td>tant que l'ouvrage est suivi par ARCAVÈNE, puis 30 ans</td>
+<td>archivage, puis destruction</td>
+</tr>
+<tr class="even">
+<td>Photos d'inspection non retenues dans un rapport</td>
+<td>5 ans après la remise du rapport</td>
+<td>destruction</td>
+</tr>
+<tr class="odd">
+<td>Documents confiés par un maître d'ouvrage</td>
+<td>jusqu'à la fin de l'affaire</td>
+<td>restitution ou destruction, sauf accord écrit du maître d'ouvrage</td>
+</tr>
+<tr class="even">
+<td>Versions intermédiaires des maquettes</td>
+<td>2 ans après la fin de l'affaire</td>
+<td>destruction</td>
+</tr>
+</tbody>
+</table>
+<p>Ces durées ne sont pas appliquées : rien n'est jamais supprimé, et les serveurs des agences sont presque pleins.</p>
+<ul>
+<li><strong>Ce que ces données pourraient apporter</strong> : quarante ans d'inspections pourraient nous apprendre comment vieillissent les ponts en maçonnerie et en béton, et fonder le suivi numérique promis aux maîtres d'ouvrage par « ARCAVÈNE 2032 », à condition que les relevés soient comparables. « Ces données sont notre premier actif, et personne n'en est responsable. »</li>
+</ul>
+<p><strong>B. Courriel du directeur des services techniques de CORVALIÈRE Agglomération (mars 2028)</strong></p>
+<p>« Le contrat qui vous confie l'inspection de nos 140 ponts prend fin en décembre 2028. Il prévoit que les données d'inspection nous sont remises. Nous voulons donc récupérer toutes les données de nos ponts : fiches, rapports, photos, relevés des désordres et notes, dans un format que notre logiciel de gestion du patrimoine pourra lire, et non plus seulement des rapports en PDF. Nous souhaitons aussi savoir ce que vous conserverez de nos données après la fin du contrat. »</p>
+<p><strong>C. Courriel de la responsable des ouvrages d'art de SORNAVIA, gestionnaire de voies navigables (avril 2028)</strong></p>
+<p>« Nous avons découvert, dans une plaquette commerciale de votre agence n° 7 distribuée lors d'un salon professionnel, trois photos de l'un de nos ponts-canaux prises lors de votre inspection de 2026, ainsi qu'un extrait de son plan. Notre contrat vous interdit de communiquer les plans et les données de nos ouvrages à un tiers sans notre accord. Nous vous demandons de retirer cette plaquette et de nous indiquer les règles que vous appliquez à nos données. »</p>
+<p>La directrice de l'agence n° 7 explique qu'elle a choisi « de belles photos » sur le serveur de l'agence, sans savoir à quel client elles se rapportaient.</p>
+<p>Les noms de CORVALIÈRE Agglomération et de SORNAVIA sont fictifs.</p>
+<h3 id="annexe-24--le-pilotage-du-système-dinformation-note-de-mme-sylvie-montrabel-directrice-administrative-et-financière-avril-2028">ANNEXE 2.4 – Le pilotage du système d'information (note de Mme Sylvie MONTRABEL, directrice administrative et financière, avril 2028)</h3>
+<ul>
+<li><strong>La demande</strong> : lors de sa séance de mars 2028, le conseil d'administration a demandé à « voir en une page ce que rapporte, ce que coûte et ce que risque l'informatique ». Il souhaite un tableau de bord présenté à chaque séance trimestrielle. Aujourd'hui, aucun tableau de bord du système d'information n'existe.</li>
+<li><strong>Les coûts</strong> : les dépenses du système d'information atteignent environ 3 M€ en 2027, dont environ 1,4 M€ pour quelque 350 licences de logiciels de calcul et de maquette numérique. Personne ne sait combien de ces licences sont réellement utilisées : un relevé fait par l'un des éditeurs en mars 2028 montre que 30 % de ses licences n'ont pas été ouvertes depuis trois mois. Les agences achètent des licences supplémentaires quand une affaire l'exige et ne les rendent pas ensuite.</li>
+<li><strong>Les incidents</strong> : les demandes d'assistance arrivent par téléphone ou par la messagerie aux informaticiens du siège, environ 300 par mois selon leur estimation ; aucune n'est enregistrée, et les dépannages des référents informatiques des agences ne laissent aucune trace. Le délai de résolution n'est pas connu.</li>
+<li><strong>Les serveurs de calcul</strong> : les deux serveurs de calcul du siège tournent jour et nuit, car les ingénieurs y lancent leurs calculs longs le soir. Ils ont été interrompus quatre fois en 2027, dont deux jours entiers en novembre : des calculs ont dû être relancés et la remise d'une offre a été décalée d'une semaine. Leur disponibilité n'est pas mesurée.</li>
+<li><strong>Les projets</strong> : sept projets du système d'information sont en cours en 2028 (nouvelle version de l'application d'inspection, suivi partagé des heures, reprise des fiches d'ouvrages…). Selon leurs chefs de projet, trois sont en retard sur leur calendrier ; aucun suivi commun ne permet de le vérifier ni d'en mesurer les conséquences.</li>
+<li><strong>Ce que rapporte l'informatique</strong> : aucun indicateur ne relie le système d'information aux objectifs d'« ARCAVÈNE 2032 ». Par exemple, aucun maître d'ouvrage n'accède encore en ligne aux données de ses ouvrages, alors que c'est le troisième objectif du plan. Une enquête faite par les référents en 2027 indique que 52 % des salariés se déclarent satisfaits de l'informatique.</li>
+<li><strong>Un administrateur élu</strong> : « On nous présente des factures et des pannes. Nous voulons savoir si l'informatique nous aide à atteindre nos objectifs, si elle est sûre et si elle coûte ce qu'elle doit coûter. »</li>
+</ul>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle conceptuel et modèle logique des données</td>
+<td>notions de cours</td>
+<td>le modèle conceptuel représente les entités, leurs attributs et leurs associations, avec des cardinalités qui traduisent les règles de gestion ; le modèle logique en est la traduction en tables, par des règles de passage</td>
+</tr>
+<tr class="even">
+<td>Informatique décisionnelle</td>
+<td>notions de cours</td>
+<td>démarche qui collecte les données des applications, les prépare (nettoyage, définitions communes), les stocke pour l'analyse et les restitue dans des tableaux de bord ; elle suppose des données fiables et des règles partagées et ne se réduit pas à un outil</td>
+</tr>
+<tr class="odd">
+<td>Gouvernance des données</td>
+<td>notions de cours ; DAMA-DMBOK (Data Management Body of Knowledge), 2e édition (2017), révision lancée en 2024, DAMA International</td>
+<td>ensemble des règles, des rôles et des instances qui assurent la qualité, la conformité, la sécurité, la valorisation et la maîtrise du cycle de vie des données ; le DAMA-DMBOK est un référentiel de bonnes pratiques qui organise la gestion des données en onze domaines autour de la gouvernance et décrit les rôles qu'elle mobilise</td>
+</tr>
+<tr class="even">
+<td>Cycle de vie des données</td>
+<td>notions de cours</td>
+<td>création, stockage, usage, archivage, suppression ; pour chaque donnée, une durée de conservation et un sort final</td>
+</tr>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les informations relatives à une personne identifiée ou identifiable (nom d'un salarié ou d'un contact, visage, plaque d'immatriculation lisible) sont des données personnelles ; elles sont collectées pour des finalités déterminées, limitées à ce qui est nécessaire, conservées pendant une durée limitée et protégées par des mesures de sécurité adaptées ; aucune analyse juridique n'est attendue</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Le plan « ARCAVÈNE 2032 » veut ramener de 30 % à 15 % la part des affaires en dépassement d'heures et offrir aux maîtres d'ouvrage un suivi numérique de leurs ouvrages. Or l'application d'inspection ne permet pas de suivre l'évolution des désordres, les dépassements d'heures sont suivis dans des tableurs d'agence qui ne donnent pas les mêmes chiffres, les données des ouvrages sont dispersées et sans responsable alors que des maîtres d'ouvrage s'en inquiètent, et le conseil d'administration ne dispose d'aucun tableau de bord du système d'information. Mme ORTALIVE vous demande de modéliser les données des inspections, d'analyser les dépassements d'heures et de proposer l'outil de leur suivi, de proposer la gouvernance des données des ouvrages, puis de construire le tableau de bord du système d'information. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – Les inspections d'ouvrages (3,5 points)</strong></p>
+<p>a) À partir des règles de gestion de l'annexe 2.1 B, établissez le modèle conceptuel des données des inspections d'ouvrages, puis traduisez-le en modèle logique (modèle relationnel), en énonçant les règles de passage que vous appliquez.</p>
+<p>b) Montrez comment ce modèle répond aux deux besoins exprimés par M. SALANÇON, puis indiquez une condition pour que les informations fournies aux maîtres d'ouvrage soient fiables. Aucune requête n'est attendue.</p>
+<p><strong>2.2 – Les dépassements d'heures (4 points)</strong></p>
+<p>a) Formulez, à partir des tableaux de l'annexe 2.2, trois constats sur les dépassements d'heures, chacun tiré du rapprochement d'au moins deux informations, puis appréciez l'affirmation de M. DORSANGE et indiquez ce que ces constats changent pour les décisions à prendre afin d'atteindre l'objectif d'« ARCAVÈNE 2032 ». Aucun calcul statistique n'est attendu.</p>
+<p>b) Appréciez le suivi actuel des heures par les tableurs d'agence, puis recommandez l'outil décisionnel qui répond à la demande de Mme ORTALIVE (sources et préparation des données, contenu, fréquence, destinataires et droits) et indiquez deux limites de cet outil. Aucune marque d'outil n'est attendue ; aucune analyse d'écarts et aucun calcul de coût ne sont demandés.</p>
+<p><strong>2.3 – La gouvernance des données des ouvrages (2,5 points)</strong></p>
+<p>a) Proposez, à partir de l'annexe 2.3, les principes d'une gouvernance stratégique des données des ouvrages qui traite de leur qualité, de leur conformité, de leur sécurité, de leur valorisation et de leur cycle de vie, puis indiquez la suite à donner à chacun des deux courriels reçus. Aucune analyse juridique n'est attendue : les contrats et les durées de conservation sont des faits donnés par l'annexe, et la propriété des plans, des photos et des maquettes n'est pas à analyser.</p>
+<p>b) Précisez, en vous référant au DAMA-DMBOK, la répartition des rôles et des responsabilités de cette gouvernance : propriétaires des données, intendants des données et comité de gouvernance des données (composition, fréquence, décisions), en désignant les fonctions concernées chez ARCAVÈNE.</p>
+<p><strong>2.4 – Le tableau de bord du système d'information (2 points)</strong></p>
+<p>Proposez, à partir de l'annexe 2.4, le tableau de bord du système d'information destiné au conseil d'administration : quatre indicateurs qui équilibrent la performance, les risques et les coûts, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucun calcul de coût complet ni aucune analyse d'écarts ne sont attendus.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

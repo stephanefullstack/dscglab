@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Auditer, sécuriser et rendre plus responsable le système d'information : ARCAVÈNE Ingénierie : méthodologie d'audit de la saisie des temps et de la facturation, risques du SI et apports de l'IA, politique de sécurité après un rançongiciel, stratégie SI responsable du calcul</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 3</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Auditer, sécuriser et rendre plus responsable le système d'information</h1><p class="cas">ARCAVÈNE Ingénierie : méthodologie d'audit de la saisie des temps et de la facturation, risques du SI et apports de l'IA, politique de sécurité après un rançongiciel, stratégie SI responsable du calcul</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F10 audit et fiabilisation (§ 1.1, définition de l'audit du SI ; § 1.2, démarche ; § 2, contrôle interne du SI ; § 3.1 et § 3.2, habilitations, séparation des tâches et traçabilité), F12 sécurité et résilience (§ 1, CID et traçabilité, PSSI et acteurs ; § 2, référentiels ; § 3, shadow IT et gestion des accès ; § 4, continuité et ISO 22301 ; § 5, menaces et gestion d'incident), F13 intelligence artificielle (§ 1, apprentissage automatique et IA générative ; § 2 à § 4, usages en cybersécurité, risques, gouvernance et charte ; § 5, AI Act en principe), F14 numérique responsable (§ 1, empreinte ; § 2, loi REEN et RGESN ; § 3, sobriété et actions par domaine), F15 RGPD opérationnel (§ 4, protection dès la conception ; § 6, violation de données), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition. Les réponses attendues sont volontairement complètes et dépassent ce qu'une copie peut écrire en 54 minutes : chaque item est acquis dès que son contenu essentiel est présent et appliqué au cas.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3.1 L'audit de la saisie des temps et de la facturation</td>
+<td><code>3.2.b</code> Méthodologies d'audit SI : cartographie des processus, évaluation des risques, contrôles internes</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>3.2 Les risques du système d'information et l'outil d'IA de SENTIVÉA</td>
+<td><code>4.1.a</code> Détecter, évaluer et traiter les risques associés aux systèmes d'information, en intégrant les dimensions réglementaires, éthiques et technologiques, y compris les apports de l'IA ; <code>4.1.f</code> Apports potentiels de l'intelligence artificielle dans la détection et la prévention des risques</td>
+<td>3,5</td>
+</tr>
+<tr class="odd">
+<td>3.3 La politique de sécurité du système d'information et son pilotage</td>
+<td><code>4.2.a</code> Définir et piloter une politique de sécurité du SI, en intégrant les enjeux de cybersécurité, de résilience organisationnelle et de gouvernance des systèmes critiques</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>3.4 La stratégie du système d'information responsable</td>
+<td><code>4.3.a</code> Déployer une stratégie SI responsable en intégrant les principes de durabilité, de sobriété numérique et les exigences réglementaires en matière de RSE et de performance environnementale</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 3 – Auditer, sécuriser et rendre plus responsable le système d'information</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (audit du SI, apprentissage automatique et IA générative, politique de sécurité et résilience organisationnelle, sobriété numérique et durabilité du SI : items 3.1 a-1, 3.2 b-1, 3.3 a-1 et 3.4 a-1, chacun en partie appliqué au cas) environ 2 points ; analyse des annexes et recommandations environ 10 points, soit environ 83 %. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<hr />
+<h3 id="31--laudit-de-la-saisie-des-temps-et-de-la-facturation-2-points">3.1 – L'audit de la saisie des temps et de la facturation (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.2 – Auditer, contrôler et évaluer la performance et la conformité des systèmes d'information : <code>3.2.b</code> « Méthodologies d'audit SI : cartographie des processus, évaluation des risques, contrôles internes ». Limites : les étapes de la conduite de la mission, les critères d'audit et la note de synthèse ne sont pas demandés ; aucune écriture, aucune règle comptable, aucun audit légal ; aucun essai technique de sécurité ; l'analyse des dépassements d'heures n'est pas l'objet de l'audit, qui porte sur la fiabilité des heures et des factures.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.1 (demande du conseil d'administration, processus en six étapes, constats préalables, convention d'évaluation) et annexe 1.1 (GESTARC commun depuis 2016 pour les temps passés, les budgets d'heures, la facturation et la liaison avec la comptabilité ; logiciel de comptabilité ; tableurs d'agence ; 620 000 heures produites ; plan « ARCAVÈNE 2032 »).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Audit du SI défini (examen indépendant et méthodique, au regard de critères, recommandations) et appliqué : audit interne demandé par le conseil d'administration, objectif (fiabilité des heures et des factures produites par GESTARC et ses prolongements) et périmètre (siège et neuf agences, GESTARC, tableurs des agences n° 6 et n° 9, liaison avec la comptabilité)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Cartographie du processus en six étapes, avec les acteurs, les applications et le point de risque de chaque étape</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Évaluation des risques de chaque étape, qualifiés de forts, moyens ou faibles et justifiés par les constats de l'annexe, qui oriente les travaux</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Trois contrôles internes à tester, chacun rattaché à une étape, avec sa nature (préventif ou détectif, automatisé ou manuel) et la façon de le tester</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>L'<strong>audit du système d'information</strong> est un examen indépendant et méthodique qui apprécie, au regard de critères définis à l'avance (règles internes, bonnes pratiques, référentiel), la gouvernance, la performance, la sécurité et la conformité d'une partie du SI, et qui formule des recommandations hiérarchisées (F10 § 1.1). Ici, c'est un <strong>audit interne</strong> demandé par le conseil d'administration et conduit par l'auditrice rattachée à la présidente-directrice générale. Son <strong>objectif</strong> est d'apprécier si les heures saisies et les factures produites par GESTARC sont fiables (exactes, complètes, imputées à la bonne affaire, autorisées et traçables) ; son <strong>périmètre</strong> couvre le siège et les neuf agences, GESTARC, les tableurs de facturation des agences n° 6 et n° 9 et la liaison avec le logiciel de comptabilité (a-1). L'enjeu est double : facturer justement les clients, et donner au plan « ARCAVÈNE 2032 » une mesure fiable des dépassements, qu'on ne peut pas réduire de moitié si on ne les mesure pas correctement. L'audit ne porte ni sur les comptes ni sur l'analyse des dépassements eux-mêmes.</p>
+<p><strong>Cartographie du processus et évaluation des risques</strong> (a-2, a-3) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Acteurs</th>
+<th>Application</th>
+<th>Risque principal (annexe 3.1 C)</th>
+<th>Niveau</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Ouverture de l'affaire et budget d'heures</td>
+<td>chef de projet ; en fait, environ 120 autres salariés peuvent modifier les budgets</td>
+<td>GESTARC</td>
+<td>budget modifié sans autorisation ni accord du client, sans trace : les heures sont comparées à un budget faux et les dépassements sont masqués</td>
+<td><strong>fort</strong> : droits très larges, aucune validation, seul le dernier budget est conservé</td>
+</tr>
+<tr class="even">
+<td>2. Saisie des temps</td>
+<td>chaque salarié</td>
+<td>GESTARC</td>
+<td>heures inexactes (saisies de mémoire en fin de mois) ou saisies sur une autre affaire que celle travaillée</td>
+<td><strong>fort</strong> : environ 40 % des heures de mars saisies dans les trois derniers jours ouvrés, un salarié sur deux en fin de mois ; 9 affaires sur 60 ont reçu des heures d'une autre affaire, soit environ une sur sept</td>
+</tr>
+<tr class="odd">
+<td>3. Validation des temps</td>
+<td>chef de projet ; en fait, l'assistante dans deux agences</td>
+<td>GESTARC</td>
+<td>validation sans examen réel, ou faite par une autre personne sous le compte du chef de projet : le contrôle censé corriger l'étape 2 ne fonctionne pas, et il n'est pas imputable</td>
+<td><strong>fort</strong> dans les deux agences où le compte est partagé ; <strong>moyen</strong> ailleurs (un chef de projet sur trois valide en bloc la veille de la clôture)</td>
+</tr>
+<tr class="even">
+<td>4. Clôture mensuelle</td>
+<td>service comptable du siège</td>
+<td>GESTARC</td>
+<td>heures modifiées après coup</td>
+<td><strong>faible</strong> : la clôture verrouille le mois ; la faiblesse est en amont, puisque la saisie d'une semaine passée reste ouverte jusqu'à la clôture sans alerte</td>
+</tr>
+<tr class="odd">
+<td>5. Facturation à l'avancement</td>
+<td>chef de projet, directeur d'agence</td>
+<td>GESTARC ; tableur et ressaisie dans les agences n° 6 et n° 9</td>
+<td>facture erronée ou en double : avancement déclaratif non vérifié ; calcul hors de GESTARC puis ressaisie</td>
+<td><strong>fort</strong> dans les agences n° 6 et n° 9 (double facturation en 2027) ; <strong>moyen</strong> ailleurs (avancement validé par le directeur d'agence)</td>
+</tr>
+<tr class="even">
+<td>6. Liaison avec la comptabilité</td>
+<td>automatique, service comptable</td>
+<td>GESTARC, logiciel de comptabilité</td>
+<td>factures non transmises ou transmises deux fois, sans que personne le voie</td>
+<td><strong>moyen</strong> : 14 factures non transmises en janvier 2028, découvertes un mois plus tard ; transmission automatique, mais aucun rapprochement</td>
+</tr>
+</tbody>
+</table>
+<p>Cette évaluation <strong>oriente les travaux</strong> : l'auditrice concentre ses sondages sur la gestion des budgets d'heures (étape 1), la saisie et la validation (étapes 2 et 3) et la facturation des agences n° 6 et n° 9 (étape 5), puis vérifie la liaison avec la comptabilité ; la clôture est revue légèrement.</p>
+<p><strong>Trois contrôles internes à tester</strong> (a-4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Contrôle attendu</th>
+<th>Étape</th>
+<th>Nature</th>
+<th>Comment le tester</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Droit de modifier un budget d'heures réservé au chef de projet de l'affaire, toute hausse étant validée par le directeur d'agence au vu de l'accord du client, et historique des budgets conservé (qui, quand, pourquoi)</td>
+<td>1</td>
+<td>préventif ; automatisé (droits et circuit de validation dans GESTARC) et manuel (validation)</td>
+<td>rapprocher la liste des comptes autorisés à modifier les budgets de la liste des chefs de projet ; sur un échantillon d'affaires dont le budget a augmenté en 2027 et 2028, rechercher l'accord du client et la validation ; vérifier qu'un historique existe</td>
+</tr>
+<tr class="even">
+<td>Saisie hebdomadaire contrôlée et validation nominative : relance automatique des saisies manquantes le lundi midi, saisie d'une semaine passée limitée et signalée, validation chaque semaine par le chef de projet avec son propre compte</td>
+<td>2 et 3</td>
+<td>préventif et détectif ; semi-automatisé</td>
+<td>analyser, dans les journaux de GESTARC, l'écart entre la semaine travaillée et la date de saisie, et la date des validations (validations en bloc la veille de la clôture) ; observer qui valide dans les deux agences concernées ; sur un échantillon d'affaires, rapprocher les heures saisies des livrables et des comptes rendus de réunion pour repérer les heures saisies sur une autre affaire</td>
+</tr>
+<tr class="odd">
+<td>Rapprochement, avant chaque clôture, du nombre et du montant des factures validées dans GESTARC et de celles reçues par le logiciel de comptabilité, avec traitement des écarts ; factures établies uniquement dans GESTARC, qui refuse deux factures pour la même situation d'une affaire</td>
+<td>5 et 6</td>
+<td>détectif (rapprochement), manuel ou automatisé ; préventif (contrôle d'unicité)</td>
+<td>refaire le rapprochement sur plusieurs mois, dont janvier 2028 ; dans les agences n° 6 et n° 9, comparer les factures du tableur et celles de GESTARC et rechercher les doublons ; vérifier la preuve des rapprochements (qui, quand, écarts traités)</td>
+</tr>
+</tbody>
+</table>
+<p>Aujourd'hui, ces contrôles n'existent pas ou ne fonctionnent pas : l'auditrice en constate d'abord l'absence ou la faiblesse de conception, puis mesure par sondage l'étendue des écarts. Elle recommande ; elle ne corrige pas elle-même les droits ni les factures.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Cartographie sous forme de schéma ou de diagramme de flux ; étapes 3 et 4 réunies, si le risque de la validation reste identifié.</li>
+<li>Autres qualifications justifiées par les constats : risque de l'étape 3 fort partout (le contrôle clé ne fonctionne pas), risque de l'étape 6 fort (factures perdues sans détection), risque de l'étape 5 moyen dans les agences n° 6 et n° 9 si la double facturation est vue comme un cas isolé.</li>
+<li>Autres contrôles justes : revue semestrielle des droits de GESTARC par les directeurs d'agence ; vérification de la vraisemblance de l'avancement par le directeur d'agence au vu des heures consommées et des livrables ; interdiction des comptes partagés et mot de passe personnel ; contrôle des heures saisies sur une affaire close ou épuisée.</li>
+<li>Un seul contrôle par ligne du tableau, avec sa nature et la façon de le tester, suffit pour l'item a-4.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Conduite de la mission développée</em> (lettre de mission, calendrier, restitution) alors qu'elle n'est pas demandée, au détriment de la cartographie et des contrôles (<code>JUR-T07</code>).</li>
+<li><em>Audit du SI confondu avec l'audit légal des comptes</em>, ou glissement vers les écritures et les règles comptables (<code>ET-34</code>).</li>
+<li><em>Analyse des dépassements d'heures</em> (causes, activités, agences) au lieu de la fiabilité de la saisie — hors de la question.</li>
+<li><em>Risques non qualifiés</em>, ou qualifiés sans s'appuyer sur les constats de l'annexe (<code>JUR-T08</code>).</li>
+<li><em>Contrôles cités sans nature ni façon de les tester</em>, ou sans lien avec une étape du processus (<code>JUR-T01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Audit du SI</td>
+<td>définition, objectif, périmètre, analyse des risques qui oriente le programme de travail</td>
+<td>F10 § 1.1 et § 1.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Contrôle interne du SI</td>
+<td>contrôles applicatifs (saisie, interfaces), préventifs et détectifs, manuels et automatisés</td>
+<td>F10 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Habilitations et traçabilité</td>
+<td>moindre privilège, revue des droits, séparation des tâches, piste d'audit</td>
+<td>F10 § 3.1 et § 3.2</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="32--les-risques-du-système-dinformation-et-loutil-dia-de-sentivéa-35-points">3.2 – Les risques du système d'information et l'outil d'IA de SENTIVÉA (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.1 – Identifier, analyser et gérer les risques liés aux systèmes d'information : <code>4.1.a</code> « Détecter, évaluer et traiter les risques associés aux systèmes d'information, en intégrant les dimensions réglementaires, éthiques et technologiques, y compris les apports de l'IA » ; <code>4.1.f</code> « Apports potentiels de l'intelligence artificielle dans la détection et la prévention des risques ». Limites : RGPD et AI Act en principe, sans analyse juridique ni classement de l'outil ; aucun essai technique de sécurité, aucun paramétrage ; aucune analyse d'impact chiffrée ; aucun droit du travail ni de la propriété intellectuelle.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.2 (quatre situations, proposition et essai de SENTIVÉA), annexe 3.3 (attaque de l'agence n° 4, pour le maître d'ouvrage et pour les limites de l'outil), annexe 3.5 (RGPD, AI Act) et annexe 1.1 (messagerie et bureautique en nuage, GESTARC, serveurs de fichiers des agences, logiciels achetés par les agences, 480 salariés).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Risque du SI défini (événement redouté, causes, conséquences) ; deux risques formulés comme des événements redoutés, appuyés sur l'annexe, avec leurs dimensions réglementaire, éthique et technologique</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deux autres risques, formulés et analysés de la même façon</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Un traitement concret et proportionné pour chacun des quatre risques, relié à ses causes</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Outil relevant de l'apprentissage automatique (et non de l'IA générative) ; apports pour détecter et prévenir les risques, appuyés sur l'essai (compte compromis, copie massive, opérations sensibles liées à la fraude et aux budgets)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Limites : faux positifs (environ 600 alertes en quatre semaines, une vingtaine utiles), rythmes de travail atypiques, moyens de traitement, explicabilité et dépendance, outil qui ne remplace pas les mesures de base ; IA non infaillible</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-3</td>
+<td>Dimension éthique au regard des données des salariés (score individuel affiché aux directeurs d'agence, blocage automatique, conservation de cinq ans et réutilisation par l'éditeur, information des salariés, RGPD et AI Act en principe) et conditions pour retenir l'outil</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.2 a) – Quatre risques et leur traitement</em></p>
+<p>Un <strong>risque du SI</strong> est un événement redouté, dont la survenue est incertaine, qui affecterait les objectifs de l'organisation ; on le décrit par ses causes, l'événement et ses conséquences, puis on l'évalue et on le traite (réduire, transférer, éviter, accepter). Le programme demande d'en intégrer trois <strong>dimensions</strong> : <strong>réglementaire</strong> (obligations légales et contractuelles), <strong>éthique</strong> (responsabilité envers les clients, les usagers des ouvrages et les salariés, au-delà de la règle), <strong>technologique</strong> (vulnérabilités, comportement des outils) (a-1).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Événement redouté</th>
+<th>Dimension réglementaire</th>
+<th>Dimension éthique</th>
+<th>Dimension technologique</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>R1. Des données de clients collées dans un outil d'IA générative public sont réutilisées ou divulguées, ou une formule fausse produite par l'outil passe dans une note de calcul</strong> (environ 150 utilisateurs en une semaine)</td>
+<td>confidentialité des plans et des données confiés par les clients ; RGPD en principe si des noms ou des contacts sont saisis ; AI Act en principe : ARCAVÈNE doit assurer un niveau suffisant de maîtrise de l'IA de son personnel depuis le 2 février 2025, or personne n'est formé (annexe 3.5)</td>
+<td>l'ingénieur qui signe une note de calcul répond de la sécurité d'un ouvrage public et de ses usagers ; utiliser les données d'un client à son insu manque de loyauté envers lui</td>
+<td>l'IA générative produit un contenu plausible mais non garanti exact (la formule fausse « très bien présentée ») ; les textes saisis peuvent servir à améliorer le service ; outils hors du SI, sans contrat ni trace</td>
+</tr>
+<tr class="even">
+<td><strong>R2. Un logiciel installé sans validation ou non mis à jour sert de porte d'entrée à un attaquant, qui se propage sur le réseau</strong> (environ 90 logiciels non validés, 25 sans mises à jour de sécurité)</td>
+<td>obligation de protéger les données personnelles par des mesures de sécurité appropriées (RGPD en principe) et les données confiées par les clients</td>
+<td>dimension plus faible : chacun engage l'entreprise et ses collègues par ses installations ; la réactivité des agences ne peut pas se payer de la sécurité de tous</td>
+<td>droits d'administrateur pour tous les salariés ; logiciels sans mises à jour ; aucun inventaire tenu par le siège avant mars 2028 ; propagation possible d'un rançongiciel, comme à l'agence n° 4</td>
+</tr>
+<tr class="odd">
+<td><strong>R3. Une fraude à l'usurpation d'un fournisseur fait partir un virement vers un compte frauduleux</strong> (trois tentatives, une réussie : 40 k€, la moitié perdue)</td>
+<td>dimension plus faible : l'annexe ne donne aucune obligation particulière ; les coordonnées bancaires des fournisseurs sont des données dont l'intégrité doit être protégée ; ARCAVÈNE, victime d'une escroquerie, peut porter plainte dans le cadre de la gestion de l'incident</td>
+<td>ne pas faire porter la faute à la seule comptable, que l'organisation laisse seule face au risque ; loyauté envers le vrai sous-traitant, qui attend son paiement</td>
+<td>courriels qui imitent la signature et le ton, rendus plus crédibles par l'IA générative ; une seule personne modifie les coordonnées et prépare les virements, sans vérification par un autre canal</td>
+</tr>
+<tr class="even">
+<td><strong>R4. Un maître d'ouvrage cesse de confier ses ouvrages à ARCAVÈNE, faute de garanties sur la protection de ses données, ou ARCAVÈNE ne peut pas tenir l'engagement de le prévenir d'un incident dans les 24 heures</strong></td>
+<td>engagements de confidentialité et, demain, questionnaire de sécurité et engagement de prévenir sous 24 heures dans les contrats ; contacts du client protégés par le RGPD en principe</td>
+<td>transparence envers un client de vingt ans, qui a appris l'attaque par la presse locale alors que ses plans étaient sur le serveur attaqué</td>
+<td>plans dispersés sur dix serveurs, accès larges, aucune détection ni procédure d'incident : ARCAVÈNE ne sait aujourd'hui répondre à aucune de ses questions</td>
+</tr>
+</tbody>
+</table>
+<p>(a-1 pour deux risques, a-2 pour les deux autres.)</p>
+<p><strong>Traitements</strong> (a-3) :</p>
+<ul>
+<li><em>R1</em> — <strong>réduire</strong> : une charte d'usage de l'IA, courte, qui interdit de saisir des données de clients ou des données personnelles dans un outil public et rend obligatoire la vérification humaine de tout calcul ou texte produit par une IA (la note de calcul reste vérifiée et signée par un ingénieur) ; un outil d'IA générative sous contrat, dont les données ne sont pas réutilisées, pour les usages utiles (rédaction, traduction) ; une formation à la maîtrise de l'IA de tous les utilisateurs ; un suivi des usages.</li>
+<li><em>R2</em> — <strong>réduire</strong> : retirer les droits d'administrateur des postes ; un catalogue de logiciels validés, installés par la DSI ou en libre-service, avec une procédure de demande rapide pour garder la réactivité des agences ; désinstaller ou remplacer les 25 logiciels sans mises à jour ; un inventaire tenu à jour.</li>
+<li><em>R3</em> — <strong>réduire</strong> et <strong>transférer en partie</strong> : toute demande de changement de coordonnées bancaires vérifiée par un appel au numéro déjà connu du fournisseur, jamais à celui du courriel ; séparer la modification des coordonnées et la préparation des virements entre deux personnes ; sensibiliser le service comptable aux courriels d'usurpation ; une cyberassurance peut couvrir une partie de la perte, en principe, sans dispenser des mesures.</li>
+<li><em>R4</em> — <strong>réduire</strong> : répondre sans attendre au maître d'ouvrage, avec transparence (ce qui s'est passé, les mesures prises, où sont ses données et qui y accède) ; recenser les données des clients et limiter leur accès aux salariés de l'affaire ; une procédure de gestion des incidents qui prévoit l'information des clients concernés ; ne prendre dans les contrats que des engagements qu'ARCAVÈNE peut tenir, appuyés sur la politique de sécurité (question 3.3).</li>
+</ul>
+<p><em>3.2 b) – L'outil d'IA de SENTIVÉA</em></p>
+<p>L'outil relève de l'<strong>apprentissage automatique</strong>, et non de l'IA générative : il apprend, à partir des journaux, le comportement habituel de chaque compte, puis attribue un degré d'anomalie aux nouvelles connexions et opérations ; il ne produit pas de contenu (F13 § 1).</p>
+<p><strong>Apports</strong> (b-1) :</p>
+<ul>
+<li>Il détecte ce que personne ne voyait : pendant l'essai, une connexion à la messagerie depuis l'étranger avec le compte d'une assistante dont le mot de passe avait été volé, et la copie de 15 000 fichiers de plans sur une clé USB la veille d'un départ.</li>
+<li>Il surveille les <strong>opérations sensibles</strong> liées aux autres risques : un changement de coordonnées bancaires (R3), une modification de budget d'heures (question 3.1), une copie massive de fichiers (R4).</li>
+<li>Il travaille en continu, sur tous les comptes, ce qu'un informaticien à mi-temps ne peut pas faire ; il aurait pu signaler la connexion nocturne avec le compte du stagiaire parti, avant le chiffrement du serveur de l'agence n° 4.</li>
+</ul>
+<p><strong>Limites</strong> (b-2) :</p>
+<ul>
+<li><em>Trop d'alertes</em> : environ 600 en quatre semaines, soit environ 150 par semaine, pour une vingtaine d'utiles, environ une sur trente ; l'alerte utile se perd dans le bruit.</li>
+<li><em>Un « habituel » mal adapté au métier</em> : les calculs lancés la nuit, les connexions des inspecteurs depuis les chantiers et le travail du service comptable les jours de clôture sont normaux chez ARCAVÈNE ; l'outil les signale.</li>
+<li><em>Personne pour répondre</em> : M. ESCALDAS, seul, à mi-temps et aux heures de bureau ; l'attaque de l'agence n° 4 a commencé un vendredi à 22 h 40. Une détection sans réponse ne protège pas.</li>
+<li><em>Un complément, pas un remède</em> : l'IA n'est pas infaillible ; elle ne remplace ni la fermeture des comptes des partants, ni la double authentification des accès à distance, ni les sauvegardes hors ligne ; ses alertes sont difficiles à expliquer, et ARCAVÈNE dépendrait de l'éditeur.</li>
+</ul>
+<p><strong>Dimension éthique au regard des données des salariés</strong> (b-3) :</p>
+<ul>
+<li><em>Le score de risque de chaque salarié</em>, recalculé chaque jour et affiché aux directeurs d'agence, transforme un outil de sécurité en outil de surveillance et d'appréciation des personnes ; il stigmatiserait d'abord ceux dont le travail est atypique (ingénieurs qui calculent la nuit, inspecteurs), ce qui est un biais ; dans une SCOP dont les salariés sont associés, il ruinerait la confiance.</li>
+<li><em>Le blocage automatique</em> d'un compte décide sans humain : un inspecteur bloqué sur un chantier ou le service comptable bloqué un jour de clôture ; toute mesure lourde doit rester une décision humaine.</li>
+<li><em>Les données</em> : les journaux de connexion sont des données personnelles des salariés. En principe (RGPD, annexe 3.5), ils ne sont traités que pour la finalité de sécurité, limités au nécessaire, conservés pendant une durée limitée fixée par ARCAVÈNE, protégés, et les salariés sont informés ; une conservation de cinq ans et une réutilisation par l'éditeur pour ses propres besoins vont à l'encontre de ces principes.</li>
+<li><em>L'AI Act</em>, en principe : ARCAVÈNE, qui utiliserait l'outil, doit assurer un niveau suffisant de maîtrise de l'IA des personnes qui l'exploitent ; aucun classement de l'outil n'est attendu.</li>
+</ul>
+<p><strong>Conditions pour le retenir</strong> (b-3) : d'abord les mesures de base (comptes fermés au départ, double authentification des accès à distance, sauvegardes hors ligne) ; un usage limité à la sécurité, sans score individuel affiché aux managers ; pas de blocage automatique, ou seulement une mesure légère et réversible (nouvelle authentification demandée) dans des cas sans ambiguïté, toute autre décision restant humaine ; une durée de conservation courte fixée par ARCAVÈNE et l'interdiction contractuelle de réutiliser les journaux ; l'information des salariés ; un traitement des alertes organisé, y compris la nuit et le week-end (astreinte ou prestataire de surveillance) ; un second essai qui intègre les rythmes du métier, avec un objectif de part d'alertes utiles ; la formation de ceux qui exploitent l'outil.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres risques justes tirés de l'annexe 3.2 A, si chacun est formulé comme un événement et analysé dans les trois dimensions : erreur dans un ouvrage due à un calcul vérifié par une IA (R1 scindé en deux), arrêt d'activité d'une agence par un rançongiciel entré par un logiciel non validé.</li>
+<li>Une dimension présentée comme faible ou sans objet pour un risque, si cela est justifié.</li>
+<li>Refus argumenté de l'outil à ce stade (aucun moyen de traiter les alertes), si les apports sont reconnus et les conditions d'une adoption ultérieure indiquées.</li>
+<li>Mention d'une analyse comportementale des utilisateurs ou d'une surveillance des événements de sécurité, citées en principe.</li>
+<li>Remarque que le score individuel affiché aux managers rapprocherait l'outil des usages d'évaluation des salariés, soumis à des obligations plus fortes puisque les obligations dépendent du niveau de risque (annexe 3.5), à condition que l'outil ne soit pas classé.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Risque formulé comme un manque</em> (« pas de charte ») et non comme un événement redouté ; <em>dimensions juxtaposées sans faits de l'annexe</em> (<code>JUR-T01</code>).</li>
+<li><em>Traitements techniques détaillés</em> (paramétrage, outils nommés) — non attendus (<code>JUR-T12</code>).</li>
+<li><em>IA générative confondue avec l'apprentissage automatique</em> (<code>ET-09</code>) ; <em>IA présentée comme infaillible</em>, ou <em>apports sans limites</em>, ou l'inverse (<code>ET-19</code>).</li>
+<li><em>Analyse juridique</em> (bases légales, droits des personnes, sanctions) ou <em>classement de l'outil au regard de l'AI Act</em> — non attendus.</li>
+<li><em>Surveillance des salariés acceptée sans discussion</em>, au motif de la sécurité.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Risques du SI et traitements</td>
+<td>événement redouté, dimensions, réduire, transférer, éviter, accepter ; shadow IT ; usurpation et changement de coordonnées bancaires</td>
+<td>F12 § 0, § 3 et § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>IA de détection et IA générative</td>
+<td>apprentissage automatique, hallucination, confidentialité, faux positifs, biais, explicabilité, charte d'usage</td>
+<td>F13 § 1 à § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>AI Act</td>
+<td>approche par les risques, maîtrise de l'IA du personnel</td>
+<td><code>ai_act</code>, <code>omnibus_numerique_ia</code> ; F13 § 5</td>
+<td>en vigueur ; application générale depuis le 02/08/2026</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>finalité, minimisation, durée de conservation limitée, sécurité, information des personnes</td>
+<td><code>rgpd</code> ; F15 § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="33--la-politique-de-sécurité-du-système-dinformation-et-son-pilotage-35-points">3.3 – La politique de sécurité du système d'information et son pilotage (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.2 – Concevoir, mettre en œuvre et contrôler une politique de sécurité des systèmes d'information : <code>4.2.a</code> « Définir et piloter une politique de sécurité du SI, en intégrant les enjeux de cybersécurité, de résilience organisationnelle et de gouvernance des systèmes critiques ». Limites : aucun paramétrage d'équipement, aucune démarche de reconnaissance formelle d'une norme ; l'organisation de la DSI n'est pas à traiter ; aucune analyse juridique ; NIS 2 n'est pas un thème.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.3 (chronologie du rançongiciel, note de la présidente-directrice générale), annexe 3.2 (pour les risques à couvrir), annexe 3.5 (ISO/IEC 27001:2022, ISO 22301:2019, RGPD) et annexe 1.1 (siège et neuf agences, conseil d'administration de 12 membres, comité de direction, douze informaticiens dont quatre en agence, référents informatiques, SI).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Politique de sécurité du SI définie (document approuvé par la direction : objectifs, périmètre, principes, organisation, règles, contrôle ; distincte de la charte) et résilience organisationnelle définie, appliquées à ARCAVÈNE</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Principes (CID et traçabilité appliqués, socle commun à tous les sites, approche par les risques, moindre privilège, règles courtes) et périmètre (siège, neuf agences, toutes les applications, les données des clients et des salariés, les personnes), justifiés par l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Engagements du siège (sauvegardes avec copie hors ligne et restauration éprouvée, comptes, accès à distance, logiciels validés, incidents, sensibilisation), chacun relié à un fait</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Engagements des agences (application du socle sous la responsabilité du directeur d'agence, départs signalés, achats et installations validés, référent relais, signalement des incidents, exercices)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-5</td>
+<td>Résilience organisationnelle : objectifs de deux jours ouvrés et d'une journée de travail traduits en exigences, chaîne de décision et cellule de crise, fonctionnement dégradé, exercices, signalement de la violation de données en principe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Instances et leur rôle (conseil d'administration, comité de direction, comité de sécurité, responsable de la sécurité, référents) et revue annuelle de la politique, présentée au conseil d'administration</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe), reliés aux faiblesses de l'annexe</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.3 a) – La politique de sécurité du système d'information d'ARCAVÈNE</em></p>
+<p>La <strong>politique de sécurité du système d'information</strong> (PSSI) est le document de référence, approuvé par la direction, qui fixe les objectifs de sécurité de l'organisation, son périmètre, ses principes, l'organisation des responsabilités, les règles à respecter et le dispositif de contrôle ; elle est déclinée en une charte opposable aux utilisateurs et en procédures. Elle ne se confond pas avec la charte informatique, qui n'en est qu'une déclinaison (F12 § 1). La <strong>résilience organisationnelle</strong> est la capacité de l'organisation à anticiper une crise, à l'absorber en maintenant ses activités essentielles, puis à revenir à la normale et à en tirer les leçons ; elle tient autant aux décisions, aux rôles et aux procédures qu'à la technique (a-1). Chez ARCAVÈNE, qui n'a jamais écrit de PSSI et dont la charte de 2014 ignore le nuage et l'IA, la politique doit être soumise au conseil d'administration de septembre 2028.</p>
+<p><strong>Principes</strong> (a-2) :</p>
+<ol type="1">
+<li><strong>Confidentialité, intégrité, disponibilité et traçabilité</strong>, appliquées au métier : confidentialité des plans confiés par les clients (maître d'ouvrage de l'annexe 3.2) ; intégrité des notes de calcul et des heures ; disponibilité des plans et des notes de calcul, sans lesquels une agence s'arrête (deux semaines à l'agence n° 4) ; traçabilité de chaque action par un compte nominatif (compte du stagiaire, comptes partagés).</li>
+<li><strong>Un socle commun obligatoire</strong> pour le siège et les neuf agences, que chaque agence peut renforcer mais jamais alléger : il remplace les règles propres à chaque agence (sauvegardes faites « quand il y pense », accès à distance par simple mot de passe dans trois agences).</li>
+<li><strong>Une approche par les risques et proportionnée</strong> : les priorités découlent de l'analyse des risques (question 3.2) et sont revues chaque année ; ISO/IEC 27001:2022 sert de cadre de référence, en principe, sans démarche de reconnaissance formelle.</li>
+<li><strong>Le moindre privilège</strong> : chacun n'a que les droits utiles à son travail (droits d'administrateur généralisés, accès de tous à tout le serveur de l'agence).</li>
+<li><strong>Des règles courtes, connues et appliquées</strong> par tous, salariés, stagiaires et prestataires, comme le demandent les associés (« pas de classeur que personne ne lit »).</li>
+</ol>
+<p><strong>Périmètre</strong> (a-2) : le siège et les neuf agences ; toutes les applications, communes ou achetées par les agences (GESTARC, logiciels de calcul et de maquette, application d'inspection et tablettes, serveurs de fichiers et de calcul, messagerie et bureautique en nuage, tableurs, outils d'IA) ; les données des clients (plans, notes de calcul, rapports) et les données personnelles des salariés et des contacts ; toutes les personnes qui accèdent au SI, y compris à distance et depuis les chantiers.</p>
+<p><strong>Engagements du siège</strong> (a-3), portés par la DSI :</p>
+<ul>
+<li>sauvegarder chaque jour tous les serveurs, avec une copie déconnectée du réseau, et tester la restauration de chaque serveur au moins une fois par an (disque relié au serveur chiffré lui aussi, dernière copie hors ligne de trois mois) ;</li>
+<li>gérer les comptes de façon centralisée : création et fermeture liées aux arrivées et aux départs, y compris des stagiaires, signalés par la direction des ressources humaines (compte du stagiaire parti en septembre 2027) ;</li>
+<li>protéger tout accès à distance et la messagerie par une double authentification, en principe et sans paramétrage détaillé ;</li>
+<li>tenir le catalogue des logiciels validés et leurs mises à jour ;</li>
+<li>organiser la détection et la gestion des incidents, avec un numéro unique et une astreinte (le directeur de l'agence n° 4 ne savait pas qui prévenir) ;</li>
+<li>refondre la charte, intégrant le nuage et l'IA, et sensibiliser chaque année tous les salariés.</li>
+</ul>
+<p><strong>Engagements des agences</strong> (a-4), sous la responsabilité de chaque directeur d'agence :</p>
+<ul>
+<li>appliquer le socle commun et en rendre compte lors de la revue annuelle ;</li>
+<li>signaler sans délai les arrivées et les départs, stagiaires compris ;</li>
+<li>ne plus acheter ni installer de logiciel sans validation, par une procédure rapide qui garde leur réactivité ;</li>
+<li>désigner le référent informatique comme relais de la sécurité, avec un temps prévu ;</li>
+<li>faire signer la charte et suivre la sensibilisation à tous leurs salariés ;</li>
+<li>signaler immédiatement tout incident et participer aux exercices ;</li>
+<li>limiter l'accès aux données des clients aux salariés de l'affaire.</li>
+</ul>
+<p><strong>Résilience organisationnelle</strong> (a-5) :</p>
+<ul>
+<li><em>Des objectifs fixés par le métier</em> : une agence ne doit pas rester plus de deux jours ouvrés sans ses plans et ses notes de calcul (durée maximale d'interruption) ni perdre plus d'une journée de travail (perte de données maximale admissible) ; d'où une sauvegarde au moins quotidienne, une copie hors ligne et une restauration éprouvée en moins de deux jours, contre deux semaines d'arrêt et trois mois de travail perdus en février 2028.</li>
+<li><em>Une chaîne de décision écrite et une cellule de crise</em> (présidente-directrice générale, DSI, responsable de la sécurité, directeur d'agence concerné, directrice technique, direction administrative et financière) : qui isole le serveur (le référent ou l'informaticien, immédiatement), qui prévient les clients, qui décide face à une rançon (la présidente-directrice générale ; le principe est de ne pas payer), qui signale l'incident.</li>
+<li><em>Le signalement</em> : la copie des comptes rendus d'entretien des salariés et du fichier des contacts des clients est une violation de données ; en principe, elle est consignée dans le registre des violations et notifiée à l'autorité de contrôle dans les 72 heures si elle présente un risque pour les personnes (annexe 3.5) ; les clients concernés sont informés selon leurs contrats.</li>
+<li><em>Un fonctionnement dégradé préparé</em> : comment poursuivre les affaires urgentes sans le serveur de l'agence (copie de secours consultable depuis une autre agence, priorités entre affaires).</li>
+<li><em>Des exercices annuels</em> : perte simulée du serveur d'une agence, restauration réelle, retour d'expérience. ISO 22301:2019 peut servir de cadre de référence, en principe.</li>
+</ul>
+<p><em>3.3 b) – Le pilotage de la politique</em></p>
+<p><strong>Instances et rôles</strong> (b-1) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance ou acteur</th>
+<th>Rôle dans la politique</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conseil d'administration</td>
+<td>approuve la PSSI en septembre 2028, reçoit chaque année le bilan de la sécurité et les indicateurs ; en rend compte aux associés</td>
+</tr>
+<tr class="even">
+<td>Comité de direction</td>
+<td>porte la politique, arbitre les moyens et les dérogations importantes, suit les indicateurs chaque trimestre</td>
+</tr>
+<tr class="odd">
+<td>Comité de sécurité du SI (DSI, responsable de la sécurité, directeur des agences, directrice technique, directrice administrative et financière, directeur des ressources humaines, un représentant des référents)</td>
+<td>chaque mois au début, puis chaque trimestre : suit les incidents, le plan d'action et l'application du socle dans les agences, prépare la revue annuelle</td>
+</tr>
+<tr class="even">
+<td>Responsable de la sécurité du SI</td>
+<td>pilote la politique au quotidien, conduit l'analyse des risques, la gestion des incidents, la sensibilisation et les exercices ; son temps à mi-temps est à revoir</td>
+</tr>
+<tr class="odd">
+<td>Directeurs d'agence et référents</td>
+<td>appliquent le socle dans leur agence et font remonter les incidents et les difficultés</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Revue</strong> (b-1) : une revue annuelle, conduite par le responsable de la sécurité à partir des indicateurs, des incidents, des exercices et, le cas échéant, d'un audit interne ; présentée au comité de direction, puis au conseil d'administration ; une revue anticipée après tout incident grave ou tout changement important (passage au nuage, nouvel outil d'IA) ; la politique est versionnée et améliorée à chaque cycle, dans l'esprit de l'amélioration continue d'ISO/IEC 27001:2022.</p>
+<p><strong>Deux indicateurs</strong> (b-2) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Taux de restaurations réussies dans les délais</td>
+<td>restaurations de serveurs réussies en moins de deux jours ouvrés avec moins d'une journée de données perdues / restaurations testées</td>
+<td>registre des tests de restauration tenu par la DSI</td>
+<td>trimestrielle</td>
+<td>100 %, chacun des dix serveurs de fichiers étant testé au moins une fois par an</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td>Taux de sites conformes au socle commun</td>
+<td>sites (siège et agences) dont la revue annuelle constate le respect de toutes les règles du socle / 10 sites</td>
+<td>revue annuelle de sécurité (auto-évaluation des agences vérifiée par le responsable de la sécurité)</td>
+<td>annuelle</td>
+<td>10 sur 10 fin 2029</td>
+<td>gouvernance</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres indicateurs complets et reliés à l'annexe : part des salariés sensibilisés dans l'année (axe apprentissage) ; délai moyen de fermeture du compte d'un salarié ou d'un stagiaire parti (cible : le jour du départ) ; part des accès à distance protégés par une double authentification (cible 100 %) ; part des logiciels installés figurant au catalogue.</li>
+<li>Responsable de la sécurité rattaché à la présidente-directrice générale ou à la DSI, si son rôle et ses moyens sont précisés.</li>
+<li>Politique présentée en axes ou en chapitres, si les principes, le périmètre, les engagements du siège et des agences et la résilience y figurent.</li>
+<li>Mention des notions de plan de continuité et de plan de reprise pour présenter la résilience, si elles ne sont pas confondues.</li>
+<li>Recommandation de consigner dès maintenant l'incident de février dans le registre des violations et d'apprécier, en principe, s'il faut encore le notifier, sans analyse juridique.</li>
+<li>Effacement sécurisé des données des clients avant toute sortie d'une station ou d'un disque (reprise, don, mise au rebut), présenté comme un engagement du siège.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>PSSI confondue avec la charte informatique</em> (<code>ET-27</code>) ; <em>politique réduite à des mesures techniques</em> (<code>JUR-T12</code>).</li>
+<li><em>Engagements génériques</em>, sans lien avec le rançongiciel de l'agence n° 4, les sauvegardes et le compte du stagiaire (<code>JUR-T08</code>).</li>
+<li><em>Indicateurs incomplets</em> (sans source, fréquence ou cible) ou <em>génériques</em> (<code>ET-18</code>).</li>
+<li><em>Plan de continuité et plan de reprise confondus</em>, ou objectifs de reprise inversés (<code>ET-02</code>, <code>ET-03</code>).</li>
+<li><em>Démarche de reconnaissance formelle d'une norme</em> ou <em>organisation de la DSI</em> développées — non attendues.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>PSSI</td>
+<td>objectifs CID et traçabilité, périmètre, principes, organisation, règles, contrôle ; charte ; acteurs</td>
+<td>F12 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Continuité et résilience</td>
+<td>durée maximale d'interruption, perte de données maximale, sauvegardes hors ligne, exercices, gestion de crise</td>
+<td>F12 § 4 et § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 27001:2022</td>
+<td>norme d'exigences d'un système de management de la sécurité de l'information, approche par les risques, amélioration continue</td>
+<td><code>iso_27001_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>ISO 22301:2019</td>
+<td>norme d'exigences d'un système de management de la continuité d'activité</td>
+<td><code>iso_22301_2019</code> ; F12 § 4</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>violation de données, registre, notification en 72 heures</td>
+<td><code>rgpd</code> ; F15 § 6</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="34--la-stratégie-du-système-dinformation-responsable-3-points">3.4 – La stratégie du système d'information responsable (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.3 – Intégrer les enjeux de durabilité et de sobriété numérique dans le management des SI : <code>4.3.a</code> « Déployer une stratégie SI responsable en intégrant les principes de durabilité, de sobriété numérique et les exigences réglementaires en matière de RSE et de performance environnementale ». Limites : aucun calcul d'empreinte, aucun chiffre de l'étude de l'ADEME et de l'Arcep, aucun chiffrage ; aucun cadre de durabilité appliqué à ARCAVÈNE ; normes environnementales techniques seulement illustratives.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.4 (serveurs de calcul, stations graphiques, maquettes, absence de mesure, attentes des associés et des clients publics), annexe 3.5 (loi REEN, RGESN) et annexe 1.1 (deux serveurs de calcul au siège, stations graphiques, serveurs de fichiers dans chaque agence, objectifs 3 et 4 d'« ARCAVÈNE 2032 », 310 associés, clients pour moitié des collectivités).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Sobriété numérique (questionner le besoin avant l'efficacité, pas seulement l'énergie) et durabilité du SI (impact réduit sur tout le cycle de vie, fabrication comprise, et effets sociaux) définies ; stratégie reliée au quatrième objectif d'« ARCAVÈNE 2032 » et intégrée à la gouvernance du SI</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Principe appliqué au calcul (capacité existante mieux utilisée, variantes au juste besoin avant tout troisième serveur), justifié par l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Principe appliqué aux stations graphiques (durée de vie allongée, équipement adapté à l'usage, réemploi tracé), justifié par l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Principe appliqué aux maquettes (ne conserver que l'utile : versions, doublons, règle de deux ans appliquée), justifié par l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Réponse aux associés (charte des valeurs, association aux décisions, conditions de travail des projeteurs, réemploi solidaire) et aux clients publics (politique écrite, engagements et indicateurs mesurés, sans affichage non vérifié)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Exigences mobilisables en principe : loi REEN (sensibilisation, limitation du renouvellement, écoconception, centres de données) et stratégie des collectivités de plus de 50 000 habitants, RGESN pour le futur suivi numérique des ouvrages ; RSE intégrée à la gouvernance</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.4 a) – Trois principes de durabilité et de sobriété</em></p>
+<p>La <strong>sobriété numérique</strong> consiste à questionner le besoin avant de chercher l'efficacité : renoncer à un usage, à un équipement ou à une donnée inutiles, dimensionner au juste besoin ; elle ne se réduit pas aux économies d'énergie. La <strong>durabilité du SI</strong> vise à réduire son impact environnemental sur tout son cycle de vie, de la fabrication des équipements, souvent le premier poste, à leur fin de vie, en passant par l'usage, et à en assumer les effets sociaux (F14 § 1 et § 3) (a-1). La stratégie répond au quatrième objectif d'« ARCAVÈNE 2032 » ; elle est intégrée aux décisions du SI (achats, projets, règles de conservation), et non ajoutée à côté. Elle commence par mesurer : ARCAVÈNE ne dispose aujourd'hui d'aucun chiffre.</p>
+<p><strong>Trois principes</strong> :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Principe</th>
+<th>Domaine</th>
+<th>Faits de l'annexe 3.4</th>
+<th>Application</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Calculer au juste besoin avant d'ajouter de la capacité</strong> (sobriété) (a-2)</td>
+<td>calcul</td>
+<td>serveurs occupés à environ 90 % la nuit et à environ 10 % le jour ; une dizaine de variantes complètes pour en retenir une ; calcul complet relancé à chaque petite modification ; troisième serveur demandé pour 2029</td>
+<td>utiliser la capacité libre le jour (calculs planifiés et étalés), dégrossir les variantes par des modèles simplifiés avant le calcul complet, recalculer seulement ce qui change ; le troisième serveur n'est décidé qu'après ces mesures, si le besoin demeure</td>
+</tr>
+<tr class="even">
+<td><strong>Allonger la durée de vie et adapter l'équipement à l'usage</strong> (durabilité) (a-3)</td>
+<td>stations graphiques</td>
+<td>240 stations renouvelées tous les trois ans, soit environ 80 par an, quel que soit leur état ; 90 ne servent qu'à la bureautique et à la consultation ; logiciels compatibles avec des stations de cinq ans ; reprise opaque</td>
+<td>renouveler selon l'état et le besoin, avec une durée cible de cinq ans, soit environ 50 achats par an au lieu de 80, environ 40 % de moins ; à leur renouvellement, remplacer les 90 stations peu sollicitées par des postes ordinaires ; mettre à niveau plutôt que remplacer ; donner une seconde vie tracée aux stations réformées (réemploi après effacement sécurisé des données des clients, puis recyclage contrôlé)</td>
+</tr>
+<tr class="odd">
+<td><strong>Ne conserver que ce qui est utile</strong> (sobriété des données) (a-4)</td>
+<td>maquettes</td>
+<td>environ 20 To de maquettes sur 30 To ; 25 versions complètes par ouvrage, sur la station et sur le serveur ; règle de destruction à deux ans jamais appliquée ; copies complètes chaque semaine ; disques achetés par six agences</td>
+<td>une version de référence par étape clé au lieu d'une copie complète à chaque enregistrement, sans double copie station et serveur ; appliquer la règle de deux ans déjà fixée ; ne copier chaque semaine que ce qui a changé ; arrêter les achats de disques</td>
+</tr>
+</tbody>
+</table>
+<p><em>3.4 b) – Les attentes des associés et des clients, et les exigences mobilisables</em></p>
+<p><strong>Les associés</strong> (b-1) : la stratégie traduit leur charte des valeurs (« ouvrages durables et sobres en matériaux ») dans leur propre outil de travail : « des ponts pour cent ans » appellent des stations gardées plus longtemps. Elle est présentée en réunions d'associés et approuvée par le conseil d'administration, avec un bilan annuel, et des associés volontaires participent à un groupe du numérique responsable. Son volet social répond au projeteur : allonger la durée de vie ne doit pas ralentir le travail ; les stations les plus récentes vont aux usages de calcul et de maquette les plus lourds. Le don des stations réformées à des lycées professionnels de la métropole, proposé par deux associés, donne une seconde vie aux équipements et une dimension solidaire à la stratégie.</p>
+<p><strong>Les clients publics</strong> (b-1) : ARCAVÈNE rédige une politique de numérique responsable courte, qu'elle joint à ses offres : ses engagements (durée de vie des stations, sobriété du calcul et des données, réemploi), ses premières actions et des indicateurs qu'elle mesure réellement (durée de vie moyenne des stations, volume de données stocké, part des équipements réemployés). Elle n'affiche aucun chiffre d'empreinte qu'elle n'a pas mesuré : un engagement non vérifiable affaiblirait sa crédibilité auprès de la métropole.</p>
+<p><strong>Les exigences mobilisables, en principe</strong> (b-2) :</p>
+<ul>
+<li><em>La loi REEN</em> : ses axes donnent la trame de la stratégie : sensibiliser les salariés au numérique responsable ; limiter le renouvellement des terminaux, ici les stations ; écoconcevoir les services numériques ; rendre les centres de données moins énergivores, ici les serveurs de calcul et la salle du siège. Elle impose aussi aux communes et à leurs groupements de plus de 50 000 habitants une stratégie numérique responsable depuis le 1er janvier 2025, ce qui explique la demande de la métropole de Brécéval et des deux autres collectivités ; cette obligation vise ces collectivités, non ARCAVÈNE.</li>
+<li><em>Le RGESN, version 2 (2024)</em> : il s'applique au futur service de suivi numérique promis aux maîtres d'ouvrage par le troisième objectif d'« ARCAVÈNE 2032 », à écoconcevoir dès sa conception, notamment pour qu'il reste utilisable sur des équipements anciens.</li>
+<li><em>La RSE</em> : la stratégie relève de la responsabilité sociétale de la SCOP ; elle est intégrée à la gouvernance du SI (décisions d'achat, projets, indicateurs suivis par le comité de direction), sans qu'un cadre de durabilité soit à appliquer.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres principes justes, si les trois domaines sont couverts et chaque principe justifié : mutualiser les serveurs de calcul entre agences et projets ; acheter selon des critères de durabilité, de réparabilité et de reprise ; mesurer avant d'agir.</li>
+<li>Durée de vie cible de quatre ans, ou renouvellement seulement selon l'état, si l'effet sur les achats est expliqué.</li>
+<li>Distinction du Green IT et de l'IT for green présentée en complément, si la sobriété reste définie comme le questionnement du besoin.</li>
+<li>Mention de l'EcoIndex pour apprécier plus tard la sobriété du futur service de suivi numérique, sans indicateur détaillé.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Sobriété confondue avec l'économie d'énergie</em> (éteindre les serveurs la nuit, alors qu'ils y sont pleinement utilisés) (<code>ET-12</code>).</li>
+<li><em>Empreinte du SI réduite à l'électricité</em>, sans la fabrication et la durée de vie des stations (<code>ET-38</code>).</li>
+<li><em>Chiffres de l'empreinte du numérique cités de mémoire</em>, ou <em>calcul d'empreinte</em> — non attendus.</li>
+<li><em>Stockage et archivage confondus</em> : déplacer les maquettes sur un autre support ne remplace pas la suppression des versions inutiles.</li>
+<li><em>Durabilité traitée comme un ajout marginal</em>, hors des achats, des projets et de la gouvernance du SI (<code>JUR-T11</code>) ; <em>principes génériques</em>, sans les faits de l'annexe (<code>JUR-T01</code>).</li>
+<li><em>Cadre de durabilité appliqué à ARCAVÈNE</em> — non attendu.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sobriété numérique et durabilité</td>
+<td>questionner le besoin, cycle de vie, actions par domaine (matériel, hébergement, logiciels, usages)</td>
+<td>F14 § 1 et § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Loi REEN</td>
+<td>sensibilisation, limitation du renouvellement des terminaux, écoconception, centres de données, stratégie des collectivités de plus de 50 000 habitants</td>
+<td><code>loi_reen</code> ; F14 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>RGESN, version 2 (2024)</td>
+<td>écoconception des services numériques, usage sur des équipements anciens</td>
+<td><code>rgesn_2024</code> ; F14 § 2</td>
+<td>publié le 17/05/2024</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
