@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Organiser, analyser et gouverner les données des bateaux connectés : CHANTIERS VORTANEL : architecture orientée données des bateaux connectés, chaîne de traitement et analyse prédictive des pannes, cycle de vie des données de navigation, revue du pilotage d'une offre d'abonnements</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, analyser et gouverner les données des bateaux connectés</h1><p class="cas">CHANTIERS VORTANEL : architecture orientée données des bateaux connectés, chaîne de traitement et analyse prédictive des pannes, cycle de vie des données de navigation, revue du pilotage d'une offre d'abonnements</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1, vocabulaire ; § 6.2, entrepôt, lac et données de référence ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité ; § 8.4, cycle de vie et archivage ; § 8.6, pseudonymisation et anonymisation), F08 décisionnel et visualisation (§ 1, chaîne de traitement ; § 2, méthodes d'analyse ; § 3, indicateurs ; § 4, qualité des données ; § 7, pièges), F09 performance du SI (§ 4, tableau de bord et indicateurs à cinq champs ; § 4.3, revue et amélioration continue), F15 RGPD opérationnel (§ 1, délégué à la protection des données ; § 2, registre des traitements ; § 4, protection des données dès la conception), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 L'architecture des données des bateaux connectés</td>
+<td><code>2.1.c</code> Architectures orientées données (datawarehouse, datalake, etc.)</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>2.2 Les pannes des moteurs électriques</td>
+<td><code>2.2.b</code> Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution ; <code>2.2.c</code> Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>2.3 Le cycle de vie des données de navigation</td>
+<td><code>2.3.b</code> Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>2.4 Le pilotage de l'offre « Bord Sérénité »</td>
+<td><code>3.1.e</code> Revue et amélioration continue des dispositifs de pilotage</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Organiser, analyser et gouverner les données des bateaux connectés</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (architecture orientée données, lac, entrepôt et données de référence, étapes de la chaîne de traitement, méthodes d'analyse descriptive, exploratoire et prédictive, cycle de vie et distinction entre stockage et archivage, principes du RGPD, revue d'un dispositif de pilotage et amélioration continue) environ 2 points (l'item 2.1-1 et la moitié des items 2.2 a-1, 2.2 c-1, 2.3-1, 2.4 a-1 et 2.4 b-4, qui mêlent définition et application) ; analyse des annexes et recommandations environ 10 points, soit plus de 80 %. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<p>Aucune règle de droit n'est attendue : les garanties accordées aux propriétaires et les durées de conservation sont des faits donnés par l'énoncé ; aucun droit de la consommation, du travail ou des contrats, aucune analyse juridique des données personnelles, aucun calcul statistique, aucun algorithme, aucune requête, aucun chiffrage et aucune analyse d'écarts ne sont demandés.</p>
+<hr />
+<h3 id="21--larchitecture-des-données-des-bateaux-connectés-35-points">2.1 – L'architecture des données des bateaux connectés (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.c</code> « Architectures orientées données (datawarehouse, datalake, etc.) », appliquée à des flux massifs de capteurs embarqués et à des sources de gestion structurées : zones de stockage, données de référence, traitements en continu et par lots, restitutions par public, limites. Limites : aucun schéma technique d'infrastructure, aucun dimensionnement, aucun choix d'éditeur, aucun modèle de données ni aucune requête ; ce n'est pas la comparaison générale de l'entrepôt et du lac.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (sources, fréquences et volumes ; base unique de la plateforme de NIMBARELLE ; identifiants différents et 150 boîtiers non rattachés ; consolidation manuelle de quatre jours ; extractions de trois semaines ; équipe de deux personnes ; besoins de la directrice des services, du bureau d'études, du comité de direction et des propriétaires) ; annexe 1.1 (5 000 bateaux connectés, PGI de 2012, portail des concessionnaires, plateforme en nuage, application des propriétaires) ; annexe 2.5 (DAMA-DMBOK) ; annexe 2.3 (positions, données personnelles).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Architecture orientée données définie (sources, zones, traitements, restitutions, gouvernance) ; lac, entrepôt et données de référence situés comme complémentaires et reliés aux sources du cas</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Zones du lac appliquées aux messages des boîtiers et aux extraits des autres sources (données brutes, nettoyées, préparées par usage), avec le rôle de chacune</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Référentiel des bateaux (numéro de coque, boîtiers successifs, propriétaire, concessionnaire) et zone de pilotage structurée pour l'entrepôt de données, justifiés par les identifiants différents et la consolidation manuelle</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Traitement en continu réservé aux alarmes et à la position actuelle, justifié par l'alerte du concessionnaire en quelques minutes</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Traitements par lots (nettoyage, rattachement, sources de gestion, historique, rapport mensuel, purges), justifiés par les besoins du bureau d'études et du comité de direction</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Restitutions adaptées à chaque public : concessionnaires, propriétaires, ingénieurs, comité de direction, direction des services</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Deux limites argumentées et tirées du cas</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La définition</strong> (0,5 pt) : une <strong>architecture orientée données</strong> organise le système d'information autour des données et de leurs usages : elle précise les sources, les zones où les données sont conservées selon leur degré de préparation, les traitements qui les font passer d'une zone à l'autre, les restitutions destinées à chaque public et les règles de gouvernance (qualité, accès, conservation) qui s'appliquent à chaque zone (F07 § 6.2 ; l'architecture des données est l'un des domaines du DAMA-DMBOK, annexe 2.5). Elle combine trois briques complémentaires, et non concurrentes :</p>
+<ul>
+<li>le <strong>lac de données</strong> conserve des données brutes et variées, dont la structure est définie à la lecture : il convient aux messages des boîtiers, nombreux (environ 90 millions en 2027, 1 000 bateaux de plus chaque année) et hétérogènes (positions, mesures, alarmes) ;</li>
+<li>l'<strong>entrepôt de données</strong> intègre, historise et structure à l'avance des données choisies pour le pilotage : il convient au rapport du comité de direction ;</li>
+<li>le <strong>référentiel des données de référence</strong> gère une seule fois les données partagées par toutes les applications : ici, l'identité de chaque bateau.</li>
+</ul>
+<p><strong>Les zones de stockage</strong> (0,5 pt pour les zones, 0,5 pt pour le référentiel et la zone de pilotage), sur la plateforme en nuage de NIMBARELLE, qui reçoit déjà les messages :</p>
+<ul>
+<li><strong>zone des données brutes</strong> : chaque message est conservé tel qu'il arrive, avec sa date de réception, ainsi que les extraits quotidiens du PGI, du portail et de l'application ; elle sert de point de départ et permet de refaire un traitement ; accès réservé à l'équipe des données ; durée de conservation courte, fixée par les règles du cycle de vie (question 2.3) ;</li>
+<li><strong>zone des données nettoyées</strong> : messages dédoublonnés, datés de l'heure de la mesure, valeurs impossibles signalées, chaque message rattaché au numéro de coque ; les positions y sont séparées des données techniques des moteurs et des batteries, pour que chaque usage n'accède qu'à ce dont il a besoin ;</li>
+<li><strong>zone des données préparées par usage</strong> : la <strong>zone de pilotage</strong>, structurée comme un entrepôt de données (faits : alarmes, pannes, heures de fonctionnement, abonnements ; axes d'analyse : bateau, modèle, moteur, concessionnaire, pays, mois), qui alimente le rapport du comité de direction ; l'<strong>espace d'analyse de fiabilité</strong> du bureau d'études (deux ans d'historique technique en ligne, l'historique plus ancien étant restitué depuis l'archive, rapprochées des modèles, des options et des demandes de garantie, sans identité des propriétaires) ; les <strong>données de navigation agrégées</strong> sans moyen d'identification (heures et zones par modèle, par pays et par mois) ;</li>
+<li>le <strong>référentiel des bateaux</strong> : un identifiant unique, le numéro de coque, auquel sont rattachés les boîtiers successifs (numéros de série, dates de pose et de remplacement), le propriétaire actuel (compte de l'application) et le concessionnaire ; il est mis à jour à chaque événement (livraison, pose ou remplacement d'un boîtier, revente), remplace le tableur de l'usine du site intérieur et commence par le rattachement des 150 boîtiers orphelins. Sans lui, aucun rapprochement entre les boîtiers, le PGI et l'application n'est fiable, et la consolidation manuelle de quatre jours continuerait.</li>
+</ul>
+<p><strong>Les traitements</strong> (0,5 pt pour le continu, 0,5 pt pour les lots) se choisissent selon l'urgence du besoin :</p>
+<ul>
+<li><strong>en continu</strong>, au fil de l'arrivée des messages, seulement pour ce qui ne peut pas attendre : une <strong>alarme grave</strong> (surchauffe, eau dans la cale) est reconnue dès son arrivée, rattachée au bateau par le référentiel, puis transmise en quelques minutes au concessionnaire du bateau, avec le propriétaire et l'historique technique, en plus de la notification au propriétaire ; la <strong>position actuelle</strong> est mise à jour pour l'application. Traiter tout en continu serait inutile et coûteux ;</li>
+<li><strong>par lots</strong>, à intervalles réguliers (chaque nuit, chaque mois) : nettoyage et rattachement des messages de la veille, chargement des extraits du PGI (livraisons, options, demandes de garantie), du portail (concessionnaires) et de l'application (comptes, souscriptions), mise à jour de l'historique de fiabilité et de la zone de pilotage, production automatique du rapport mensuel, purges prévues par le cycle de vie. Les analyses de fiabilité et le rapport du comité de direction ont besoin de données complètes et contrôlées, pas instantanées.</li>
+</ul>
+<p><strong>Les restitutions</strong> (0,5 pt), par public :</p>
+<ul>
+<li><strong>concessionnaires</strong> : alertes en quelques minutes et fiche technique du bateau, dans le portail ;</li>
+<li><strong>propriétaires</strong> : position, alarmes et historique des sorties dans l'application, qui lit désormais les données nettoyées et non plus la base brute ;</li>
+<li><strong>ingénieurs du bureau d'études</strong> : espace d'analyse en libre accès pour eux, sans attendre trois semaines une extraction de NIMBARELLE ; les deux dernières années y sont en ligne, l'historique plus ancien est restitué depuis l'archive (question 2.3) ou conservé sous forme d'indicateurs agrégés ;</li>
+<li><strong>comité de direction</strong> : rapport mensuel produit sans ressaisie, dès le début du mois, avec des définitions communes qui rendent les chiffres comparables d'un mois sur l'autre ;</li>
+<li><strong>direction des services</strong> : suivi des abonnés à « Bord Sérénité » et des alertes transmises (question 2.4).</li>
+</ul>
+<p><strong>Deux limites</strong> (0,5 pt) parmi :</p>
+<ul>
+<li><strong>les compétences et la charge</strong> : l'équipe des données compte deux personnes ; un lac sans catalogue, sans propriétaires ni règles devient un « marécage » de données que personne ne sait exploiter : l'architecture suppose une gouvernance et des compétences qu'il faut prévoir ;</li>
+<li><strong>les coûts et la dépendance</strong> : les coûts du nuage croissent avec le nombre de bateaux et le volume des messages ; tout concentrer chez NIMBARELLE accroît la dépendance à cet hébergeur (réversibilité, maîtrise de la localisation des données) ;</li>
+<li><strong>la qualité à la source</strong> : l'architecture ne répare ni les boîtiers muets, ni l'horodatage des messages renvoyés, ni les boîtiers non rattachés ; des données fausses à l'entrée restent fausses à la sortie ;</li>
+<li><strong>le délai réel des alertes</strong> : un bateau hors de portée du réseau mobile n'envoie ses alarmes qu'au retour à la côte : le « quasi temps réel » ne peut pas être promis en mer ;</li>
+<li><strong>l'exposition des données personnelles</strong> : réunir positions et identités dans une même plateforme augmente l'enjeu d'une fuite ; accès par usage et séparation des positions sont indispensables (question 2.3).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Plateforme unique qui combine le lac et l'entrepôt (souvent appelée <em>lakehouse</em>), si les zones, les traitements et les usages sont décrits.</li>
+<li>Autres noms des zones (atterrissage, données conformées, données d'exploitation ; ou zones « bronze, argent, or »), si leur rôle est expliqué.</li>
+<li>Entrepôt distinct du lac, hébergé ailleurs, si le choix est justifié.</li>
+<li>Référentiel des bateaux porté par la dimension « bateau » de l'entrepôt, si son rôle de référence unique pour toutes les applications est expliqué.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Entrepôt et lac confondus</em> (<code>ET-24</code>), ou présentés comme des solutions concurrentes dont il faudrait choisir une seule.</li>
+<li><em>Schéma d'infrastructure</em> (serveurs, réseaux, débits) au lieu d'une architecture des données (<code>JUR-T12</code>) — exclu par l'énoncé.</li>
+<li><em>Tout en temps réel</em> — sans distinguer ce qui doit être traité en continu (alarmes) de ce qui peut l'être par lots.</li>
+<li><em>Oubli du référentiel des bateaux</em> — alors que les identifiants différents et les boîtiers orphelins empêchent tout rapprochement.</li>
+<li><em>Architecture réduite à un outil ou à un éditeur</em> (<code>ET-05</code>, <code>JUR-D02</code>).</li>
+<li><em>Modèle de données ou requête</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Comparaison générale sans application aux sources et aux besoins du cas</em> (<code>JUR-T01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Entrepôt, lac et données de référence : définitions et choix</td>
+<td>définitions et méthode</td>
+<td>F07 § 1 et 6.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Chaîne de traitement et restitutions</td>
+<td>méthode</td>
+<td>F08 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>l'architecture des données parmi les domaines de la gestion des données</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--les-pannes-des-moteurs-électriques-4-points">2.2 – Les pannes des moteurs électriques (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.b</code> « Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution », appliquée aux données des capteurs des vedettes électriques, avec un nettoyage décrit et non exécuté (capteurs muets, valeurs aberrantes, doublons) ; <code>2.2.c</code> « Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model », constats tirés de deux tableaux et choix justifié de la méthode qui sert un nouveau service. Limites : aucun calcul statistique, aucun algorithme, aucun modèle construit ; aucune marque d'outil ; aucune expertise mécanique ; les chiffres se lisent.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (parc de 300 vedettes électriques, dont 280 connectées ; deux moteurs ; pannes connues par les demandes de garantie et rapprochées à la main ; capteurs muets, valeurs impossibles, doublons, horodatage, compteur remis à zéro ; loueurs ; hypothèse du bureau d'études ; demande du président-directeur général ; projet d'abonnement d'entretien ; tableaux B et C) ; annexe 2.1 (circuit des messages, référentiel absent) ; annexe 1.1 (« VORTANEL 2031 » : services de 8 % à 20 % du chiffre d'affaires, retours sous garantie divisés par deux).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Étapes de la chaîne de traitement rappelées ; collecte appliquée (sources, horodatage à la mesure, contrôle de réception)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Nettoyage décrit : capteurs muets signalés et traités comme données manquantes, valeurs aberrantes repérées, vérifiées et tracées, doublons supprimés par une clé ; correction à la source</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Structuration (rattachement au bateau, aux pannes, au moteur et à l'usage), analyse et restitution appliquées, avec les responsables</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Premier constat tiré du rapprochement d'au moins deux informations et interprété</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Deuxième constat argumenté de même</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-3</td>
+<td>Troisième constat argumenté de même</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>c-1</td>
+<td>Analyses descriptive, exploratoire et prédictive distinguées ; analyse prédictive recommandée, appuyée sur l'exploration, limitée d'abord au moteur de 60 kW et reliée à la demande du président-directeur général et à l'abonnement d'entretien</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>c-2</td>
+<td>Deux conditions de réussite argumentées et tirées du cas</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>La question est dense pour 4 points : une réponse brève, qui contient les éléments du barème, obtient tous les points.</p>
+<p><em>2.2 a) – La chaîne de traitement des données des capteurs</em></p>
+<p><strong>Les étapes</strong> (0,5 pt avec la collecte) : une chaîne de traitement des données conduit des données brutes à la décision par étapes successives : <strong>collecte</strong>, <strong>nettoyage</strong>, <strong>structuration</strong> (intégration, rapprochement, stockage organisé), <strong>analyse</strong> et <strong>restitution</strong>, avant la décision et l'action (F08 § 1). C'est une démarche, avec ses règles et ses responsables, et non un outil (<code>JUR-D01</code>).</p>
+<ul>
+<li><strong>Collecte</strong> : messages des boîtiers des 280 vedettes connectées (température, régime et heures de fonctionnement du moteur, alarmes), complétés par le PGI (modèle, moteur, date de livraison, demandes de garantie qui révèlent les pannes), l'application (propriétaire, abonnement) et le portail (concessionnaire). Deux règles dès la collecte : chaque message porte l'heure de la mesure, et non celle de l'envoi, et un identifiant unique ; la réception est surveillée, et un boîtier silencieux en saison est signalé.</li>
+</ul>
+<p><strong>Le nettoyage</strong> (0,5 pt), décrit et non exécuté :</p>
+<ul>
+<li><strong>messages en double</strong> (environ 8 % des messages) : repérés par une clé, numéro du boîtier, heure de la mesure et type de message ; un seul exemplaire est gardé. Sinon, les alarmes et les heures sont comptées deux ou trois fois, et les alertes partent en double, ce que reprochent déjà les avis des utilisateurs (annexe 2.4) ;</li>
+<li><strong>capteurs muets</strong> (environ 10 % des vedettes connectées) : un boîtier sans message depuis un délai fixé est classé « muet » ; sa période de silence est une <strong>donnée manquante</strong>, jamais une absence d'alarme ni un bon état ; le concessionnaire et le propriétaire sont prévenus pour réparer. Cinq des 39 pannes sont survenues pendant un tel silence ;</li>
+<li><strong>valeurs aberrantes</strong> (environ 5 % des vedettes envoient des températures impossibles) : repérées par une plage de valeurs possibles fixée par le bureau d'études ; elles sont signalées, écartées des analyses et conservées avec leur motif, et <strong>vérifiées avant d'être exclues</strong> : une température très élevée mais possible peut annoncer une panne ; le capteur défaillant est remplacé ;</li>
+<li><strong>compteur d'heures remis à zéro</strong> : les heures cumulées de la vedette sont reconstituées à partir des boîtiers successifs du référentiel des bateaux ;</li>
+<li>chaque rejet ou correction est noté dans un <strong>journal</strong>, et les causes sont corrigées à la source (horodatage du boîtier, abonnements de communication, capteurs) plutôt que chaque mois dans les données.</li>
+</ul>
+<p><strong>Structuration, analyse et restitution</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>structuration</strong> : chaque message est rattaché au numéro de coque, donc au moteur, à la date de livraison, au type de propriétaire (loueur ou plaisancier) et aux pannes, automatiquement et non plus à la main ; on obtient, pour chaque vedette et chaque jour, les heures de fonctionnement, la température la plus haute et les alarmes, et pour chaque panne les données des 30 jours qui la précèdent ;</li>
+<li><strong>analyse</strong> : taux de pannes par moteur et par tranche d'heures, alarmes avant les pannes, comparaison à heures égales des loueurs et des plaisanciers (questions b et c) ;</li>
+<li><strong>restitution</strong> : tableau de fiabilité par moteur pour le bureau d'études et la directrice des services, alertes aux concessionnaires, indicateurs du rapport mensuel ;</li>
+<li><strong>responsables</strong> : l'équipe des données de la DSI fait fonctionner la chaîne ; le bureau d'études fixe la définition d'une panne et les plages de valeurs possibles ; la direction des services décide des suites données aux alertes.</li>
+</ul>
+<p><em>2.2 b) – Trois constats</em></p>
+<p><strong>Trois constats</strong> parmi les suivants (0,5 pt chacun : les informations rapprochées, leur interprétation, la conséquence) :</p>
+<ol type="1">
+<li><strong>Le moteur de 60 kW concentre les pannes.</strong> Il équipe la moitié des vedettes connectées (140 sur 280), mais compte 31 des 39 pannes, environ huit sur dix : 22 pannes pour 100 vedettes, contre 6 pour le moteur de 30 kW. <em>Conséquence</em> : la prévention et le futur abonnement d'entretien doivent viser d'abord le moteur de 60 kW.</li>
+<li><strong>Pour le moteur de 60 kW, les pannes augmentent nettement avec l'usage ; pour celui de 30 kW, non.</strong> Le taux passe de 6 à 20 puis à 45 pannes pour 100 vedettes quand les heures de fonctionnement passent de moins de 200 h à plus de 400 h : c'est le profil d'une usure, compatible avec l'hypothèse du refroidissement, qui reste à démontrer. Pour le moteur de 30 kW, le taux reste de 5 à 6 pour 100 quelle que soit la durée d'usage : ses pannes paraissent accidentelles. <em>Conséquence</em> : les pannes du moteur de 60 kW sont en partie prévisibles par les heures de fonctionnement, celles du moteur de 30 kW ne le sont pas avec ces données.</li>
+<li><strong>L'alarme de température est un signal utile mais imparfait.</strong> Elle précède 22 des 31 pannes du moteur de 60 kW, environ sept sur dix ; mais une seule des vedettes de 60 kW qui l'émettent sur trois tombe en panne dans le mois (22 sur 70). Pour le moteur de 30 kW, 6 pannes sur 8 surviennent sans aucune alarme, et une seule des 30 vedettes qui ont émis une alarme est tombée en panne. <em>Conséquence</em> : intervenir à chaque alarme multiplierait les visites inutiles ; il faut combiner l'alarme avec les heures de fonctionnement et l'évolution des températures.</li>
+<li><strong>Les données sont trop fragiles pour conclure sans précaution.</strong> Cinq pannes sur 39 n'ont aucune donnée (boîtier muet), environ 10 % des vedettes sont muettes, 5 % envoient des valeurs impossibles, 8 % des messages sont en double, et le compteur d'heures repart à zéro au remplacement du boîtier, ce qui peut classer une vedette dans une mauvaise tranche ; 39 pannes en trois ans forment un petit échantillon. <em>Conséquence</em> : fiabiliser la chaîne (question a) avant de bâtir un service sur ces chiffres.</li>
+<li><strong>L'effet « loueur » est sans doute un effet d'usage.</strong> Les loueurs possèdent un quart des vedettes électriques connectées et ont subi la moitié des pannes, mais leurs vedettes naviguent trois fois plus d'heures : à heures égales, l'écart pourrait disparaître. <em>Conséquence</em> : comparer à heures égales avant de conclure ; un lien entre deux chiffres n'est pas une cause (F08 § 7).</li>
+</ol>
+<p><em>2.2 c) – La méthode d'analyse et ses conditions de réussite</em></p>
+<p><strong>Les méthodes et le choix</strong> (0,5 pt) (F08 § 2) :</p>
+<ul>
+<li>l'<strong>analyse descriptive</strong> dit ce qui s'est passé : nombre de pannes, taux par moteur et par tranche d'heures ; c'est le niveau des tableaux de l'annexe ;</li>
+<li>l'<strong>analyse exploratoire</strong> cherche à comprendre pourquoi : elle croise les données (heures, alarmes, usage) pour repérer des motifs et formuler des hypothèses, comme celle de l'usure du refroidissement ;</li>
+<li>l'<strong>analyse prédictive</strong> estime ce qui va se passer à partir des données passées, par exemple la probabilité qu'une vedette tombe en panne dans les semaines à venir ; elle s'interprète et se discute, elle ne se construit pas à l'examen.</li>
+</ul>
+<p>La demande du président-directeur général (« savoir quelles pannes on peut prévoir avant que le client ne les subisse ») et la promesse de l'abonnement d'entretien (intervenir avant la panne) appellent une <strong>analyse prédictive</strong>. Elle s'appuie sur l'exploration déjà engagée, qui a révélé un motif pour le moteur de 60 kW (usure liée aux heures, alarmes de température) : chaque jour, un <strong>score de risque</strong> par vedette de 60 kW, tiré des heures de fonctionnement, des alarmes, de l'évolution des températures et de l'usage, signale au concessionnaire les vedettes à visiter en priorité ; le concessionnaire et le bureau d'études décident de l'intervention. Elle est limitée d'abord au moteur de 60 kW : pour celui de 30 kW, les données ne montrent aucun signal annonciateur. La science des données qui construit cette prévision se distingue de l'informatique décisionnelle qui décrit l'existant (<code>ET-25</code>). Elle sert « VORTANEL 2031 » : un service nouveau qui fait croître les services, et moins de pannes subies sous garantie.</p>
+<p><strong>Deux conditions de réussite</strong> (0,5 pt) parmi :</p>
+<ul>
+<li><strong>des données fiables et en nombre suffisant</strong> : la chaîne de la question a) en état de marche (doublons, boîtiers muets, horodatage, heures reconstituées) ; des pannes enregistrées systématiquement et rattachées au bateau, y compris après la fin de la garantie et pour les réparations faites par les ateliers des concessionnaires ; un historique plus long, car 39 pannes ne suffisent pas pour une prévision robuste : commencer par des règles simples, validées par le bureau d'études, puis les enrichir ;</li>
+<li><strong>une prévision validée et dont les erreurs sont mesurées</strong> : la tester sur les pannes passées, mesurer les pannes manquées et les fausses alertes (aujourd'hui, deux vedettes de 60 kW sur trois qui ont émis une alarme de température ne sont pas tombées en panne dans le mois), la réviser régulièrement ; une prévision n'est jamais infaillible : l'abonnement doit promettre de réduire le risque de panne, et non l'absence de panne ;</li>
+<li><strong>une organisation qui transforme l'alerte en intervention</strong> : des concessionnaires prévenus, disposant des pièces et d'un créneau d'atelier, qui enregistrent ensuite ce qu'ils ont trouvé, ce qui améliore la prévision ; un responsable désigné (le bureau d'études pour la prévision, la direction des services pour le service) ;</li>
+<li><strong>des données techniques séparées des positions</strong> : la prévision n'a besoin ni de l'identité des propriétaires ni de leurs trajets (question 2.3).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Analyse exploratoire recommandée comme première étape, puis analyse prédictive, si le candidat montre que la prévision est le but.</li>
+<li>Analyse prescriptive citée en prolongement (planifier les visites des ateliers), si elle n'est pas présentée comme la réponse immédiate.</li>
+<li>Expression « maintenance prédictive », si la méthode d'analyse est bien expliquée.</li>
+<li>Autres constats (part des pannes des vedettes de plus de 400 h, boîtiers muets avant la panne), s'ils rapprochent au moins deux informations de l'annexe et débouchent sur une conséquence.</li>
+<li>Remarque que les vedettes aux heures élevées ont eu plus de temps pour tomber en panne (effet d'exposition) : elle est juste, et c'est pourquoi le profil plat du moteur de 30 kW sert de point de comparaison.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Valeurs aberrantes supprimées sans vérification</em> (F08 § 7) — une température élevée peut être le signe de la panne.</li>
+<li><em>Boîtier muet compté comme « aucune alarme »</em> — il fausse la part des pannes sans signal annonciateur.</li>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>) — « les loueurs abîment les moteurs », sans voir l'effet des heures de fonctionnement ; ou l'hypothèse du refroidissement tenue pour démontrée.</li>
+<li><em>Prévision présentée comme infaillible</em> (<code>ET-19</code>) — « plus aucune panne avec l'abonnement ».</li>
+<li><em>Prévision étendue au moteur de 30 kW</em> — aucune donnée ne la permet.</li>
+<li><em>Calcul statistique, algorithme ou outil imposé</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Chaîne réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>) ou <em>constat sans conséquence</em> (<code>JUR-T03</code>).</li>
+<li><em>Données passées extrapolées sans précaution</em> (<code>JUR-D06</code>) — 39 pannes en trois ans.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne de traitement : collecte, nettoyage, structuration, analyse, restitution</td>
+<td>méthode</td>
+<td>F08 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Qualité des données : doublons, valeurs manquantes, valeurs aberrantes, correction à la source</td>
+<td>méthode</td>
+<td>F08 § 4 ; F07 § 8.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Analyses descriptive, exploratoire, prédictive et prescriptive</td>
+<td>définitions</td>
+<td>F08 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Corrélation et causalité, prudence d'interprétation</td>
+<td>méthode</td>
+<td>F08 § 7</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--le-cycle-de-vie-des-données-de-navigation-2-points">2.3 – Le cycle de vie des données de navigation (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.b</code> « Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression », appliquées aux positions des bateaux, avec les durées de conservation fixées par l'énoncé, l'événement de la revente et les principes du RGPD. Limites : RGPD en principe d'après l'annexe 2.5, sans base légale à qualifier ni droits des personnes à détailler ; aucune durée légale ; aucun historique partagé du bateau ; aucune sécurité technique.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (positions conservées sans limite, usages, 12 tableurs dont 3 nominatifs, 300 reventes en 2027, accès de l'ancien et du nouveau propriétaire, archivage froid de NIMBARELLE, trois courriels, charte de 2024, durées fixées par le comité de direction) ; annexe 2.5 (principes du RGPD) ; annexe 2.1 (base unique de la plateforme, identifiants).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Cycle de vie défini (cinq étapes, durée, sort final et responsable pour chaque catégorie de données) ; stockage et archivage distingués ; principes du RGPD appliqués aux positions (finalités, minimisation, conservation limitée), charte de 2024 critiquée</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Création et stockage : collecte limitée aux finalités, catégorie et date de fin attachées à chaque donnée, positions séparées des données techniques, accès par usage, copies dans des tableurs supprimées</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Usage et archivage : chaque usage relié à sa finalité (propriétaire, bureau d'études, service commercial) ; archivage froid réservé aux données techniques, refus de « tout mettre sans limite »</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Suppression : purge à 12 mois, revente (accès de l'ancien propriétaire coupé, ses trajets supprimés dans le mois, données techniques gardées avec le bateau), suppression des archives au terme, preuve ; réponse aux courriels</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Le cycle de vie et les principes</strong> (0,5 pt) : le <strong>cycle de vie des données</strong> décrit les étapes par lesquelles passe une donnée : <strong>création</strong>, <strong>stockage</strong>, <strong>usage</strong>, <strong>archivage</strong> et <strong>suppression</strong> ; pour chaque catégorie de données, il fixe une durée de conservation, un sort final (archivage puis suppression, ou suppression directe) et un responsable (F07 § 8.4). <strong>Stocker n'est pas archiver</strong> : le stockage conserve les données actives, accessibles pour l'usage courant ; l'archivage les met à part, avec un accès restreint, pour un besoin défini (garantie, analyse de fiabilité) et pendant une durée fixée, à l'issue de laquelle elles sont supprimées. Les positions d'un bateau rattachées à son propriétaire sont des <strong>données personnelles</strong> (annexes 2.3 et 2.5) : elles ne sont collectées que pour des finalités définies (l'application, les alarmes), limitées à ce qui est nécessaire et conservées pendant une durée limitée. La charte de 2024 (« tant que le boîtier est actif ») ne respecte pas ce principe : plus de 100 millions de positions sont conservées depuis 2024 sans limite.</p>
+<p><strong>Création et stockage</strong> (0,5 pt) :</p>
+<ul>
+<li><em>Création</em> : les positions ne sont collectées que pour les finalités de l'application (position, historique des sorties, alarmes de sortie de zone) ; le propriétaire en est informé ; dès son arrivée, chaque donnée reçoit sa <strong>catégorie</strong> (position rattachée au propriétaire, donnée technique rattachée au numéro de coque, donnée agrégée) et sa <strong>date de fin de conservation</strong>. Les positions sont séparées des données techniques dès l'entrée dans la plateforme : c'est la protection des données dès la conception (F15 § 4). La revente devient un <strong>événement enregistré</strong> dans le référentiel des bateaux, déclaré par le vendeur, par l'acheteur quand il rattache le bateau à son compte ou par le concessionnaire.</li>
+<li><em>Stockage</em> : positions détaillées en ligne pendant 12 mois au plus, dans une zone dont l'accès est réservé à l'application et au personnel qui en a besoin ; données techniques rattachées au numéro de coque, sans position ni identité, dans l'espace de fiabilité ; aucune copie dans des tableurs : les 12 tableurs sont recensés, les 3 qui contiennent des noms et des adresses sont supprimés, les autres remplacés par des données agrégées ; le registre des traitements est mis à jour avec la déléguée à la protection des données (F15 § 2).</li>
+</ul>
+<p><strong>Usage et archivage</strong> (0,5 pt) :</p>
+<ul>
+<li><em>Usage</em> : chaque usage est relié à sa finalité. Le propriétaire ne voit que les positions de la période où le bateau lui appartient. Le bureau d'études travaille sur les données techniques et sur les heures et zones de navigation agrégées, sans savoir à qui appartient le bateau, ce que demande lui-même l'ingénieur. Le service commercial reçoit des zones de navigation par pays, agrégées et sans aucun moyen d'identification. Tout nouvel usage est soumis à l'avis de la déléguée à la protection des données.</li>
+<li><em>Archivage</em> : seules les <strong>données techniques</strong> de plus de 2 ans passent dans l'archivage froid de NIMBARELLE, jusqu'à 10 ans après la livraison du bateau : moins cher, avec un délai de restitution de 48 heures acceptable pour une analyse de fiabilité ou une garantie. Les <strong>positions détaillées ne sont jamais archivées</strong> : leur finalité prend fin au bout de 12 mois. La proposition de « tout mettre, sans limite de durée » est refusée : un faible coût ne justifie pas de conserver des données personnelles au-delà de leur finalité, et une archive sans fin n'est qu'un stockage moins cher.</li>
+</ul>
+<p><strong>Suppression</strong> (0,5 pt) :</p>
+<ul>
+<li>purge automatique des positions détaillées 12 mois après leur enregistrement ;</li>
+<li><strong>à la revente</strong> : l'accès de l'ancien propriétaire au bateau est coupé dès que la vente est connue ; ses positions sont supprimées, ou transformées en données agrégées sans moyen d'identification, dans le mois qui suit le changement de propriétaire ; le nouveau propriétaire ne voit que les positions enregistrées depuis son achat ; les <strong>données techniques restent attachées au bateau</strong>, par son numéro de coque, car elles servent la fiabilité et les garanties ;</li>
+<li>suppression des données techniques 10 ans après la livraison, archives comprises ; réexamen des données agrégées tous les 5 ans ;</li>
+<li>suppression aussi dans les copies et les extraits, et <strong>preuve</strong> de chaque purge (journal) ;</li>
+<li>réponse aux courriels : le nouveau propriétaire ne verra plus les trajets de l'ancien, et l'ancien ne voit plus le bateau ; les trajets de l'ancien propriétaire du voilier sont supprimés dans le mois et ne sont pas montrés à l'acheteur, tandis que son compte reste ouvert pour son nouveau bateau.</li>
+<li><em>Responsables</em> : la direction des services, propriétaire des données de l'application, fait appliquer les règles ; la DSI programme les purges ; la déléguée à la protection des données conseille et vérifie.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Positions de l'ancien propriétaire transformées en données agrégées plutôt que supprimées, si plus rien ne permet d'identifier le bateau ni le propriétaire.</li>
+<li>Réduction de la fréquence ou de la précision des positions conservées, proposée au titre de la minimisation.</li>
+<li>Étapes plus détaillées (collecte, traitement, partage, destruction), si les cinq étapes du programme s'y retrouvent.</li>
+<li>Analyse d'impact relative à la protection des données citée en principe pour la géolocalisation des bateaux à grande échelle (F15 § 3), sans formalité détaillée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Stockage et archivage confondus</em>, ou archivage présenté comme un moyen de tout garder sans limite.</li>
+<li><em>Durée légale inventée</em> — les durées sont des règles internes données par l'annexe 2.3.</li>
+<li><em>Analyse juridique</em> (bases légales, droits des personnes) (<code>JUR-T07</code>) — exclue par l'énoncé.</li>
+<li><em>Données techniques supprimées à la revente</em> — elles appartiennent au bateau et servent la fiabilité.</li>
+<li><em>Pseudonymisation présentée comme une anonymisation</em> — remplacer le nom par un code laisse des données personnelles (annexe 2.5).</li>
+<li><em>Oubli des copies dans les tableurs</em> et des archives dans les règles de suppression.</li>
+<li><em>Délégué à la protection des données présenté comme responsable du traitement</em> (<code>ET-29</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>principes : finalités, minimisation, conservation limitée, sécurité, protection dès la conception, registre, pseudonymisation, en principe</td>
+<td><code>rgpd</code> ; F15 § 1, 2 et 4 ; F07 § 8.6 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Cycle de vie, durées de conservation, archivage et suppression</td>
+<td>définitions et méthode</td>
+<td>F07 § 8.4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--le-pilotage-de-loffre--bord-sérénité--25-points">2.4 – Le pilotage de l'offre « Bord Sérénité » (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.e</code> « Revue et amélioration continue des dispositifs de pilotage », critique d'un reporting existant, améliorations, indicateurs à cinq champs et rythme de revue selon la roue de Deming. Limites : aucun calcul de coût, aucun coût complet, aucune analyse d'écarts, aucun calcul actualisé ; ce n'est ni la revue du tableau de bord du SI de l'entreprise, ni le pilotage des coûts du SI.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (offre gratuite lancée en 2026, 1 700 abonnés sur 5 300 bateaux connectés, environ un abonné sur quatre non renouvelé, note de 3 sur 5, aucune donnée sur les pannes évitées, environ 120 € par bateau connecté, concessionnaires non informés, tableau de bord de quatre indicateurs techniques jamais revu, témoignages) ; annexe 1.1 (« VORTANEL 2031 ») ; annexe 2.2 (abonnement d'entretien de 2029) ; annexe 2.1 (consolidation manuelle).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Revue d'un dispositif de pilotage définie ; trois faiblesses du tableau de bord actuel tirées de l'annexe 2.4</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Trois améliorations du dispositif (contenu relié aux objectifs, propriétaire et destinataires, production fiable et automatique)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Premier indicateur complet (formule, source, fréquence, cible, axe), relié à un fait de l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-3</td>
+<td>Second indicateur complet, relié de même</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-4</td>
+<td>Rythme de la revue : production mensuelle et trimestrielle, revue annuelle et à chaque changement de l'offre, selon la roue de Deming</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.4 a) – La revue et les faiblesses du tableau de bord actuel</em></p>
+<p><strong>La revue</strong> (0,5 pt avec les faiblesses) d'un dispositif de pilotage est son examen périodique, avec ses utilisateurs : les indicateurs sont-ils reliés aux objectifs, assortis de cibles, fondés sur des données fiables, adressés aux bons destinataires et réellement utilisés pour décider ? Elle débouche sur des décisions (supprimer, ajouter, corriger) et s'inscrit dans une démarche d'amélioration continue (F09 § 4.3 ; périmètre 3.1.e).</p>
+<p><strong>Trois faiblesses</strong> parmi :</p>
+<ol type="1">
+<li><strong>Des indicateurs techniques et de volume, sans lien avec l'offre</strong> : 5 300 bateaux connectés ne sont pas 1 700 abonnés ; les messages et le volume de données mesurent l'activité de la plateforme, et ce qui fait croître ses coûts, pas la valeur de l'offre, et ils comptent même les messages en double ; la disponibilité de 99,9 % dit que « la plateforme fonctionne » (Mme PERDRIAC). Rien sur le renouvellement (environ un abonné sur quatre est parti), la satisfaction (3 sur 5, alertes en retard ou en double), les pannes évitées ou le coût par bateau connecté (environ 120 €).</li>
+<li><strong>Ni cible, ni commentaire, ni décision</strong> : le tableau décrit sans dire si l'offre sert les objectifs de « VORTANEL 2031 » (part des services, par la préparation d'un abonnement payant, et retours sous garantie) ni si elle prépare l'abonnement d'entretien de 2029.</li>
+<li><strong>De mauvais destinataires</strong> : il est envoyé au comité de direction et à la DSI, mais ni à la directrice des services, qui porte l'offre, ni aux concessionnaires, qui sont au contact des propriétaires et interviennent ; le président-directeur général veut une vue trimestrielle sur les promesses de l'offre.</li>
+<li><strong>Aucune revue ni aucun responsable depuis 2026</strong> : jamais modifié, son auteur est parti, sa production manuelle prend une journée par mois.</li>
+</ol>
+<p><em>2.4 b) – Les améliorations, les indicateurs et la revue</em></p>
+<p><strong>Trois améliorations</strong> (0,5 pt) :</p>
+<ol type="1">
+<li><strong>Recentrer le contenu sur les objectifs de l'offre</strong> : des indicateurs de fidélité et de satisfaction des abonnés, d'efficacité du service (alertes utiles, pannes anticipées) et de coût, chacun avec une cible, un seuil d'alerte, un commentaire et une action prévue ; les indicateurs techniques (disponibilité, volumes) restent utiles, mais dans le tableau de pilotage de la DSI. Une enquête annuelle de satisfaction et l'enregistrement de la suite donnée à chaque alerte fournissent les données qui manquent.</li>
+<li><strong>Désigner un propriétaire et des destinataires</strong> : la directrice des services devient propriétaire du tableau de bord ; le comité de direction reçoit une synthèse trimestrielle ; la direction des services suit le détail chaque mois ; chaque concessionnaire reçoit la vue de ses clients (abonnés, échéances à venir, alertes) ; le contrôleur de gestion fournit les coûts.</li>
+<li><strong>Fiabiliser et automatiser la production</strong> : alimenter le tableau par la zone de pilotage de l'architecture des données (question 2.1), après nettoyage, avec des définitions écrites et validées (abonné actif, abonnement non renouvelé, panne anticipée) ; la journée de production manuelle disparaît.</li>
+</ol>
+<p><strong>Deux indicateurs</strong> (0,5 pt chacun) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Taux de non-renouvellement des abonnements « Bord Sérénité »</strong></td>
+<td>abonnements arrivés à échéance dans le mois et non renouvelés / abonnements arrivés à échéance dans le mois × 100</td>
+<td>souscriptions de l'application des propriétaires, par la zone de pilotage</td>
+<td>mensuelle pour la direction des services, trimestrielle pour le comité de direction</td>
+<td>au plus 15 % des échéances de 2029, contre environ un abonné sur quatre parmi ceux de 2026</td>
+<td>client</td>
+</tr>
+<tr class="even">
+<td><strong>Part des pannes immobilisantes anticipées</strong></td>
+<td>pannes immobilisantes des bateaux abonnés précédées d'une alerte transmise au concessionnaire dans les 30 jours / pannes immobilisantes des bateaux abonnés × 100</td>
+<td>journal des alertes de la plateforme, rapproché des demandes de garantie et des réparations enregistrées par les concessionnaires</td>
+<td>trimestrielle</td>
+<td>mesure de référence en 2028, puis au moins 80 % pour les vedettes de 60 kW au printemps 2029, contre environ sept pannes sur dix précédées aujourd'hui d'une alarme de température (annexe 2.2)</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p>Le premier dit si les clients restent, ce que le tableau actuel ignore ; le second dit si l'offre tient la promesse qui fondera l'abonnement d'entretien, et répond au président-directeur général (« savoir chaque trimestre si elle tient ses promesses »). Il suppose que les pannes soient enregistrées et rattachées au bateau (question 2.2).</p>
+<p><strong>Le rythme de la revue</strong> (0,5 pt), selon la roue de Deming (planifier, réaliser, vérifier, agir) appliquée au dispositif de pilotage lui-même :</p>
+<ul>
+<li><em>Planifier</em> : relier chaque indicateur à un objectif de l'offre et de « VORTANEL 2031 », fixer les cibles, les seuils, les sources, les définitions et les responsables ;</li>
+<li><em>Réaliser</em> : produire le tableau chaque mois pour la direction des services et les concessionnaires, chaque trimestre pour le comité de direction, avec un commentaire et des propositions de décision ;</li>
+<li><em>Vérifier</em> : une <strong>revue annuelle</strong> par la directrice des services, le contrôleur de gestion, la DSI et quelques concessionnaires (chaque indicateur a-t-il servi à décider ? les données sont-elles fiables ? les cibles sont-elles encore pertinentes ?), et une <strong>revue exceptionnelle</strong> à chaque changement de l'offre, d'abord au lancement de l'abonnement d'entretien au printemps 2029 ; une première revue six mois après la mise en place du nouveau tableau ;</li>
+<li><em>Agir</em> : supprimer, ajouter ou redéfinir des indicateurs, relever les cibles, corriger les sources ; puis recommencer le cycle. L'écart à la cible se lit et déclenche une action ; aucune analyse d'écarts n'est attendue.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres indicateurs, s'ils portent leurs cinq champs et répondent à une faiblesse relevée : note moyenne de satisfaction des abonnés (cible : au moins 4 sur 5), coût par bateau connecté (cible : pas plus de 120 € malgré la croissance du parc), part des bateaux connectés abonnés, part des alertes graves transmises au concessionnaire en quelques minutes.</li>
+<li>Axe financier pour un indicateur de coût, axe client pour la part des pannes anticipées, si le choix est justifié.</li>
+<li>Revue semestrielle plutôt qu'annuelle, si les décisions qu'elle prend sont précisées.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Indicateurs sans formule, source, fréquence, cible ou axe</em>, ou génériques (<code>ET-18</code>, <code>JUR-A02</code>).</li>
+<li><em>Tableau de bord gardé purement technique</em> — la disponibilité et les volumes ne disent rien de la valeur de l'offre.</li>
+<li><em>Améliorations sans destinataire</em> — oublier la directrice des services et les concessionnaires.</li>
+<li><em>Amélioration continue réduite à « mettre le tableau à jour »</em> (<code>JUR-T03</code>) — sans revue des cibles, des définitions ni des décisions.</li>
+<li><em>Coût complet, analyse d'écarts budgétaires ou rentabilité calculée</em> — non demandés.</li>
+<li><em>Confusion avec le tableau de bord de l'ensemble du système d'information</em> — la question porte sur le pilotage d'une offre de services.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tableau de bord, indicateur à cinq champs, axes du tableau de bord équilibré</td>
+<td>définitions et méthode</td>
+<td>F09 § 4 ; F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Revue et amélioration continue, roue de Deming</td>
+<td>méthode</td>
+<td>F09 § 4.3 ; périmètre 3.1.e (notions incluses)</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

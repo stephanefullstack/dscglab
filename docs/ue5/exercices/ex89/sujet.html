@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organiser, analyser et gouverner les données des bateaux connectés : CHANTIERS VORTANEL : architecture orientée données des bateaux connectés, chaîne de traitement et analyse prédictive des pannes, cycle de vie des données de navigation, revue du pilotage d'une offre d'abonnements</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, analyser et gouverner les données des bateaux connectés</h1><p class="cas">CHANTIERS VORTANEL : architecture orientée données des bateaux connectés, chaîne de traitement et analyse prédictive des pannes, cycle de vie des données de navigation, revue du pilotage d'une offre d'abonnements</p><p><strong>DOSSIER 2 – ORGANISER, ANALYSER ET GOUVERNER LES DONNÉES DES BATEAUX CONNECTÉS (12 points)</strong></p>
+<p>Durée conseillée : 54 min (12 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 30, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en juin 2028. CHANTIERS VORTANEL est une société anonyme familiale créée en 1962 à Galmerande, une ville portuaire de la façade atlantique, et détenue par la famille VORTANEL. Elle construit des voiliers de croisière de 9 à 15 mètres et des vedettes à moteur, dont une gamme électrique lancée en 2025, sur deux sites de production : Galmerande et un site intérieur situé à 60 km. Elle vend ses bateaux à des plaisanciers et à des loueurs par un réseau de 140 concessionnaires indépendants dans 30 pays, et elle contrôle trois filiales commerciales en Europe. En 2027, le groupe a livré 1 900 bateaux, réalisé un chiffre d'affaires consolidé de 310 M€, dont 72 % à l'export, et employé 1 100 salariés. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « VORTANEL 2031 », adopté par le conseil d'administration en janvier 2028, fixe quatre objectifs. Le premier est de porter de 8 % à 20 % la part des services dans le chiffre d'affaires : abonnements d'entretien, location par les concessionnaires et revente certifiée de bateaux d'occasion. Le deuxième est de réduire de moitié les retours sous garantie. Le troisième est de réduire de 30 % l'empreinte carbone par bateau et de publier un état de durabilité fiable. Le quatrième est de sécuriser le système d'information et les bateaux connectés. Le système d'information comprend un progiciel de gestion intégré qui pilote les deux usines, des logiciels de conception, un portail des concessionnaires avec configurateur, une plateforme en nuage qui reçoit les données des boîtiers connectés installés sur 5 000 bateaux, une application des propriétaires et de nombreux tableurs.</p>
+<p>Vous êtes chargé(e) de mission « gouvernance et performance du SI » auprès de la directrice des systèmes d'information, Mme Laurine TERVOSSE, depuis février 2028. Le président-directeur général, M. Bastien VORTANEL, petit-fils du fondateur, vous confie trois travaux : aligner le SI sur la stratégie de services et piloter ses projets (dossier 1) ; organiser, analyser et gouverner les données des bateaux connectés (dossier 2) ; auditer, sécuriser et fiabiliser le système d'information et les données de durabilité (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-chantiers-vortanel-et-chiffres-clés">ANNEXE 1.1 – Présentation de CHANTIERS VORTANEL et chiffres clés</h3>
+<p>CHANTIERS VORTANEL est une société anonyme à conseil d'administration, non cotée, créée en 1962 à Galmerande, ville portuaire de la façade atlantique, et détenue par la famille VORTANEL. Son président-directeur général, M. Bastien VORTANEL, est le petit-fils du fondateur. L'exercice coïncide avec l'année civile : l'exercice 2027 est le dernier exercice clos.</p>
+<p><strong>Le groupe</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Élément</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sites de production</td>
+<td>Galmerande (voiliers de croisière ; siège et direction des systèmes d'information) et le site intérieur, à 60 km (vedettes à moteur thermiques et électriques)</td>
+</tr>
+<tr class="even">
+<td>Filiales commerciales</td>
+<td>trois filiales détenues par CHANTIERS VORTANEL : la filiale d'Europe du Nord, la filiale d'Europe du Sud et la filiale d'Europe centrale</td>
+</tr>
+<tr class="odd">
+<td>Réseau de distribution</td>
+<td>140 concessionnaires indépendants dans 30 pays, qui vendent les bateaux neufs, assurent l'entretien et les réparations dans leurs ateliers, et pour certains louent des bateaux</td>
+</tr>
+<tr class="even">
+<td>Clients finaux</td>
+<td>des plaisanciers propriétaires et des loueurs, servis par les concessionnaires</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les gammes et l'activité en 2027</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chiffre d'affaires consolidé</td>
+<td>310 M€, dont 72 % à l'export</td>
+</tr>
+<tr class="even">
+<td>Bateaux livrés</td>
+<td>1 900</td>
+</tr>
+<tr class="odd">
+<td>Voiliers de croisière de 9 à 15 mètres</td>
+<td>60 % des bateaux livrés</td>
+</tr>
+<tr class="even">
+<td>Vedettes à moteur</td>
+<td>40 % des bateaux livrés ; les vedettes électriques, gamme lancée en 2025, représentent 15 % des vedettes livrées</td>
+</tr>
+<tr class="odd">
+<td>Services (entretien, pièces, abonnements)</td>
+<td>8 % du chiffre d'affaires</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'effectif et le système d'information</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Effectif au 31/12/2027</td>
+<td>1 100 salariés, dont 800 en production</td>
+</tr>
+<tr class="even">
+<td>Direction des systèmes d'information (DSI)</td>
+<td>38 personnes, à Galmerande, dirigées par Mme Laurine TERVOSSE, directrice des systèmes d'information</td>
+</tr>
+<tr class="odd">
+<td>Dépenses du système d'information en 2027</td>
+<td>environ 9 M€, soit environ 3 % du chiffre d'affaires</td>
+</tr>
+<tr class="even">
+<td>Bateaux connectés</td>
+<td>5 000 bateaux équipés du boîtier embarqué « VORTANEL Bord », proposé en option depuis 2024 et installé de série sur les vedettes depuis 2026</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li><strong>Progiciel de gestion intégré (PGI)</strong> : installé en 2012 dans la salle informatique de Galmerande ; il pilote les achats, la production des deux usines, les ventes, les garanties et la comptabilité.</li>
+<li><strong>Logiciels de conception</strong> des coques et des aménagements intérieurs.</li>
+<li><strong>Portail des concessionnaires</strong> avec configurateur : commandes, choix des options, suivi des livraisons et demandes de garantie ; développé en 2019 par l'ESN KORALDIS Numérique, qui en assure la maintenance.</li>
+<li><strong>Plateforme en nuage</strong> chez l'hébergeur NIMBARELLE : elle reçoit les données des boîtiers « VORTANEL Bord » (position, moteur, batteries, alarmes).</li>
+<li><strong>Application des propriétaires</strong>, alimentée par la plateforme en nuage.</li>
+<li><strong>Base de connaissances techniques</strong> du service après-vente.</li>
+<li><strong>De nombreux tableurs</strong>, notamment pour les données environnementales et sociales.</li>
+</ul>
+<p><strong>Le plan « VORTANEL 2031 » (janvier 2028)</strong></p>
+<ol type="1">
+<li>Porter la part des services de 8 % à 20 % du chiffre d'affaires : abonnements d'entretien, location par les concessionnaires et revente certifiée de bateaux d'occasion.</li>
+<li>Réduire de moitié les retours sous garantie.</li>
+<li>Réduire de 30 % l'empreinte carbone par bateau et publier un état de durabilité fiable.</li>
+<li>Sécuriser le système d'information et les bateaux connectés.</li>
+</ol>
+<p><strong>La durabilité</strong></p>
+<p>Depuis l'exercice 2025, le groupe publie volontairement un état de durabilité conforme aux normes européennes d'information en matière de durabilité (ESRS), à la demande de ses banques et de grands loueurs.</p>
+<h3 id="annexe-21--les-données-des-bateaux-connectés-note-de-m-maël-galvezic-responsable-des-données-à-la-dsi-mai-2028">ANNEXE 2.1 – Les données des bateaux connectés (note de M. Maël GALVEZIC, responsable des données à la DSI, mai 2028)</h3>
+<p><strong>A. Les sources de données</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Données</th>
+<th>Fréquence et volume</th>
+<th>Où elles se trouvent</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Boîtiers « VORTANEL Bord »</td>
+<td>en navigation, un message par minute : position, vitesse et, pour les bateaux à moteur, régime, température et heures de fonctionnement du moteur ; au port, un message par heure sur l'état des batteries ; alarmes envoyées dès qu'elles se produisent (surchauffe du moteur, batterie faible, eau dans la cale, sortie d'une zone choisie par le propriétaire)</td>
+<td>environ 90 millions de messages en 2027, dont plus de la moitié de juin à septembre ; environ 250 Go conservés depuis 2024 ; environ 1 000 bateaux de plus chaque année</td>
+<td>plateforme en nuage de NIMBARELLE : une seule base, où tous les messages sont conservés tels qu'ils arrivent</td>
+</tr>
+<tr class="even">
+<td>Progiciel de gestion intégré (PGI)</td>
+<td>bateaux livrés (numéro de coque, modèle, moteur, options, date de livraison, concessionnaire vendeur) ; demandes de garantie acceptées (date, pièce, panne déclarée)</td>
+<td>quelques milliers de lignes par an</td>
+<td>salle informatique de Galmerande</td>
+</tr>
+<tr class="odd">
+<td>Portail des concessionnaires</td>
+<td>concessionnaires et ateliers (coordonnées, pays, filiale de rattachement) ; demandes de garantie saisies par les ateliers</td>
+<td>quelques milliers de lignes par an</td>
+<td>portail maintenu par l'ESN</td>
+</tr>
+<tr class="even">
+<td>Application des propriétaires</td>
+<td>comptes des propriétaires (nom, adresse électronique, bateaux rattachés) ; souscriptions à l'offre « Bord Sérénité »</td>
+<td>environ 5 000 comptes</td>
+<td>plateforme en nuage de NIMBARELLE</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Le circuit actuel, décrit en texte</strong></p>
+<ul>
+<li>Les boîtiers envoient leurs messages à la plateforme en nuage par le réseau de téléphonie mobile, ou les gardent en mémoire quand le bateau est hors de portée, puis les envoient d'un coup au retour à la côte. L'application des propriétaires lit directement la base de la plateforme pour afficher la position et les alarmes.</li>
+<li>Un même bateau n'a pas le même identifiant partout : numéro de coque dans le PGI, numéro de série du boîtier sur la plateforme, compte du propriétaire dans l'application. La correspondance entre boîtier et coque est tenue dans un tableur par l'usine du site intérieur ; environ 150 boîtiers, remplacés ou posés par des concessionnaires, ne sont rattachés à aucune coque.</li>
+<li>Chaque mois, j'extrais des fichiers de la plateforme, du PGI et du portail, puis je les rapproche dans des tableurs pour produire le rapport du comité de direction : quatre jours de travail, un rapport remis le 10 du mois suivant, des chiffres qui ne concordent pas toujours d'un mois sur l'autre.</li>
+<li>Les ingénieurs du bureau d'études demandent à NIMBARELLE des extractions de la base pour leurs analyses : trois semaines de délai à chaque demande.</li>
+<li>L'équipe des données de la DSI compte deux personnes : une analyste et moi.</li>
+</ul>
+<p><strong>C. Les besoins exprimés</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Demandeur</th>
+<th>Besoin</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mme Gwenola PERDRIAC, directrice des services</td>
+<td>« Quand une alarme grave arrive (surchauffe, eau dans la cale), le concessionnaire du bateau doit être prévenu dans les minutes qui suivent, avec le bateau, son propriétaire et son historique. Aujourd'hui, seul le propriétaire la reçoit sur son téléphone. »</td>
+</tr>
+<tr class="even">
+<td>Responsable de la fiabilité au bureau d'études</td>
+<td>« Il nous faut plusieurs années d'historique des moteurs et des batteries, rapprochées des modèles, des options et des demandes de garantie, pour comprendre les pannes. »</td>
+</tr>
+<tr class="odd">
+<td>Comité de direction</td>
+<td>un rapport mensuel fiable et produit sans ressaisie : bateaux connectés, abonnés à « Bord Sérénité », alarmes et pannes par modèle</td>
+</tr>
+<tr class="even">
+<td>Propriétaires</td>
+<td>la position et les alarmes de leur bateau en temps réel dans l'application, comme aujourd'hui</td>
+</tr>
+</tbody>
+</table>
+<h3 id="annexe-22--les-pannes-des-moteurs-électriques-note-de-mme-gwenola-perdriac-directrice-des-services-et-tableau-du-bureau-détudes-avril-2028">ANNEXE 2.2 – Les pannes des moteurs électriques (note de Mme Gwenola PERDRIAC, directrice des services, et tableau du bureau d'études, avril 2028)</h3>
+<p><strong>A. Note de la directrice des services</strong></p>
+<ul>
+<li><strong>Le parc</strong> : 300 vedettes électriques ont été livrées depuis le lancement de la gamme en 2025 ; 280 sont équipées du boîtier. Elles ont deux moteurs possibles : un moteur de 30 kW pour les vedettes de 7 à 8 mètres et un moteur de 60 kW pour celles de 9 à 10 mètres. Toutes sont encore sous garantie : leurs pannes sont connues par les demandes de garantie, que le bureau d'études rapproche à la main des données des boîtiers.</li>
+<li><strong>Une panne immobilisante</strong> est une panne qui empêche le bateau de naviguer : remorquage, sortie gâchée, client mécontent. Les interventions sur le chargeur des vedettes électriques, dont la cause est désormais connue, ne figurent pas dans le tableau.</li>
+<li><strong>Les données des capteurs</strong> : sur les 280 vedettes connectées, pendant la saison 2027, environ 10 % sont restées plus d'un mois sans rien envoyer (boîtier débranché, abonnement de communication expiré, capteur en panne) ; environ 5 % envoient des températures impossibles (– 40 °C ou 250 °C). Environ 8 % des messages reçus arrivent en double ou en triple : au retour à la côte, le boîtier renvoie parfois plusieurs fois les messages gardés en mémoire, datés de l'heure de leur envoi et non de l'heure de la mesure. Le compteur d'heures de fonctionnement repart à zéro quand un boîtier est remplacé.</li>
+<li><strong>Les loueurs</strong> possèdent un quart des vedettes électriques connectées et ont subi la moitié des pannes ; leurs vedettes naviguent en moyenne trois fois plus d'heures par an que celles des plaisanciers.</li>
+<li><strong>L'hypothèse du bureau d'études</strong> : la panne du moteur de 60 kW viendrait d'une usure du circuit de refroidissement ; elle n'est pas encore démontrée.</li>
+<li><strong>La demande du président-directeur général</strong> : « Je veux savoir quelles pannes on peut prévoir avant que le client ne les subisse. »</li>
+<li><strong>Mon projet</strong> : un abonnement d'entretien, à lancer avec les concessionnaires au printemps 2029, qui promettrait au propriétaire que son concessionnaire interviendra avant la panne.</li>
+</ul>
+<p><strong>B. Pannes immobilisantes des vedettes électriques connectées, de 2025 à mars 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Moteur</th>
+<th>Heures de fonctionnement du moteur</th>
+<th style="text-align: right;">Vedettes</th>
+<th style="text-align: right;">Pannes</th>
+<th style="text-align: right;">Pannes pour 100 vedettes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>30 kW</td>
+<td>moins de 200 h</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td>30 kW</td>
+<td>de 200 à 400 h</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="odd">
+<td>30 kW</td>
+<td>plus de 400 h</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="even">
+<td><strong>30 kW</strong></td>
+<td><strong>ensemble</strong></td>
+<td style="text-align: right;"><strong>140</strong></td>
+<td style="text-align: right;"><strong>8</strong></td>
+<td style="text-align: right;"><strong>6</strong></td>
+</tr>
+<tr class="odd">
+<td>60 kW</td>
+<td>moins de 200 h</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td>60 kW</td>
+<td>de 200 à 400 h</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="odd">
+<td>60 kW</td>
+<td>plus de 400 h</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">45</td>
+</tr>
+<tr class="even">
+<td><strong>60 kW</strong></td>
+<td><strong>ensemble</strong></td>
+<td style="text-align: right;"><strong>140</strong></td>
+<td style="text-align: right;"><strong>31</strong></td>
+<td style="text-align: right;"><strong>22</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Ensemble</strong></td>
+<td></td>
+<td style="text-align: right;"><strong>280</strong></td>
+<td style="text-align: right;"><strong>39</strong></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>Heures de fonctionnement relevées par le compteur du boîtier au moment de la panne, ou au 31 mars 2028 pour les vedettes sans panne.</p>
+<p><strong>C. Alarmes reçues dans les 30 jours précédant la panne</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Moteur</th>
+<th style="text-align: right;">Pannes</th>
+<th style="text-align: right;">Précédées d'une alarme de température du moteur</th>
+<th style="text-align: right;">Sans aucune alarme</th>
+<th style="text-align: right;">Boîtier muet pendant ces 30 jours</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>30 kW</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>60 kW</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table>
+<p>Depuis 2025, 70 vedettes de 60 kW ont émis au moins une alarme de température du moteur : 22 sont tombées en panne dans les 30 jours suivants. Pour le moteur de 30 kW, 30 vedettes ont émis une telle alarme, et une seule est tombée en panne.</p>
+<h3 id="annexe-23--les-données-de-navigation-note-de-mme-armelle-corvennec-déléguée-à-la-protection-des-données-courriels-reçus-et-règles-internes-mai-2028">ANNEXE 2.3 – Les données de navigation (note de Mme Armelle CORVENNEC, déléguée à la protection des données, courriels reçus et règles internes, mai 2028)</h3>
+<p><strong>A. Note de la déléguée à la protection des données</strong></p>
+<ul>
+<li><strong>Les positions</strong> : chaque minute de navigation, le boîtier envoie la position du bateau, la date, l'heure et la vitesse. Plus de 100 millions de positions sont conservées sans limite sur la plateforme de NIMBARELLE depuis 2024, rattachées au bateau et au compte de son propriétaire. Elles disent où se trouve le propriétaire, quand il navigue, et où est le port d'attache de son bateau : ce sont des données personnelles.</li>
+<li><strong>Les usages</strong> : l'application affiche la position actuelle et l'historique des sorties ; les propriétaires consultent presque uniquement les sorties de l'année écoulée. Le bureau d'études utilise les heures et les zones de navigation (mers chaudes ou froides) pour concevoir les bateaux ; le service commercial voudrait connaître les zones de navigation par pays.</li>
+<li><strong>Les copies</strong> : 12 tableurs contenant des positions extraites de la plateforme sont stockés sur le serveur partagé de la DSI et du bureau d'études ; 3 d'entre eux contiennent aussi le nom et l'adresse électronique des propriétaires. Aucun n'a de date de suppression.</li>
+<li><strong>La revente</strong> : environ 300 bateaux connectés ont changé de propriétaire en 2027. L'application ne sait pas quand un bateau est vendu : l'ancien propriétaire garde l'accès à la position du bateau tant qu'il ne l'a pas retiré lui-même de son compte, et le nouveau propriétaire voit tout l'historique des sorties depuis la livraison dès qu'il rattache le bateau à son compte.</li>
+<li><strong>L'archivage</strong> : NIMBARELLE propose un archivage froid cinq fois moins cher que le stockage actuel, avec un délai de restitution des données de 48 heures. Son commercial conseille d'y « tout mettre, sans limite de durée, puisque cela ne coûte presque rien ».</li>
+</ul>
+<p><strong>B. Courriels reçus</strong></p>
+<ul>
+<li><strong>Le nouveau propriétaire d'une vedette d'occasion (avril 2028)</strong> : « En créant mon compte, j'ai découvert tous les trajets de l'ancien propriétaire depuis 2025. Et lui, voit-il encore où je navigue ? »</li>
+<li><strong>L'ancien propriétaire d'un voilier, vendu en février 2028 (mai 2028)</strong> : « Je ne veux pas que mes trajets restent chez vous ni qu'ils soient montrés à l'acheteur. Je garde mon compte pour mon nouveau bateau VORTANEL. »</li>
+<li><strong>Un ingénieur du bureau d'études (mai 2028)</strong> : « Je n'ai pas besoin de savoir à qui appartient le bateau. Il me faut les heures et les zones de navigation, et les données des moteurs, sur plusieurs années. »</li>
+</ul>
+<p><strong>C. Règles internes</strong></p>
+<ul>
+<li>La charte des données des bateaux connectés de 2024 prévoit que « les données sont conservées tant que le boîtier est actif ».</li>
+<li>Le comité de direction a fixé en mai 2028, sur proposition de la déléguée à la protection des données, les durées de conservation suivantes. Ce sont des règles internes à CHANTIERS VORTANEL, et non des durées imposées par un texte.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Données</th>
+<th>Usages autorisés</th>
+<th>Durée de conservation</th>
+<th>Au terme de la durée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Positions détaillées, rattachées au bateau et à son propriétaire</td>
+<td>application des propriétaires (position, historique des sorties, alarmes de sortie de zone)</td>
+<td>12 mois après leur enregistrement, et jamais au-delà d'un mois après le changement de propriétaire</td>
+<td>suppression</td>
+</tr>
+<tr class="even">
+<td>Données techniques des moteurs et des batteries, rattachées au numéro de coque, sans position</td>
+<td>alertes aux concessionnaires, analyses de fiabilité, garanties</td>
+<td>10 ans après la livraison du bateau, dont 2 ans en ligne</td>
+<td>archivage au-delà de 2 ans, puis suppression</td>
+</tr>
+<tr class="odd">
+<td>Données de navigation agrégées, sans aucun moyen d'identifier un bateau ni son propriétaire (heures et zones par modèle, par pays et par mois)</td>
+<td>bureau d'études, service commercial</td>
+<td>sans limite</td>
+<td>réexamen tous les 5 ans</td>
+</tr>
+</tbody>
+</table>
+<h3 id="annexe-24--le-pilotage-de-loffre--bord-sérénité--note-de-m-fabrice-lavernoux-contrôleur-de-gestion-et-tableau-de-bord-actuel-mai-2028">ANNEXE 2.4 – Le pilotage de l'offre « Bord Sérénité » (note de M. Fabrice LAVERNOUX, contrôleur de gestion, et tableau de bord actuel, mai 2028)</h3>
+<p><strong>A. Note du contrôleur de gestion</strong></p>
+<ul>
+<li><strong>L'offre</strong> : lancée en mars 2026, « Bord Sérénité » est un abonnement annuel gratuit, que le propriétaire active puis renouvelle chaque année dans l'application des propriétaires, réservé aux bateaux équipés du boîtier : alertes sur le téléphone (alarmes du moteur et des batteries, sortie d'une zone choisie), historique des sorties et assistance téléphonique sept jours sur sept en saison.</li>
+<li><strong>Les abonnés</strong> : 700 fin 2026, 1 500 fin 2027, 1 700 fin avril 2028, sur 5 300 bateaux connectés (5 000 fin 2027).</li>
+<li><strong>Le renouvellement</strong> : d'après un relevé que j'ai fait à la main en janvier 2028, environ un abonné sur quatre de 2026 n'a pas renouvelé son abonnement. Personne ne sait pourquoi.</li>
+<li><strong>La satisfaction</strong> : aucune enquête n'a été faite. L'application est notée 3 sur 5 par ses utilisateurs ; les avis négatifs citent des alertes reçues en retard ou en double.</li>
+<li><strong>Les pannes évitées</strong> : aucune donnée ; personne ne sait si une alerte a permis d'éviter une panne.</li>
+<li><strong>Les coûts</strong> : la plateforme de NIMBARELLE et les abonnements de communication des boîtiers ont coûté environ 600 k€ en 2027, soit environ 120 € par bateau connecté. Ces coûts croissent avec le nombre de bateaux et le volume des données, que le bateau soit abonné ou non.</li>
+<li><strong>Les concessionnaires</strong> ne savent pas lesquels de leurs clients sont abonnés et ne reçoivent aucune alerte.</li>
+</ul>
+<p><strong>B. Tableau de bord mensuel de la plateforme (construit par la DSI en 2026, envoyé au comité de direction et à la DSI) : extrait d'avril 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th style="text-align: right;">Avril 2028</th>
+<th style="text-align: right;">Avril 2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bateaux connectés</td>
+<td style="text-align: right;">5 300</td>
+<td style="text-align: right;">4 300</td>
+</tr>
+<tr class="even">
+<td>Messages reçus (millions)</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td>Volume de données reçues (Go)</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="even">
+<td>Disponibilité de la plateforme</td>
+<td style="text-align: right;">99,9 %</td>
+<td style="text-align: right;">99,8 %</td>
+</tr>
+</tbody>
+</table>
+<p>Le tableau ne comporte ni cible, ni commentaire. Il n'a jamais été modifié depuis sa création, et son auteur a quitté la DSI fin 2027 ; sa production demande une journée par mois. Il n'est envoyé ni à la directrice des services, ni aux concessionnaires.</p>
+<p><strong>C. Témoignages</strong></p>
+<ul>
+<li><strong>M. Bastien VORTANEL, président-directeur général</strong> : « Notre abonnement connecté doit préparer l'abonnement d'entretien de 2029. Je veux savoir chaque trimestre si elle tient ses promesses. »</li>
+<li><strong>Mme Gwenola PERDRIAC, directrice des services</strong> : « Ce tableau me dit que la plateforme fonctionne, pas si nos clients restent ni si l'offre vaut ce qu'elle coûte. »</li>
+<li><strong>Mme Laurine TERVOSSE, directrice des systèmes d'information</strong> : « Nous avons fait ce tableau avec les données que nous avions. Personne ne nous a dit ce qu'il fallait suivre. »</li>
+</ul>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données à caractère personnel, dont les positions d'un bateau rattachées à son propriétaire, sont collectées pour des finalités déterminées, explicites et légitimes et ne sont pas traitées ensuite d'une manière incompatible avec ces finalités ; elles sont limitées à ce qui est nécessaire (minimisation), exactes, conservées pendant une durée limitée et protégées par des mesures de sécurité adaptées ; leur protection est prise en compte dès la conception d'un traitement et par défaut ; le responsable du traitement tient un registre de ses traitements ; des données pseudonymisées (le nom remplacé par un code) restent des données personnelles, alors que des données rendues réellement anonymes n'en sont plus ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="even">
+<td>Gestion des données</td>
+<td>DAMA-DMBOK (Data Management Body of Knowledge), 2e édition (2017), révision lancée en 2024, DAMA International</td>
+<td>référentiel de bonnes pratiques, et non norme, qui organise la gestion des données en onze domaines autour de la gouvernance, dont l'architecture des données, l'intégration et l'interopérabilité, la qualité, la sécurité et les données de référence</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Les boîtiers « VORTANEL Bord » envoient chaque année des dizaines de millions de messages, mais CHANTIERS VORTANEL n'en tire presque rien : les données sont dispersées et rapprochées à la main, les pannes des moteurs électriques ne sont pas anticipées, les positions des plaisanciers sont conservées sans limite, et l'offre « Bord Sérénité » est pilotée par des indicateurs techniques. Mme Laurine TERVOSSE vous demande de proposer l'architecture des données des bateaux connectés, d'organiser le traitement et l'analyse des données des capteurs, de fixer le cycle de vie des données de navigation, puis de revoir le pilotage de l'offre « Bord Sérénité ». Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – L'architecture des données des bateaux connectés (3,5 points)</strong></p>
+<p>Après avoir défini une architecture orientée données, proposez, à partir de l'annexe 2.1, l'architecture adaptée aux flux des boîtiers « VORTANEL Bord » et aux données du PGI, du portail des concessionnaires et de l'application des propriétaires : les zones de stockage et leur rôle, les traitements en continu et par lots, et les restitutions destinées à chaque public. Indiquez deux limites de cette architecture. Aucun schéma technique d'infrastructure, aucun modèle de données ni aucune requête ne sont attendus.</p>
+<p><strong>2.2 – Les pannes des moteurs électriques (4 points)</strong></p>
+<p>a) Après avoir rappelé les étapes d'une chaîne de traitement des données, décrivez, à partir de l'annexe 2.2, celle des données des capteurs des vedettes électriques, de la collecte à la restitution, en précisant le traitement des capteurs muets ou aberrants et des messages en double.</p>
+<p>b) Tirez des tableaux de l'annexe 2.2 trois constats argumentés.</p>
+<p>c) Après avoir distingué les analyses descriptive, exploratoire et prédictive, recommandez celle qui répond à la demande du président-directeur général et au projet d'abonnement d'entretien, et indiquez deux conditions de sa réussite. Aucun calcul statistique ni aucun algorithme ne sont demandés.</p>
+<p><strong>2.3 – Le cycle de vie des données de navigation (2 points)</strong></p>
+<p>Après avoir défini le cycle de vie des données, proposez, à partir des annexes 2.3 et 2.5, les règles qui s'appliquent aux données de navigation des plaisanciers à chaque étape, de leur création à leur suppression, en tenant compte de la revente des bateaux et des principes du RGPD. Aucune analyse juridique n'est attendue.</p>
+<p><strong>2.4 – Le pilotage de l'offre « Bord Sérénité » (2,5 points)</strong></p>
+<p>a) Après avoir précisé ce qu'est la revue d'un dispositif de pilotage, appréciez, à partir de l'annexe 2.4, le tableau de bord actuel de l'offre « Bord Sérénité » : trois faiblesses.</p>
+<p>b) Proposez la revue et l'amélioration continue de ce dispositif : trois améliorations, deux indicateurs précisés chacun par sa formule, sa source, sa fréquence, sa cible et son axe, et le rythme de la revue. Aucun calcul de coût ni aucune analyse d'écarts ne sont demandés.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
