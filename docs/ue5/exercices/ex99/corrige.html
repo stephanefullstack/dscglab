@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Auditer, sécuriser et rendre durable le système d'information : ESCAVELLE : critères de l'audit du centre de relation client, opportunités, risques et cadre réglementaire d'une offre de cryptoactifs, apports de DORA, d'ISO/IEC 27001 et du RGPD après une panne, dispositifs de surveillance et de résilience, bonnes pratiques Green IT d'un réseau d'agences</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 3</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Auditer, sécuriser et rendre durable le système d'information</h1><p class="cas">ESCAVELLE : critères de l'audit du centre de relation client, opportunités, risques et cadre réglementaire d'une offre de cryptoactifs, apports de DORA, d'ISO/IEC 27001 et du RGPD après une panne, dispositifs de surveillance et de résilience, bonnes pratiques Green IT d'un réseau d'agences</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F10 audit et fiabilisation (§ 0 et § 1.1, définition de l'audit du SI et critères de performance et de conformité ; § 3.2, piste d'audit), F11 blockchain et cryptoactifs (§ 1, consensus et énergie ; § 2.3, limites ; § 3.1, ce que MiCA régit ; § 3.4, ISO 22739), la fiche commune <code>commun/fiches/sapin2_lcbft_mica.md</code> (§ 3.3, agrément des prestataires ou notification pour les établissements de crédit ; § 3.4, fin de la période transitoire), F12 sécurité et résilience (§ 1, CID et traçabilité ; § 2, ISO/IEC 27001:2022 ; § 4, PCA, PRA, durée d'interruption et perte de données admissibles, ISO 22301 ; § 5, gestion d'incident et notifications ; § 7, DORA), F14 numérique responsable (§ 2, loi REEN et RGESN ; § 3, Green IT, sobriété et actions par domaine ; § 5, cloud et centres de données), F15 RGPD opérationnel (§ 1, délégué à la protection des données ; § 2, registre ; § 5, prestataires qui traitent des données pour le compte de la banque ; § 6, violation de données ; § 7, transferts hors de l'Union en principe), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition. Les réponses attendues sont volontairement complètes et dépassent ce qu'une copie peut écrire en 1 h 03 : chaque item est acquis dès que son contenu essentiel est présent et appliqué au cas. À la question 3.2 notamment (1,5 point, environ 7 minutes), une copie peut évaluer chaque option en deux ou trois lignes.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3.1 Les critères de l'audit du centre de relation client</td>
+<td><code>3.2.c</code> Critères de performance et de conformité : fiabilité, efficacité, sécurité, conformité RGPD, etc.</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>3.2 Des cryptoactifs dans l'offre de la banque ?</td>
+<td><code>3.3.a</code> Évaluer les opportunités, les risques et le cadre réglementaire associés à la mise en œuvre de solutions fondées sur la blockchain et les cryptoactifs dans les organisations ; <code>3.3.d</code> Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), NEP, normes ISO</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>3.3 Après la panne du 14 septembre 2028 : ce que les textes et la norme apportent</td>
+<td><code>4.1.d</code> Référentiels et cadres réglementaires : RGPD, NEP, ISO 27001, etc.</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>3.4 Surveiller les outils de la banque et préparer la reprise</td>
+<td><code>4.2.d</code> Dispositifs de surveillance et de résilience : IAM (Identity &amp; Access Management), PCA/PRA (plans de continuité et de reprise d'activité)</td>
+<td>3,5</td>
+</tr>
+<tr class="odd">
+<td>3.5 Un système d'information sobre, fidèle aux valeurs coopératives</td>
+<td><code>4.3.d</code> Bonnes pratiques Green IT : éco-conception, mutualisation, cycle de vie des équipements</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 3 – Auditer, sécuriser et rendre durable le système d'information</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (critère d'audit, apports et limites des cryptoactifs, MiCA et ISO 22739, règlement et norme, DORA, ISO/IEC 27001:2022, violation de données au sens du RGPD, journalisation et centre de supervision, PCA et PRA, durée d'interruption et perte de données admissibles, sobriété et Green IT) environ 2,5 points (la moitié des items 3.1-1, 3.2-2, 3.3-1, 3.3-2, 3.3-4, 3.3-5, 3.4 a-1, 3.4 a-2, 3.4 b-1 et 3.5-1) ; analyse des annexes et recommandations environ 11,5 points, soit environ 82 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<hr />
+<h3 id="31--les-critères-de-laudit-du-centre-de-relation-client-25-points">3.1 – Les critères de l'audit du centre de relation client (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.2 – Auditer, contrôler et évaluer la performance et la conformité des systèmes d'information : <code>3.2.c</code> « Critères de performance et de conformité : fiabilité, efficacité, sécurité, conformité RGPD, etc. » (critères d'audit, points de contrôle, preuves ; conformité au RGPD : registre, délégué à la protection des données, prestataires ; piste d'audit). Limites : ni démarche complète de la mission, ni facteurs de succès de l'audit, ni constat ou diagnostic rédigé, ni note de synthèse ; aucun audit légal ; aucun test technique de sécurité.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.1 (lettre de mission, note de la responsable du centre, avis de la déléguée à la protection des données), annexe 3.6 (RGPD) et annexe 1.1 (centre de relation client de 60 conseillers, téléphonie et outil de suivi des demandes loués en ligne, nombreux tableurs, premier et deuxième objectifs de « Proches et engagés 2032 »).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Critère d'audit défini (référence fixée à l'avance, au regard de laquelle l'auditeur apprécie une situation : objectif de service, règle interne, norme ou texte) et distingué du point de contrôle (ce que l'on vérifie) et de la preuve (l'élément vérifiable qui fonde la conclusion) ; critères rattachés aux quatre attentes de la lettre de mission</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Efficacité : point de contrôle tiré de l'annexe (82 % des appels décrochés pour un objectif de 90 %, attente de plus de dix minutes le lundi matin, rappel promis sous 24 heures et jamais mesuré) et preuve à rechercher (statistiques horodatées de la téléphonie sur une période, rapprochement des messages laissés et des rappels faits)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Fiabilité : point de contrôle (le taux de « 95 % des demandes traitées en 48 heures » n'est calculé que sur deux tiers des demandes ; un tiers suivi dans des tableurs à numérotation propre) et preuve (taux recalculé sur l'ensemble des demandes, outil et tableurs, rapprochement des volumes de contacts et de demandes, règle de calcul écrite)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Sécurité : point de contrôle (identification des appelants par le seul nom et la date de naissance, 14 fraudes par modification du numéro de téléphone, faux conseillers bien renseignés, tableurs et enregistrements largement accessibles) et preuve (procédure d'identification écrite, examen des 14 dossiers, échantillon de modifications de coordonnées, droits d'accès au disque partagé et aux enregistrements, traces d'accès)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Conformité au RGPD : point de contrôle (registre incomplet, enregistrements conservés sans limite, contrat de l'éditeur jamais examiné, hébergement « en Europe » et assistance hors de l'Union) et preuve (registre, durées de conservation fixées et purges effectives, contrat de l'éditeur et ses clauses sur les données, pays d'hébergement et accès de l'assistance attestés)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p>Les items 2 à 5 rémunèrent chacun un critère appliqué (point de contrôle tiré de l'annexe et preuve). Un critère sans fait de l'annexe ou sans preuve vérifiable vaut au plus la moitié de l'item.</p>
+<p><strong>Réponse attendue</strong></p>
+<p>Un <strong>critère d'audit</strong> est la référence, fixée avant les travaux, au regard de laquelle l'auditeur apprécie une situation : un objectif de service, une règle interne, une norme, un texte. Il doit être explicite et mesurable, et accepté par l'audité. Pour chaque critère, l'auditeur retient des <strong>points de contrôle</strong>, c'est-à-dire ce qu'il vérifie, et recherche des <strong>preuves</strong>, c'est-à-dire des éléments vérifiables (données, documents, traces, échantillons) qui fondent sa conclusion (F10 § 0 et § 1.1). La lettre de mission du conseil d'administration fixe quatre attentes : le service promis aux clients, la fiabilité des chiffres présentés au comité de direction, la protection contre la fraude et la protection des données personnelles. Elles correspondent aux quatre critères demandés (item 1).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Ce que le critère exige au centre</th>
+<th>Point de contrôle tiré de l'annexe 3.1</th>
+<th>Preuve à rechercher</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Efficacité</strong> (item 2)</td>
+<td>le centre tient la promesse de service faite aux clients et l'objectif qu'il s'est fixé</td>
+<td><strong>taux d'appels décrochés</strong> : 82 % de janvier à septembre 2028, pour un objectif de 90 % ; attente moyenne de trois minutes, mais plus de dix minutes le lundi matin ; <strong>rappel sous 24 heures</strong> promis sur le site, jamais mesuré, noté sur papier ou dans un tableur</td>
+<td>statistiques horodatées de la téléphonie (appels reçus, décrochés, abandonnés, par jour et par tranche horaire) sur une période significative ; rapprochement d'un échantillon de messages laissés et des rappels effectivement passés, avec leurs dates et heures ; comparaison avec les effectifs présents par tranche horaire</td>
+</tr>
+<tr class="even">
+<td><strong>Fiabilité</strong> (item 3)</td>
+<td>les chiffres produits sont exhaustifs, exacts et vérifiables</td>
+<td>le <strong>taux de « 95 % des demandes traitées en 48 heures »</strong> du rapport mensuel n'est calculé que sur les demandes de l'outil, soit environ deux tiers des 150 000 demandes annuelles ; le dernier tiers, souvent le plus complexe, est suivi dans des tableurs tenus par chaque équipe, avec leur propre numérotation</td>
+<td>taux recalculé par l'auditeur sur l'ensemble des demandes (outil et tableurs) d'un mois donné ; rapprochement entre les contacts traités et les demandes ouvertes ; règle de calcul écrite de l'indicateur (début, fin, exclusions) ; piste d'audit d'une demande, de son ouverture à sa clôture (F10 § 3.2)</td>
+</tr>
+<tr class="odd">
+<td><strong>Sécurité</strong> (item 4)</td>
+<td>l'identité de l'appelant est vérifiée avant toute opération sensible et les informations des clients sont protégées (confidentialité, intégrité, traçabilité)</td>
+<td><strong>identification par le seul nom et la date de naissance</strong>, que les fraudeurs trouvent sur les réseaux sociaux : 14 modifications frauduleuses du numéro de téléphone suivies de virements, environ 0,3 M€ de pertes ; une soixantaine de clients appelés par de <strong>faux conseillers</strong> qui connaissaient leurs dernières demandes ; <strong>tableurs</strong> sur un disque partagé accessible à tout le siège ; <strong>enregistrements</strong> fournis à un conseiller sur simple demande orale</td>
+<td>procédure écrite d'identification et de modification des coordonnées (contre-appel, question supplémentaire, confirmation par la banque en ligne) ; examen des 14 dossiers de fraude ; échantillon de modifications de numéros de téléphone ; liste des personnes qui accèdent au disque partagé et aux enregistrements ; traces des consultations et des extractions, pour rechercher l'origine des informations des faux conseillers</td>
+</tr>
+<tr class="even">
+<td><strong>Conformité au RGPD</strong> (item 5)</td>
+<td>les traitements sont inscrits au registre, limités à leur finalité, conservés pour une durée définie et confiés à des prestataires encadrés par contrat (annexe 3.6)</td>
+<td>le <strong>registre</strong> ignore l'enregistrement des appels et les tableurs ; <strong>aucune durée de conservation</strong> : environ quatre millions d'enregistrements gardés sans limite ; le <strong>contrat de l'éditeur</strong> n'a jamais été vu par la déléguée à la protection des données ; l'éditeur annonce un hébergement « en Europe » et une assistance installée <strong>hors de l'Union</strong>, sans que le contrat précise le pays d'hébergement ni les accès de l'assistance</td>
+<td>fiches du registre (finalité, données, destinataires, durée de conservation, mesures de sécurité) ; règle de conservation adoptée et preuve des suppressions effectives ; contrat de l'éditeur et ses clauses relatives aux données (instructions, sécurité, sort des données en fin de contrat, accès depuis l'étranger) ; attestation du pays d'hébergement ; avis écrit de la déléguée à la protection des données</td>
+</tr>
+</tbody>
+</table>
+<p>Les quatre critères se recoupent : la fraude au faux conseiller est un risque de sécurité, mais aussi, si les informations venaient des tableurs, une violation de données ; un indicateur fiable est la condition pour juger l'efficacité. L'audit portera sur le centre et ses outils, sans test technique de sécurité ; les constats seront rédigés après les travaux.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres points de contrôle tirés de l'annexe, s'ils sont reliés au bon critère : attente du lundi matin (efficacité) ; numérotations multiples des tableurs (fiabilité) ; écoute des enregistrements par les superviseurs sans règle d'accès (sécurité ou RGPD) ; usage des enregistrements au-delà de la formation et de la preuve (RGPD).</li>
+<li>Efficience mentionnée en plus des quatre critères (moyens mis en œuvre au regard du service rendu), sans être exigée.</li>
+<li>Preuves formulées comme des diligences (entretien, observation d'appels, revue documentaire, analyse de données sur un échantillon), si chacune est rattachée à un point de contrôle.</li>
+<li>Critère de conformité au RGPD illustré par le rôle de la déléguée à la protection des données (associée, informée, avis écrit).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Critères récités sans application</em> au centre de relation client (« l'audit vérifiera l'efficacité ») ou points de contrôle sans preuve vérifiable (<code>JUR-T01</code>, <code>ET-39</code>).</li>
+<li><em>Démarche complète de la mission</em>, facteurs de succès de l'audit ou constats rédigés à la place des critères demandés (<code>JUR-T07</code>).</li>
+<li><em>Audit du SI confondu avec l'audit légal des comptes</em> (<code>ET-34</code>).</li>
+<li><em>Test technique de sécurité proposé comme preuve</em> — hors programme.</li>
+<li><em>Dérive vers le droit des données personnelles</em> (droits des personnes, base légale, pouvoirs de l'autorité de contrôle) — non attendue.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Audit du SI, critères de performance et de conformité</td>
+<td>critère, point de contrôle, preuve ; efficacité, fiabilité, sécurité, conformité ; piste d'audit</td>
+<td>F10 § 0, § 1.1 et § 3.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>registre des traitements, durée de conservation, prestataires, délégué à la protection des données, transferts hors de l'Union en principe</td>
+<td><code>rgpd</code> ; F15 § 1, § 2, § 5 et § 7</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="32--des-cryptoactifs-dans-loffre-de-la-banque--15-point">3.2 – Des cryptoactifs dans l'offre de la banque ? (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.3 – Appréhender les usages et les enjeux des technologies de la blockchain et des cryptoactifs : <code>3.3.a</code> « Évaluer les opportunités, les risques et le cadre réglementaire associés à la mise en œuvre de solutions fondées sur la blockchain et les cryptoactifs dans les organisations » ; <code>3.3.d</code> « Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), NEP, normes ISO ». Limites : aucun cryptoactif à classer dans une catégorie juridique ; aucune analyse juridique ; aucune obligation de vigilance sur l'origine des fonds ; aucun développement de chaîne de blocs ; ni typologie des applications, ni comparaison avec une base centralisée.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.2 (note de la directrice du marché des particuliers, trois options, positions), annexe 3.6 (MiCA, ISO 22739:2024) et annexe 1.1 (deuxième et quatrième objectifs de « Proches et engagés 2032 », banque coopérative et sociétaires, NOVELLAN qui fournit l'application).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Opportunités et risques des trois options, pour les clients et pour la banque, appréciés à partir de l'annexe (35 M€ virés par environ 7 000 clients, une quarantaine de fraudes ; volatilité ; conservation des clés ; dépendance envers KRYVALE et NOVELLAN ; compétences absentes et deux ans de projet pour l'offre propre ; valeurs coopératives), y compris l'empreinte énergétique (preuve de travail très consommatrice, preuve d'enjeu bien plus sobre)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>MiCA en principe : ce qu'il encadre (offre au public, jetons stables, agrément et règles des prestataires) appliqué aux options (KRYVALE agréé ; vérification de l'agrément comme message de prévention ; ancien statut français clos depuis le 01/07/2026 ; banque qui peut fournir ces services après notification) et ce qu'il ne fait pas (il ne supprime ni la volatilité ni les pertes) ; ISO 22739 : vocabulaire commun, non norme d'exigences</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Recommandation motivée (par exemple l'option 2 encadrée et complétée par la prévention de l'option 1 : plafond par client, information sur les risques, choix des cryptoactifs proposés en écartant ceux validés par preuve de travail, conditions posées à KRYVALE ; option 3 écartée)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les trois options</em> (item 1)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Opportunités</th>
+<th>Risques et limites</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Refuser et prévenir</strong></td>
+<td>cohérente avec la prudence d'une banque coopérative et avec la question de la présidente sur les placements spéculatifs ; aucun risque de conservation ni de dépendance ; coût faible ; la prévention protège les clients contre les fausses plateformes (une quarantaine de fraudes, environ 1 M€ perdus en 2027) ; aucune énergie consommée du fait de la banque</td>
+<td>les 7 000 clients et les 35 M€ virés en 2027, deux fois plus qu'en 2025, continuent de partir vers d'autres plateformes, parfois frauduleuses ; la banque n'accompagne pas les « nouveaux usages » comme le veut le deuxième objectif ; risque de perdre la relation avec les clients de moins de 40 ans (70 % de ces clients) ; l'empreinte énergétique n'est pas évitée, seulement déplacée hors de la banque</td>
+</tr>
+<tr class="even">
+<td><strong>2. Offre de KRYVALE en marque blanche</strong></td>
+<td>les clients achètent depuis l'application de leur banque, auprès d'un prestataire agréé, plutôt que sur des plateformes inconnues ; la banque peut plafonner le montant par client et garde la relation ; mise en service rapide (six mois après l'adaptation de l'application) ; revenu tiré des frais ; NOVELLAN peut mutualiser l'adaptation avec deux autres banques</td>
+<td>les clients restent exposés à la <strong>volatilité</strong> et peuvent perdre leur mise ; <strong>KRYVALE conserve les clés</strong> : la banque dépend de la sécurité et de la solidité d'un prestataire qu'elle ne maîtrise pas (« celui qui garde les clés garde le risque »), alors que les clients verront l'offre sous les couleurs d'ESCAVELLE : en cas d'incident, c'est sa réputation qui est atteinte ; dépendance envers NOVELLAN pour l'application ; plusieurs cryptoactifs proposés reposent sur la <strong>preuve de travail</strong>, très consommatrice d'énergie, en contradiction avec le quatrième objectif ; question des valeurs coopératives posée par le conseil</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Offre propre avec NOVELLAN</strong></td>
+<td>maîtrise du choix des cryptoactifs (par exemple les seuls cryptoactifs validés par <strong>preuve d'enjeu</strong>, bien plus sobre en énergie) et de toute la relation ; aucune dépendance envers un prestataire de cryptoactifs ; offre éventuellement partagée avec les autres banques du groupement</td>
+<td><strong>deux ans de projet</strong>, <strong>aucune compétence</strong> ni à la DSI ni chez NOVELLAN (« un métier que personne ne connaît ») ; la banque porterait elle-même le risque de <strong>conservation des clés</strong> et de cyberattaque sur un métier nouveau ; coût et charge pour une DSI déjà sollicitée ; risque de lancer trop tard une offre moins bonne que celle d'un spécialiste</td>
+</tr>
+</tbody>
+</table>
+<p>L'empreinte énergétique d'un cryptoactif dépend de son mécanisme de validation : la preuve de travail repose sur des calculs très coûteux en énergie, la preuve d'enjeu consomme beaucoup moins (F11 § 1 et § 2.3). C'est une réponse à la présidente : une offre peut se limiter aux cryptoactifs les plus sobres.</p>
+<p><em>Ce que MiCA encadre et ce qu'apporte ISO 22739, en principe</em> (item 2)</p>
+<ul>
+<li>Le <strong>règlement MiCA</strong>, applicable depuis le 30 décembre 2024, encadre l'offre au public de cryptoactifs, l'émission de jetons stables et les <strong>prestataires de services sur cryptoactifs</strong> (conservation, échange, plateforme de négociation), qui doivent être <strong>agréés</strong> et respecter des règles de conduite, de gouvernance et de protection des avoirs de leurs clients (annexe 3.6 ; F11 § 3.1). Appliqué aux options :
+<ul>
+<li><strong>option 2</strong> : l'agrément de KRYVALE dans un État membre de l'Union apporte des garanties sur sa gouvernance et sur la protection des avoirs des clients ; la banque doit néanmoins vérifier cet agrément et en suivre le maintien, et exiger de KRYVALE des engagements de sécurité et d'information en cas d'incident ;</li>
+<li><strong>option 1</strong> : vérifier qu'un prestataire est agréé selon le règlement devient un message de prévention simple, puisque l'ancien statut français n'existe plus depuis le 1er juillet 2026 : une plateforme qui s'en réclame n'est pas autorisée à exercer ;</li>
+<li><strong>option 3</strong> : ESCAVELLE, établissement de crédit, pourrait fournir ces services après une simple notification à son autorité de surveillance (annexe 3.6), sans agrément distinct ; cette facilité ne lui donne ni les compétences ni la maîtrise des risques de conservation qui lui manquent.</li>
+</ul></li>
+<li>Le règlement ne garantit pas la valeur des cryptoactifs : il protège contre les prestataires non autorisés et organise la transparence, pas contre la volatilité ni contre une fausse plateforme qui exerce sans agrément. Il ne dit pas non plus si une banque coopérative doit proposer ces placements : c'est une décision de la banque.</li>
+<li>La <strong>norme ISO 22739:2024</strong> n'impose rien : c'est un <strong>vocabulaire</strong> commun des chaînes de blocs et des registres distribués (bloc, nœud, consensus, jeton). Elle aide la banque à parler le même langage que KRYVALE et NOVELLAN, à rédiger ses demandes et à former les conseillers ; elle ne permet aucune reconnaissance formelle d'une offre.</li>
+</ul>
+<p><em>Recommandation</em> (item 3)</p>
+<p>Je recommande l'<strong>option 2, encadrée</strong>, et associée à la <strong>prévention de l'option 1</strong> :</p>
+<ul>
+<li>l'offre répond à un usage réel (35 M€ virés en 2027) et protège mieux les clients que leur départ vers des plateformes parfois frauduleuses, ce qui sert le deuxième objectif (« accompagner… en les protégeant ») ;</li>
+<li>conditions : un <strong>plafond</strong> par client et une information claire sur les risques avant tout achat ; une offre limitée aux cryptoactifs les moins consommateurs d'énergie, en demandant à KRYVALE d'écarter ceux validés par preuve de travail, pour répondre à la présidente et au quatrième objectif ; vérification de l'agrément et engagements écrits de KRYVALE sur la sécurité des clés, l'information en cas d'incident et la sortie de l'offre ; formation des conseillers ; décision présentée au conseil d'administration au regard des valeurs coopératives ;</li>
+<li>l'<strong>option 3</strong> est écartée à ce stade : deux ans de projet et des compétences absentes pour porter soi-même le risque des clés.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Option 1 recommandée, si le candidat la justifie par les valeurs coopératives, le refus de proposer un placement spéculatif et l'absence de maîtrise des clés, et s'il en indique la limite (les clients partent quand même).</li>
+<li>Option 3 envisagée à terme, après un essai de l'option 2 et la constitution de compétences, avec le groupement.</li>
+<li>Mention du règlement DORA pour KRYVALE, prestataire de services sur cryptoactifs également soumis à ses exigences de résilience, ou comme prestataire informatique de la banque, sans développement.</li>
+<li>Opportunités et risques présentés par partie prenante (clients, banque, sociétaires) plutôt que par option, si les trois options sont évaluées.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Opportunités sans risques</em> ou l'inverse ; énergie oubliée alors que la présidente la demande (<code>ET-19</code>).</li>
+<li><em>Règlement sur les cryptoactifs présenté comme régissant les règles des comptes et les impôts</em> sur ces actifs, ou comme garantissant leur valeur (<code>ET-35</code>).</li>
+<li><em>Ancien statut français des prestataires présenté comme en vigueur</em> après le 01/07/2026.</li>
+<li><em>ISO 22739 présentée comme une norme d'exigences ou permettant une reconnaissance formelle</em> : c'est un vocabulaire.</li>
+<li><em>Classement d'un cryptoactif dans une catégorie juridique</em>, <em>analyse juridique de l'agrément</em> ou <em>fonctionnement technique d'une chaîne de blocs développé</em> — non attendus (<code>JUR-T07</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MiCA</td>
+<td>offre au public, jetons stables, agrément et règles des prestataires ; notification pour un établissement de crédit ; fin de la période transitoire des anciens prestataires français le 01/07/2026</td>
+<td><code>mica</code> ; F11 § 3.1 ; <code>commun/fiches/sapin2_lcbft_mica.md</code> § 3.3 et § 3.4</td>
+<td>applicable depuis le 30/12/2024</td>
+</tr>
+<tr class="even">
+<td>ISO 22739:2024</td>
+<td>vocabulaire des chaînes de blocs et des registres distribués, non norme d'exigences</td>
+<td><code>iso_22739_2024</code> ; F11 § 3.4</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Limites des cryptoactifs</td>
+<td>volatilité, conservation des clés, énergie selon le mécanisme de validation</td>
+<td>F11 § 1 et § 2.3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="33--après-la-panne-du-14-septembre-2028--ce-que-les-textes-et-la-norme-apportent-3-points">3.3 – Après la panne du 14 septembre 2028 : ce que les textes et la norme apportent (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.1 – Identifier, analyser et gérer les risques liés aux systèmes d'information : <code>4.1.d</code> « Référentiels et cadres réglementaires : RGPD, NEP, ISO 27001, etc. » (ISO/IEC 27001:2022 et son système de management, RGPD : sécurité et notification d'une violation, DORA ; distinction norme, référentiel et solution). Limites : aucun assujettissement à déterminer ; aucune démarche de reconnaissance formelle d'une norme ; aucune sanction ; aucun délai de déclaration autre que ceux de l'annexe 3.6 ; aucune analyse juridique ; ni analyse d'impact, ni Cyber Resilience Act.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.3 (chronologie, conséquences, note du responsable de la sécurité du SI), annexe 3.6 (DORA, ISO/IEC 27001:2022, RGPD) et annexe 1.1 (établissement de crédit, NOVELLAN qui fournit le socle bancaire, la banque en ligne et l'application aux cinq banques, troisième objectif de « Proches et engagés 2032 »).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Règlement et norme distingués (DORA et le RGPD : règlements européens obligatoires, d'application directe ; ISO/IEC 27001:2022 : norme volontaire qui propose un cadre de management) ; risques révélés par la panne identifiés (incident non géré ni déclaré, dépendance envers NOVELLAN mal encadrée, sécurité non pilotée, données de clients exposées)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>DORA en principe, appliqué : gestion du risque informatique, gestion, classification et notification des incidents majeurs à l'autorité compétente, gestion des risques liés aux prestataires tiers (registre, exigences dans les contrats), tests de résilience ; la banque reste responsable même quand l'incident vient de NOVELLAN</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Action au titre de DORA (procédure interne de gestion et de déclaration des incidents ; registre complet des prestataires informatiques avec les fonctions qui en dépendent ; exigences à négocier avec NOVELLAN et les quatre autres banques : information sans délai, participation aux essais des mises à jour)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>ISO/IEC 27001:2022 en principe, appliquée (système de management : engagement de la direction, appréciation et traitement des risques, responsabilités, amélioration continue ; mesures de l'annexe A sur les fournisseurs, les incidents, la journalisation) et action (relancer le projet de 2026, porté par le comité de direction, sans démarche de reconnaissance formelle)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>RGPD en principe, appliqué : l'exposition des soldes et des opérations d'environ 1 500 clients à d'autres clients est une violation de données personnelles (atteinte à la confidentialité) ; notification à l'autorité de contrôle dans les 72 heures si elle présente un risque, information des clients si le risque est élevé, registre des violations ; le directeur général informé le lendemain soir et la déléguée quatre jours après : délai compromis</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Action au titre du RGPD (procédure de violation intégrée à la procédure d'incident : déléguée alertée dès la détection, appréciation du risque, notification, information des clients, registre ; obligation pour NOVELLAN d'informer la banque sans délai) et articulation des trois cadres (une seule procédure d'incident, plusieurs destinataires)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Règlement et norme, et risques révélés par la panne</em> (item 1)</p>
+<p>Un <strong>règlement européen</strong> s'impose de plein droit, sans transposition, à ceux qu'il vise : c'est le cas de <strong>DORA</strong>, dont relève ESCAVELLE en tant qu'établissement de crédit (annexe 3.6), et du <strong>RGPD</strong>, qui protège les données des clients, des sociétaires et des salariés. Une <strong>norme</strong>, comme <strong>ISO/IEC 27001:2022</strong>, est un document volontaire, élaboré par consensus, qui propose une méthode reconnue : elle ne s'impose que si l'organisation choisit de l'appliquer, mais elle aide à satisfaire les exigences des règlements (F12 § 2 ; erreurs types ET-01). La panne du 14 septembre révèle quatre risques :</p>
+<ul>
+<li>un <strong>incident non géré</strong> : personne n'était chargé d'apprécier sa gravité, d'alerter la direction, de prévenir la déléguée ni d'informer l'autorité de surveillance ; la banque a appris la panne par les réseaux sociaux ;</li>
+<li>une <strong>dépendance mal encadrée</strong> envers NOVELLAN : mise à jour installée en même temps dans les deux centres de données, premier message aux banques trois heures et demie après le début de la panne, convention de 2015 muette sur l'information des banques et sur les essais, liste des prestataires incomplète ;</li>
+<li>une <strong>sécurité non pilotée</strong> : projet de système de management resté à l'ébauche ;</li>
+<li>des <strong>données de clients exposées</strong> pendant une heure.</li>
+</ul>
+<p><em>DORA</em> (items 2 et 3)</p>
+<p><strong>Ce que le règlement impose, en principe</strong> (item 2) : DORA, applicable depuis le 17 janvier 2025, impose aux entités financières cinq ensembles d'exigences (annexe 3.6 ; F12 § 7) : un cadre de <strong>gestion du risque lié aux technologies de l'information</strong> ; la <strong>gestion, la classification et la notification</strong> à l'autorité compétente des <strong>incidents majeurs</strong> liés à ces technologies ; des <strong>tests de résilience opérationnelle numérique</strong> ; la <strong>gestion des risques liés aux prestataires tiers</strong> de services informatiques, avec un registre de ces prestataires et des exigences dans les contrats ; le <strong>partage d'informations</strong>. Appliqué au cas : une indisponibilité de neuf heures de la banque en ligne et des virements, qui touche les clients des cinq banques et s'accompagne d'une exposition de données, doit être classée selon les critères prévus par le règlement et, si elle est majeure, notifiée à l'autorité compétente ; or rien n'était prévu. Le recours à NOVELLAN ne transfère pas la responsabilité : ESCAVELLE reste responsable de la maîtrise de ses risques, y compris de ceux qui naissent chez son prestataire, d'où l'importance du registre et des contrats.</p>
+<p><strong>Action proposée</strong> (item 3) :</p>
+<ul>
+<li>une <strong>procédure interne de gestion et de déclaration des incidents</strong>, approuvée par le comité de direction : détection (y compris par les réseaux sociaux et le centre de relation client), critères de classification, personnes à alerter et dans quel ordre (direction générale, responsable de la sécurité, déléguée à la protection des données, communication), décision de notifier l'autorité compétente, retour d'expérience ;</li>
+<li>un <strong>registre complet des prestataires informatiques</strong>, qui ajoute l'éditeur de la téléphonie et de l'outil de suivi des demandes, le prestataire de maintenance de la gestion électronique des documents et celui des automates, et indique pour chacun les fonctions de la banque qui en dépendent ;</li>
+<li>des <strong>exigences à porter avec les quatre autres banques</strong> dans la convention avec NOVELLAN : information des banques sans délai en cas d'incident, déploiement progressif et essais des mises à jour auxquels les banques participent, tests communs (question 3.4).</li>
+</ul>
+<p><em>ISO/IEC 27001:2022</em> (item 4)</p>
+<p><strong>Ce que la norme apporte</strong> : un <strong>système de management de la sécurité de l'information</strong> fondé sur l'engagement de la direction, un périmètre, l'<strong>appréciation et le traitement des risques</strong>, des responsabilités définies, la mesure des résultats et l'<strong>amélioration continue</strong> ; son annexe A propose 93 mesures, dont des mesures relatives aux <strong>fournisseurs</strong>, à la <strong>gestion des incidents</strong> et à la <strong>journalisation</strong> (annexe 3.6 ; F12 § 2). Le projet de 2026 n'en a gardé que la forme : une politique et un périmètre, sans appréciation des risques, sans plan de traitement, sans responsable, sans présentation au comité de direction. La norme aurait conduit à identifier la dépendance envers NOVELLAN comme un risque majeur et à prévoir la gestion des incidents.</p>
+<p><strong>Action proposée</strong> : relancer le système de management, <strong>porté par le comité de direction</strong> : désigner son responsable, conduire l'appréciation des risques en y intégrant NOVELLAN, l'éditeur des outils du centre et les autres prestataires, adopter un plan de traitement priorisé (gestion des incidents, journalisation, exigences envers les fournisseurs), faire chaque année une revue de direction et tirer le retour d'expérience de la panne. La norme sert de cadre, sans démarche de reconnaissance formelle ; elle structure aussi la réponse aux exigences de DORA.</p>
+<p><em>RGPD</em> (items 5 et 6)</p>
+<p><strong>Ce que le règlement impose, en principe</strong> (item 5) : pendant une heure, environ 1 500 clients ont vu les soldes et les dernières opérations d'autres clients de la banque : c'est une <strong>violation de données personnelles</strong>, une atteinte à leur confidentialité (F15 § 6). ESCAVELLE, qui décide de ces traitements, doit la <strong>notifier à l'autorité de contrôle dans les 72 heures</strong> si elle présente un risque pour les personnes, <strong>informer les clients concernés</strong> si le risque est élevé, ce que la nature des données (soldes, opérations) rend plausible, et la consigner dans le <strong>registre des violations</strong>, même sans notification (annexe 3.6). NOVELLAN, qui traite ces données pour son compte, doit l'en informer sans tarder. Or le directeur général a appris l'exposition le vendredi 15 au soir, par un client, et la déléguée à la protection des données le lundi 18 septembre, soit quatre jours après : le délai de 72 heures était compromis faute d'organisation.</p>
+<p><strong>Action proposée</strong> (item 6) : intégrer à la procédure d'incident une <strong>procédure de violation de données</strong> : alerte immédiate de la déléguée à la protection des données dès qu'un incident peut toucher des données personnelles, appréciation du risque avec elle, décision de notifier, message aux clients concernés, tenue du registre des violations ; prévoir dans la convention avec NOVELLAN son obligation d'informer la banque sans délai de toute violation. Un même incident peut ainsi relever de <strong>DORA</strong> (incident majeur) et du <strong>RGPD</strong> (violation de données) : une seule procédure de gestion d'incident, avec plusieurs destinataires, évite de traiter deux fois le même événement ou d'en oublier un volet (F15 § 6).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Mention d'ISO 22301:2019 pour la continuité, ou du lien avec la question 3.4 (tests), sans développement.</li>
+<li>Action au titre de DORA centrée sur un seul des volets (incidents ou prestataires), si elle est précise et justifiée par l'annexe.</li>
+<li>Appréciation argumentée du risque de la violation (par exemple information des clients jugée nécessaire, ou non, selon les données vues), si la notification à l'autorité de contrôle est discutée au regard du risque.</li>
+<li>Présentation en tableau (cadre, nature, apport ou exigence, application, action).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Norme, règlement et solution confondus</em> : « appliquer la norme DORA », « ISO 27001 obligatoire pour les banques », « installer ISO 27001 » (<code>ET-01</code>, <code>JUR-S06</code>).</li>
+<li><em>Nature du règlement sur la résilience opérationnelle mal énoncée</em> : présenté comme un texte qui attendrait une loi française, alors qu'il s'applique directement ; ou assujettissement de la banque discuté alors que l'annexe le donne.</li>
+<li><em>RGPD confondu avec un texte de cybersécurité</em> : la violation de données n'est pas l'incident majeur, même si un événement peut relever des deux (<code>ET-10</code>, par analogie).</li>
+<li><em>Délai de notification au titre de DORA inventé</em>, sanction citée ou démarche de reconnaissance formelle de la norme décrite — non attendus.</li>
+<li><em>Responsabilité reportée sur NOVELLAN</em> : la banque reste responsable de la maîtrise de ses risques et de la notification de la violation (<code>JUR-T01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DORA</td>
+<td>règlement d'application directe ; cinq ensembles d'exigences : risque informatique, incidents, tests, prestataires tiers, partage d'informations</td>
+<td><code>dora</code> ; F12 § 7 et § 5</td>
+<td>applicable depuis le 17/01/2025</td>
+</tr>
+<tr class="even">
+<td>ISO/IEC 27001:2022</td>
+<td>système de management de la sécurité de l'information, annexe A de 93 mesures</td>
+<td><code>iso_27001_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>violation de données, notification dans les 72 heures si risque, information des personnes si risque élevé, registre des violations, prestataire qui traite pour le compte de la banque</td>
+<td><code>rgpd</code> ; F15 § 5 et § 6</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+<tr class="even">
+<td>Gestion d'incident</td>
+<td>détection, qualification, alerte, retour d'expérience ; notifications à distinguer</td>
+<td>F12 § 5</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="34--surveiller-les-outils-de-la-banque-et-préparer-la-reprise-35-points">3.4 – Surveiller les outils de la banque et préparer la reprise (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.2 – Concevoir, mettre en œuvre et contrôler une politique de sécurité des systèmes d'information : <code>4.2.d</code> « Dispositifs de surveillance et de résilience : IAM (Identity &amp; Access Management), PCA/PRA (plans de continuité et de reprise d'activité) » (journalisation et centre de supervision en principe ; PCA distinct du PRA ; durée maximale d'interruption et perte de données maximale admissibles ; tests). Limites : aucun paramétrage d'équipement, aucune mise en œuvre technique ni expertise des infrastructures ; aucun test technique de sécurité ; ni gestion des identités et des accès, ni plan complet de continuité ou de reprise à rédiger, ni politique de sécurité ou rôles des acteurs, ni architecture de confiance.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.4 (note du responsable de la sécurité du SI, extrait du plan de continuité de 2019), annexe 3.3 (panne du 14 septembre, rôle du centre de relation client ce jour-là), annexe 3.6 (DORA, ISO 22301:2019) et annexe 1.1 (outils exploités par ESCAVELLE, petite salle informatique du siège, NOVELLAN et ses deux centres de données, DSI de 45 personnes, troisième objectif de « Proches et engagés 2032 »).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Journalisation définie (enregistrement horodaté des connexions, consultations, modifications et actions d'administration) et appliquée aux outils propres : consultations de la gestion électronique des documents enregistrées, durée de conservation des journaux fixée, journaux de la téléphonie et de l'outil de suivi obtenus de l'éditeur ; examen régulier et alertes sur des événements anormaux (connexion nocturne du prestataire de maintenance, extraction massive, écoute d'enregistrements)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Centre de supervision de la sécurité défini (organisation, équipe, processus et outils qui surveillent en continu, détectent, qualifient et traitent les alertes : une solution, non une norme) ; option réaliste pour ESCAVELLE, qui ne peut pas ouvrir le sien : extension du centre de NOVELLAN aux outils propres en service mutualisé, ou prestataire spécialisé, avec ses conditions</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Partage de la surveillance avec NOVELLAN : répartition écrite de qui surveille quoi, alertes concernant ESCAVELLE transmises en temps réel à un correspondant désigné et à une astreinte, rapport mensuel remplacé par une synthèse utile, échange d'informations sur les menaces (faux conseillers, fausses plateformes)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>PCA et PRA distingués en une phrase (maintenir les activités essentielles pendant la crise, éventuellement en mode dégradé ; rétablir le SI et revenir à la normale) ; durée maximale d'interruption admissible et perte de données maximale admissible définies et distinguées</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Valeurs fixées et justifiées pour la téléphonie (interruption d'une heure au plus pendant les heures d'ouverture ; perte de quelques heures d'historique acceptable) et pour l'outil d'instruction des crédits (interruption d'un jour ouvré ; perte d'une journée, couverte par la sauvegarde de la nuit, à condition de l'avoir restaurée pour essai)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-3</td>
+<td>Valeurs fixées et justifiées pour la gestion électronique des documents (interruption d'un jour ouvré au plus ; perte de données quasi nulle, au plus une heure, car les pièces sont rendues aux clients après numérisation : la sauvegarde hebdomadaire expose plusieurs jours de documents) ; durée et perte présentées comme indépendantes l'une de l'autre</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-4</td>
+<td>Deux exercices ou tests à mener avec NOVELLAN, justifiés par l'annexe : exercice de crise commun sur le scénario du 14 septembre ; essai de bascule ou de retour à la version précédente d'une mise à jour, auquel la banque participe en vérifiant ses parcours</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>3.4 a) – Les dispositifs de surveillance</em></p>
+<p><strong>Journalisation et examen des journaux des outils propres</strong> (a-1). La <strong>journalisation</strong> consiste à enregistrer, de façon horodatée et protégée contre la modification, les événements d'un système : connexions, consultations, modifications de données, actions d'administration. Elle sert la <strong>traçabilité</strong>, quatrième critère de la sécurité avec la disponibilité, l'intégrité et la confidentialité (F12 § 1), mais elle ne protège que si les journaux sont <strong>examinés</strong>. Chez ESCAVELLE, les journaux de l'outil d'instruction des crédits et de la gestion électronique des documents sont conservés trente jours et jamais lus ; la gestion électronique des documents n'enregistre même pas les consultations ; les journaux des outils loués ne sont disponibles que sur demande. Je propose :</p>
+<ul>
+<li>de <strong>compléter la journalisation</strong> : enregistrer les consultations de documents dans la gestion électronique des documents ; obtenir de l'éditeur de la téléphonie et de l'outil de suivi un accès régulier aux journaux (connexions, exports, écoutes d'enregistrements) ; fixer une durée de conservation des journaux proportionnée, plus longue que trente jours pour permettre l'analyse d'un incident découvert tard ;</li>
+<li>de les <strong>examiner</strong> : rassembler ces journaux et définir des événements qui déclenchent une alerte, par exemple une connexion d'un prestataire en dehors de toute intervention prévue (le compte de maintenance de la gestion électronique des documents s'est connecté la nuit pendant trois mois sans que personne le voie), une extraction massive de demandes ou d'enregistrements (une piste pour les faux conseillers bien renseignés de l'annexe 3.1), un nombre anormal de modifications de coordonnées ; prévoir une revue mensuelle des événements par le responsable de la sécurité.</li>
+</ul>
+<p><strong>Centre de supervision de la sécurité</strong> (a-2). Un <strong>centre de supervision de la sécurité</strong> est une organisation (une équipe, des processus et des outils de collecte et de corrélation des journaux) qui surveille en continu le SI, détecte les événements suspects, les qualifie et déclenche la réponse ; c'est une <strong>solution</strong>, non une norme ni un référentiel. ESCAVELLE ne peut pas ouvrir seule un centre ouvert jour et nuit et personne, à la DSI, n'est chargé de la surveillance. Deux voies réalistes :</p>
+<ul>
+<li><strong>étendre le centre de NOVELLAN aux outils propres</strong> des banques, en service mutualisé : il connaît déjà le socle et le poste de travail, verrait l'ensemble du parcours d'un client et répartirait le coût entre les cinq banques ; condition : un périmètre et des engagements écrits (outils surveillés, délais de traitement des alertes, destinataires) ;</li>
+<li>ou confier la surveillance des outils propres à un prestataire spécialisé, au prix d'une coordination avec NOVELLAN. Dans les deux cas, ESCAVELLE désigne en interne la personne qui reçoit les alertes et décide, et une astreinte en dehors des heures ouvrées.</li>
+</ul>
+<p><strong>Partage de la surveillance avec NOVELLAN</strong> (a-3). La surveillance est aujourd'hui coupée en deux : NOVELLAN voit le socle, personne ne voit le reste, et la banque ne reçoit qu'un rapport mensuel de quarante pages que personne ne lit. Je propose :</p>
+<ul>
+<li>une <strong>répartition écrite</strong> de qui surveille quoi, entre NOVELLAN, ESCAVELLE et l'éditeur des outils loués ;</li>
+<li>la <strong>transmission en temps réel</strong> des alertes qui concernent ESCAVELLE à un correspondant désigné et à l'astreinte, avec des contacts tenus à jour ;</li>
+<li>le remplacement du rapport mensuel par une <strong>synthèse courte</strong> (alertes, incidents, actions en cours) examinée par le responsable de la sécurité ;</li>
+<li>l'<strong>échange d'informations sur les menaces</strong> observées par les cinq banques (faux conseillers, fausses plateformes, tentatives de fraude au centre), dans l'esprit du partage d'informations prévu par DORA (annexe 3.6).</li>
+</ul>
+<p><em>3.4 b) – Les dispositifs de résilience</em></p>
+<p><strong>PCA et PRA</strong> (b-1). Le <strong>plan de continuité d'activité</strong> (PCA) organise le maintien des activités essentielles pendant la crise, éventuellement en mode dégradé, tandis que le <strong>plan de reprise d'activité</strong> (PRA) organise le rétablissement du système d'information et le retour à la normale après l'incident (F12 § 4). La <strong>durée maximale d'interruption admissible</strong> est le temps au-delà duquel l'arrêt d'un service devient inacceptable pour l'activité ; la <strong>perte de données maximale admissible</strong> est la quantité de données, exprimée en durée depuis la dernière sauvegarde exploitable, que l'on accepte de perdre. Les deux se fixent séparément, à partir des conséquences de l'arrêt sur l'activité, et dimensionnent les moyens de secours et de sauvegarde.</p>
+<p><strong>Valeurs proposées</strong> (b-2 et b-3) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Service</th>
+<th>Durée maximale d'interruption admissible</th>
+<th>Perte de données maximale admissible</th>
+<th>Justification tirée des annexes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Téléphonie du centre de relation client</strong> (b-2)</td>
+<td><strong>1 heure</strong> au plus pendant les heures d'ouverture</td>
+<td><strong>quelques heures</strong> (par exemple 4 heures) pour l'historique des appels et les enregistrements ; la configuration de l'accueil téléphonique doit être restaurable</td>
+<td>environ 3 000 appels par jour d'ouverture, dont des clients qui signalent une fraude ou la perte de leur carte ; le 14 septembre, le centre a été le canal de secours de la banque en ligne (environ 12 000 appels) ; un arrêt coupe les clients de toute aide à distance ; en revanche, perdre quelques heures d'historique n'empêche pas de servir les clients ; le plan de 2019 ne prévoit rien, la téléphonie étant louée depuis 2021 : mode dégradé à prévoir avec l'éditeur (renvoi vers un numéro de secours ou vers les agences, message d'information)</td>
+</tr>
+<tr class="even">
+<td><strong>Outil d'instruction des crédits immobiliers</strong> (b-2)</td>
+<td><strong>1 jour ouvré</strong></td>
+<td><strong>1 jour</strong> : la sauvegarde de chaque nuit suffit, à condition d'être restaurée pour essai</td>
+<td>environ 9 000 dossiers par an, soit environ 35 par jour ouvré ; clients et courtiers attendent une réponse rapide : un arrêt d'une journée retarde quelques dizaines de dossiers sans compromettre les engagements, au-delà de deux jours les offres prennent du retard ; une journée de saisie perdue se ressaisit à partir des pièces conservées dans la gestion électronique des documents ; mais la sauvegarde n'a jamais été restaurée pour essai et le serveur de secours de 2019 n'a jamais été éprouvé</td>
+</tr>
+<tr class="odd">
+<td><strong>Gestion électronique des documents</strong> (b-3)</td>
+<td><strong>1 jour ouvré</strong> au plus (pas plus que l'outil d'instruction des crédits, qui en dépend)</td>
+<td><strong>quasi nulle : 1 heure au plus</strong></td>
+<td>environ 5 000 documents numérisés chaque jour en agence ; les pièces remises par les clients leur sont rendues après numérisation : un document perdu ne peut être reconstitué qu'en le redemandant au client ; avec une sauvegarde chaque semaine, une panne peut faire perdre plusieurs jours de documents, soit des dizaines de milliers ; il faut une sauvegarde au fil de l'eau ou une copie sur un second site ; la consultation peut, elle, attendre quelques heures</td>
+</tr>
+</tbody>
+</table>
+<p>La gestion électronique des documents montre que les deux valeurs sont indépendantes : une interruption d'une journée est tolérable, mais presque aucune perte de données ne l'est. Les valeurs proposées doivent être validées par les directions concernées (centre de relation client, crédits), puis éprouvées par des tests.</p>
+<p><strong>Deux exercices ou tests à mener avec NOVELLAN</strong> (b-4) :</p>
+<ol type="1">
+<li><strong>Un exercice de crise commun</strong>, chaque année, sur le scénario du 14 septembre : indisponibilité de la banque en ligne et de l'application à la suite d'une mise à jour, avec exposition de données. Il réunit les cellules de crise de NOVELLAN et d'ESCAVELLE, dont la liste des membres est à refaire (six des neuf personnes de 2019 sont parties ; aucun exercice depuis 2021), et met à l'épreuve la chaîne d'alerte, la décision de notifier (question 3.3), la communication aux clients et sur les réseaux sociaux, le renfort du centre de relation client et des agences, puis le retour d'expérience.</li>
+<li><strong>Un essai de reprise auquel la banque participe</strong> : lors de la bascule annuelle d'un centre de données vers l'autre, des utilisateurs d'ESCAVELLE vérifient leurs propres parcours (connexion à la banque en ligne, virement, poste de travail des conseillers) et mesurent le temps réel de reprise ; l'essai comprend aussi le <strong>retour à la version précédente</strong> d'une mise à jour et son <strong>déploiement progressif</strong>, un centre puis l'autre, puisque la bascule n'aurait servi à rien le 14 septembre. Ces essais s'inscrivent dans les tests de résilience opérationnelle numérique demandés par DORA (annexe 3.6) et dans la logique des exercices réguliers d'ISO 22301:2019.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres valeurs, si elles sont justifiées par les faits de l'annexe et cohérentes entre elles (par exemple une perte admissible de quelques heures pour l'outil d'instruction des crédits ; une interruption de quelques heures pour la gestion électronique des documents ; une perte d'une heure pour la téléphonie). Une perte admissible d'une semaine pour la gestion électronique des documents n'est pas acceptée.</li>
+<li>Sigles RTO et RPO employés, s'ils sont définis sans inversion.</li>
+<li>Deuxième exercice remplacé par un essai de restauration des sauvegardes ou de mode dégradé des agences sans réseau, conduit avec NOVELLAN (le poste de travail des conseillers dépend de ses centres de données).</li>
+<li>Centre de supervision propre à ESCAVELLE, s'il est justifié et si sa limite (coût, personnel jour et nuit) est discutée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>PCA et PRA confondus</em>, ou PRA réduit à « la partie informatique » du PCA (<code>ET-02</code>, <code>JUR-S02</code>).</li>
+<li><em>Durée d'interruption et perte de données inversées</em> ou fixées sans justification par l'activité (<code>ET-03</code>).</li>
+<li><em>Résilience réduite aux sauvegardes</em>, sans exercices ni organisation de crise (<code>JUR-S08</code>).</li>
+<li><em>Centre de supervision présenté comme une norme</em> ou comme un produit qui suffit à lui seul (<code>ET-01</code>).</li>
+<li><em>Paramétrage d'équipement, test technique de sécurité ou gestion détaillée des identités proposés</em> — hors du champ de la question (<code>JUR-T07</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Surveillance</td>
+<td>traçabilité, journalisation, centre de supervision en principe, gestion d'incident</td>
+<td>F12 § 1, § 5 et § 0 (4.2.d)</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>PCA, PRA, durée maximale d'interruption et perte de données admissibles</td>
+<td>définitions, tests, sauvegardes restaurées</td>
+<td>F12 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>ISO 22301:2019</td>
+<td>système de management de la continuité d'activité, exercices réguliers</td>
+<td><code>iso_22301_2019</code> ; F12 § 4</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>DORA</td>
+<td>tests de résilience opérationnelle numérique, partage d'informations</td>
+<td><code>dora</code> ; F12 § 7</td>
+<td>applicable depuis le 17/01/2025</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="35--un-système-dinformation-sobre-fidèle-aux-valeurs-coopératives-35-points">3.5 – Un système d'information sobre, fidèle aux valeurs coopératives (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.3 – Intégrer les enjeux de durabilité et de sobriété numérique dans le management des SI : <code>4.3.d</code> « Bonnes pratiques Green IT : éco-conception, mutualisation, cycle de vie des équipements » (sobriété numérique distincte du Green IT et de la simple économie d'énergie ; durée de vie, réemploi, virtualisation, écoconception, usages ; cinq actions sur trois domaines au moins). Limites : aucun calcul d'empreinte ; aucun chiffre d'étude nationale sur l'empreinte du numérique ; aucune norme environnementale exigée pour elle-même ; ni gouvernance de la responsabilité sociétale, ni mesure d'impact, ni état de durabilité.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.5 (note du responsable de la responsabilité sociétale, positions, inventaire), annexe 3.6 (RGESN, loi REEN) et annexe 1.1 (820 salariés, 58 agences, 65 % des clients particuliers actifs sur l'application chaque mois, petite salle informatique du siège, NOVELLAN et ses deux centres de données, quatrième objectif de « Proches et engagés 2032 »).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Sobriété numérique (questionner le besoin : renoncer, dimensionner au juste besoin) et Green IT (réduire l'empreinte du SI lui-même sur tout le cycle de vie : équipements, hébergement, logiciels, usages) distingués, et distingués de la seule économie d'énergie ; application aux positions de l'annexe (« éteindre les écrans », équipements changés tous les quatre ans)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Bonne pratique « équipements et cycle de vie » (allonger la durée de vie des postes et des portables, réemploi ou reconditionnement au lieu de la collecte, un seul écran quand le second n'est pas utile) avec effet (moins de fabrication, premier poste de l'empreinte des terminaux ; cohérence avec le conseil donné aux sociétaires) et limite</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Deuxième bonne pratique, par exemple les automates (veille et écran éteint hors service, remplacement de 2029 limité aux appareils en fin de vie, critères de durabilité et de réparabilité) avec effet et limite (service jour et nuit dans les communes sans agence, contrat de maintenance)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Bonne pratique « écoconception de l'application » d'après le RGESN (application allégée, vidéo supprimée, mises à jour regroupées, compatibilité avec les téléphones anciens) avec effet (données et énergie, téléphones des clients gardés plus longtemps, clients âgés qui ne reviennent pas au guichet) et limite (décision partagée avec les quatre autres banques, sécurité des téléphones anciens)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Bonne pratique « mutualisation et hébergement » (consolider et virtualiser les serveurs de la salle du siège, retirer le tiers peu ou pas utilisé, ou héberger les outils propres dans les centres de données mutualisés de NOVELLAN) avec effet et limite (dépendance accrue envers NOVELLAN, migration de l'outil de 2012, empreinte déplacée)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Bonne pratique « impressions » (relevé électronique proposé à chaque client, papier maintenu pour qui le souhaite, signature électronique des contrats en agence, imprimantes partagées au lieu de 400 imprimantes individuelles) avec effet et limite (clients éloignés du numérique, liberté de choix, empreinte non nulle du numérique)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Au moins trois domaines couverts ; pratique par laquelle commencer désignée et justifiée (par exemple la durée de vie des équipements : premier poste de l'empreinte, décision qui ne dépend que de la banque, cohérence avec les valeurs coopératives), en lien avec le RGESN et la loi REEN cités en principe</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p>Les items 2 à 6 rémunèrent cinq bonnes pratiques appliquées, dans n'importe quel ordre, chacune avec son effet attendu et une limite ; deux pratiques d'un même domaine sont acceptées si trois domaines au moins sont couverts au total.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Sobriété numérique et Green IT</em> (item 1)</p>
+<p>La <strong>sobriété numérique</strong> consiste à questionner d'abord le <strong>besoin</strong> : renoncer à un équipement, à une fonctionnalité ou à un usage qui n'apporte pas assez, et dimensionner au juste besoin. Le <strong>Green IT</strong> vise à <strong>réduire l'empreinte du système d'information lui-même</strong>, sur tout le cycle de vie des équipements et des services (fabrication, usage, fin de vie) : achats, durée de vie, hébergement, écoconception des logiciels, usages. Ni l'une ni l'autre ne se réduisent à une <strong>économie d'énergie</strong> : la fabrication des équipements pèse le plus dans l'empreinte des terminaux (F14 § 1 et § 3). L'administrateur a raison de douter : « éteindre les écrans la nuit » réduit un peu la consommation d'électricité, mais ne touche ni au nombre d'écrans (deux par poste), ni au renouvellement de tous les postes tous les quatre ans, que relève la présidente. Une sobriété « fidèle aux valeurs coopératives » commence par faire durer, mutualiser et ne garder que l'utile, sans exclure les clients.</p>
+<p><em>Cinq bonnes pratiques Green IT</em> (items 2 à 6)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Bonne pratique</th>
+<th>Effet attendu</th>
+<th>Limite</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Équipements des agences et cycle de vie</strong> (item 2)</td>
+<td>allonger la durée de vie des quelque 800 postes fixes et 300 portables, par exemple de quatre à six ans, en renouvelant au cas par cas plutôt que par lots complets ; confier les postes retirés à une filière de réemploi ou de reconditionnement (dons à des associations du territoire, revente) plutôt qu'à un collecteur de déchets ; un seul écran là où le second n'est pas utile</td>
+<td>environ un tiers de postes achetés en moins chaque année, donc moins d'émissions et de ressources liées à leur fabrication ; la banque applique à elle-même le conseil qu'elle donne à ses sociétaires ; le poste de travail étant fourni depuis les centres de données de NOVELLAN, un poste ancien suffit souvent</td>
+<td>pannes plus fréquentes et maintenance à prévoir ; compatibilité avec les évolutions du poste de travail fourni par NOVELLAN et avec les mises à jour de sécurité ; certains métiers ont besoin de deux écrans</td>
+</tr>
+<tr class="even">
+<td><strong>Équipements : les automates</strong> (item 3)</td>
+<td>mettre les automates en veille hors des heures de service quand c'est possible et éteindre l'écran d'accueil animé ; limiter le remplacement de 2029 aux automates en fin de vie, en exigeant du nouveau modèle des critères de durabilité, de réparabilité et de consommation</td>
+<td>moins d'électricité consommée jour et nuit ; surtout, une centaine d'appareils lourds qui ne sont pas tous fabriqués à nouveau</td>
+<td>les automates des communes sans agence rendent un service de proximité, parfois la nuit (premier objectif) ; le contrat de maintenance et la sécurité des appareils anciens peuvent imposer certains remplacements</td>
+</tr>
+<tr class="odd">
+<td><strong>Écoconception de l'application</strong> (item 4)</td>
+<td>demander à NOVELLAN, avec les quatre autres banques, une application allégée selon le RGESN (annexe 3.6) : supprimer la vidéo de la page d'accueil, réduire les 300 Mo à télécharger, regrouper les mises à jour hebdomadaires, garder l'application utilisable sur des téléphones anciens</td>
+<td>moins de données transférées et stockées ; les clients gardent leur téléphone plus longtemps, ce qui réduit la fabrication de nouveaux appareils ; les clients âgés ne reviennent plus au guichet pour un simple virement (inclusion, premier objectif)</td>
+<td>ESCAVELLE ne décide pas seule : toute évolution se décide entre les cinq banques ; un téléphone très ancien n'a plus de mises à jour de sécurité, ce qui fixe une limite ; la refonte a un coût</td>
+</tr>
+<tr class="even">
+<td><strong>Mutualisation et hébergement</strong> (item 5)</td>
+<td>consolider la salle informatique du siège : virtualiser les serveurs, retirer le tiers de serveurs peu ou pas utilisés, puis étudier l'hébergement de l'outil d'instruction des crédits, de la gestion électronique des documents et de l'intranet dans les centres de données mutualisés de NOVELLAN, plus efficaces qu'une petite salle à la climatisation d'origine</td>
+<td>moins de serveurs à fabriquer, alimenter et refroidir ; meilleur taux d'utilisation des équipements ; la consolidation facilite aussi la sauvegarde et la reprise (question 3.4)</td>
+<td>dépendance accrue envers NOVELLAN, alors que le troisième objectif veut reprendre la maîtrise du SI ; migration délicate de l'outil développé en 2012 ; l'empreinte est déplacée chez NOVELLAN, pas supprimée, et doit être connue</td>
+</tr>
+<tr class="odd">
+<td><strong>Impressions</strong> (item 6)</td>
+<td>proposer le relevé électronique à chaque client concerné, en maintenant le papier pour qui le souhaite, plutôt que de l'envoyer à environ 40 % des clients qui ne l'ont pas choisi ; signature électronique des contrats en agence ; imprimantes partagées par agence à la place d'environ 400 imprimantes individuelles ; impression recto verso</td>
+<td>une part importante des quelque 6 millions de pages par an évitée, avec le papier, l'encre, l'acheminement des relevés et des centaines d'imprimantes en moins à fabriquer et à entretenir</td>
+<td>des clients éloignés du numérique ou attachés au papier doivent garder ce choix (valeurs coopératives) ; la signature électronique suppose un outil fiable et des agents formés ; un document électronique a aussi une empreinte, plus faible</td>
+</tr>
+</tbody>
+</table>
+<p><em>Par quoi commencer</em> (item 7)</p>
+<p>Je commencerais par <strong>l'allongement de la durée de vie des équipements</strong> : la fabrication est le premier poste de l'empreinte des terminaux ; la décision ne dépend que d'ESCAVELLE et peut s'appliquer dès le prochain renouvellement ; elle répond directement à la présidente, qui relève la contradiction entre le conseil donné aux sociétaires et la pratique de la banque. L'écoconception de l'application, qui dépend des cinq banques, se prépare en parallèle, et la sobriété des impressions se fait en préservant le choix des clients. Ces pratiques reprennent les axes de la loi REEN (limiter le renouvellement des équipements, écoconcevoir les services numériques, des centres de données moins énergivores) et les critères du RGESN, cités en principe (annexe 3.6).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres bonnes pratiques justifiées par l'annexe : achats responsables (critères de durabilité et de réparabilité dans les achats de postes et d'automates) ; sensibilisation des salariés ; purge des données et des documents inutiles ; extinction automatique des postes la nuit, présentée comme un geste d'efficacité et non comme toute la sobriété.</li>
+<li>Durée de vie cible de cinq ans ou plus, si elle est justifiée ; ordre de grandeur des achats évités exprimé qualitativement.</li>
+<li>Première pratique différente (impressions ou consolidation de la salle du siège), si le choix est justifié par l'annexe et par la facilité de mise en œuvre.</li>
+<li>Distinction complétée par l'IT for green (le numérique au service de la réduction de l'empreinte de la banque), sans être exigée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Sobriété confondue avec la seule économie d'énergie</em> ou avec le Green IT (<code>ET-12</code>).</li>
+<li><em>Empreinte réduite à l'électricité</em>, fabrication des équipements oubliée (<code>ET-38</code>).</li>
+<li><em>Gestes des utilisateurs seuls</em>, sans leviers sur les équipements, l'hébergement ou l'application ; pratiques sans effet ni limite (<code>JUR-T01</code>).</li>
+<li><em>Chiffre d'étude nationale ou calcul d'empreinte introduits</em> sans source dans l'énoncé — non attendus.</li>
+<li><em>Dématérialisation imposée à tous les clients</em>, sans égard pour l'inclusion et les valeurs coopératives.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Green IT et sobriété</td>
+<td>distinction, actions par domaine, fabrication dominante pour les terminaux</td>
+<td>F14 § 1 et § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGESN</td>
+<td>écoconception des services numériques, compatibilité avec des équipements anciens</td>
+<td><code>rgesn_2024</code> ; F14 § 2</td>
+<td>en vigueur (version 2, 17/05/2024)</td>
+</tr>
+<tr class="odd">
+<td>Loi REEN</td>
+<td>limiter le renouvellement des terminaux, écoconception, centres de données</td>
+<td><code>loi_reen</code> ; F14 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Cloud et centres de données</td>
+<td>mutualisation, empreinte déplacée vers le fournisseur</td>
+<td>F14 § 5</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

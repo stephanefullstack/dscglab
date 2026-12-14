@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Organiser et analyser les données des clients et piloter la performance du SI : ESCAVELLE : organisation et interopérabilité des données du dossier de crédit immobilier, chaîne de traitement des données des départs de clients, valeur et risques du patrimoine de données, pilotage de la performance et des coûts du canal numérique</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser et analyser les données des clients et piloter la performance du SI</h1><p class="cas">ESCAVELLE : organisation et interopérabilité des données du dossier de crédit immobilier, chaîne de traitement des données des départs de clients, valeur et risques du patrimoine de données, pilotage de la performance et des coûts du canal numérique</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1, vocabulaire : données de référence, métadonnées, entrepôt ; § 7, interopérabilité et ses niveaux, API, formats ouverts ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité des données ; § 8.4, cycle de vie et archivage ; § 8.5, dépendance et réversibilité ; § 8.6, monétisation, valeur et donnée comme actif), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 2, méthodes d'analyse ; § 3, tableau de bord ; § 4, qualité d'un extrait ; § 5, corrélation et causalité), F09 performance du SI (§ 2, contrôle de gestion appliqué aux SI, structure des dépenses, ratio de cadrage ; § 4, tableau de bord SI et indicateurs à cinq champs ; § 7, benchmark fictif), F15 RGPD opérationnel (§ 2, registre des traitements ; § 4, protection des données dès la conception), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25 et le 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les données du dossier de crédit immobilier</td>
+<td><code>2.1.a</code> Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes ; <code>2.1.d</code> Normes et standards d'interopérabilité (XML, API, formats ouverts)</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.2 Les départs de clients</td>
+<td><code>2.2.b</code> Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>2.3 Le patrimoine de données d'ESCAVELLE</td>
+<td><code>2.3.f</code> Notions de valeur, de patrimoine immatériel et de risque lié aux actifs numériques</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.4 Le pilotage de la performance du canal numérique</td>
+<td><code>3.1.a</code> Mettre en œuvre des dispositifs de pilotage de la performance SI, en intégrant une analyse fine des coûts, des indicateurs et des leviers d'optimisation via des tableaux de bord</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Organiser et analyser les données des clients et piloter la performance du système d'information</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (cohérence, qualité et circulation des données, interopérabilité et ses niveaux, identifiant et données de référence, API et formats ouverts, propriétaire et intendant des données, chaîne de traitement des données, nettoyage, entrepôt, méthodes d'analyse, patrimoine de données, valeur d'usage et valeur d'échange, anonymisation et pseudonymisation, ratio de cadrage, tableau de bord et indicateur à cinq champs) environ 3,5 points (la moitié des items 2.1-2 à 2.1-6, l'item 2.2-1, la moitié des items 2.2-4 et 2.2-5, la moitié des items 2.3-1 et 2.3-2, la moitié de l'item 2.4-1 et le tiers de l'item 2.4-3, qui mêlent définition et application) ; analyse des annexes et recommandations environ 8,5 points, soit 71 %. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<hr />
+<h3 id="21--les-données-du-dossier-de-crédit-immobilier-4-points">2.1 – Les données du dossier de crédit immobilier (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.a</code> « Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes », et <code>2.1.d</code> « Normes et standards d'interopérabilité (XML, API, formats ouverts) », appliqués aux données d'un dossier de crédit immobilier saisies dans quatre outils et échangées avec des courtiers, un assureur et des notaires ; l'interopérabilité est traitée sur le plan technique et sur le plan organisationnel, comme le veut le programme. Limites : aucun modèle de données (ni modèle conceptuel, ni modèle relationnel), aucune requête, aucun dictionnaire de données à construire ; aucun détail technique des échanges ; aucune réglementation du crédit, aucun droit bancaire ; l'architecture du poste de travail des conseillers n'est pas en cause (dossier 1).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (9 000 dossiers par an, 40 % apportés par une quinzaine de courtiers en PDF d'une quarantaine de pages ; trois ou quatre saisies ; quatre numéros sans identifiant commun ; 50 dossiers sur 200 avec une différence de montant, de durée ou de garantie ; environ 600 courriels de notaires par mois ; six semaines contre trois chez d'autres banques ; outil d'instruction isolé, maintenu par deux développeurs ; schéma du parcours) ; annexe 1.1 (outil d'instruction de 2012, gestion électronique des documents, socle et poste de travail fournis par NOVELLAN, plan « Proches et engagés 2032 ») ; annexe 2.5 (RGPD, ISO/IEC 25012, DAMA-DMBOK).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Trois défauts de l'organisation des données, tirés de l'annexe 2.1, chacun avec sa conséquence (saisies multiples et ressaisie des PDF ; aucun identifiant commun ni source qui fasse foi ; un dossier sur quatre incohérent ; échanges non structurés avec les courtiers, l'assureur et les notaires ; outil d'instruction isolé) ; 0,5 pt par défaut</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Identifiant unique du dossier, attribué dès la demande et porté par tous les outils et les partenaires ; données de référence du dossier tenues en un seul point qui fait foi, les autres outils les recevant sans ressaisie</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Règles de cohérence et de qualité : contrôles à la saisie, contrôle automatique avant la mise en place du prêt, dimensions de la qualité (ISO/IEC 25012) suivies par un indicateur, propriétaire et intendant des données du dossier</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Circulation interne : saisie unique, alimentation automatique de l'outil d'instruction, de l'assureur et du socle, pièces rangées sous le numéro du dossier, état d'avancement partagé avec le conseiller, le client et le courtier</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Interopérabilité technique et syntaxique : rôle des API et des formats ouverts présenté et appliqué aux courtiers, à l'assureur et aux notaires (données structurées au lieu du PDF et du courriel)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Interopérabilité sémantique et organisationnelle : vocabulaire et listes de valeurs communs, conventions d'échange (qui transmet quoi, quand, avec quel délai, qui corrige), responsable et suivi des échanges, processus internes revus</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Trois défauts</strong> (1,5 pt, 0,5 par défaut appliqué avec sa conséquence) parmi :</p>
+<ol type="1">
+<li><strong>Des saisies multiples</strong> : les mêmes données (emprunteurs, projet, montant, durée, taux, garanties) sont saisies trois fois, quatre avec l'assurance emprunteur, par trois équipes différentes ; les 40 % de dossiers apportés par les courtiers (environ 3 600 par an) arrivent en PDF et sont ressaisis en plus. <em>Conséquence</em> : du temps perdu, des erreurs de saisie, un délai de six semaines quand d'autres banques répondent en trois.</li>
+<li><strong>Aucun identifiant commun ni source qui fasse foi</strong> : numéro de demande, numéro d'instruction, numéro d'adhésion, numéro de prêt et référence du courtier coexistent ; on retrouve un dossier par le nom de l'emprunteur. <em>Conséquence</em> : impossible de suivre un dossier de bout en bout, de rapprocher les outils ou de dire au client, au courtier et au notaire où il en est ; « personne ne sait laquelle fait foi » (M. FARANDEL).</li>
+<li><strong>Des données incohérentes</strong> : un dossier contrôlé sur quatre (50 sur 200) présente une différence de montant, de durée ou de garantie entre l'outil d'instruction et le socle, le plus souvent parce qu'une modification du plan de financement n'a été reportée que dans un outil. <em>Conséquence</em> : un prêt mis en place qui ne correspond pas à l'accord, une assurance ou une garantie erronée, une information fausse donnée au notaire ; l'exactitude et la cohérence des données ne sont pas assurées.</li>
+<li><strong>Des échanges non structurés avec l'extérieur</strong> : PDF des courtiers, extranet de l'assureur rempli à la main, environ 600 courriels de notaires par mois en texte libre. <em>Conséquence</em> : aucune interopérabilité, chaque échange passe par une personne.</li>
+<li><strong>Un outil d'instruction isolé</strong> : développé en 2012, maintenu par deux développeurs, il n'échange aucune donnée. <em>Conséquence</em> : un silo qui impose la ressaisie, et une dépendance à deux personnes.</li>
+</ol>
+<p><strong>Les notions</strong> (intégrées aux items 2 à 6) : la <strong>cohérence</strong> veut qu'une même donnée ait la même valeur dans tous les outils ; la <strong>qualité</strong> se mesure selon les caractéristiques d'ISO/IEC 25012 (exactitude, complétude, cohérence, actualité, accessibilité : annexe 2.5) ; la <strong>circulation</strong> veut qu'une donnée saisie une fois parvienne sans ressaisie à tous ceux qui en ont besoin ; l'<strong>interopérabilité</strong> est la capacité de systèmes différents à échanger des données et à les utiliser sans intervention manuelle ; elle se joue à quatre niveaux, <strong>technique</strong> (moyens d'échange), <strong>syntaxique</strong> (formats), <strong>sémantique</strong> (même sens des données) et <strong>organisationnel</strong> (processus, responsabilités, engagements) (F07 § 7).</p>
+<p><strong>L'organisation proposée</strong></p>
+<ul>
+<li><strong>Un identifiant unique et des données de référence</strong> (0,5 pt) : un <strong>numéro de dossier unique</strong> est attribué dès la première saisie, en agence ou à la réception de la demande d'un courtier ; tous les outils le portent (poste des conseillers, outil d'instruction, gestion électronique des documents, socle) et il est communiqué au client, au courtier, à l'assureur et au notaire ; la correspondance avec les anciens numéros est conservée. Les <strong>données de référence du dossier</strong> (emprunteurs, repérés par leur numéro de client du socle ; projet ; plan de financement ; montant, durée, taux ; garanties ; assurance ; étape du dossier) sont tenues <strong>en un seul point qui fait foi</strong> pendant l'instruction ; toute modification du plan de financement s'y fait, datée, et se diffuse aux autres outils, qui reçoivent les données sans les ressaisir. Après l'accord, le socle de NOVELLAN est alimenté à partir de ce point.</li>
+<li><strong>Des règles de cohérence et de qualité</strong> (0,5 pt) : des <strong>contrôles à la saisie</strong> (champs obligatoires, type de garantie choisi dans une liste fermée, montant égal au besoin du plan de financement) ; un <strong>contrôle automatique avant la mise en place du prêt</strong>, qui bloque toute différence de montant, de durée ou de garantie entre l'accord et le socle ; un <strong>indicateur de qualité</strong> suivi chaque mois, par exemple la part des dossiers sans aucune différence entre l'accord et le prêt mis en place (trois sur quatre aujourd'hui, cible : tous) ; des <strong>responsables</strong> : le directeur des crédits comme propriétaire des données du dossier (définitions, règles, qualité attendue) et un intendant au service des crédits, qui veille aux contrôles et aux corrections, rôles que décrit le DAMA-DMBOK (annexe 2.5 ; F07 § 8.1 à 8.3).</li>
+<li><strong>La circulation interne</strong> (0,5 pt) : saisie unique, au plus près de la source (le conseiller, ou les données transmises par le courtier) ; alimentation automatique de l'outil d'instruction, de la demande d'adhésion à l'assureur et du socle ; pièces justificatives rangées dans la gestion électronique des documents sous le numéro du dossier ; <strong>état d'avancement</strong> du dossier (étape, pièces manquantes, date prévue de l'accord et du versement des fonds) mis à jour automatiquement et visible par le conseiller, par le client dans l'application et par le courtier. Les appels « où en est mon dossier ? » diminuent et le délai se raccourcit.</li>
+<li><strong>L'interopérabilité technique et syntaxique : API et formats ouverts</strong> (0,5 pt) : une <strong>interface de programmation (API)</strong> est un point d'accès publié par une application, qui permet à une autre application de lui transmettre ou de lui demander des données de façon automatisée, selon un contrat stable (données échangées, versions, droits d'accès) ; un <strong>format ouvert</strong> a une spécification publique, utilisable sans dépendre d'un éditeur (XML, JSON, CSV), et porte des <strong>données structurées</strong>, lisibles par une machine, là où un PDF n'est lisible que par une personne (F07 § 7). Appliqué au cas :
+<ul>
+<li><em>courtiers</em> : ils transmettent les données de la demande dans un format structuré commun, par une API ou un dépôt de fichier, avec les pièces jointes et le numéro de dossier ; ils reçoivent par la même voie l'état d'avancement et la décision ; la ressaisie de 3 600 dossiers par an disparaît ;</li>
+<li><em>assureur</em> : la demande d'adhésion lui est transmise automatiquement et il renvoie sa décision et son numéro d'adhésion ; l'extranet n'est plus rempli à la main ;</li>
+<li><em>notaires</em> : un accès sécurisé à l'état des fonds d'un dossier (montant, date prévue du versement), ou un message structuré envoyé automatiquement à chaque étape, remplace les 600 courriels mensuels.</li>
+</ul></li>
+<li><strong>L'interopérabilité sémantique et organisationnelle</strong> (0,5 pt) : sans elle, la technique ne suffit pas. Sur le plan <strong>sémantique</strong>, les données échangées doivent avoir le même sens pour tous : définitions communes (montant du prêt, type de garantie, date de versement des fonds) et listes de valeurs partagées avec les courtiers et l'assureur. Sur le plan <strong>organisationnel</strong> : des <strong>conventions d'échange</strong> avec chaque catégorie de partenaires (données transmises, moment, délai de réponse, traitement d'une erreur, interlocuteur en cas d'incident) ; un <strong>responsable des échanges</strong> au service des crédits et un suivi des échanges en cours ; un point régulier avec les courtiers ; et, en interne, des processus revus : qui saisit, qui valide, qui modifie le plan de financement.</li>
+<li><strong>Les priorités et les conditions</strong> (non exigées par la question, valorisées dans les items 2 à 6) : 1) d'abord l'identifiant unique et le contrôle de cohérence avant la mise en place, qui réduisent vite le risque d'erreur ; 2) ensuite les échanges structurés avec les courtiers (40 % des dossiers) et l'assureur ; 3) enfin l'accès des notaires et l'état d'avancement pour les clients. Conditions : l'outil de 2012 doit être ouvert par des API ou remplacé, décision à prendre avec la DSI au vu de sa fragilité ; le socle de NOVELLAN doit accepter d'être alimenté automatiquement, demande à porter auprès du groupement (objectif 3 de « Proches et engagés 2032 ») ; les données des emprunteurs sont des données personnelles protégées par le RGPD (annexe 2.5) : on ne transmet à l'assureur et au notaire que les données nécessaires (minimisation), par des échanges sécurisés, et la protection des données est prise en compte dès la conception (F15 § 4). Résultats à mesurer : délai de réponse (six semaines, objectif trois), part des dossiers sans différence, courriels des notaires.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Point de référence du dossier situé dans un outil d'instruction rénové, dans un module de crédit proposé par NOVELLAN ou dans un « dossier de crédit de référence » distinct, si l'identifiant et les règles restent maîtrisés par la banque et si les autres outils ne ressaisissent plus.</li>
+<li>Plateforme d'échanges unique avec les partenaires, échange de données informatisé (EDI) ou portail des courtiers, s'ils sont reliés au numéro de dossier et à des données structurées.</li>
+<li>Défaut « dépendance à deux développeurs » ou « délai de six semaines » retenu comme l'un des trois défauts, s'il est relié à l'organisation des données.</li>
+<li>Signature électronique ou dépôt des pièces depuis l'application, cités en complément, sans remplacer l'organisation des données.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Interopérabilité réduite à la technique</em> (<code>ET-36</code>) — des API sans vocabulaire commun ni conventions d'échange laissent les divergences intactes.</li>
+<li><em>Modèle conceptuel ou relationnel construit</em> (<code>ET-23</code>, <code>JUR-T07</code>) — non demandé : l'organisation se décrit et se justifie.</li>
+<li><em>Solution réduite à un outil à acheter</em> (<code>JUR-S06</code>) — sans identifiant, sans règles de cohérence ni responsables.</li>
+<li><em>Référentiel de données maîtres évoqué sous son sigle sans le développer</em> (<code>ET-13</code>) — il se confond avec la gestion des terminaux mobiles.</li>
+<li><em>Détail technique des échanges</em> (formats de messages, sécurité des API) ou <em>analyse de la réglementation du crédit</em> — exclus par l'énoncé.</li>
+<li><em>Défauts cités sans conséquence ni chiffre de l'annexe</em> (<code>JUR-T03</code>, <code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>caractéristiques de la qualité : exactitude, complétude, cohérence, actualité, accessibilité</td>
+<td><code>iso_iec_25012</code> ; F07 § 8.3 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>référentiel de gestion des données ; rôles de propriétaire et d'intendant ; domaine de l'intégration et de l'interopérabilité</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.1 et 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>minimisation et sécurité des données transmises, protection dès la conception, en principe</td>
+<td><code>rgpd</code> ; F15 § 4 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Interopérabilité, niveaux, API, formats ouverts</td>
+<td>définitions</td>
+<td>F07 § 7</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--les-départs-de-clients-3-points">2.2 – Les départs de clients (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.b</code> « Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution », appliquée à l'analyse des départs de clients particuliers à partir de cinq sources ; le nettoyage traite trois défauts nommés par l'énoncé. Limites : aucun calcul statistique, aucun développement d'apprentissage automatique, aucun choix ni aucune manipulation d'outil ; RGPD en principe, sans fondement des traitements ni droits des personnes ; aucune donnée de santé ; l'audit du centre de relation client n'est pas en cause (dossier 3) : ses demandes ne sont qu'une source.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (clôtures de 4 % à 6 % des clients actifs ; cinq sources, leurs outils, leurs identifiants et leurs accès ; comptes joints comptés deux fois, environ un tiers des clôtures ; motif vide dans 60 % des clôtures ; trois définitions du client actif, de 230 000 à 280 000 clients ; rapport PDF d'une quarantaine de pages, sans nom de client, lu par une dizaine de directeurs ; souhait de Mme VARSOLIER ; motifs renseignés) ; annexe 1.1 (58 agences, socle, poste de travail et application fournis par NOVELLAN, outil de suivi des demandes loué en ligne, tableurs, objectif de proximité) ; annexe 2.5 (RGPD, ISO/IEC 25012).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Chaîne de traitement présentée comme une démarche (collecte, nettoyage, structuration, analyse, restitution) au service d'une décision : retenir les clients à temps</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Collecte : les cinq sources, l'identifiant de rapprochement (numéro de client du socle, correspondance pour le centre de relation client et les enquêtes), des extractions automatiques et régulières, finalité et minimisation (RGPD en principe)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Nettoyage traitant les trois défauts : un départ compté par client et non par compte ; motif obligatoire dans une liste fermée et historique marqué « inconnu » ; une seule définition du client actif, validée, documentée et appliquée à tout l'historique</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Structuration : données historisées dans un entrepôt (ou un magasin de données de la relation client), une ligne par client et par mois, axes d'analyse (agence, segment, ancienneté, motif, canal) ; règles documentées et journal des rejets</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Analyse et restitution : analyse descriptive puis exploratoire des signaux de départ, prudence (corrélation et causalité) ; tableau de bord par agence avec les clients à contacter, accès limité, actions suivies, accompagnement des directeurs</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La chaîne de traitement</strong> (0,5 pt) est une démarche, pas un outil : elle <strong>collecte</strong> les données utiles, les <strong>nettoie</strong>, les <strong>structure</strong> dans une base conçue pour l'analyse, les <strong>analyse</strong> et les <strong>restitue</strong> à ceux qui décident, puis suit les décisions (F08 § 1 ; jury 2025 : collecte, ETL, entrepôt, restitution). Ici, la décision est concrète : savoir combien de clients chaque agence perd, pourquoi, et lesquels appeler avant qu'ils partent (souhait de Mme VARSOLIER), pour « rester la banque de proximité » (objectif 1).</p>
+<p><strong>La collecte</strong> (0,5 pt) :</p>
+<ul>
+<li>Les cinq sources de l'annexe : clôtures (socle), contacts (poste des conseillers), connexions (application), demandes et réclamations (outil du centre de relation client), satisfaction (tableur).</li>
+<li>Un <strong>identifiant pivot</strong> : le numéro de client du socle. Le centre de relation client repère les clients par leur nom et leur date de naissance, les enquêtes par leur adresse électronique : il faut une table de correspondance, puis faire saisir le numéro de client à la source dans ces deux outils.</li>
+<li>Des <strong>extractions automatiques et régulières</strong> (mensuelles, hebdomadaires pour les signaux), à obtenir de NOVELLAN à la place des extractions à la demande ; l'export manuel du centre et le tableur des enquêtes sont remplacés par des transferts planifiés.</li>
+<li>Le <strong>RGPD</strong> en principe (annexe 2.5) : une finalité déterminée (prévenir les départs et améliorer le service), les seules données nécessaires (minimisation : pas de notes libres des conseillers si elles ne servent pas), une durée de conservation fixée, l'inscription du traitement au registre et l'avis du délégué à la protection des données (F15 § 2).</li>
+</ul>
+<p><strong>Le nettoyage des trois défauts</strong> (1 pt) :</p>
+<ol type="1">
+<li><strong>Les comptes joints</strong> : on compte des <strong>clients</strong> et non des comptes. Un départ est un client qui n'a plus aucun compte actif à la banque ; la clôture d'un compte joint, rattachée à ses deux titulaires par leur numéro de client, n'est un départ que pour le titulaire qui n'a plus d'autre compte ; la règle est écrite et appliquée à tout l'historique, sinon le taux reste surestimé (environ un tiers des clôtures concernent un compte joint).</li>
+<li><strong>Le motif absent</strong> : il se corrige <strong>à la source</strong>. À la clôture, le motif devient obligatoire et se choisit dans une <strong>liste fermée</strong> (déménagement, frais, offre d'une banque en ligne, crédit accordé ailleurs, insatisfaction du service, autre à préciser), saisie par le conseiller ou demandée au client. Pour l'historique, on complète ce qui peut l'être par rapprochement (demande de clôture ou réclamation enregistrée au centre de relation client, réponse à une enquête) et on marque le reste « inconnu », sans l'inventer ni supprimer les lignes. Un indicateur de complétude du motif est suivi (40 % aujourd'hui).</li>
+<li><strong>Le « client actif »</strong> : <strong>une seule définition</strong>, proposée par la directrice du marché des particuliers, qui en est propriétaire, validée par le comité de direction et <strong>documentée</strong> (définition, règle, source), puis appliquée par la direction du marché, le contrôle de gestion et NOVELLAN. Selon la définition, la base va de 230 000 à 280 000 clients : le taux de départ change avec elle. La série du rapport rapporte en outre des comptes clôturés à des clients actifs, et, avec la définition « au moins un mouvement par mois », un client qui délaisse son compte courant sort du dénominateur. Il faut donc <strong>recalculer 2026 à 2028 en clients, avec la définition unique retenue</strong>, avant de conclure que les départs passent de 4 % à 6 % : la hausse peut être en partie un effet de mesure (prudence d'interprétation).</li>
+</ol>
+<p><strong>La structuration</strong> (0,5 pt) : les données nettoyées sont chargées dans un <strong>entrepôt de données</strong> (ou un magasin de données consacré à la relation client), base orientée sujet, intégrée, historisée et non volatile (F07 § 1 et 6) : une ligne par client et par mois, avec ses produits, ses contacts, ses connexions, ses demandes, sa note de satisfaction, et, le cas échéant, son départ et son motif ; axes d'analyse : agence, conseiller, segment, ancienneté, canal utilisé. Les règles de nettoyage et les définitions sont documentées (métadonnées) ; les lignes rejetées sont tracées dans un journal des rejets ; le chargement est automatique.</p>
+<p><strong>L'analyse et la restitution</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>Analyse descriptive</strong> : départs nets par agence, par segment et par motif, et leur évolution, avec une définition stable ; <strong>analyse exploratoire</strong> : les signaux qui précèdent un départ dans les données disponibles (baisse des connexions, réclamation non résolue, note de satisfaction faible, absence de contact depuis longtemps, crédit immobilier pris ailleurs). Une <strong>analyse prédictive</strong> (score de risque de départ) pourra venir ensuite, interprétée et non construite par la direction, et toujours soumise au jugement du conseiller. Une corrélation n'est pas une causalité : un client qui se connecte moins n'est pas forcément sur le départ (F08 § 2 et 5).</li>
+<li><strong>Restitution</strong> : le PDF de quarante pages laisse la place à un <strong>tableau de bord par agence</strong>, mis à jour chaque mois, qui montre en une page les départs nets, leurs motifs et la tendance, avec la <strong>liste des clients qui présentent des signes de départ</strong>, visible par la seule agence du client (confidentialité). Les directeurs sont accompagnés (présentation en réunion d'agence, formation à la lecture) et les <strong>actions menées</strong> (appel, rendez-vous) et leur résultat sont enregistrées, ce qui permet de mesurer l'efficacité des actions et d'améliorer les signaux.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Lac de données proposé pour les commentaires des enquêtes et les notes, en complément de l'entrepôt et sous gouvernance.</li>
+<li>Foyer retenu comme unité de comptage à la place du client, si la règle est écrite et appliquée à tout l'historique.</li>
+<li>Autre définition du client actif (par exemple, détenir un compte courant avec au moins un mouvement par mois), si elle est unique, justifiée et documentée.</li>
+<li>Outils cités en exemple (tableur avancé, logiciel de visualisation), s'ils ne remplacent pas la démarche.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Chaîne réduite à un outil de visualisation</em> (<code>ET-05</code>, <code>JUR-D02</code>) — sans nettoyage, ni entrepôt, ni accompagnement des directeurs.</li>
+<li><em>Étape de nettoyage oubliée</em> (<code>JUR-D01</code>) — les trois défauts restent et le taux de départ reste faux.</li>
+<li><em>Lignes sans motif supprimées</em> ou <em>motifs inventés</em> — on marque « inconnu » et on corrige à la source.</li>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>) ; <em>hausse de 4 % à 6 % prise pour acquise</em> sans recalcul en clients avec une définition unique (<code>JUR-D06</code>).</li>
+<li><em>Modèle d'apprentissage automatique construit ou calcul statistique</em> — non demandés.</li>
+<li><em>Liste nominative diffusée à tous les directeurs</em>, ou collecte de données sans lien avec la finalité — contraire aux principes du RGPD (annexe 2.5).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne décisionnelle, entrepôt de données, méthodes d'analyse, corrélation et causalité</td>
+<td>définitions et méthode</td>
+<td>F08 § 1, 2, 4 et 5 ; F07 § 1 et 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>finalité, minimisation, conservation limitée, registre, délégué à la protection des données, en principe</td>
+<td><code>rgpd</code> ; F15 § 2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>complétude, cohérence, exactitude des données nettoyées</td>
+<td><code>iso_iec_25012</code> ; F07 § 8.3 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--le-patrimoine-de-données-descavelle-25-points">2.3 – Le patrimoine de données d'ESCAVELLE (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.f</code> « Notions de valeur, de patrimoine immatériel et de risque lié aux actifs numériques », appliquées aux données de cinquante ans de relation client, détenues en grande partie par le groupement, et à une proposition de mise en commun de données rendues anonymes. Limites : aucun traitement comptable, aucune valorisation financière des données ; aucune analyse juridique du partage des données ni de l'anonymisation ; aucune souveraineté de l'hébergement à apprécier ; aucune mesure technique de sécurité détaillée (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (données depuis 1978 ; reprise de 2000 à 2015 par NOVELLAN ; aucun accès direct, 40 extractions en 2027, quatre semaines, 200 k€ ; archives de 1978 à 1999 sur cartouches illisibles, lecteur en panne depuis 2026 ; plus de 2 000 tableurs de données de clients ; fuite chez une banque voisine ; observatoire proposé par NOVELLAN, agrégation par commune, au moins dix commerces par case, résultats conservés par NOVELLAN, environ 1 M€ par an pour les cinq banques ; positions des administrateurs) ; annexe 1.1 (produit net bancaire de 190 M€, 140 000 sociétaires, valeurs coopératives, objectif 3 du plan) ; annexe 2.5 (RGPD, anonymisation, DAMA-DMBOK).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Patrimoine de données défini (actif immatériel) ; valeur d'usage appréciée : connaissance des clients, crédit, départs, proximité ; une valeur amoindrie par l'accès lent et payant et l'absence d'inventaire</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Valeur d'échange appréciée de façon critique à partir de l'observatoire : recettes modestes, intérêt pour le territoire, conditions (anonymisation effective, maîtrise des résultats, confiance des sociétaires)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Quatre risques appliqués aux faits : perte, fuite, obsolescence, dépendance</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Trois mesures de protection appliquées au cas (inventaire et responsables, accès et copie de ses données obtenus du groupement, sauvetage et tri des archives, réduction des copies, conditions mises à l'observatoire)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Le patrimoine de données et sa valeur d'usage</strong> (0,5 pt) : le <strong>patrimoine de données</strong> est l'ensemble des données qu'une organisation détient et exploite, considérées comme un <strong>actif immatériel</strong> : elles ont une valeur, un coût d'entretien et des risques, et doivent être inventoriées, classées, protégées et gouvernées (F07 § 8.6 ; programme 2.3, sans traitement comptable). La <strong>valeur d'usage</strong> est celle que la banque tire de l'exploitation de ses données pour ses propres décisions et services. Pour ESCAVELLE, elle est élevée : cinquante ans d'historique des comptes, des crédits et des contacts permettent de connaître les clients et leurs projets, d'instruire un crédit, de repérer les départs (question 2.2), de conseiller au bon moment ; c'est un avantage de la banque de proximité face aux banques en ligne (objectif 1). Mais cette valeur est <strong>amoindrie</strong> : la banque n'a pas d'accès direct à ses données, chaque extraction prend quatre semaines et coûte en moyenne 5 k€ (200 k€ pour 40 extractions), et faute d'inventaire elle ne sait pas exactement ce qu'elle possède.</p>
+<p><strong>La valeur d'échange</strong> (0,5 pt) est ce que des tiers seraient prêts à payer pour les données ou pour un service qui en est tiré. L'observatoire en donne la mesure : environ 1 M€ par an <strong>pour les cinq banques réunies</strong>, soit moins de 1 % du produit net bancaire d'ESCAVELLE même si elle en recevait la totalité. La valeur d'échange est donc modeste, et elle a une contrepartie (F07 § 8.6, monétisation abordée de façon critique) :</p>
+<ul>
+<li>un <strong>intérêt réel pour le territoire</strong>, conforme à la vocation coopérative (position de l'administratrice) ;</li>
+<li>des <strong>conditions</strong> : des données <strong>rendues anonymes de façon effective</strong> : une agrégation par commune avec au moins dix commerces par case est un bon principe, mais elle ne suffit pas, car un commerce dominant peut faire l'essentiel des montants d'une case, et le seuil ne couvre ni les ouvertures et fermetures de comptes professionnels ni les dépôts des entreprises, qui, dans une petite commune, peuvent ne concerner qu'une ou deux entreprises reconnaissables ; des données seulement pseudonymisées resteraient des données personnelles (annexe 2.5) ; la <strong>maîtrise des résultats</strong>, que NOVELLAN conserverait, ce qui accroîtrait la dépendance ; la <strong>confiance des sociétaires</strong>, qui peuvent voir dans la vente de « leurs affaires » une rupture avec les valeurs coopératives (position de l'administrateur) ;</li>
+<li>une <strong>recommandation</strong> possible : ne pas trancher avant d'avoir inventorié et protégé le patrimoine (position de la présidente) ; envisager ensuite l'observatoire si l'anonymisation est vérifiée, si les cinq banques gardent la maîtrise des résultats, si le délégué à la protection des données est consulté et si les sociétaires sont informés.</li>
+</ul>
+<p><strong>Les quatre risques</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>Perte</strong> : les archives de 1978 à 1999 ne peuvent plus être lues depuis la panne du dernier lecteur, en 2026 ; si les cartouches se dégradent, plus de vingt ans d'historique disparaissent.</li>
+<li><strong>Fuite</strong> : plus de 2 000 tableurs de données de clients, tirés d'extractions et conservés sur les postes et les espaces partagés, reproduisent exactement la situation de la banque voisine (un fichier d'extraction oublié, 60 000 clients exposés) ; les données d'une banque sont des données personnelles et financières, et la confiance des sociétaires en dépend.</li>
+<li><strong>Obsolescence</strong> : un format que plus aucun logiciel ne lit ; des tableurs qui vieillissent sans mise à jour ; un outil d'instruction de 2012 maintenu par deux personnes.</li>
+<li><strong>Dépendance</strong> : les données des comptes, des paiements et des crédits sont détenues par NOVELLAN, sans accès direct, avec une extraction lente et facturée ; la proposition d'observatoire, dont NOVELLAN conserverait les résultats, accentuerait cette dépendance, à rebours de l'objectif 3 (« reprendre la maîtrise » du SI face au groupement).</li>
+</ul>
+<p><strong>Trois mesures pour protéger le patrimoine</strong> (1 pt) parmi :</p>
+<ol type="1">
+<li><strong>Inventorier, classer et confier</strong> : établir un inventaire (catalogue) des données, à partir du registre des traitements : sources, contenu, sensibilité, criticité, durée de conservation, propriétaire dans chaque direction métier ; organiser la gouvernance des données selon le DAMA-DMBOK (propriétaires, intendants, éventuellement un responsable des données) (annexe 2.5 ; F07 § 8.1 et 8.2 ; F15 § 2).</li>
+<li><strong>Reprendre l'accès à ses données détenues par NOVELLAN</strong> : obtenir, au conseil du groupement dont la banque est membre fondateur, un accès direct ou une copie régulière et automatique de ses données dans un format ouvert et documenté, alimentant l'entrepôt de la banque (question 2.2), et des conditions de restitution complète si elle quittait le groupement (F07 § 8.5) ; l'extraction cesse d'être lente et payante à chaque demande.</li>
+<li><strong>Sauver puis trier les archives</strong> : faire relire les cartouches tant qu'elles sont lisibles (par un spécialiste de la reprise de données), convertir leur contenu dans un format ouvert et pérenne, puis décider pour chaque catégorie de données ce qui doit être conservé et ce qui doit être détruit, une donnée personnelle n'étant conservée que le temps nécessaire (RGPD, annexe 2.5 ; cycle de vie : F07 § 8.4).</li>
+<li><strong>Réduire les copies et contrôler les accès</strong> : supprimer les tableurs d'extraction qui ne servent plus, remplacer les extractions par un accès contrôlé à l'entrepôt, limiter les droits aux personnes qui en ont besoin et tracer les accès, sensibiliser les salariés à partir de l'exemple de la banque voisine.</li>
+<li><strong>Conditionner l'observatoire</strong> : anonymisation vérifiée, maîtrise des résultats par les cinq banques, consultation du délégué à la protection des données, information des sociétaires.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Observatoire accepté avec conditions, ou refusé, si la décision est argumentée par la valeur, les risques et les valeurs coopératives.</li>
+<li>Responsable des données de la banque (Chief Data Officer) proposé pour porter l'inventaire et la gouvernance, si le rôle est défini.</li>
+<li>Valeur d'usage illustrée par d'autres usages tirés des annexes (pilotage, crédit, conseil).</li>
+<li>Mesure de sécurité organisationnelle (sauvegardes des données propres de la banque, classification des documents), si elle est appliquée aux faits.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Données chiffrées comme un actif au bilan</em> ou <em>valeur financière estimée</em> — aucun traitement comptable ni aucune valorisation financière ne sont demandés.</li>
+<li><em>Monétisation présentée sans regard critique</em> — 1 M€ par an présenté comme une recette importante, sans les risques ni la dépendance.</li>
+<li><em>Pseudonymisation présentée comme une anonymisation</em> — des données pseudonymisées restent des données personnelles (annexe 2.5).</li>
+<li><em>Risques énumérés sans les faits de l'annexe</em> (<code>JUR-T01</code>) — la perte, la fuite, l'obsolescence et la dépendance ont chacune un fait précis.</li>
+<li><em>Analyse juridique du partage des données ou de l'anonymisation</em> — exclue par l'énoncé.</li>
+<li><em>Mesures purement techniques</em> sans inventaire ni responsables — la protection du patrimoine passe d'abord par sa gouvernance.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Donnée comme actif, valeur d'usage, valeur d'échange, monétisation critique</td>
+<td>définitions</td>
+<td>F07 § 8.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Autorité de contrôle française, « L'anonymisation de données personnelles », 19/05/2020</td>
+<td>anonymisation irréversible ; données pseudonymisées = données personnelles</td>
+<td><code>cnil_anonymisation_2020</code> ; F07 § 8.6 ; annexe 2.5</td>
+<td>publié</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>conservation limitée, sécurité, registre, délégué à la protection des données, en principe</td>
+<td><code>rgpd</code> ; F15 § 2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>gouvernance des données, rôles</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Cycle de vie, dépendance et réversibilité</td>
+<td>notions</td>
+<td>F07 § 8.4 et 8.5</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--le-pilotage-de-la-performance-du-canal-numérique-25-points">2.4 – Le pilotage de la performance du canal numérique (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.a</code> « Mettre en œuvre des dispositifs de pilotage de la performance SI, en intégrant une analyse fine des coûts, des indicateurs et des leviers d'optimisation via des tableaux de bord », appliqué au canal numérique d'une banque dont les deux tiers des dépenses du SI sont facturés par un groupement. Limites : aucune analyse d'écarts, aucun coût complet d'un produit bancaire (UE 3), aucune refacturation interne, aucun calcul actualisé, aucune règle comptable ; les niveaux de service et la relation contractuelle avec NOVELLAN ne sont pas en cause (dossier 1) ; la disponibilité se lit sans analyse d'incident (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (dépenses de 38 M€ par nature, dont 24 M€ facturés par NOVELLAN ; indicateurs de 2026 et 2027 ; ratio de 20 % contre un repère fictif de 15 % ; clé fixée par le groupement, facture de la banque en ligne indépendante de l'usage ; un dixième en projets ; tableau de bord limité aux factures ; abandons à l'étape des pièces ; gains non mesurés ; positions) ; annexe 1.1 (produit net bancaire de 190 M€, 65 % des clients particuliers actifs sur l'application, 80 % des opérations en ligne, fréquentation des agences en baisse de 30 %, centre de relation client de 60 conseillers, objectifs du plan) ; annexe 2.2 (offre d'une banque en ligne, 20 % des motifs de départ renseignés).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Trois constats sur les coûts et les indicateurs (ratio à interpréter avec prudence et structure peu pilotable ; un canal de consultation plus que de souscription ; une qualité de service qui se dégrade et reporte des coûts sur le centre de relation client ; un tableau de bord limité aux factures)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Trois leviers d'optimisation appliqués (réduire les abandons à l'étape des pièces ; réduire les appels liés à l'application ; rendre la facture de NOVELLAN lisible par service et par usage ; rationaliser les outils loués ; mesurer les gains), coupe uniforme écartée</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Tableau de bord défini et trois indicateurs complets (formule, source, fréquence, cible, axe), un par dimension : coût, performance, qualité de service ; 0,5 pt par indicateur complet et relié à un fait de l'annexe</td>
+<td>1,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Trois constats</strong> (0,5 pt) parmi :</p>
+<ol type="1">
+<li><strong>Un ratio à interpréter, une structure peu pilotable</strong> : les dépenses du SI représentent 20 % du produit net bancaire, contre un repère fictif de 15 % (F09 § 2 et 7). Un ratio se lit avec prudence : il dépend du périmètre compté, de la taille et du modèle (un réseau de 58 agences et un canal numérique à la fois) ; un niveau élevé n'est pas mauvais en soi s'il produit des résultats. Plus préoccupante est la <strong>structure</strong> : près des deux tiers des dépenses (24 M€ sur 38) sont facturés par NOVELLAN selon une clé fixée par le groupement, la facture de la banque en ligne ne dépend pas de son usage, et un dixième seulement des dépenses va aux projets : la banque pilote mal l'essentiel de ses coûts et finance surtout le fonctionnement de l'existant.</li>
+<li><strong>Un canal de consultation plus que de souscription</strong> : 80 % des opérations courantes sont faites en ligne, mais 12 % seulement des souscriptions de produits simples ; 65 % des parcours de souscription sont abandonnés (60 % en 2026), la moitié à l'étape des pièces justificatives. L'objectif de « parcours numériques complets » n'est pas atteint, et un client qui abandonne appelle ou part (20 % des motifs de départ renseignés citent l'offre d'une banque en ligne, annexe 2.2).</li>
+<li><strong>Une qualité de service qui se dégrade et reporte des coûts ailleurs</strong> : les appels au centre de relation client à propos de l'application passent de 6 000 à 8 000 par mois (un tiers de plus), la note de l'application de 3,9 à 3,5, la disponibilité de 99,7 % à 99,5 % : le canal numérique crée des coûts cachés au centre de relation client et dans les agences.</li>
+<li><strong>Un pilotage par les factures</strong> : le tableau de bord actuel suit les factures de NOVELLAN ligne par ligne, sans indicateur d'usage, de qualité ni de résultat ; les indicateurs sont dispersés et les gains (temps de conseiller libéré, baisse de la fréquentation) ne sont pas mesurés. D'où l'aveu de Mme ORSEMBAUT : on ne sait dire ni ce que coûte un parcours, ni ce qu'il rapporte.</li>
+</ol>
+<p><strong>Trois leviers d'optimisation</strong> (0,5 pt) parmi, en écartant la coupe uniforme de cinq points que suggère M. CORLÉVAN, qui contredirait l'objectif de parcours numériques complets :</p>
+<ol type="1">
+<li><strong>Réduire les abandons de parcours</strong> : simplifier l'étape des pièces justificatives (dépôt depuis le téléphone, réutilisation des pièces déjà détenues dans la gestion électronique des documents, reprise du parcours par un conseiller) ; comme la facture de la banque en ligne ne dépend pas de l'usage, chaque souscription menée en ligne fait baisser son coût unitaire.</li>
+<li><strong>Réduire les appels liés à l'application</strong> : analyser leurs motifs dans l'outil du centre de relation client, corriger les irritants les plus fréquents, ajouter une aide dans l'application et porter auprès de NOVELLAN des demandes d'évolution priorisées par ces données ; le temps des 60 conseillers du centre est libéré pour le conseil.</li>
+<li><strong>Rendre la facture de NOVELLAN lisible et pilotable</strong> : obtenir du groupement une décomposition de la facture par service, avec des indicateurs d'usage, pour rapprocher chaque coût de ce qu'il produit et défendre au conseil de NOVELLAN les projets qui servent le plan.</li>
+<li><strong>Rationaliser les dépenses propres à la banque</strong> : outils loués en ligne (3 M€) en double, tableurs, maintenance de l'outil de 2012, pour réorienter une part du fonctionnement vers les projets.</li>
+<li><strong>Mesurer les gains du canal</strong> : temps de conseiller libéré, souscriptions en ligne, pour que le ratio se lise au regard de ce qu'il rapporte.</li>
+</ol>
+<p><strong>Le tableau de bord</strong> (1,5 pt) : un <strong>tableau de bord</strong> réunit un petit nombre d'indicateurs reliés aux objectifs, chacun défini par sa formule, sa source, sa fréquence, sa cible et son axe, pour décider et non pour décrire ; celui du canal numérique, inspiré du tableau de bord équilibré adapté au SI, met en regard les coûts, la performance et la qualité de service (F09 § 4 ; F08 § 3). Trois indicateurs (0,5 pt chacun) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Coût de la banque en ligne par client actif en ligne</strong> (coût)</td>
+<td>facture annuelle de NOVELLAN pour la banque en ligne et l'application / nombre moyen de clients particuliers actifs sur l'application chaque mois (définition unique du client actif, question 2.2)</td>
+<td>factures de NOVELLAN (direction financière) ; statistiques de l'application</td>
+<td>trimestrielle, en cumul annuel</td>
+<td>en baisse chaque année : baisse d'au moins 10 % d'ici fin 2030 par rapport à la mesure de 2028, à facture constante, par la hausse de l'usage</td>
+<td>financier</td>
+</tr>
+<tr class="even">
+<td><strong>Taux d'abandon des parcours de souscription en ligne</strong> (performance)</td>
+<td>parcours de souscription commencés et non terminés / parcours commencés × 100, détaillé par étape du parcours</td>
+<td>statistiques des parcours de l'application (NOVELLAN)</td>
+<td>mensuelle</td>
+<td>au plus 45 % fin 2029 (65 % en 2027), en commençant par l'étape des pièces justificatives</td>
+<td>processus</td>
+</tr>
+<tr class="odd">
+<td><strong>Appels liés à l'application pour 1 000 clients actifs en ligne</strong> (qualité de service)</td>
+<td>appels reçus par le centre de relation client classés « application » / nombre de clients particuliers actifs sur l'application × 1 000</td>
+<td>outil de suivi des demandes du centre de relation client (catégorie « application » à fiabiliser) ; statistiques de l'application</td>
+<td>mensuelle</td>
+<td>baisse d'un quart d'ici fin 2029 par rapport à 2027 (8 000 appels par mois), soit un retour au niveau de 2026 (6 000) à usage constant</td>
+<td>client</td>
+</tr>
+</tbody>
+</table>
+<p>Ces trois indicateurs se lisent ensemble : un coût par client en baisse n'est un progrès que si les abandons et les appels baissent aussi. Le tableau de bord est présenté chaque trimestre au comité de direction, avec un responsable par indicateur (direction financière, direction du marché des particuliers, responsable du centre de relation client), un seuil d'alerte et l'action prévue en cas d'écart à la cible ; il complète le suivi des factures sans le remplacer.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Part des souscriptions de produits simples faites entièrement en ligne (12 % en 2027) comme indicateur de performance, avec une cible justifiée.</li>
+<li>Note de l'application (au moins 4 sur 5) ou disponibilité de la banque en ligne (au moins 99,7 %) comme indicateur de qualité de service, s'il porte ses cinq champs.</li>
+<li>Ratio des dépenses du SI rapportées au produit net bancaire comme indicateur de coût, s'il est accompagné d'un indicateur rapporté à l'usage ou au résultat.</li>
+<li>Axe « client » pour le taux d'abandon, ou axe « processus » pour les appels, s'il est justifié.</li>
+<li>Indicateur ESG intégré en complément (par exemple, part des clients accompagnés dans l'usage de l'application), s'il est relié au plan.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Indicateurs génériques, sans cible ni source</em> (<code>ET-18</code>, <code>JUR-A02</code>) — « satisfaction » ou « performance du site » sans formule.</li>
+<li><em>Pilotage réduit au ratio et à une coupe uniforme</em> (<code>JUR-T03</code>) — le ratio se lit avec prudence et se rapproche de ce que le canal produit.</li>
+<li><em>Repère sectoriel lu comme une norme</em> — il est fictif et dépend du périmètre (F09 § 7).</li>
+<li><em>Tableau de bord limité aux coûts ou aux indicateurs techniques</em> (<code>ET-18</code>) — il doit équilibrer coûts, performance et qualité de service.</li>
+<li><em>Analyse d'écarts, coût complet d'un produit bancaire ou calcul actualisé</em> — exclus par l'énoncé.</li>
+<li><em>Niveaux de service contractuels de NOVELLAN discutés</em> — objet du dossier 1, hors de la question.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contrôle de gestion appliqué aux SI : structure des dépenses, fonctionnement et projets, ratio de cadrage, benchmark fictif</td>
+<td>méthode</td>
+<td>F09 § 2 et 7</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Tableau de bord SI, tableau de bord équilibré, indicateur à cinq champs</td>
+<td>définitions et méthode</td>
+<td>F09 § 4 ; F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

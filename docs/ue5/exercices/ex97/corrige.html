@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Aligner et gouverner le système d'information de la banque : ESCAVELLE : perspectives d'alignement du modèle SAM, maturité de la gouvernance du SI sur une grille fournie, architecture du poste des conseillers et assistant d'IA générative, gouvernance de la relation avec le groupement informatique, contrôle du plan qualité du projet d'ouverture de compte à distance, stratégie de gestion des connaissances des conseillers</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Aligner et gouverner le système d'information de la banque</h1><p class="cas">ESCAVELLE : perspectives d'alignement du modèle SAM, maturité de la gouvernance du SI sur une grille fournie, architecture du poste des conseillers et assistant d'IA générative, gouvernance de la relation avec le groupement informatique, contrôle du plan qualité du projet d'ouverture de compte à distance, stratégie de gestion des connaissances des conseillers</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 alignement stratégique (§ 1, alignement et SAM ; § 5, maturité numérique ; § 8, pièges), F02 gouvernance et référentiels (§ 1, norme, référentiel et solution ; § 2, gouvernance et management ; § 3, COBIT 2019 ; § 6, comitologie), F03 architecture et urbanisation (§ 1, urbanisation ; § 3, interopérabilité et API ; § 6, architecture cible), F13 intelligence artificielle (§ 1, typologie ; § 2, effets sur les métiers ; § 3, risques ; § 4, gouvernance de l'IA ; § 5, AI Act), F04 ESN et contrats (§ 3, niveaux de service ; § 4, clauses d'audit et de réversibilité ; § 5, gouvernance de la relation ; § 6, risques de la relation), F05 projets et changement (§ 1, acteurs ; § 6, qualité et recette), F06 connaissances (§ 1, connaissances tacites et explicites et modèle SECI ; § 2, dispositif, gouvernance et appropriation), F09 performance du SI (indicateurs à cinq champs), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés les 25 et 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 L'alignement stratégique du système d'information</td>
+<td><code>1.1.b</code> Principes d'alignement stratégique SI/métier (modèle SAM, chaîne de valeur, etc.)</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>1.2 La maturité de la gouvernance du système d'information</td>
+<td><code>1.2.d</code> Méthodologies d'évaluation de la maturité numérique (CMMI, COBIT, etc.)</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>1.3 Le poste de travail des conseillers</td>
+<td><code>1.3.a</code> Concevoir, cartographier et évaluer l'architecture des systèmes d'information dans une logique d'urbanisation cohérente, en intégrant les technologies émergentes</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>1.4 La gouvernance de la relation avec NOVELLAN</td>
+<td><code>1.4.e</code> Gouvernance de la relation client-prestataire (pilotage de la prestation, indicateurs de suivi, clauses d'audit)</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>1.5 Le contrôle du plan qualité du projet « Devenir client en ligne »</td>
+<td><code>1.5.f</code> Mise en œuvre et contrôle du plan qualité</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>1.6 La gestion des connaissances des conseillers</td>
+<td><code>1.6.a</code> Mettre en œuvre une stratégie de gestion des connaissances soutenue par les systèmes d'information, en assurant son pilotage, sa gouvernance et son appropriation organisationnelle</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Aligner et gouverner le système d'information de la banque</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (alignement stratégique et SAM, démarche de maturité, urbanisation, gestion des connaissances) environ 3 points (items 1.1 a-1, 1.2 a-1 et la part de définition des items 1.3 a-1 et 1.6 a-1) ; analyse des annexes et recommandations environ 11 points, soit près de 80 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<p>Aucun droit bancaire, aucun droit des sociétés ni des coopératives n'est attendu : la qualité de banque coopérative, les sociétaires, le conseil d'administration, le groupement d'intérêt économique et sa convention de services sont des faits donnés par l'énoncé, qui ne s'analysent pas juridiquement. Aucune analyse stratégique générale de la banque, aucun chiffrage, aucune règle comptable ni prudentielle et aucune procédure de choix d'un prestataire ne sont demandés.</p>
+<hr />
+<h3 id="11--lalignement-stratégique-du-système-dinformation-35-points">1.1 – L'alignement stratégique du système d'information (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.b</code> « Principes d'alignement stratégique SI/métier (modèle SAM, chaîne de valeur, etc.) ». Limite : « Ne pas confondre alignement stratégique et simple adéquation technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (extraits du plan, note du directeur général, témoignages), 1.1 (NOVELLAN, système d'information, plan « Proches et engagés 2032 ») et 1.8 (alignement stratégique et modèle SAM).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Alignement stratégique défini (cohérence permanente et réciproque, pas seulement technique) ; SAM présenté : deux axes, quatre domaines, quatre perspectives d'alignement avec le chemin de chacune (1 pt si axes, domaines et perspectives sont présentés ; 0,5 si les perspectives manquent)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Perspective suivie de fait caractérisée et étayée par l'annexe 1.2 : niveau de service, à partir d'une stratégie des technologies de l'information arrêtée au conseil de NOVELLAN, l'organisation de la banque s'adaptant aux outils communs</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Perspective appelée par « Proches et engagés 2032 » caractérisée et justifiée : transformation technologique (exécution de la stratégie acceptée si elle est argumentée)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Trois conséquences sur les choix du système d'information, chacune appuyée sur un fait des annexes</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-5</td>
+<td>Trois leviers pour rétablir l'alignement, précis et applicables au cas (1 pt pour trois leviers, 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Le modèle d'alignement stratégique (SAM) et ses perspectives</em> (1 pt)</p>
+<p>L'<strong>alignement stratégique</strong> est la mise en cohérence, permanente et réciproque, de la stratégie de l'organisation et de celle de son système d'information : il se refait à chaque changement de stratégie et il est organisationnel autant que technique (annexe 1.8 ; F01 § 1). Le <strong>modèle SAM</strong> de Henderson et Venkatraman (1993) le lit selon <strong>deux axes</strong> : l'<strong>ajustement stratégique</strong>, entre les choix tournés vers l'extérieur (positionnement sur le marché, offre) et l'organisation interne qui les met en œuvre ; l'<strong>intégration fonctionnelle</strong>, entre le domaine du métier et celui des technologies de l'information. Leur croisement donne <strong>quatre domaines</strong> : la stratégie de l'entreprise, la stratégie des technologies de l'information, l'organisation et les processus métier, l'infrastructure et les processus du système d'information.</p>
+<p>Les manuels en tirent <strong>quatre perspectives d'alignement</strong>, chacune enchaînant trois domaines (intitulés usuels, F01 § 1) :</p>
+<ul>
+<li><strong>exécution de la stratégie</strong> : la stratégie de l'entreprise façonne l'organisation, qui détermine l'infrastructure du système d'information ; le système d'information suit ;</li>
+<li><strong>transformation technologique</strong> : la stratégie de l'entreprise inspire une stratégie des technologies de l'information, qui détermine l'infrastructure du système d'information ;</li>
+<li><strong>potentiel concurrentiel</strong> : la stratégie des technologies de l'information ouvre une stratégie d'entreprise nouvelle, que l'organisation met en œuvre ;</li>
+<li><strong>niveau de service</strong> : la stratégie des technologies de l'information détermine l'infrastructure du système d'information, à laquelle l'organisation s'ajuste ; la fonction informatique se comporte en fournisseur de services.</li>
+</ul>
+<p><em>La perspective suivie de fait : un niveau de service dont la stratégie est fixée hors de la banque</em> (0,5 pt)</p>
+<p>Le chemin réel part de la <strong>stratégie des technologies de l'information de NOVELLAN</strong> : la feuille de route est votée chaque année par le conseil du groupement, où ESCAVELLE n'a qu'une voix sur cinq ; elle détermine une <strong>infrastructure et des processus du système d'information communs</strong> (application mobile et poste de travail identiques pour les cinq banques, « seuls le logo et les couleurs changent ») ; l'<strong>organisation de la banque s'y ajuste</strong> : l'option « agence en ligne » est activée « puisqu'elle était développée », sans débat, et les directeurs d'agence « s'adaptent aux écrans ». C'est la perspective du <strong>niveau de service</strong>, avec une particularité qui la rend déséquilibrée : son point de départ est une stratégie arrêtée <strong>hors de la banque</strong>, à la majorité, et la stratégie d'ESCAVELLE n'entre dans aucun maillon du chemin. La DSI, absorbée à 80 % par l'exploitation, n'a ni stratégie du système d'information écrite ni personne pour traduire la stratégie de la banque en demandes au groupement.</p>
+<p><em>La perspective appelée par « Proches et engagés 2032 » : la transformation technologique</em> (0,5 pt)</p>
+<p>Le plan part de la <strong>stratégie de l'entreprise</strong> (rester la banque de proximité : prendre rendez-vous avec <strong>son</strong> conseiller, voir toute la relation du client en agence, des parcours numériques complets) et demande de « reprendre la maîtrise » du système d'information (objectif 3). Il appelle donc une <strong>stratégie des technologies de l'information propre à ESCAVELLE</strong>, déduite de cette stratégie d'entreprise, qui décide de ce qui reste mutualisé dans NOVELLAN et de ce que la banque construit ou exige pour se distinguer, puis qui oriente l'<strong>infrastructure et les processus du système d'information</strong> (couche d'API, fonctions de rendez-vous et de vue du client) : c'est la perspective de la <strong>transformation technologique</strong>. La mutualisation n'est pas remise en cause (« sans renoncer à ce que la mutualisation nous apporte ») : elle devient un moyen choisi, et non plus le point de départ.</p>
+<p><em>Trois conséquences sur les choix du système d'information</em> (0,5 pt)</p>
+<ol type="1">
+<li><strong>Un système d'information qui ne sert pas la différence de la banque</strong> : les fonctions de la proximité sont repoussées (3 évolutions inscrites sur 12 demandées, soit une sur quatre ; prise de rendez-vous avec son conseiller repoussée trois années de suite ; vision complète du client jugée « non prioritaire » par des banques qui ferment des agences) ; l'application est celle des quatre autres banques : « qu'est-ce qui nous distingue ? » (la présidente).</li>
+<li><strong>Une organisation qui se plie aux outils</strong> : l'option « agence en ligne » oriente le client vers le premier conseiller disponible, à l'opposé de la relation avec « son » conseiller ; chaque changement du poste modifie la façon de recevoir les clients. Les processus de la relation client sont dictés par l'outil commun au lieu d'être conçus à partir de la stratégie.</li>
+<li><strong>Des choix faits au cas par cas, sans cap</strong> : faute de stratégie du système d'information propre, les demandes sont défendues « une par une » au conseil de NOVELLAN ; la DSI, occupée par l'exploitation de ses outils propres et le contrôle des factures, ne pèse ni sur la feuille de route commune ni sur l'architecture de la banque, où les outils et les tableurs s'empilent en marge du socle (onze applications pour un rendez-vous, annexe 1.4).</li>
+</ol>
+<p><em>Trois leviers pour rétablir l'alignement</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Levier</th>
+<th>Contenu</th>
+<th>Domaine du SAM et objectif servis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Formuler une stratégie du système d'information d'ESCAVELLE</strong></td>
+<td>le comité de direction, sur votre proposition, traduit « Proches et engagés 2032 » en orientations du système d'information : ce qui reste mutualisé (tenue des comptes, paiements, application mobile de base), ce qui fait la différence de la banque (relation avec son conseiller, rendez-vous, vue complète du client, parcours complets), ce qu'il faut obtenir de NOVELLAN ; validée par le conseil d'administration et révisée chaque année</td>
+<td>stratégie des technologies de l'information ; objectifs 1 et 3</td>
+</tr>
+<tr class="even">
+<td><strong>2. Peser dans la gouvernance de NOVELLAN</strong></td>
+<td>la banque est représentée au conseil du groupement par la direction générale ou par vous, avec un mandat issu de cette stratégie ; ses demandes sont regroupées et justifiées par leur valeur pour les clients ; elle recherche l'appui des autres membres qui gardent un réseau d'agences et propose que les fonctions non retenues par la majorité deviennent des options activables par chaque banque</td>
+<td>lien entre la stratégie de l'entreprise et la stratégie des technologies de l'information ; objectif 3</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Construire une couche propre au-dessus du socle commun</strong></td>
+<td>comme le suggère le directeur de NOVELLAN, la banque développe sa différence « au-dessus du socle » : couche d'API, prise de rendez-vous avec son conseiller, vue complète du client (question 1.3) ; elle revoit l'option « agence en ligne » pour orienter d'abord le client vers son conseiller ; la DSI est repositionnée vers l'architecture et le pilotage du groupement, en allégeant l'exploitation de ses outils propres</td>
+<td>infrastructure et processus du système d'information, organisation ; objectif 1</td>
+</tr>
+</tbody>
+</table>
+<p>Ces leviers rétablissent le chemin de la transformation technologique : la stratégie de la banque fixe la stratégie de son système d'information, qui oriente ce qu'elle demande au groupement et ce qu'elle construit elle-même. Ils répondent à la demande du directeur général : « que le système d'information serve notre stratégie, et non l'inverse ».</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Perspective visée : <strong>exécution de la stratégie</strong> (la stratégie de proximité façonne d'abord les processus de la relation client, rendez-vous et rattachement à un conseiller, que le système d'information sert ensuite), ou combinaison des deux perspectives, si le choix est justifié par le plan.</li>
+<li>Perspective de fait qualifiée de « potentiel concurrentiel subi » (la technologie de NOVELLAN impose l'option « agence en ligne » à l'organisation), si l'analyse montre que la stratégie de la banque n'est pas le point de départ ; la réponse attendue reste le niveau de service.</li>
+<li>Leviers formulés autrement (comité stratégique du système d'information propre à la banque, nouvelle fonction chargée de la relation avec NOVELLAN, refonte de la DSI vers l'architecture), s'ils sont reliés à un domaine du SAM et à un constat.</li>
+<li>Mention de la chaîne de valeur ou de l'IT Balanced Scorecard en appui, si le SAM reste la grille principale.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Alignement réduit à une adéquation technique</em> : « il faut changer de poste de travail » ou « quitter NOVELLAN pour un autre logiciel » sans analyse des domaines ni de l'organisation (ET-06 ; <code>JUR-G02</code>).</li>
+<li><em>Modèle cité sans être appliqué</em>, ou perspectives récitées sans chemin ni faits de l'annexe 1.2 (<code>JUR-G03</code> ; <code>JUR-T01</code>).</li>
+<li><em>Perspectives inventées ou mal attribuées</em> (SAM attribué à Porter, daté de 1999) (F01 § 8).</li>
+<li><em>Analyse stratégique générale de la banque, analyse juridique du groupement d'intérêt économique ou recommandation de sortie du groupement sans analyse</em> (<code>JUR-T07</code>) — non demandées.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle SAM (Henderson et Venkatraman, 1993)</td>
+<td>deux axes, quatre domaines ; perspectives d'alignement (intitulés usuels des manuels [S])</td>
+<td><code>henderson_venkatraman_1993</code> ; F01 § 1</td>
+<td>publié [V] (référence)</td>
+</tr>
+<tr class="even">
+<td>Alignement stratégique</td>
+<td>cohérence permanente, réciproque, organisationnelle</td>
+<td>F01 § 1 ; ET-06</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--la-maturité-de-la-gouvernance-du-système-dinformation-3-points">1.2 – La maturité de la gouvernance du système d'information (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.d</code> « Méthodologies d'évaluation de la maturité numérique (CMMI, COBIT, etc.) ». Limite de la sous-partie : « Le pilotage ESG est à comprendre dans une logique d'indicateurs intégrés, non isolés. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (grille d'évaluation, constats de l'auditrice interne, souhait du conseil d'administration), 1.2 (DSI absorbée par l'exploitation), 1.5 (niveaux de service non analysés) et 1.8 (maturité et capacité, CMMI V3.0 et COBIT 2019).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Démarche d'évaluation de la maturité présentée (échelle de niveaux différenciés, positionnement fondé sur des preuves, cible, plan de progression) ; CMMI (cinq niveaux de maturité) et COBIT 2019 (capacité de 0 à 5) présentés comme des référentiels, non comme des normes certifiantes</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Les quatre domaines situés sur la grille et justifiés par les constats : arbitrage niveau 1, pilotage de NOVELLAN niveau 2, risques numériques niveau 1, conduite des projets niveau 2 (1 pt pour quatre domaines justifiés ; 0,5 pour deux ou trois)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux priorités pour atteindre le niveau 3 en 2030, justifiées par l'écart et l'enjeu, avec leurs actions (processus écrit, rôles, application systématique)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Un indicateur de suivi de la progression complet (formule, source, fréquence, cible, axe)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La démarche d'évaluation de la maturité</em> (0,5 pt)</p>
+<p>Évaluer la maturité, c'est situer chaque domaine sur une <strong>échelle de niveaux différenciés</strong>, à partir de <strong>preuves</strong> (procédures, comptes rendus, indicateurs), puis fixer une <strong>cible</strong> et un <strong>plan de progression</strong> ; un domaine est placé au niveau dont il remplit <strong>toutes</strong> les conditions (annexe 1.3 ; F01 § 5). Le <strong>CMMI</strong> (CMMI Institute, filiale de l'ISACA ; V3.0) décrit <strong>cinq niveaux de maturité</strong> : initial, géré, défini, quantitativement géré, optimisé. <strong>COBIT 2019</strong>, référentiel de gouvernance et de management du système d'information de l'ISACA, évalue la <strong>capacité</strong> de chacun de ses processus de <strong>0 à 5</strong>, sur une échelle inspirée du CMMI (annexe 1.8 ; F02 § 3). Ce sont des <strong>référentiels</strong> de bonnes pratiques, qu'on adapte : ni des normes, ni des solutions, et l'évaluation ne vaut pas certification de la banque (F02 § 1). La grille de l'annexe 1.3 en reprend les cinq niveaux.</p>
+<p><em>Le positionnement des quatre domaines</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Constats (annexe 1.3)</th>
+<th>Niveau</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Arbitrage et priorisation des demandes</strong></td>
+<td>environ 300 demandes par an classées au fil de l'eau par la DSI, selon l'urgence perçue ; aucun critère écrit ; aucune n'est examinée par le comité de direction</td>
+<td><strong>1 – Initial</strong></td>
+<td>décision au cas par cas, qui dépend des personnes ; des choix d'entreprise sont tranchés par la seule DSI</td>
+</tr>
+<tr class="even">
+<td><strong>Pilotage de NOVELLAN</strong></td>
+<td>factures contrôlées chaque mois, ligne à ligne ; aucun objectif de service propre ; niveaux de service reçus mais jamais analysés</td>
+<td><strong>2 – Géré</strong></td>
+<td>une activité planifiée et suivie existe, mais elle porte sur les coûts, sans règle ni objectif sur le service rendu à la banque ; le niveau 3 suppose un processus écrit couvrant la qualité du service, avec des rôles</td>
+</tr>
+<tr class="odd">
+<td><strong>Gestion des risques numériques</strong></td>
+<td>registre de 40 risques établi en 2023 par une mission de conseil, jamais revu, sans propriétaire</td>
+<td><strong>1 – Initial</strong></td>
+<td>un livrable ponctuel n'est pas un processus : rien n'est suivi ni mis à jour, personne n'en répond</td>
+</tr>
+<tr class="even">
+<td><strong>Conduite des projets</strong></td>
+<td>méthode écrite adoptée en 2025, appliquée sur deux projets sur cinq en 2027 et 2028</td>
+<td><strong>2 – Géré</strong></td>
+<td>la règle existe mais n'est pas appliquée de façon systématique : il manque la condition du niveau 3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Synthèse</strong> : aucun domaine n'atteint le niveau 3 visé pour 2030 ; deux domaines en sont à deux niveaux (arbitrage, risques numériques), deux à un niveau (pilotage de NOVELLAN, conduite des projets). Le constat rejoint celui de l'annexe 1.2 : une DSI absorbée par l'exploitation, sans processus de gouvernance.</p>
+<p><em>Deux priorités pour atteindre le niveau 3 en 2030</em> (1 pt)</p>
+<ol type="1">
+<li><strong>Arbitrage et priorisation des demandes (du niveau 1 au niveau 3)</strong> : c'est le plus grand écart et la condition de l'alignement (question 1.1) : tant que la banque ne sait pas classer ses propres demandes, elle ne peut ni les défendre au conseil de NOVELLAN ni décider de ce qu'elle construit seule. Actions : un point d'entrée unique et une fiche de demande (besoin, bénéfice, objectif de « Proches et engagés 2032 » servi, urgence) ; des critères écrits et publiés ; un comité d'arbitrage mensuel réunissant les directions métiers, la DSI et vous, qui décide et publie ses décisions ; le comité de direction tranche les demandes importantes et fixe les demandes portées au groupement. Le processus est appliqué à toutes les demandes dès 2029.</li>
+<li><strong>Gestion des risques numériques (du niveau 1 au niveau 3)</strong> : écart de deux niveaux, sur un enjeu central pour une banque dont le système d'information est en grande partie fourni par un tiers. Actions : un processus écrit d'identification, de cotation, de traitement et de suivi des risques numériques ; un propriétaire désigné pour chaque risque ; une revue au moins annuelle du registre et à chaque nouveau projet, présentée au comité de direction ; les risques liés à NOVELLAN y figurent. Le registre de 2023 sert de point de départ.</li>
+</ol>
+<p>La conduite des projets (méthode à appliquer à tous les projets) et le pilotage de NOVELLAN (question 1.4) progressent ensuite, l'écart étant d'un seul niveau.</p>
+<p><em>Un indicateur de suivi de la progression</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Part des domaines de la gouvernance du système d'information évalués au niveau « défini » ou au-delà</strong></td>
+<td>domaines situés au niveau 3 ou plus sur la grille / 4 domaines évalués × 100</td>
+<td>évaluation sur la grille de l'annexe 1.3 par l'auditrice interne, à partir des preuves d'application (comptes rendus, registre, dossiers de projet)</td>
+<td>annuelle, présentée au conseil d'administration ; point d'étape semestriel au comité de direction</td>
+<td>50 % fin 2029, 100 % en 2030 (0 % en 2028)</td>
+<td>apprentissage</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Pilotage de NOVELLAN situé au niveau 1 si la réponse montre que le service rendu n'est piloté d'aucune façon ; conduite des projets située « entre 2 et 3 » si la condition manquante du niveau 3 est nommée.</li>
+<li>Conduite des projets retenue comme priorité (écart d'un niveau, progrès rapide en imposant la méthode existante à tous les projets), ou pilotage de NOVELLAN, si le choix est justifié par l'enjeu et relié aux annexes.</li>
+<li>Autre indicateur complet : part des demandes arbitrées selon les critères écrits ; part des risques du registre ayant un propriétaire et revus dans l'année ; part des projets conduits selon la méthode ; axe processus accepté.</li>
+<li>Mention de MAGNum 2026 (CIGREF, IFACI, ISACA France) comme autre grille de maturité, en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>CMMI ou COBIT 2019 présentés comme des normes ou comme des certifications de la banque</em> ; version antérieure de COBIT citée comme en vigueur (ET-01 ; <code>JUR-S06</code> ; F01 § 8).</li>
+<li><em>Positionnement sans justification par les constats</em>, ou domaine placé au niveau 3 parce qu'une méthode est écrite alors qu'elle n'est appliquée qu'à deux projets sur cinq (<code>JUR-T03</code>).</li>
+<li><em>Priorités non justifiées par l'écart ou l'enjeu</em>, ou liste d'actions génériques (<code>JUR-T01</code>).</li>
+<li><em>Détail des 40 objectifs de COBIT, démarche de certification, cadre réglementaire de la gestion des risques</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CMMI V3.0 (CMMI Institute, ISACA)</td>
+<td>cinq niveaux de maturité</td>
+<td><code>cmmi_v3</code> ; F01 § 5</td>
+<td>en vigueur [S]</td>
+</tr>
+<tr class="even">
+<td>COBIT 2019 (ISACA)</td>
+<td>capacité des processus de 0 à 5 ; gouvernance distincte du management</td>
+<td><code>cobit_2019</code> ; F02 § 2 et § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>Norme, référentiel, solution</td>
+<td>distinction exigée par le jury</td>
+<td>F02 § 1 ; ET-01</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--le-poste-de-travail-des-conseillers-25-points">1.3 – Le poste de travail des conseillers (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des systèmes d'information : <code>1.3.a</code> « Concevoir, cartographier et évaluer l'architecture des systèmes d'information dans une logique d'urbanisation cohérente, en intégrant les technologies émergentes (blockchain, IA, registres distribués,…) ». Limites : « Ne pas réduire l'urbanisation à une vision strictement technique : elle s'inscrit dans une stratégie globale. » « L'usage de l'IA doit notamment être analysé dans ses effets métiers et non uniquement comme outil technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (applications du poste, note de la directrice des systèmes d'information, réserves des conseillers), 1.1 (système d'information), 1.2 (plan : rendez-vous et vue complète du client ; « au-dessus du socle commun ») et 1.8 (urbanisation, API, IA générative et AI Act, données personnelles).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Urbanisation définie (zones, quartiers, îlots, échanges maîtrisés, une fonction une fois, un propriétaire par donnée de référence ; démarche stratégique) et architecture actuelle évaluée : applications regroupées par zones, défauts au regard des règles (fonctions en double, référentiel du client éclaté, zone d'échange absente et ressaisies, absence de vue d'ensemble) (1 pt si la définition et au moins trois défauts appuyés sur l'annexe ; 0,5 sinon)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Architecture cible proposée et justifiée : poste unifié comme point d'entrée, référentiel unique du client, couche d'API comme zone d'échange reliant les outils propres au socle, assistant d'IA générative placé dans la zone de la relation client et alimenté par le référentiel ; complémentarité des deux propositions et étapes</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Effets sur le métier de conseiller appréciés : gains (temps rendu au conseil, préparation), risques (erreur plausible de l'IA générative, dépendance, standardisation), conditions (validation par le conseiller, formation, transparence, données personnelles protégées), en réponse aux réserves exprimées</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>L'urbanisation et l'architecture actuelle</em> (1 pt)</p>
+<p><strong>Urbaniser</strong> le système d'information, c'est l'organiser, comme une ville, en <strong>zones</strong>, <strong>quartiers</strong> et <strong>îlots</strong> faiblement dépendants, reliés par des <strong>échanges maîtrisés</strong>, pour qu'il évolue avec la stratégie sans tout reconstruire ; ses règles : une fonction n'est assurée qu'une fois, une donnée de référence a un seul propriétaire, les échanges passent par une zone d'échange plutôt que par des liens improvisés ou des ressaisies (annexe 1.8 ; F03 § 1). C'est une démarche stratégique, et non un inventaire : elle part ici de l'objectif de proximité.</p>
+<p>Les onze applications du poste, regroupées par zones :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Zone</th>
+<th>Applications actuelles</th>
+<th>Constat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Relation client</strong></td>
+<td>poste NOVELLAN, messagerie et agenda, tableurs d'agence des rendez-vous et des relances, outil de signature électronique</td>
+<td>trois points d'entrée pour un même client ; agenda tenu deux fois</td>
+</tr>
+<tr class="even">
+<td><strong>Opérations métier</strong></td>
+<td>socle bancaire par le poste, outil d'instruction des crédits immobiliers (2012), simulateur d'épargne, sites des deux partenaires d'assurance</td>
+<td>chaque outil redemande l'identité et la situation du client</td>
+</tr>
+<tr class="odd">
+<td><strong>Référentiels</strong></td>
+<td>client : trois fichiers de contacts qui ne concordent pas ; procédures et produits : intranet</td>
+<td>aucun référentiel du client unique, aucun propriétaire</td>
+</tr>
+<tr class="even">
+<td><strong>Support</strong></td>
+<td>gestion électronique des documents</td>
+<td>recherche à la main, par le nom</td>
+</tr>
+<tr class="odd">
+<td><strong>Échanges</strong></td>
+<td>aucune : le conseiller fait le lien en ressaisissant ; les API de NOVELLAN existent mais sont fermées aux outils de la banque</td>
+<td>zone vide</td>
+</tr>
+</tbody>
+</table>
+<p>Les défauts au regard des règles d'urbanisme :</p>
+<ul>
+<li><strong>des fonctions en double</strong> : trois fichiers de contacts, deux agendas, un suivi commercial en tableur à côté du poste ;</li>
+<li><strong>un référentiel du client éclaté</strong>, sans propriétaire : aucune application ne donne de vue d'ensemble du client, alors que le plan veut que le conseiller voie « toute la relation du client » ;</li>
+<li><strong>une zone d'échange absente</strong> : le conseiller est l'interface ; un même client est saisi jusqu'à quatre fois ; 20 des 60 minutes d'un rendez-vous partent en recherches et ressaisies, soit un tiers du temps, au détriment du conseil ;</li>
+<li><strong>une frontière non organisée entre le socle mutualisé et les outils propres</strong> : les outils de la banque (crédits, documents, tableurs) se sont empilés en marge du poste, sans interface : c'est l'une des conséquences de la perspective subie analysée à la question 1.1.</li>
+</ul>
+<p><em>L'architecture cible</em> (1 pt)</p>
+<p>Les deux propositions de l'annexe 1.4 sont <strong>complémentaires</strong> : le poste unifié de NOVELLAN, seul, laisserait les outils propres de la banque hors du poste et garderait les ressaisies ; la couche d'API, seule, supprimerait des ressaisies sans simplifier l'écran du conseiller. La cible les combine :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Zone</th>
+<th>Cible</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Relation client</strong></td>
+<td>le <strong>poste unifié</strong> est le point d'entrée unique du conseiller ; il intègre, par la couche d'API, les fonctions propres à la banque : prise de rendez-vous avec son conseiller, vue complète du client, accès aux documents et aux fiches de procédures ; l'<strong>assistant d'IA générative</strong> y prépare le rendez-vous et propose un compte rendu</td>
+<td>une fonction, un endroit ; objectif 1 du plan</td>
+</tr>
+<tr class="even">
+<td><strong>Référentiels</strong></td>
+<td>un <strong>référentiel unique du client</strong>, hébergé dans le socle de NOVELLAN, dont le propriétaire est une direction métier d'ESCAVELLE (par exemple la direction du marché des particuliers) ; les fichiers de contacts des agences et des messageries disparaissent</td>
+<td>une donnée de référence, un propriétaire ; vue d'ensemble du client</td>
+</tr>
+<tr class="odd">
+<td><strong>Échanges</strong></td>
+<td>une <strong>couche d'API</strong> propre à la banque, qui consomme les API du socle (à obtenir de NOVELLAN, questions 1.1 et 1.4) et les met à disposition de l'outil d'instruction des crédits, de la gestion électronique des documents, du simulateur et du pré-remplissage des devis des partenaires</td>
+<td>échanges maîtrisés au lieu des ressaisies ; différence construite « au-dessus du socle commun »</td>
+</tr>
+<tr class="even">
+<td><strong>Opérations métier</strong></td>
+<td>le socle bancaire et l'outil d'instruction des crédits, relié par la couche d'API ; les tableurs d'agence sont retirés au fur et à mesure</td>
+<td>îlots remplaçables sans toucher aux autres</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'assistant d'IA générative</strong> est un service de la zone de la relation client : il <strong>lit</strong> les données du client par le référentiel et la couche d'API, il <strong>produit</strong> une préparation et un projet de compte rendu, il <strong>ne décide rien</strong> ; le conseiller valide le compte rendu avant son enregistrement ; les échanges avec l'assistant sont tracés. Exploité dans les centres de données de NOVELLAN, il garde les données du client dans le groupement, mais accroît la dépendance envers NOVELLAN et l'éditeur du modèle. Les données personnelles des clients qu'il traite sont protégées par le RGPD, en principe.</p>
+<p><strong>Les étapes</strong> : en 2029, couche d'API et référentiel du client, retrait des fichiers de contacts en double, prise de rendez-vous ; en 2030, poste unifié et assistant, d'abord dans quelques agences pilotes avec des conseillers volontaires, puis dans tout le réseau.</p>
+<p><em>Les effets sur le métier de conseiller</em> (0,5 pt)</p>
+<ul>
+<li><strong>Gains</strong> : une part importante des 20 minutes de manipulations par rendez-vous est rendue au conseil ; le rendez-vous est mieux préparé ; le compte rendu assure la continuité de la relation quand un autre conseiller reçoit le client. Le conseiller passe de la saisie à l'écoute et au conseil, ce que demande Mme DALMORET (« du temps pour mes clients »).</li>
+<li><strong>Risques</strong> : l'IA générative produit des contenus <strong>plausibles mais non garantis exacts</strong> : un résumé ou une proposition de produit peut être faux ; dépendance à l'outil et perte de savoir-faire ; propositions standardisées, identiques dans les cinq banques, alors que la proximité est la différence d'ESCAVELLE.</li>
+<li><strong>Conditions</strong> : le conseiller reste maître de la relation et <strong>responsable</strong> de ce qu'il valide (réponse à « qui en répond devant le client ? ») ; validation humaine systématique du compte rendu et des propositions ; <strong>formation</strong> des conseillers, l'AI Act imposant depuis le 2 février 2025 un niveau suffisant de maîtrise de l'IA au personnel des organisations qui l'utilisent ; <strong>transparence</strong> : les conseillers savent que la préparation et le compte rendu sont produits par une IA, dont le contenu doit être vérifié ; les clients sont informés de l'usage de leurs données, protégées par le RGPD, en principe ; conseillers associés aux essais. La machine ne « connaîtra » pas mieux le client : elle résume des données ; la connaissance de la personne reste celle du conseiller.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre découpage en zones (par exemple « gestion des connaissances » pour l'intranet), s'il couvre les onze applications et sert l'analyse.</li>
+<li>Schéma d'architecture cible en blocs à la place du tableau, s'il est lisible, légendé et commenté.</li>
+<li>Priorité donnée à la couche d'API avant le poste unifié (ou l'inverse), si la complémentarité est montrée.</li>
+<li>Mention d'un comité ou d'un référent de l'IA, d'une charte d'usage, ou d'ISO/IEC 42001:2023 en principe, si la gouvernance reste organisationnelle.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Urbanisation réduite à un inventaire des applications</em> ou à une cartographie, sans règles ni cible (ET-20 ; <code>JUR-G07</code>).</li>
+<li><em>IA générative confondue avec l'apprentissage automatique</em>, ou présentée comme infaillible ; opportunités sans risques (ET-09 ; ET-19).</li>
+<li><em>IA décrite comme un outil technique</em> (fonctionnement du modèle) sans effets sur le métier (limite du programme ; <code>JUR-T09</code>).</li>
+<li><em>Schéma réseau, détail technique des échanges, analyse juridique de l'AI Act ou classement du système par niveau de risque</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Urbanisation et architecture cible</td>
+<td>zones, quartiers, îlots ; règles d'urbanisme ; méthode de la cible</td>
+<td>F03 § 1 et § 6 ; ET-20</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>API et zone d'échange</td>
+<td>interfaces publiées, échanges maîtrisés</td>
+<td>F03 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>IA générative</td>
+<td>typologie, effets métiers, risques, gouvernance</td>
+<td>F13 § 1 à § 4 ; ET-09</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>AI Act</td>
+<td>maîtrise de l'IA depuis le 02/02/2025 ; transparence depuis le 02/08/2026, en principe</td>
+<td><code>ai_act</code> ; F13 § 5</td>
+<td>en vigueur ; application échelonnée [V]</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données personnelles des clients, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--la-gouvernance-de-la-relation-avec-novellan-15-point">1.4 – La gouvernance de la relation avec NOVELLAN (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.e</code> « Gouvernance de la relation client-prestataire (pilotage de la prestation, indicateurs de suivi, clauses d'audit) ». Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (niveaux de service, compte rendu du comité de suivi), 1.1 (NOVELLAN, dépenses du système d'information), 1.2 (une voix sur cinq) et 1.8 (gouvernance de la relation avec un prestataire).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Deux constats appuyés sur l'annexe 1.5 : un service qui se dégrade et n'atteint aucune cible ; une relation qui n'est plus gouvernée (comité devenu occasionnel, indicateurs communs seulement, audit jamais exercé, aucune réflexion sur la sortie)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois évolutions de la gouvernance (instances, indicateurs propres à ESCAVELLE, audit ou plan de sortie), précises et tenant compte de la double position de cliente et de membre (1 pt pour trois évolutions dont la double position est traitée ; 0,5 pour deux, ou si la double position est ignorée)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Deux constats</em> (0,5 pt)</p>
+<ol type="1">
+<li><strong>Un service qui se dégrade, loin de ses cibles</strong> : aucun des quatre indicateurs n'atteint sa cible ; trois se dégradent chaque année (délai de résolution des incidents bloquants de 6 h à 10 h pour une cible de 4 h ; évolutions livrées à la date promise de 70 % à 50 % pour 80 % ; conseillers satisfaits du poste de 60 % à 50 % pour 75 %) ; la disponibilité de la banque en ligne reste sous sa cible de 99,8 %. Une évolution sur deux arrive en retard et un conseiller sur deux est insatisfait de son outil de travail.</li>
+<li><strong>Une relation qui n'est plus gouvernée</strong> : le comité de suivi, mensuel jusqu'en 2025, ne s'est réuni qu'une fois en 2028, entre directeurs des systèmes d'information, sans direction métier ; aucun indicateur ne mesure le service rendu à ESCAVELLE seule, et la DSI reçoit le tableau « sans l'analyser » ; le droit d'audit n'a jamais été exercé ; aucune banque n'a étudié sa sortie ni la reprise de ses données. La double position de la banque paralyse le contrôle : « difficile de reprocher au groupement ce que nous avons voté ». Or le client reste responsable de ce qu'il confie à un tiers, même à un groupement qu'il possède (annexe 1.8 ; F04 § 7).</li>
+</ol>
+<p><em>Trois évolutions de la gouvernance</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Évolution</th>
+<th>Contenu</th>
+<th>La double position de la banque</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Des instances à trois niveaux, avec des rôles séparés</strong></td>
+<td><strong>stratégique</strong> : chaque année, revue du service rendu au conseil de NOVELLAN, préparée par la direction générale et vous ; <strong>pilotage</strong> : comité de suivi rétabli à date fixe, au moins trimestriel, avec la direction du marché des particuliers aux côtés de la DSI ; <strong>opérationnel</strong> : suivi mensuel des incidents et des évolutions par la DSI ; en interne, un responsable de la relation avec NOVELLAN, rattaché à votre direction, analyse le tableau et prépare les comités</td>
+<td>le <strong>membre</strong> oriente le groupement au conseil ; le <strong>client</strong> contrôle le service en comité de pilotage ; la personne qui pilote le service n'est pas celle qui vote les orientations, pour que le contrôle ne soit pas neutralisé par les décisions communes</td>
+</tr>
+<tr class="even">
+<td><strong>2. Des indicateurs propres à ESCAVELLE</strong></td>
+<td>mesurer, pour la banque seule, le service qu'elle reçoit (voir le tableau ci-dessous), présenté à chaque comité de pilotage et rapproché des demandes de la banque</td>
+<td>en tant que membre, ESCAVELLE propose au conseil que NOVELLAN mesure ces indicateurs par banque pour les cinq membres : la demande sert tous les membres et devient acceptable par la majorité</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Exercer le droit d'audit et préparer un plan de sortie</strong></td>
+<td>un premier audit en 2029 sur la gestion des évolutions et des incidents, prévu par la convention, idéalement mené en commun avec d'autres banques membres ; un plan de sortie (inventaire des données et des traitements, formats de restitution, conditions de reprise, durée de transition), non pour quitter le groupement mais pour en garder la possibilité</td>
+<td>l'audit, prévu par la convention que la banque a signée comme membre, n'est pas une marque de défiance ; le plan de sortie rend crédible la voix de la banque et sert l'objectif 3 de « Proches et engagés 2032 » (maîtrise et résilience)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Indicateurs propres à ESCAVELLE (exemples)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Part des évolutions demandées par ESCAVELLE livrées à la date promise</strong></td>
+<td>évolutions demandées par ESCAVELLE livrées à la date promise / évolutions demandées par ESCAVELLE dont la date promise est échue × 100</td>
+<td>outil de suivi des évolutions de NOVELLAN, rapproché du registre des demandes de la banque</td>
+<td>trimestrielle, au comité de pilotage</td>
+<td>au moins 80 % en 2029</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td><strong>Part des conseillers d'ESCAVELLE satisfaits du poste de travail</strong></td>
+<td>conseillers d'ESCAVELLE satisfaits ou très satisfaits / conseillers d'ESCAVELLE répondants × 100</td>
+<td>enquête annuelle de NOVELLAN, résultats isolés pour la banque</td>
+<td>annuelle, au comité de pilotage puis au conseil de NOVELLAN</td>
+<td>au moins 75 % en 2030 (cible commune)</td>
+<td>client</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres indicateurs propres à ESCAVELLE, complets : délai de résolution des incidents bloquants subis par ses agences, temps de réponse du poste dans ses agences. La question ne demandant pas les cinq champs, un indicateur précis et relié à un constat de l'annexe 1.5 suffit pour l'item.</li>
+<li>Pénalités ou bonus mentionnés comme une piste à soumettre au conseil du groupement, si la réponse tient compte du fait que la banque finance elle-même NOVELLAN.</li>
+<li>Audit confié à l'auditrice interne ou à un tiers mandaté, sans analyse juridique de la clause.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Relation avec le groupement traitée comme un contrat ordinaire avec un prestataire extérieur</em>, sans tenir compte de la position de membre (<code>JUR-T03</code> ; F04 § 7).</li>
+<li><em>Externalisation présentée comme un transfert de responsabilité</em> (« c'est à NOVELLAN de gérer ») (F04 § 7).</li>
+<li><em>Constats sans chiffres de l'annexe</em> ou indicateurs génériques (ET-18 ; <code>JUR-A02</code>).</li>
+<li><em>Analyse juridique de la convention ou du groupement, procédure de choix d'un autre prestataire, sortie immédiate du groupement recommandée</em> (<code>JUR-T07</code>) — non demandées.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance de la relation client-prestataire</td>
+<td>comités stratégique, de pilotage et opérationnel ; responsable du contrat ; audit ; réversibilité</td>
+<td>F04 § 4, § 5 et § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Niveaux de service et indicateurs</td>
+<td>SLA mesurés, indicateurs à cinq champs</td>
+<td>F04 § 3 ; F09</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--le-contrôle-du-plan-qualité-du-projet--devenir-client-en-ligne--15-point">1.5 – Le contrôle du plan qualité du projet « Devenir client en ligne » (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de systèmes d'information : <code>1.5.f</code> « Mise en œuvre et contrôle du plan qualité ». Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (projet, extraits du plan qualité, tableau de suivi, note du chef de projet), 1.1 (plan « Proches et engagés 2032 ») et 1.8 (plan qualité d'un projet).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Trois écarts entre le plan qualité et son application, chacun chiffré à partir du tableau de suivi ou de la note du chef de projet</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois mesures de contrôle d'ici la mise en service de mars 2029 (responsable qualité côté banque et comité, indicateurs suivis par la banque et revues rattrapées, exigences d'accessibilité, décision de passage sur critères écrits), chacune reliée à un écart (1 pt pour trois mesures ; 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>Un <strong>plan qualité</strong> fixe, pour un projet, les exigences de qualité, les revues, les indicateurs, les critères d'acceptation et les responsabilités ; il ne protège le projet que si son application est contrôlée jusqu'à la mise en service (annexe 1.8 ; F05 § 6).</p>
+<p><em>Trois écarts entre le plan qualité et son application</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Prévu par le plan qualité (avril 2028)</th>
+<th>Constaté au 15 novembre 2028</th>
+<th>Conséquence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>une revue de qualité à chaque jalon et un comité qualité mensuel</strong></td>
+<td>deux revues sur quatre jalons passés ; un comité sur six</td>
+<td>la conception et la première livraison sont passées sans revue : leurs défauts n'ont pas été examinés</td>
+</tr>
+<tr class="even">
+<td><strong>des indicateurs de qualité suivis par le comité qualité, un responsable qualité côté banque</strong></td>
+<td>indicateurs suivis par NOVELLAN seul, transmis « quand nous les demandons » ; anomalies bloquantes passées de 5 à 15 en deux mois sans réaction ; satisfaction des conseillers testeurs non mesurée ; responsable qualité jamais désigné</td>
+<td>la banque ne voit pas la qualité se dégrader et personne n'en répond de son côté</td>
+</tr>
+<tr class="odd">
+<td><strong>120 exigences vérifiées avant la mise en service, dont 20 d'accessibilité et de facilité d'usage</strong></td>
+<td>30 % des exigences vérifiées, aucune des 20 exigences d'accessibilité ; ces exigences sont absentes des livrables de NOVELLAN</td>
+<td>le parcours risque d'exclure des clients malvoyants, comme l'application en 2026, et contredit l'objectif de parcours numériques complets</td>
+</tr>
+</tbody>
+</table>
+<p><em>Trois mesures pour contrôler la mise en œuvre d'ici mars 2029</em> (1 pt)</p>
+<ol type="1">
+<li><strong>Désigner un responsable qualité côté banque et rétablir le comité qualité</strong> : un responsable qualité nommé dès décembre 2028, distinct du chef de projet, rattaché à votre direction ; comité qualité mensuel à dates fixes, avec relevé de décisions ; la banque, maîtrise d'ouvrage, reprend la main sur son plan qualité.</li>
+<li><strong>Suivre les indicateurs de qualité côté banque et rattraper les revues manquées</strong> : un tableau de bord qualité du projet, alimenté chaque semaine par l'outil de NOVELLAN mais lu par la banque (anomalies ouvertes par gravité, part des exigences vérifiées, satisfaction des 12 conseillers testeurs, mesurée dès la prochaine livraison) ; revues de rattrapage de la conception et de la première livraison avant la recette ; plan de résorption des anomalies bloquantes, suivi par le comité.</li>
+<li><strong>Obtenir et vérifier les exigences d'accessibilité, puis décider du passage sur critères écrits</strong> : la banque demande au conseil de NOVELLAN d'intégrer les exigences d'accessibilité au module commun, au bénéfice des cinq banques ; à défaut, elle en fait une condition de sa propre mise en service ; elles sont vérifiées en recette par la banque elle-même, avec des conseillers testeurs et des clients malvoyants, et non par NOVELLAN seul (leçon de 2026). La mise en service n'est décidée, début 2029, que si les critères du plan sont remplis : aucune anomalie bloquante, 100 % des exigences vérifiées dont les 20 d'accessibilité, au moins 80 % de conseillers testeurs satisfaits ; à défaut, elle est reportée.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Écarts formulés autrement (comité réuni une fois, satisfaction non mesurée, absence de responsable qualité), s'ils sont chiffrés à partir de l'annexe 1.6.</li>
+<li>Autres mesures pertinentes : audit qualité ponctuel du projet par l'auditrice interne ; escalade au comité de direction ; mise en service progressive (d'abord auprès d'un nombre limité de clients).</li>
+<li>Rappel de la maintenance corrective après la mise en service, s'il reste lié au contrôle de la qualité.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Écarts décrits sans chiffres ni conséquences</em> (<code>JUR-T03</code>).</li>
+<li><em>Contrôle de la qualité laissé à NOVELLAN</em>, la banque se contentant de recevoir les indicateurs (<code>JUR-T03</code>).</li>
+<li><em>Plan de recette complet, registre des risques, diagramme de Gantt, chiffrage du projet, test technique de sécurité ou droit bancaire de l'entrée en relation</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Plan qualité, recette, critères d'acceptation</td>
+<td>revues, indicateurs, anomalies par gravité, procès-verbal de recette</td>
+<td>F05 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Acteurs du projet</td>
+<td>maîtrise d'ouvrage, maîtrise d'œuvre, comités</td>
+<td>F05 § 1 ; F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="16--la-gestion-des-connaissances-des-conseillers-2-points">1.6 – La gestion des connaissances des conseillers (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du système d'information : <code>1.6.a</code> « Mettre en œuvre une stratégie de gestion des connaissances soutenue par les systèmes d'information, en assurant son pilotage, sa gouvernance et son appropriation organisationnelle ». Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le pilotage nécessite une approche systémique : outils, processus, culture. » « Le lien avec la gestion des compétences (RH) est complémentaire mais distinct. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.7 (note de la directrice du marché des particuliers, témoignages), 1.1 (plan « Proches et engagés 2032 »), 1.4 (intranet, poste des conseillers) et 1.8 (gestion des connaissances, modèle SECI).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Gestion des connaissances définie comme une démarche systémique ; objectifs reliés aux objectifs du plan et aux constats de l'annexe 1.7 (réponses justes et homogènes, conseillers disponibles, intégration des nouveaux conseillers, savoirs des experts préservés)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Dispositif soutenu par le système d'information, organisé selon le modèle SECI : externalisation des savoirs des experts, base de connaissances unique et à jour, échanges entre conseillers, apprentissage par l'usage ; accès depuis le poste</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Rôles (sponsor, responsable, référents propriétaires des fiches, contributeurs, DSI) et pilotage (règles de mise à jour, instance de suivi, au moins un indicateur précis relié à un constat ; les cinq champs ne sont pas exigés, la question ne les demandant pas)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Deux leviers d'appropriation, justifiés par les témoignages</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La gestion des connaissances et ses objectifs</em> (0,5 pt)</p>
+<p>La <strong>gestion des connaissances</strong> organise la création, le partage, la mise à jour et la réutilisation des connaissances <strong>tacites</strong> (savoir-faire des personnes) et <strong>explicites</strong> (formalisées) ; c'est une démarche <strong>systémique</strong>, qui combine outils, processus et culture, et non un simple outil documentaire (annexe 1.8 ; F06 § 1 et § 2).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Objectif</th>
+<th>Relié à</th>
+<th>Constat de l'annexe 1.7</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Donner la même réponse juste dans toutes les agences</strong></td>
+<td>objectif 1 (banque de proximité) et objectif 2 (protéger les clients dans leurs usages)</td>
+<td>quatre réponses différentes à la même question dans dix agences ; environ 30 % des fiches périmées</td>
+</tr>
+<tr class="even">
+<td><strong>Rendre du temps au conseil</strong></td>
+<td>objectif 1 (conseillers disponibles)</td>
+<td>« dix minutes de moins pour le client » ; recherche par les seuls titres</td>
+</tr>
+<tr class="odd">
+<td><strong>Rendre les nouveaux conseillers rapidement autonomes</strong></td>
+<td>objectif 1</td>
+<td>une soixantaine de nouveaux conseillers par an ; « je demande au voisin »</td>
+</tr>
+<tr class="even">
+<td><strong>Préserver les savoirs des experts</strong></td>
+<td>objectifs 1 et 2 (successions, clientèle agricole, associations)</td>
+<td>quatre des six experts partent d'ici la fin de 2030 ; leurs réponses ne sont consignées nulle part</td>
+</tr>
+</tbody>
+</table>
+<p><em>Le dispositif, soutenu par le système d'information</em> (0,5 pt)</p>
+<p>Selon le <strong>modèle SECI</strong> (Nonaka et Takeuchi, 1995), la connaissance se crée par quatre conversions : socialisation (de tacite à tacite), externalisation (de tacite à explicite), combinaison (d'explicite à explicite), internalisation (d'explicite à tacite).</p>
+<ul>
+<li><strong>Externalisation des savoirs des experts</strong> : les questions récurrentes posées aux six experts (« les mêmes questions toutes les semaines ») sont relevées puis rédigées avec eux en fiches de questions et réponses, avant les départs à la retraite.</li>
+<li><strong>Combinaison dans une base de connaissances unique</strong> : les 3 000 fiches de l'intranet sont triées (retrait des fiches périmées), réécrites selon un gabarit commun, chacune avec un propriétaire et une date de validité ; recherche dans le texte et par thème ; un bouton permet au conseiller de signaler une fiche fausse.</li>
+<li><strong>Socialisation</strong> : communautés de pratique par marché (particuliers, clientèle agricole, associations), animées par les experts et les référents ; binômes entre nouveaux conseillers et conseillers expérimentés.</li>
+<li><strong>Internalisation</strong> : parcours d'intégration des nouveaux conseillers fondé sur les fiches et sur des cas réels.</li>
+<li><strong>Intégration au système d'information</strong> : la base est accessible depuis le poste du conseiller, pendant le rendez-vous (question 1.3), au lieu d'être une application de plus.</li>
+</ul>
+<p><em>Rôles et pilotage</em> (0,5 pt)</p>
+<ul>
+<li><strong>Rôles</strong> : la directrice du marché des particuliers, <strong>sponsor</strong>, porte la démarche au comité de direction ; un <strong>responsable de la gestion des connaissances</strong> anime le dispositif ; des <strong>référents par domaine</strong> (services du siège pour les produits et les procédures, experts pour les successions, la clientèle agricole et les associations) sont propriétaires des fiches, les valident et les tiennent à jour ; les <strong>conseillers</strong> contribuent et signalent ; la <strong>DSI</strong> fournit et fait évoluer l'outil.</li>
+<li><strong>Règles</strong> : une fiche, un propriétaire, une date de validité de douze mois ; toute évolution d'un produit ou d'une procédure entraîne la mise à jour de la fiche avant sa diffusion ; une fiche non revue est retirée.</li>
+<li><strong>Pilotage</strong> : un comité éditorial mensuel réunit le responsable et les référents ; il suit l'indicateur ci-dessous et les signalements des conseillers.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Part des fiches validées par leur référent depuis moins d'un an</strong></td>
+<td>fiches dont la dernière validation date de moins de 12 mois / fiches publiées dans la base × 100</td>
+<td>base de connaissances (date de dernière validation de chaque fiche)</td>
+<td>mensuelle, au comité éditorial</td>
+<td>au moins 95 % fin 2029 (aucune fiche validée par un référent en 2028 ; environ 30 % de fiches périmées sur l'échantillon)</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p><em>Deux leviers d'appropriation</em> (0,5 pt)</p>
+<ol type="1">
+<li><strong>Intégrer la base au travail quotidien</strong> : un accès en un clic depuis le poste pendant le rendez-vous, des réponses courtes et sûres, plus rapides que « demander au voisin » ; l'usage s'installe parce qu'il fait gagner du temps au conseiller et au client.</li>
+<li><strong>Donner du temps et de la reconnaissance aux contributeurs</strong> : un temps dédié aux experts pour transmettre (« je n'ai jamais eu le temps de les écrire »), des auteurs et des référents cités, des contributions valorisées par les directeurs d'agence, qui montrent l'exemple.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres leviers : parcours d'intégration des nouveaux conseillers fondé sur la base, animation régulière des communautés de pratique, quelques contenus très utiles mis en avant d'abord.</li>
+<li>Autre indicateur complet : délai moyen d'accès à une réponse, part des questions aux experts déjà couvertes par une fiche, taux d'usage de la base par les conseillers.</li>
+<li>Mention d'un assistant d'IA de recherche dans la base, en appui et sous validation humaine, sans en faire l'objet de la réponse.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à un nouvel intranet ou à une gestion électronique des documents</em> (ET-21 ; limite du programme).</li>
+<li><em>Modes du modèle SECI inversés</em> (externalisation présentée comme le passage de l'explicite au tacite) (F06 § 6).</li>
+<li><em>Objectifs sans lien avec « Proches et engagés 2032 »</em>, ou dispositif sans rôles ni règles de mise à jour (<code>JUR-T01</code>).</li>
+<li><em>Gestion des compétences, cartographie détaillée des savoirs ou assistant d'IA de l'annexe 1.4 traités comme objet de la question</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle SECI (Nonaka et Takeuchi, 1995)</td>
+<td>quatre conversions entre savoirs tacites et explicites</td>
+<td><code>nonaka_takeuchi_seci</code> ; F06 § 1</td>
+<td>publié [V]</td>
+</tr>
+<tr class="even">
+<td>Dispositif, gouvernance et appropriation</td>
+<td>architecture fonctionnelle, rôles, règles, indicateurs, leviers</td>
+<td>F06 § 2 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
