@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modéliser, analyser et gouverner les données et piloter la performance du système d'information : ALTEVANE Montagne : modèle conceptuel et relationnel de la production de neige de culture, analyse prédictive de l'affluence et choix d'un outil décisionnel, gouvernance stratégique des données des forfaits, revue du tableau de bord du SI</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Modéliser, analyser et gouverner les données et piloter la performance du système d'information</h1><p class="cas">ALTEVANE Montagne : modèle conceptuel et relationnel de la production de neige de culture, analyse prédictive de l'affluence et choix d'un outil décisionnel, gouvernance stratégique des données des forfaits, revue du tableau de bord du SI</p><p><strong>DOSSIER 2 – MODÉLISER, ANALYSER ET GOUVERNER LES DONNÉES ET PILOTER LA PERFORMANCE DU SYSTÈME D'INFORMATION (13 points)</strong></p>
+<p>Durée conseillée : 58 min (13 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 34, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en novembre 2028. ALTEVANE Montagne est une société publique locale, société anonyme dont le capital est détenu par le Département, la communauté de communes des vallées d'Altevane et les communes d'Altevane et de Combrelaz, dans un massif des Alpes du Nord. Créée en 2009, elle exploite les domaines skiables de deux stations : Altevane 1800, station d'altitude (de 1 650 à 2 750 mètres, 38 remontées mécaniques, 110 kilomètres de pistes), et Combrelaz, station-village (de 1 150 à 1 850 mètres, 12 remontées mécaniques, 30 kilomètres de pistes), où elle ouvre aussi l'été une télécabine aux piétons, des pistes de VTT de descente et une luge sur rail. Sur l'exercice 2027-2028, clos le 30 septembre 2028, elle a vendu 1,1 million de journées-skieur et réalisé un chiffre d'affaires de 62 M€, dont 87 % de forfaits de ski ; 45 % des forfaits ont été vendus en ligne. Elle emploie 320 salariés permanents et recrute chaque hiver environ 650 saisonniers. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « ALTEVANE 2032 », adopté par le conseil d'administration en juin 2028, fixe quatre objectifs. Le premier est d'adapter les deux stations au changement climatique en développant les activités hors de l'hiver, surtout à Combrelaz, dont l'enneigement naturel diminue. Le deuxième est de vendre directement et simplement toute l'offre des stations, avec les partenaires (écoles de ski, loueurs de matériel, office de tourisme intercommunal). Le troisième est de garantir la sécurité et la fiabilité des installations et du système d'information, y compris des systèmes industriels. Le quatrième est de réduire les consommations d'eau, d'énergie et de ressources numériques. Le système d'information comprend un logiciel de billetterie et de contrôle d'accès acquis en 2014 et installé sur les serveurs du siège, qui pilote 420 bornes lisant les forfaits à puce sans contact ; un site de vente en ligne et une application mobile maintenus par une agence web ; un progiciel de gestion intégré (finance, achats, paie) hébergé et maintenu par une entreprise de services du numérique ; un logiciel de gestion de la maintenance des remontées mécaniques ; un logiciel de supervision de la production de neige de culture, fourni avec les 900 enneigeurs par leur intégrateur ; 130 écrans d'affichage dynamique et un réseau Wi-Fi public. La direction des systèmes d'information compte 11 personnes au siège, à Combrelaz ; 9 techniciens automaticiens, rattachés à la direction de l'exploitation, entretiennent les automatismes des remontées et de la production de neige. Les dépenses du système d'information se sont élevées à environ 3,6 M€ en 2027-2028.</p>
+<p>Vous êtes directeur (directrice) des systèmes d'information et du numérique depuis septembre 2028, membre du comité de direction et rattaché(e) au directeur général, M. Arnaud SEVRANDIER ; la présidente du conseil d'administration est Mme Josiane MARVOISIN, conseillère départementale, et le directeur de l'exploitation des remontées mécaniques et des pistes est M. Thierry CASTELVOIX. Le directeur général vous confie trois travaux : orienter, organiser et faire évoluer le système d'information (dossier 1) ; modéliser, analyser et gouverner les données et piloter la performance du système d'information (dossier 2) ; auditer, sécuriser et rendre durable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-daltevane-montagne-et-chiffres-clés">ANNEXE 1.1 – Présentation d'ALTEVANE Montagne et chiffres clés</h3>
+<p>ALTEVANE Montagne est une société publique locale, société anonyme dont le capital est détenu par quatre collectivités : le Département, la communauté de communes des vallées d'Altevane et les communes d'Altevane et de Combrelaz. Créée en 2009, elle exploite les domaines skiables de deux stations d'un massif des Alpes du Nord ; son siège est à Combrelaz. Elle est dirigée par M. Arnaud SEVRANDIER, directeur général ; son conseil d'administration est présidé par Mme Josiane MARVOISIN, conseillère départementale ; M. Thierry CASTELVOIX dirige l'exploitation des remontées mécaniques et des pistes. Le directeur (la directrice) des systèmes d'information et du numérique, en fonction depuis septembre 2028, est membre du comité de direction et rattaché(e) au directeur général. L'exercice va du 1er octobre au 30 septembre : l'exercice 2027-2028, clos le 30 septembre 2028, est le dernier exercice clos.</p>
+<p><strong>Les deux stations</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Station</th>
+<th>Caractère</th>
+<th>Altitudes</th>
+<th>Remontées mécaniques</th>
+<th>Pistes</th>
+<th>Activités d'été</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Altevane 1800</td>
+<td>station d'altitude</td>
+<td>de 1 650 à 2 750 m</td>
+<td>38</td>
+<td>110 km</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Combrelaz</td>
+<td>station-village</td>
+<td>de 1 150 à 1 850 m</td>
+<td>12</td>
+<td>30 km</td>
+<td>télécabine ouverte aux piétons, pistes de VTT de descente, luge sur rail</td>
+</tr>
+</tbody>
+</table>
+<p>Les deux domaines sont équipés au total de 900 enneigeurs.</p>
+<p><strong>ALTEVANE Montagne en quelques chiffres (exercice 2027-2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Journées-skieur vendues</td>
+<td>1,1 million</td>
+</tr>
+<tr class="even">
+<td>Chiffre d'affaires</td>
+<td>62 M€, dont 87 % de forfaits de ski</td>
+</tr>
+<tr class="odd">
+<td>Forfaits vendus en ligne (site et application)</td>
+<td>45 %</td>
+</tr>
+<tr class="even">
+<td>Salariés permanents</td>
+<td>320</td>
+</tr>
+<tr class="odd">
+<td>Saisonniers recrutés chaque hiver</td>
+<td>environ 650</td>
+</tr>
+<tr class="even">
+<td>Direction des systèmes d'information (DSI)</td>
+<td>11 personnes, au siège, à Combrelaz</td>
+</tr>
+<tr class="odd">
+<td>Techniciens automaticiens</td>
+<td>9, rattachés à la direction de l'exploitation</td>
+</tr>
+<tr class="even">
+<td>Dépenses du système d'information</td>
+<td>environ 3,6 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>un logiciel de billetterie et de contrôle d'accès acquis en 2014, installé sur les serveurs du siège, qui pilote 420 bornes lisant les forfaits à puce sans contact ;</li>
+<li>un site de vente en ligne et une application mobile, maintenus par une agence web ;</li>
+<li>un progiciel de gestion intégré (finance, achats, paie), hébergé et maintenu par une entreprise de services du numérique ;</li>
+<li>un logiciel de gestion de la maintenance des remontées mécaniques ;</li>
+<li>un logiciel de supervision de la production de neige de culture, fourni avec les 900 enneigeurs par leur intégrateur ;</li>
+<li>130 écrans d'affichage dynamique et un réseau Wi-Fi public.</li>
+</ul>
+<p><strong>Le plan « ALTEVANE 2032 » (juin 2028)</strong></p>
+<ol type="1">
+<li>Adapter les deux stations au changement climatique en développant les activités hors de l'hiver, surtout à Combrelaz, dont l'enneigement naturel diminue.</li>
+<li>Vendre directement et simplement toute l'offre des stations, avec les partenaires (écoles de ski, loueurs de matériel, office de tourisme intercommunal).</li>
+<li>Garantir la sécurité et la fiabilité des installations et du système d'information, y compris des systèmes industriels.</li>
+<li>Réduire les consommations d'eau, d'énergie et de ressources numériques.</li>
+</ol>
+<h3 id="annexe-21--la-production-de-neige-de-culture-note-de-mme-nadine-pravozin-cheffe-nivocultrice-octobre-2028">ANNEXE 2.1 – La production de neige de culture (note de Mme Nadine PRAVOZIN, cheffe nivocultrice, octobre 2028)</h3>
+<p><strong>A. Ce que nous voulons suivre</strong></p>
+<ul>
+<li><strong>Les installations</strong> : les deux domaines sont découpés en 14 secteurs d'enneigement (10 à Altevane 1800, 4 à Combrelaz). Cinq retenues d'altitude, d'une capacité totale de 1,2 million de m³ (trois à Altevane 1800 pour 900 000 m³, deux à Combrelaz pour 300 000 m³), alimentent en eau les 900 enneigeurs : 740 enneigeurs à perche et 160 à ventilateur, installés sur 70 des quelque 100 pistes. L'équipe compte 30 nivoculteurs : 10 permanents et 20 saisonniers.</li>
+<li><strong>L'hiver 2027-2028</strong> : nous avons produit de la neige pendant 75 nuits et consommé environ 1,5 million de m³ d'eau ; les retenues, remplies à l'automne, sont réalimentées pendant l'hiver.</li>
+<li><strong>Aujourd'hui</strong> : le logiciel de supervision fourni par l'intégrateur pilote les enneigeurs et enregistre leurs mises en route et leurs arrêts, mais il ne conserve que les trente derniers jours et ne connaît ni les pistes ni les retenues. Chaque matin, je recopie dans un tableur le volume d'eau consommé par secteur ; les nivoculteurs notent sur une feuille les secteurs dont ils ont eu la charge. Personne ne sait dire combien d'eau a reçu une piste sur un hiver, ni quelle retenue a été la plus sollicitée.</li>
+<li><strong>Le besoin</strong> : une base de suivi de la production, alimentée chaque matin par le logiciel de supervision, qui conserve l'historique de chaque hiver. Elle doit nous dire, pour chaque nuit, chaque piste, chaque secteur et chaque retenue, l'eau consommée et le temps de fonctionnement des enneigeurs, pour produire mieux avec moins d'eau. Avant de choisir une application, je veux que l'équipe valide le modèle des données. Aucun détail technique des échanges avec le logiciel de supervision n'est à traiter.</li>
+</ul>
+<p><strong>B. Les règles de gestion</strong></p>
+<ul>
+<li><strong>RG1</strong> – Une retenue d'altitude est identifiée par un code ; on connaît son nom et sa capacité en mètres cubes. Une retenue alimente au moins un secteur, le plus souvent plusieurs.</li>
+<li><strong>RG2</strong> – Un secteur d'enneigement est identifié par un code ; on connaît son nom et sa station (Altevane 1800 ou Combrelaz). Un secteur équipé d'enneigeurs est alimenté par une seule retenue ; les deux secteurs de haute altitude d'Altevane 1800, sans enneigeur, ne sont alimentés par aucune.</li>
+<li><strong>RG3</strong> – Une piste est identifiée par un code ; on connaît son nom, son niveau de difficulté (verte, bleue, rouge ou noire) et sa longueur en mètres. Une piste est rattachée à un seul secteur ; un secteur compte au moins une piste.</li>
+<li><strong>RG4</strong> – Un enneigeur est identifié par un numéro ; on connaît son type (à perche ou à ventilateur) et son année de mise en service. Il est installé sur une seule piste, dont il ne change jamais ; une piste peut n'en compter aucun.</li>
+<li><strong>RG5</strong> – Un nivoculteur est identifié par un matricule ; on connaît son nom, son prénom et son statut (permanent ou saisonnier).</li>
+<li><strong>RG6</strong> – Chaque soir, une « nuit de production » est ouverte pour chaque secteur à enneiger. Elle est identifiée par un numéro ; on connaît sa date (celle du soir où elle commence) et la température relevée au début de la nuit par la station météorologique du secteur. Une nuit de production concerne un seul secteur et elle est confiée à un seul nivoculteur. Un nivoculteur peut avoir la charge de deux secteurs la même nuit ; un nivoculteur qui vient d'être recruté n'a encore eu la charge d'aucune nuit. Un secteur peut n'avoir connu aucune nuit de production.</li>
+<li><strong>RG7</strong> – Au cours d'une nuit de production, au moins un enneigeur fonctionne. Pour chaque enneigeur et chaque nuit de production où il fonctionne, on enregistre l'heure de mise en route, l'heure d'arrêt et le volume d'eau consommé en mètres cubes ; un enneigeur arrêté puis remis en route au cours de la même nuit fait l'objet d'un seul enregistrement (première mise en route, dernier arrêt, volume total). Un enneigeur neuf ou en panne peut n'avoir jamais fonctionné.</li>
+</ul>
+<p>Les stations, les niveaux de difficulté, les types d'enneigeurs et les statuts des nivoculteurs ne sont pas à modéliser en entités. Les durées de fonctionnement et les volumes cumulés se déduisent des données enregistrées : ils ne sont pas à stocker.</p>
+<h3 id="annexe-22--prévoir-laffluence-note-de-m-thierry-castelvoix-directeur-de-lexploitation-des-remontées-mécaniques-et-des-pistes-et-fréquentation-de-lhiver-2027-2028-octobre-2028">ANNEXE 2.2 – Prévoir l'affluence (note de M. Thierry CASTELVOIX, directeur de l'exploitation des remontées mécaniques et des pistes, et fréquentation de l'hiver 2027-2028, octobre 2028)</h3>
+<p><strong>A. Fréquentation journalière des deux stations pendant l'hiver 2027-2028, par type de journée</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Période</th>
+<th>Jour</th>
+<th>Temps</th>
+<th>Nombre de jours</th>
+<th>Journées-skieur par jour (moyenne)</th>
+<th>Journée la plus basse – la plus haute</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vacances scolaires (d'au moins une zone)</td>
+<td>dimanche à vendredi</td>
+<td>beau temps</td>
+<td>36</td>
+<td>14 000</td>
+<td>11 000 – 17 000</td>
+</tr>
+<tr class="even">
+<td>Vacances scolaires</td>
+<td>dimanche à vendredi</td>
+<td>mauvais temps</td>
+<td>12</td>
+<td>9 000</td>
+<td>6 000 – 12 000</td>
+</tr>
+<tr class="odd">
+<td>Vacances scolaires</td>
+<td>samedi</td>
+<td>tous temps</td>
+<td>8</td>
+<td>10 000</td>
+<td>6 000 – 13 000</td>
+</tr>
+<tr class="even">
+<td>Hors vacances</td>
+<td>dimanche à vendredi</td>
+<td>beau temps</td>
+<td>40</td>
+<td>6 000</td>
+<td>3 500 – 9 000</td>
+</tr>
+<tr class="odd">
+<td>Hors vacances</td>
+<td>dimanche à vendredi</td>
+<td>mauvais temps</td>
+<td>23</td>
+<td>3 000</td>
+<td>1 500 – 5 000</td>
+</tr>
+<tr class="even">
+<td>Hors vacances</td>
+<td>samedi</td>
+<td>tous temps</td>
+<td>11</td>
+<td>9 000</td>
+<td>3 000 – 15 000</td>
+</tr>
+<tr class="odd">
+<td><strong>Ensemble de l'hiver</strong></td>
+<td></td>
+<td></td>
+<td><strong>130</strong></td>
+<td><strong>environ 8 500</strong></td>
+<td><strong>1 500 – 17 000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Total : 1,1 million de journées-skieur ; les 56 jours de vacances scolaires en ont réuni 63 %. Une journée-skieur correspond à un forfait passé au moins une fois aux bornes dans la journée. Beau temps : ensoleillé ou peu nuageux ; mauvais temps : chute de neige, pluie, vent fort ou brouillard.</p>
+<p><strong>B. Note du directeur de l'exploitation</strong></p>
+<ul>
+<li><strong>Les samedis</strong> : d'un samedi à l'autre, la fréquentation varie de 3 000 à 15 000 journées-skieur. Hors vacances, un samedi de beau temps qui suit une chute de neige attire les skieurs de la région, qui viennent pour la journée ; un samedi de vacances est un jour de départs et d'arrivées des vacanciers.</li>
+<li><strong>La neige fraîche</strong> : hors vacances, une journée de beau temps qui suit une chute de neige récente attire en moyenne deux fois plus de skieurs qu'une autre journée de beau temps.</li>
+<li><strong>Deux journées de l'hiver dernier</strong> : un samedi de janvier 2028, après 40 cm de neige fraîche, 15 000 skieurs sont venus alors que nous en attendions 6 000 : les caisses ont été débordées et trois des quatre restaurants d'altitude que nous exploitons n'avaient plus de repas à 13 h. Un samedi de mars, 3 000 skieurs seulement sont venus, sous la pluie, alors que toutes les remontées étaient ouvertes et que les saisonniers avaient été appelés comme pour un grand samedi.</li>
+<li><strong>Ce qui dépend de l'affluence</strong> : le planning des saisonniers aux caisses et aux remontées, fixé le jeudi pour la semaine suivante ; les remontées à ouvrir chaque jour et leurs horaires ; les secteurs où produire de la neige avant un week-end ; les commandes des restaurants d'altitude, passées le mercredi pour le week-end.</li>
+<li><strong>Aujourd'hui</strong> : je fais la prévision au jugé, le jeudi, avec les responsables des deux stations, à partir de mon tableur et de mon expérience. Mon tableur reprend la fréquentation de chaque jour depuis 2014, saisie à la main à partir d'un état imprimé de la billetterie. Le service commercial suit les ventes en ligne dans son propre tableur ; il compte des forfaits vendus, et moi des journées-skieur : nos chiffres ne concordent jamais.</li>
+<li><strong>Mon souhait</strong> : « Je ne demande pas une boule de cristal. Je veux savoir le jeudi, avec une marge, combien nous aurons de skieurs le week-end et la semaine suivante, et pouvoir le revoir chaque jour. »</li>
+</ul>
+<p><strong>C. Les données disponibles</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Où elle se trouve</th>
+<th>Depuis</th>
+<th>Remarque</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Passages aux bornes (forfait, borne, date et heure)</td>
+<td>logiciel de billetterie et de contrôle d'accès</td>
+<td>2014</td>
+<td>environ 15 millions de passages par hiver</td>
+</tr>
+<tr class="even">
+<td>Ventes en ligne (date d'achat, premier jour et durée du forfait)</td>
+<td>site de vente en ligne et application</td>
+<td>2016</td>
+<td>45 % des forfaits ; les forfaits vendus aux caisses le sont presque tous le jour même</td>
+</tr>
+<tr class="odd">
+<td>Prévisions météorologiques à cinq jours</td>
+<td>abonnement à un service de prévisions</td>
+<td>2022</td>
+<td>les prévisions passées n'ont pas été conservées ; le temps observé est noté chaque jour par les pisteurs</td>
+</tr>
+<tr class="even">
+<td>Hauteur de neige et chutes de neige</td>
+<td>relevés quotidiens des pisteurs, tableur de l'exploitation</td>
+<td>2014</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Taux de remplissage des hébergements des deux stations</td>
+<td>office de tourisme intercommunal, chaque lundi par courriel</td>
+<td>2020</td>
+<td>prévision pour les deux semaines suivantes</td>
+</tr>
+<tr class="even">
+<td>Calendrier des vacances scolaires</td>
+<td>calendrier publié</td>
+<td>—</td>
+<td>trois zones</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Trois options d'outil décisionnel (première estimation de la DSI, sommes rondes)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Option 1 : tableurs améliorés</th>
+<th>Option 2 : module décisionnel de l'éditeur de billetterie</th>
+<th>Option 3 : outil de visualisation en libre-service alimenté par un entrepôt de données</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Principe</td>
+<td>un modèle de tableur commun, partagé, alimenté chaque semaine par des extractions</td>
+<td>module complémentaire du logiciel de billetterie de GLACERNE Solutions, avec des tableaux prédéfinis</td>
+<td>un entrepôt de données réunit toutes les sources ; les services construisent eux-mêmes leurs tableaux de bord</td>
+</tr>
+<tr class="even">
+<td>Données couvertes</td>
+<td>celles qui sont extraites ou saisies</td>
+<td>ventes et passages de la billetterie seulement</td>
+<td>toutes les sources du tableau C, et d'autres demain</td>
+</tr>
+<tr class="odd">
+<td>Prévision</td>
+<td>faite à la main</td>
+<td>comparaison avec la même période de l'hiver précédent</td>
+<td>fonctions de prévision de l'outil, mises en œuvre par un analyste de données</td>
+</tr>
+<tr class="even">
+<td>Délai de mise en place</td>
+<td>1 mois</td>
+<td>3 mois</td>
+<td>9 mois</td>
+</tr>
+<tr class="odd">
+<td>Coût annuel estimé</td>
+<td>10 k€</td>
+<td>40 k€</td>
+<td>90 k€</td>
+</tr>
+<tr class="even">
+<td>Compétences</td>
+<td>tableur</td>
+<td>paramétrage par l'éditeur</td>
+<td>un analyste de données à recruter ou à former ; entrepôt administré par la DSI</td>
+</tr>
+</tbody>
+</table>
+<p>Aucun calcul statistique, aucun développement et aucun nom de logiciel ne sont attendus.</p>
+<h3 id="annexe-23--les-données-des-forfaits-note-de-m-bruno-salventaz-délégué-à-la-protection-des-données-et-demandes-reçues-octobre-2028">ANNEXE 2.3 – Les données des forfaits (note de M. Bruno SALVENTAZ, délégué à la protection des données, et demandes reçues, octobre 2028)</h3>
+<p><strong>A. Note du délégué à la protection des données</strong></p>
+<ul>
+<li><strong>Les skieurs identifiés</strong> : environ 180 000 skieurs sont identifiés chaque hiver, par leur compte sur le site ou l'application (nom, prénom, date de naissance, adresse postale, adresse électronique, téléphone) ou par un forfait nominatif. Environ un forfait nominatif sur quatre est celui d'un enfant, acheté par un parent.</li>
+<li><strong>Les forfaits saison</strong> : les quelque 9 000 forfaits saison portent la photo de leur titulaire. Au contrôle, la photo s'affiche sur le terminal de l'agent, qui la compare à l'œil au visage du skieur ; aucune reconnaissance automatique n'est utilisée. Les photos sont conservées depuis 2015.</li>
+<li><strong>Les passages</strong> : environ 15 millions de passages horodatés sont enregistrés chaque hiver (forfait, borne, date et heure). Pour un forfait nominatif, ils retracent les déplacements de son titulaire sur le domaine. Ils sont conservés depuis 2014 : aucune donnée n'a jamais été supprimée.</li>
+<li><strong>La qualité</strong> : un skieur qui achète en ligne puis à une caisse a souvent deux comptes ; un contrôle de septembre 2028 estime à 15 % la part des comptes en double. Environ 10 % des adresses électroniques sont invalides.</li>
+<li><strong>L'organisation</strong> : personne n'est responsable de ces données. Le responsable de la billetterie administre le logiciel ; le service commercial et la direction de l'exploitation reçoivent chaque semaine des extractions en tableur, par courriel ; une quarantaine de tableurs contenant des noms de skieurs circulent ainsi. Chacun corrige ce qu'il voit, dans son propre fichier.</li>
+<li><strong>La conformité</strong> : le registre des traitements décrit la vente des forfaits, mais ni le contrôle des passages, ni les photos, ni les extractions. Aucune durée de conservation n'est fixée.</li>
+<li><strong>Ce qui ne figure pas dans ces données</strong> : aucune donnée de santé ni aucune donnée biométrique n'est collectée.</li>
+</ul>
+<p><strong>B. Trois demandes reçues en octobre 2028</strong></p>
+<ol type="1">
+<li><strong>L'office de tourisme intercommunal</strong> demande, chaque semaine, la fréquentation de chaque station par jour et par pays ou région de résidence des skieurs, pour orienter sa promotion.</li>
+<li><strong>Un groupe de résidences de tourisme</strong>, présent dans les deux stations, demande la liste des skieurs qui ont acheté un forfait de six jours l'hiver dernier (nom, adresse électronique, dates du séjour), pour leur proposer ses hébergements ; il propose de rémunérer ce fichier.</li>
+<li><strong>M. Damien ROCHEBRAZ, directeur commercial et marketing</strong>, veut envoyer des offres ciblées selon l'historique des passages de chaque skieur : skieurs fidèles, skieurs qui ne viennent que par beau temps, familles, remontées préférées.</li>
+</ol>
+<p>Aucune analyse juridique, aucune valorisation financière des données et aucun traitement comptable ne sont attendus.</p>
+<h3 id="annexe-24--le-tableau-de-bord-du-si-extrait-du-tableau-de-bord-mensuel-et-note-de-m-arnaud-sevrandier-directeur-général-octobre-2028">ANNEXE 2.4 – Le tableau de bord du SI (extrait du tableau de bord mensuel et note de M. Arnaud SEVRANDIER, directeur général, octobre 2028)</h3>
+<p><strong>A. Extrait du tableau de bord mensuel du système d'information (8 des 24 indicateurs)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Août 2028</th>
+<th>Septembre 2028</th>
+<th>Cible</th>
+<th>Responsable</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Disponibilité du système d'information (part des heures sans arrêt d'aucune application, sur douze mois glissants)</td>
+<td>99,6 %</td>
+<td>99,6 %</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Demandes d'assistance reçues</td>
+<td>280</td>
+<td>310</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Demandes d'assistance résolues</td>
+<td>265</td>
+<td>290</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Postes de travail en service</td>
+<td>385</td>
+<td>390</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Espace de stockage utilisé sur les serveurs du siège</td>
+<td>40 To</td>
+<td>41 To</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Taux d'occupation des processeurs des serveurs du siège</td>
+<td>30 %</td>
+<td>32 %</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Courriels reçus</td>
+<td>0,9 million</td>
+<td>1,0 million</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Pages vues sur le site de vente en ligne</td>
+<td>0,4 million</td>
+<td>0,6 million</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>Les seize autres indicateurs sont du même type (volumes et mesures techniques).</p>
+<p><strong>B. Note du directeur général</strong></p>
+<ul>
+<li><strong>L'origine</strong> : le tableau de bord a été créé en 2026 par l'ancien responsable informatique. Il compte 24 indicateurs mensuels, présentés de la même façon toute l'année ; aucun n'a de cible ni de responsable. Il n'a jamais été revu.</li>
+<li><strong>La diffusion</strong> : il est envoyé par courriel le 10 de chaque mois aux 9 membres du comité de direction ; selon la messagerie, deux l'ouvrent. Il n'a jamais été examiné en comité. Sa production demande deux jours de travail par mois à l'équipe d'exploitation de la DSI.</li>
+<li><strong>La disponibilité</strong> : 99,6 % sur douze mois, soit environ 35 heures pendant lesquelles au moins une application était arrêtée. Or 70 % du chiffre d'affaires se fait de décembre à mars. Parmi ces arrêts : la vente en ligne a été indisponible trois heures un samedi matin de février 2028, en pleines vacances, et la billetterie des caisses de Combrelaz six heures pendant les vacances de Noël.</li>
+<li><strong>Ce qui manque</strong> : aucun indicateur sur les ventes en ligne (paiements refusés, achats abandonnés), sur les 420 bornes (environ 300 pannes l'hiver dernier, notées dans le cahier de l'exploitation) ni sur les incidents des samedis, jours où se vendent le plus de forfaits de six jours. Les dépenses du système d'information (environ 3,6 M€) ne sont connues qu'une fois par an, à la clôture de l'exercice.</li>
+<li><strong>Ma demande</strong> : « Je veux savoir chaque lundi de la saison si le système d'information a tenu ses promesses aux skieurs le week-end, et que ce tableau soit revu, au lieu d'être empilé. »</li>
+</ul>
+<p>Aucune analyse d'écarts, aucun coût complet et aucun calcul exigeant une calculatrice ne sont attendus.</p>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données à caractère personnel des skieurs, des clients et des salariés sont collectées pour des finalités déterminées, explicites et légitimes ; elles sont limitées à ce qui est nécessaire (minimisation), exactes, conservées pendant une durée limitée et protégées par des mesures de sécurité adaptées ; le responsable du traitement tient un registre de ses traitements ; le délégué à la protection des données le conseille et contrôle la conformité ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="even">
+<td>Anonymisation</td>
+<td>autorité de contrôle française, « L'anonymisation de données personnelles », 19 mai 2020</td>
+<td>des données anonymisées ne permettent plus, de façon irréversible, de reconnaître une personne ; des données pseudonymisées (un nom ou un numéro remplacés par un code) restent des données personnelles</td>
+</tr>
+<tr class="odd">
+<td>Qualité des données</td>
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>norme qui décrit les caractéristiques de la qualité des données, dont l'exactitude, la complétude, la cohérence, l'actualité et l'accessibilité</td>
+</tr>
+<tr class="even">
+<td>Gestion des données</td>
+<td>DAMA-DMBOK (<em>Data Management Body of Knowledge</em>), DAMA International, 2e édition (2017), révision lancée en 2024</td>
+<td>référentiel de bonnes pratiques, ni norme ni logiciel : il organise la gestion des données en onze domaines (dont la qualité, la sécurité, les métadonnées, les données de référence) autour de la gouvernance des données ; il décrit notamment les rôles de propriétaire et d'intendant des données</td>
+</tr>
+<tr class="odd">
+<td>Tableau de bord du SI</td>
+<td>tableau de bord prospectif appliqué aux systèmes d'information (<em>IT Balanced Scorecard</em>), Van Grembergen, 2001</td>
+<td>modèle théorique qui adapte le tableau de bord prospectif au système d'information, selon quatre perspectives : la contribution à l'entreprise, l'orientation vers les utilisateurs, l'excellence opérationnelle et l'orientation vers le futur</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Le plan « ALTEVANE 2032 » veut réduire l'eau consommée, vendre directement toute l'offre des stations et garantir la fiabilité du système d'information. Or la production de neige de culture n'est suivie que dans un tableur, l'affluence est prévue au jugé, les données des forfaits n'ont aucun responsable et le tableau de bord du système d'information n'est pas lu. M. SEVRANDIER vous demande de modéliser, d'analyser et de gouverner les données et de piloter la performance du système d'information. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – Les données de la production de neige de culture (4 points)</strong></p>
+<p>Construisez, à partir des règles de gestion de l'annexe 2.1, le modèle conceptuel des données de la production de neige de culture, puis traduisez-le en modèle relationnel en énonçant les règles de passage utilisées. Indiquez enfin par quel chemin le modèle permet de connaître le volume d'eau consommé par chaque retenue au cours d'un hiver, et une règle de cohérence que le modèle ne garantit pas à lui seul. Aucune requête et aucun modèle physique ne sont attendus.</p>
+<p><strong>2.2 – La prévision de l'affluence journalière (4,5 points)</strong></p>
+<p>a) Après avoir distingué l'analyse descriptive de l'analyse prédictive, proposez, à partir de l'annexe 2.2, une démarche d'analyse prédictive de l'affluence journalière des deux stations : la variable à prévoir, quatre variables explicatives, les données mobilisées, les étapes et deux limites. Indiquez trois décisions qu'elle éclairerait.</p>
+<p>b) Comparez les trois options d'outil décisionnel de l'annexe 2.2 selon quatre critères de votre choix, puis recommandez-en une.</p>
+<p>Aucun calcul statistique, aucun développement et aucun nom de logiciel ne sont attendus.</p>
+<p><strong>2.3 – La gouvernance des données des forfaits (2,5 points)</strong></p>
+<p>Après avoir défini la gouvernance des données, proposez, à partir des annexes 2.3 et 2.5, les principes d'une gouvernance stratégique des données des forfaits : les rôles à attribuer, puis une mesure pour chacun des cinq enjeux suivants : la qualité, la conformité, la sécurité, la valorisation (en indiquant la réponse à donner à chacune des trois demandes reçues) et le cycle de vie. Aucune analyse juridique n'est attendue.</p>
+<p><strong>2.4 – La revue du tableau de bord du système d'information (2 points)</strong></p>
+<p>Appréciez, à partir des annexes 2.4 et 2.5, le tableau de bord du système d'information en relevant trois insuffisances, puis proposez sa revue et son amélioration continue : trois améliorations, deux indicateurs définis chacun par sa formule, sa source, sa fréquence, sa cible et son axe, et un rythme de revue adapté à la saison. Aucune analyse d'écarts n'est attendue.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

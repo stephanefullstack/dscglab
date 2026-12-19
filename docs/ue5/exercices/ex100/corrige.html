@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Orienter, organiser et faire évoluer le système d'information : ALTEVANE Montagne : orientations de la stratégie du SI et technologies émergentes, modèle d'organisation de la fonction SI face aux systèmes industriels et à la saisonnalité, impacts d'une billetterie en mode SaaS, cadre juridique d'un contrat d'infogérance, cahier des charges d'une application « quatre saisons », gouvernance d'un wiki technique</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>13 points</p><p>59 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Orienter, organiser et faire évoluer le système d'information</h1><p class="cas">ALTEVANE Montagne : orientations de la stratégie du SI et technologies émergentes, modèle d'organisation de la fonction SI face aux systèmes industriels et à la saisonnalité, impacts d'une billetterie en mode SaaS, cadre juridique d'un contrat d'infogérance, cahier des charges d'une application « quatre saisons », gouvernance d'un wiki technique</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 alignement stratégique (§ 1, alignement ; § 4, organisation de la DSI ; § 8, pièges), F02 gouvernance et référentiels (§ 5, ITIL ; § 6, comitologie), F03 architecture et cloud (§ 5.1, modèles de service ; § 5.2, responsabilité partagée ; § 5.3, réversibilité ; § 7, pièges), F04 ESN et contrats (§ 1, typologie ; § 3, niveaux de service ; § 4, clauses critiques ; § 6, risques de la relation ; § 7, pièges), F05 projets (§ 1, acteurs ; § 2.2, priorisation MoSCoW ; § 3, cahier des charges), F06 connaissances (§ 1, modèle SECI ; § 2.2, gouvernance), F13 intelligence artificielle (§ 1, typologie ; § 3, risques ; § 5, AI Act), F15 RGPD opérationnel (§ 5, contrat avec un prestataire ; § 6, violation de données), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés les 25 et 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 Les orientations du système d'information et les technologies émergentes</td>
+<td><code>1.1.a</code> Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>1.2 L'organisation de la fonction système d'information</td>
+<td><code>1.2.b</code> Modèles organisationnels de la DSI (centralisée, décentralisée, bimodale, etc.)</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td>1.3 Le passage de la billetterie en mode SaaS</td>
+<td><code>1.3.e</code> Impacts organisationnels, juridiques et comptables des nouvelles architectures sur la transformation des métiers</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>1.4 Le projet de contrat d'infogérance du progiciel</td>
+<td><code>1.4.c</code> Cadre juridique applicable : responsabilité, confidentialité, SLA, RGPD</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>1.5 Le cahier des charges de l'application « quatre saisons »</td>
+<td><code>1.5.c</code> Élaboration d'un cahier des charges fonctionnel et technique</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>1.6 La gouvernance du wiki technique</td>
+<td><code>1.6.c</code> Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs)</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Orienter, organiser et faire évoluer le système d'information</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (stratégie du SI alignée, modèles d'organisation, mode SaaS, structure du cahier des charges, gouvernance d'un dispositif de connaissances) environ 3 points (items 1.1 a-1, 1.2 a-1, 1.3 a-1, 1.5 a-1 et 1.6 a-1, ainsi que la part de définition des autres items) ; analyse des annexes et recommandations environ 10 points, soit plus des trois quarts. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, soit 59 minutes.</p>
+<p>Aucun droit des collectivités territoriales, des sociétés publiques locales ni des sociétés n'est attendu : le statut, les actionnaires et le conseil d'administration sont des faits donnés par l'énoncé. Aucun droit des contrats au-delà du principe, aucun droit du travail, aucune règle comptable au-delà du principe, aucune analyse stratégique générale du modèle de la station, aucun chiffrage et aucune procédure de choix d'un prestataire ne sont demandés.</p>
+<hr />
+<h3 id="11--les-orientations-du-système-dinformation-et-les-technologies-émergentes-3-points">1.1 – Les orientations du système d'information et les technologies émergentes (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.a</code> « Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes ». Limites : « Ne pas confondre alignement stratégique et simple adéquation technique. » « Ne pas se limiter à une veille passive : intégrer l'analyse prospective dans l'évaluation des opportunités SI. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (extraits du plan, note du directeur général, notes de veille), 1.1 (système d'information, plan « ALTEVANE 2032 ») et 1.8 (stratégie du système d'information, AI Act, RGPD).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Stratégie du SI alignée définie : orientations déduites de la stratégie de l'organisation, priorités et moyens, cohérence permanente avec les objectifs métiers, technologies émergentes intégrées par leurs apports et non par effet de mode ; constat qu'ALTEVANE Montagne n'en a pas (priorités fixées au fil des demandes et des pannes)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Quatre orientations, chacune reliée à un objectif d'« ALTEVANE 2032 » et à un constat de l'annexe 1.2 (1,5 pt pour quatre orientations reliées ; 1 pour trois ; 0,5 pour deux)</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux technologies appréciées : opportunité au regard d'une orientation, limites tirées des notes de veille et du cas, conditions de mise en œuvre (0,5 par technologie)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La stratégie du système d'information alignée</em> (0,5 pt)</p>
+<p>La <strong>stratégie du système d'information</strong> est l'ensemble des orientations, déduites de la stratégie de l'organisation, qui fixent ce que le système d'information doit permettre, ses priorités et ses moyens (annexe 1.8). Elle est <strong>alignée</strong> lorsqu'elle est en cohérence permanente avec les objectifs métiers : elle se révise quand la stratégie change, et elle est organisationnelle autant que technique (F01 § 1). Elle intègre les <strong>technologies émergentes</strong> pour ce qu'elles apportent à ces objectifs, en mesurant leurs limites et leurs conditions, et non pour elles-mêmes.</p>
+<p>En l'espèce, ALTEVANE Montagne n'a <strong>pas de stratégie écrite</strong> : environ 40 demandes d'évolution ont été traitées dans l'ordre d'arrivée, interrompues par les pannes, sans examen par le comité de direction, et les trois quarts portaient sur l'hiver, alors que le plan veut des « destinations de quatre saisons ». Le système d'information sert le modèle d'hier.</p>
+<p><em>Quatre orientations reliées au plan</em> (1,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Orientation</th>
+<th>Objectif d'« ALTEVANE 2032 » servi</th>
+<th>Constat de l'annexe 1.2</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Un système d'information de vente « quatre saisons »</strong></td>
+<td>objectif 1 (activités hors de l'hiver, surtout à Combrelaz)</td>
+<td>billetterie qui ne connaît que des forfaits ; activités d'été vendues aux guichets et par téléphone, aucune en ligne</td>
+<td>une billetterie capable de vendre toute activité, en toute saison, avec des créneaux et des capacités ; l'application et le site ouverts toute l'année</td>
+</tr>
+<tr class="even">
+<td><strong>2. Une vente directe et unifiée, ouverte aux partenaires</strong></td>
+<td>objectif 2 (vendre directement et simplement toute l'offre, avec les partenaires)</td>
+<td>partenaires reliés par des tableurs envoyés par courriel ; aucune offre combinée achetable en un seul paiement</td>
+<td>un parcours d'achat unique (forfait, cours, location, activité) ; des échanges automatisés avec les écoles de ski, les loueurs et l'office de tourisme au lieu des fichiers ; un compte client unique</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Un système d'information fiable et sûr, y compris industriel</strong></td>
+<td>objectif 3 (sécurité et fiabilité des installations et du SI)</td>
+<td>réponse aux pannes au fil de l'eau ; priorités dictées par les incidents</td>
+<td>une fonction SI organisée pour la pointe de l'hiver et les deux stations (question 1.2), des niveaux de service maîtrisés avec les prestataires (question 1.4), une gouvernance qui couvre l'informatique de gestion et l'informatique industrielle</td>
+</tr>
+<tr class="even">
+<td><strong>4. Piloter l'exploitation par des données fiables, pour une montagne plus sobre</strong></td>
+<td>objectif 4 (réduire l'eau, l'énergie et les ressources numériques)</td>
+<td>ouverture des pistes, damage et production de neige décidés sur une soixantaine de relevés à la perche notés sur papier</td>
+<td>des données mesurées et partagées pour ouvrir les pistes et produire la neige « au plus juste » ; des choix numériques eux-mêmes sobres</td>
+</tr>
+</tbody>
+</table>
+<p>Ces orientations sont <strong>arrêtées par le comité de direction</strong>, sur votre proposition, puis traduites en un portefeuille de projets arbitré selon leur contribution au plan : c'est la réponse à la demande du directeur général (« dites-moi où aller »). Le système d'information cesse d'être piloté par les demandes et les pannes.</p>
+<p><em>Deux technologies émergentes appréciées</em> (1 pt)</p>
+<p>Le candidat en choisit deux ; chacune est notée 0,5 si l'opportunité est reliée à une orientation et si les limites et les conditions viennent du cas.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Technologie</th>
+<th>Opportunité</th>
+<th>Limites</th>
+<th>Conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Mesure de la hauteur de neige par les engins de damage</strong></td>
+<td>orientation 4 : remplacer les relevés manuels par une carte continue de la hauteur de neige ; environ 10 % de neige de culture en moins selon les exploitants équipés, donc moins d'eau et d'énergie ; ouverture et damage décidés sur des données à jour</td>
+<td>résultats annoncés par des offreurs, non vérifiés ; précision qui dépend du relevé du terrain l'été et doit être contrôlée sur le terrain ; données stockées par le fournisseur de l'équipement (dépendance, accès aux données)</td>
+<td>essai sur un secteur avant d'équiper les 22 engins ; formation des conducteurs ; contrat qui garantit à ALTEVANE Montagne l'accès à ses données ; décision d'ouverture qui reste au service des pistes</td>
+</tr>
+<tr class="even">
+<td><strong>Forfait dématérialisé dans le téléphone</strong></td>
+<td>orientations 1 et 2 : achat et rechargement jusqu'à la dernière minute, moins de passages en caisse le samedi matin, moins de cartes fabriquées</td>
+<td>250 des 420 bornes ne lisent pas un téléphone ; batteries sensibles au froid ; clients sans téléphone compatible ; dépendance aux systèmes des fabricants de téléphones</td>
+<td>à coupler au renouvellement de la billetterie (question 1.3) ; carte à puce maintenue comme alternative (inclusion) ; bornes adaptées par étapes</td>
+</tr>
+<tr class="odd">
+<td><strong>Assistant conversationnel d'IA générative</strong></td>
+<td>orientation 2 : répondre jour et nuit, dans plusieurs langues, à une clientèle dont un tiers vient de l'étranger à Altevane 1800 ; environ 40 % des questions écrites traitées sans intervention humaine</td>
+<td>l'IA générative <strong>produit</strong> des réponses plausibles mais <strong>non garanties exactes</strong> : une piste annoncée ouverte alors qu'elle est fermée engage la station ; elle n'apprend pas seule l'état des pistes, il faut la relier à des données fiables ; questions qui contiennent des données personnelles</td>
+<td>réponses sur l'ouverture des pistes tirées d'une source unique et à jour, non « inventées » ; possibilité de joindre un agent ; transparence : les visiteurs sont informés qu'ils échangent avec une IA (AI Act, depuis le 2 août 2026) ; maîtrise de l'IA du personnel (depuis le 2 février 2025) ; données personnelles protégées (RGPD, en principe)</td>
+</tr>
+<tr class="even">
+<td><strong>Jumeau numérique du domaine</strong></td>
+<td>orientations 1 et 4 : simuler l'ouverture des pistes, la production de neige ou une nouvelle activité d'été avant de décider ; support de dialogue avec les élus</td>
+<td>coût annoncé d'environ 2 M€ sur trois ans, plus de la moitié des dépenses annuelles du système d'information ; suppose des données fiables et reliées, qui n'existent pas (relevés papier, fichiers) ; technologie encore à l'essai chez quelques grands domaines</td>
+<td>à reporter : il ne vient qu'après les orientations 2 et 4, une fois les données mesurées et partagées ; veille active à poursuivre</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recommandation</strong> : la mesure de la neige par les engins de damage et le forfait dans le téléphone servent directement le plan et s'appuient sur des projets déjà nécessaires ; l'assistant d'IA générative est utile s'il est relié aux données d'ouverture et gouverné ; le jumeau numérique est prématuré.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Orientations formulées autrement (par exemple « relation client unique toute l'année », « gouvernance du système d'information et priorisation des demandes », « numérique responsable »), si chacune est reliée à un objectif et à un constat.</li>
+<li>Analyse de deux autres technologies que celles retenues dans la recommandation, si l'opportunité, les limites et les conditions sont tirées du cas ; conclusion favorable au jumeau numérique si le préalable des données est traité.</li>
+<li>Référence au modèle SAM ou à la chaîne de valeur en appui, si la réponse reste centrée sur les orientations et les technologies.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Stratégie réduite à une liste d'outils</em> (« acheter un jumeau numérique et un assistant d'IA ») sans objectifs ni constats (ET-06 ; <code>JUR-G02</code>).</li>
+<li><em>Technologie présentée sans limites</em> ou IA générative présentée comme infaillible ; IA générative confondue avec l'apprentissage automatique (ET-19 ; ET-09).</li>
+<li><em>Orientations sans lien avec les objectifs d'« ALTEVANE 2032 »</em> ou définition récitée sans application (<code>JUR-T01</code>).</li>
+<li><em>Analyse stratégique générale du modèle quatre saisons, bilan ou structure d'un schéma directeur, démarche de veille, calcul de rentabilité d'une technologie</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stratégie du SI et alignement</td>
+<td>cohérence permanente avec la stratégie, technologies émergentes appréciées</td>
+<td>F01 § 1 ; ET-06</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>IA générative</td>
+<td>contenus plausibles mais non garantis exacts, risques, conditions</td>
+<td>F13 § 1 et § 3 ; ET-09 ; ET-19</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>AI Act (règlement (UE) 2024/1689, modifié par le règlement (UE) 2026/1744)</td>
+<td>maîtrise de l'IA depuis le 02/02/2025 ; transparence depuis le 02/08/2026, en principe</td>
+<td><code>ai_act</code> ; F13 § 5</td>
+<td>en vigueur ; application échelonnée [V]</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>données personnelles des visiteurs, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--lorganisation-de-la-fonction-système-dinformation-25-points">1.2 – L'organisation de la fonction système d'information (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.b</code> « Modèles organisationnels de la DSI (centralisée, décentralisée, bimodale, etc.) ».</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (organigramme simplifié, constats de la DSI, options, témoignages), 1.1 (deux stations, effectif, DSI, automaticiens) et 1.8 (organisation de la fonction SI).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Modèles présentés (centralisé, décentralisé, fédéral ; bimodal, s'il est cité, sans confusion) avec leurs forces et leurs limites ; les trois options rattachées à un modèle</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Comparaison des trois options selon les trois critères de la question (systèmes industriels, saisonnalité, deux stations), appuyée sur les faits de l'annexe 1.3 (1 pt si les trois options sont comparées sur les trois critères ; 0,5 si la comparaison est partielle)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Recommandation justifiée, avec la place des automaticiens (rattachement à l'exploitation, règles communes de la DSI) et celle des correspondants (rôle reconnu, pôle de proximité l'hiver, assistance le week-end) (1 pt si les deux places sont précisées ; 0,5 sinon)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les modèles d'organisation de la fonction SI</em> (0,5 pt)</p>
+<p>Une fonction SI <strong>centralisée</strong> confie à une DSI unique la décision et l'exploitation pour toute l'organisation : cohérence, sécurité homogène, économies d'échelle, mais éloignement des métiers et du terrain. Une fonction <strong>décentralisée</strong> laisse chaque entité gérer son informatique : proximité et réactivité, mais redondances, hétérogénéité et sécurité inégale. Le modèle <strong>fédéral</strong> combine une DSI centrale, qui fixe la gouvernance, l'architecture, la sécurité et le socle commun, et des relais locaux, qui servent les besoins de proximité ; il exige des rôles clairs et de la coordination (annexe 1.8 ; F01 § 4). Le modèle <strong>bimodal</strong> sépare, dans la DSI, un mode stable et un mode exploratoire : il ne répond pas à la question posée ici, qui porte sur la répartition entre informatique de gestion, informatique industrielle et proximité.</p>
+<p>L'option 1 relève du modèle <strong>centralisé</strong>, l'option 2 d'un modèle <strong>décentralisé</strong> par nature d'informatique (gestion et industrielle), l'option 3 du modèle <strong>fédéral</strong>.</p>
+<p><em>Comparaison des trois options</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Option 1 : tout à la DSI</th>
+<th>Option 2 : deux fonctions séparées</th>
+<th>Option 3 : organisation hybride</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Systèmes industriels</strong></td>
+<td>règles et inventaire communs pour toute l'informatique ; mais les automaticiens, éloignés de l'exploitation, perdent leur réactivité sur les remontées et la neige, ce que refuse M. CASTELVOIX</td>
+<td>les automaticiens restent proches des installations, mais ils continuent de gérer seuls leurs postes de supervision ; la DSI apprend les changements lors des incidents, sans inventaire commun : l'objectif 3 du plan (fiabilité et sécurité, y compris industrielles) n'est pas tenu</td>
+<td>les automaticiens restent à l'exploitation, mais appliquent les règles communes fixées par la DSI (architecture, inventaire, sécurité) : proximité et cohérence</td>
+</tr>
+<tr class="even">
+<td><strong>Saisonnalité</strong></td>
+<td>une DSI de 11 personnes au siège, sans astreinte, ne suit pas une demande triplée l'hiver (environ 900 demandes par mois contre 300), ni les incidents du samedi matin</td>
+<td>rien ne change pour la pointe : assistance téléphonique improvisée le samedi par M. CALMONDIN</td>
+<td>un pôle de proximité ouvert l'hiver, y compris le week-end, dimensionné sur la pointe et allégé en intersaison</td>
+</tr>
+<tr class="odd">
+<td><strong>Deux stations</strong></td>
+<td>tout part du siège, à Combrelaz : 40 minutes de route jusqu'à Altevane 1800, qui compte 38 des 50 remontées (« trente skieurs devant une caisse en panne à Altevane 1800 »)</td>
+<td>chaque station dépend de correspondants informels, que personne n'a formés</td>
+<td>un relais dans chaque station l'hiver, adossé au siège</td>
+</tr>
+<tr class="even">
+<td><strong>Bilan</strong></td>
+<td>cohérente mais éloignée du terrain</td>
+<td>proche du terrain mais incohérente et fragile</td>
+<td>équilibre cohérence et proximité ; exige des rôles écrits et une coordination réelle</td>
+</tr>
+</tbody>
+</table>
+<p><em>Recommandation : l'option 3, une organisation fédérale</em> (1 pt)</p>
+<p>L'option 3 répond aux trois contraintes : la DSI garde la <strong>cohérence</strong> (règles, architecture, sécurité, socle commun, prestataires) pour toute l'informatique, y compris industrielle, et le <strong>terrain</strong> est servi au plus près, en saison et dans chaque station.</p>
+<ul>
+<li><strong>Les automaticiens</strong> restent rattachés hiérarchiquement à la direction de l'exploitation : leur premier métier est le fonctionnement des remontées et de la production de neige. Ils sont rattachés <strong>fonctionnellement</strong> à la DSI pour les règles communes : inventaire partagé des postes de supervision, règles d'architecture et de sécurité fixées par la DSI pour toute l'informatique (leur contenu détaillé n'est pas l'objet de la question), information de la DSI avant tout changement. Un référent automaticien, par exemple M. SORBELLAZ, siège avec la DSI dans une instance mensuelle de coordination de l'informatique industrielle, présidée par vous et M. CASTELVOIX.</li>
+<li><strong>Les correspondants</strong> deviennent des <strong>relais reconnus</strong> : leur rôle est écrit (assistance de premier niveau, remontée des incidents, relais des formations auprès des saisonniers), ils sont formés et disposent d'un temps dédié l'hiver ; ils travaillent avec le <strong>pôle de proximité</strong> de leur station.</li>
+<li><strong>Le pôle de proximité</strong> : de décembre à avril, un technicien de la DSI présent dans chaque station, notamment le samedi matin, et une <strong>astreinte organisée le week-end</strong> remplaçant la disponibilité improvisée de M. CALMONDIN.</li>
+<li><strong>La coordination</strong> : un comité trimestriel de l'informatique réunit la DSI, l'exploitation et les responsables des stations ; vous y rendez compte au comité de direction.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Recommandation de l'option 1, si la réponse organise la proximité (techniciens détachés dans les stations, astreinte) et garde les automaticiens au plus près des installations ; recommandation de l'option 2 seulement si elle est complétée par des règles communes et un inventaire partagé, ce qui la rapproche de l'option 3.</li>
+<li>Mention d'un rôle de responsable de la sécurité des systèmes d'information pour toute l'informatique, sans en faire l'objet de la réponse.</li>
+<li>Comparaison présentée sous forme rédigée plutôt qu'en tableau, si les trois critères sont traités.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Modèle fédéral confondu avec le modèle décentralisé</em>, ou <em>bimodal confondu avec « hybride entre interne et externe »</em> (F01 § 8).</li>
+<li><em>Comparaison sans les faits de l'annexe</em> (demande triplée l'hiver, samedi matin, 40 minutes de route, postes de supervision gérés seuls) (<code>JUR-G05</code> ; <code>JUR-T03</code>).</li>
+<li><em>Recommandation sans place précise des automaticiens ni des correspondants</em> (<code>JUR-T01</code>).</li>
+<li><em>Gestion des compétences, masse salariale, droit du travail de l'astreinte, détail des mesures de sécurité des systèmes industriels</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèles d'organisation de la DSI</td>
+<td>centralisé, décentralisé, fédéral, bimodal ; forces et limites</td>
+<td>F01 § 4 et § 8</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Comitologie</td>
+<td>instances de coordination</td>
+<td>F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--le-passage-de-la-billetterie-en-mode-saas-25-points">1.3 – Le passage de la billetterie en mode SaaS (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des systèmes d'information : <code>1.3.e</code> « Impacts organisationnels, juridiques et comptables des nouvelles architectures sur la transformation des métiers ». Limite : « Ne pas réduire l'urbanisation à une vision strictement technique : elle s'inscrit dans une stratégie globale. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (proposition de l'éditeur, note du responsable de la billetterie), 1.1 (logiciel de 2014, 420 bornes, saisonniers) et 1.8 (mode SaaS, réversibilité, RGPD).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Mode SaaS défini (application fournie en service sur abonnement, exploitée et mise à jour par l'éditeur) ; le client reste responsable de ses données, de ses accès, de son paramétrage et de ses usages</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Impacts organisationnels sur au moins trois métiers (DSI, service commercial, caisses, exploitation des remontées et contrôle d'accès, activités d'été et partenaires), tirés de l'annexe 1.4 et reliés à la saisonnalité (1 pt pour trois métiers ou plus ; 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Impacts juridiques, en principe : un service régi par un contrat au lieu d'un logiciel détenu ; données des clients et des passages hébergées par l'éditeur, dont ALTEVANE Montagne garde la responsabilité (RGPD, en principe) ; dépendance et réversibilité insuffisante</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Impacts comptables, en principe : un abonnement en charge d'exploitation, récurrent et proportionné à l'activité, au lieu d'investissements ; fin d'utilisation du logiciel et des serveurs de 2014, déjà largement amortis</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Le mode SaaS</em> (0,5 pt)</p>
+<p>En <strong>mode SaaS</strong>, l'éditeur fournit une application complète en service, sur abonnement : il l'exploite sur son infrastructure et la met à jour pour tous ses clients ; le client y accède par un navigateur. Le client ne délègue pas tout : il reste responsable de ses <strong>données</strong>, des <strong>accès</strong> de ses utilisateurs, de son <strong>paramétrage</strong> et de ses <strong>usages</strong> (annexe 1.8 ; F03 § 5.1 et § 5.2). Avec « GLACERNE en ligne », les serveurs de billetterie du siège disparaissent ; les 420 bornes restent, reliées au service distant par le réseau des stations.</p>
+<p><em>Impacts organisationnels sur les métiers</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Métier</th>
+<th>Ce qui change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>DSI</strong></td>
+<td>fin de l'exploitation des serveurs de billetterie et de leurs mises à jour ; nouveau métier de pilotage du contrat et des niveaux de service, de gestion des accès, d'intégration avec le site, l'application et les partenaires, et de préparation des deux mises à jour annuelles imposées (tests, information des caisses)</td>
+</tr>
+<tr class="even">
+<td><strong>Service commercial et marketing</strong></td>
+<td>il paramètre lui-même tarifs et produits : plus d'autonomie, mais une responsabilité nouvelle ; il faut une règle de double validation avant publication et des droits limités, pour éviter « une erreur de prix un vendredi soir »</td>
+</tr>
+<tr class="odd">
+<td><strong>Caisses</strong></td>
+<td>caisses par navigateur ; saisonniers recrutés en décembre à former chaque hiver, d'autant que la mise à jour de décembre peut changer les écrans en pleine saison ; dépendance au réseau : une procédure de secours est à écrire</td>
+</tr>
+<tr class="even">
+<td><strong>Exploitation des remontées et contrôle d'accès</strong></td>
+<td>les bornes dépendent d'un service distant : en cas de coupure, elles lisent les forfaits déjà vendus pendant 12 heures seulement ; une mise à jour pendant les vacances de Noël fait peser un risque sur les passages un jour de pointe : il faut obtenir un calendrier hors des périodes de pointe</td>
+</tr>
+<tr class="odd">
+<td><strong>Activités d'été et partenaires</strong></td>
+<td>le module « multi-activités » permet enfin de vendre l'été et les prestations des partenaires : la responsable des activités d'été et les partenaires deviennent utilisateurs du système, ce qui sert les objectifs 1 et 2 d'« ALTEVANE 2032 »</td>
+</tr>
+</tbody>
+</table>
+<p>Le passage au SaaS transforme moins la technique que les métiers : la DSI passe de l'exploitation au pilotage, le service commercial devient gestionnaire de l'offre, les caisses et l'exploitation deviennent dépendantes d'un service extérieur et de son calendrier.</p>
+<p><em>Impacts juridiques, en principe</em> (0,5 pt)</p>
+<p>ALTEVANE Montagne ne détient plus un logiciel installé : elle consomme un <strong>service</strong>, dont ses garanties ne tiennent plus qu'au <strong>contrat</strong> (disponibilité, calendrier des mises à jour, responsabilité). Les données des clients (comptes en ligne, achats, photos des forfaits saison) et des passages aux bornes sont <strong>hébergées par l'éditeur</strong>, dans l'Union européenne : ALTEVANE Montagne garde la responsabilité de leur protection et le contrat doit encadrer le traitement qu'en fait l'éditeur pour son compte (RGPD, en principe ; annexe 1.8). La <strong>réversibilité</strong> n'est pas organisée (« restituées sur demande, dans un format à préciser ») : les 300 000 comptes clients rendent la sortie difficile ; la <strong>dépendance</strong> envers l'éditeur augmente, d'autant que la version installée s'arrête en 2030.</p>
+<p><em>Impacts comptables, en principe</em> (0,5 pt)</p>
+<p>Le logiciel et les serveurs acquis en 2014 étaient des <strong>investissements</strong>, déjà largement amortis : leur utilisation prend fin et ils sortent de l'actif pour une valeur nette comptable faible. L'abonnement (environ 220 000 € par an au niveau d'activité de 2027-2028) est une <strong>charge d'exploitation</strong> récurrente, proportionnée aux journées-skieur vendues : elle baisse lors d'une mauvaise saison, mais elle est due chaque année, tant que dure le contrat. La comparaison doit porter sur le coût complet sur la durée du contrat, et non sur la seule disparition des achats de serveurs.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Impacts comptables présentés comme un passage de dépenses d'investissement (CAPEX) à des dépenses d'exploitation (OPEX), sans règle comptable.</li>
+<li>Autres métiers concernés : direction administrative et financière (suivi de l'abonnement), délégué à la protection des données, office de tourisme ; valorisés dans la limite de l'item.</li>
+<li>Mention de la localisation des données et de la souveraineté, sans analyse juridique.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>« En SaaS, les données et la sécurité sont l'affaire de l'éditeur »</em> (ET-30 ; F03 § 7) — le client reste responsable de ses données et de ses accès.</li>
+<li><em>Impacts réduits à la technique</em> (serveurs, réseau), sans les métiers (<code>JUR-G11</code> ; <code>JUR-T03</code>).</li>
+<li><em>CAPEX et OPEX inversés</em> (ET-33).</li>
+<li><em>Écritures, règles comptables détaillées, analyse des clauses du contrat ou calcul comparé du coût</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mode SaaS et responsabilité partagée</td>
+<td>application en service, responsabilité du client</td>
+<td>F03 § 5.1 et § 5.2 ; ET-30</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Réversibilité et dépendance</td>
+<td>reprise des données en fin de contrat</td>
+<td>F03 § 5.3 ; F04 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données des clients hébergées par un prestataire, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="even">
+<td>CAPEX et OPEX</td>
+<td>dépense d'investissement, dépense d'exploitation</td>
+<td>ET-33</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--le-projet-de-contrat-dinfogérance-du-progiciel-15-point">1.4 – Le projet de contrat d'infogérance du progiciel (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.c</code> « Cadre juridique applicable : responsabilité, confidentialité, SLA, RGPD ». Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (extraits du projet de contrat, note de la directrice administrative et financière), 1.1 (progiciel de gestion intégré, effectif) et 1.8 (contrat de services numériques, RGPD).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Responsabilité : plafond d'un mois de redevance, toutes causes confondues, hors de proportion avec le risque (incident de janvier 2028) ; principe de la clause : plafond proportionné au risque, et dommages les plus graves (manquement à la confidentialité, violation de données) hors du plafond</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Niveaux de service : 98 % par mois, mesurés par le prestataire, sans engagement aux dates de paie ni conséquence ; principe de la clause : SLA renforcé pendant la préparation de la paie, délai de rétablissement garanti, mesure contrôlable par le client, pénalités</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Confidentialité et données personnelles : sous-traitants libres et non tenus à la confidentialité, hébergement imprécis, rien sur les violations ; principe de la clause : contrat qui encadre le traitement des données de paie (sous-traitants autorisés et tenus à la confidentialité, hébergement localisé dans l'Union européenne, aide et information sans délai en cas de violation, sort des données)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>Un contrat d'infogérance confie durablement à un prestataire tout ou partie du système d'information avec des engagements de niveaux de service ; le client reste responsable de ce qu'il confie, et ses garanties tiennent aux clauses du contrat (F04 § 1 et § 7). Pour le progiciel qui produit la paie de près de 1 000 personnes l'hiver, le projet de BRUMANDE Informatique présente trois insuffisances.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Insuffisance (annexe 1.5)</th>
+<th>Principe de la clause à obtenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Responsabilité</strong> (0,5 pt)</td>
+<td>article 9 : responsabilité limitée à un mois de redevance (15 000 €), « toutes causes confondues » ; en janvier 2028, le coût subi par ALTEVANE Montagne a déjà dépassé ce montant ; une fuite des données de paie coûterait bien davantage</td>
+<td>un plafond proportionné au risque réel (par exemple fondé sur la redevance annuelle) ; les dommages les plus graves, comme un manquement à la confidentialité ou une violation de données imputable au prestataire, exclus du plafond ; une assurance du prestataire qui couvre ces risques</td>
+</tr>
+<tr class="even">
+<td><strong>Niveaux de service</strong> (0,5 pt)</td>
+<td>article 4 : disponibilité de 98 % par mois, soit environ 14 heures d'interruption admises, que le prestataire « s'efforce » d'atteindre et mesure lui-même ; aucun engagement aux dates de paie, aucune conséquence : en janvier 2028, 12 heures d'interruption ont retardé la paie de trois jours alors que le contrat était respecté (98,4 %)</td>
+<td>une convention de niveaux de service (SLA) adaptée au calendrier : disponibilité renforcée et délai de rétablissement garanti pendant les trois jours ouvrés de préparation de la paie ; temps de réponse mesuré ; mesure contrôlable par ALTEVANE Montagne et rapport mensuel ; pénalités effectivement appliquées en cas de manquement</td>
+</tr>
+<tr class="odd">
+<td><strong>Confidentialité et données personnelles</strong> (0,5 pt)</td>
+<td>article 11 : le prestataire confie librement ses prestations à des sous-traitants, que la clause de confidentialité ne couvre pas ; article 12 : données hébergées « dans l'Union européenne ou chez tout partenaire », sans localisation précise ; rien sur l'aide du prestataire en cas de violation des données (salaires, coordonnées bancaires, numéros de sécurité sociale)</td>
+<td>le contrat encadre le traitement que le prestataire fait des données personnelles pour le compte d'ALTEVANE Montagne (RGPD, en principe) : recours à un sous-traitant seulement avec l'accord préalable d'ALTEVANE Montagne et confidentialité imposée à toute la chaîne ; hébergement localisé dans l'Union européenne et nommé ; information sans délai et aide en cas de violation, pour permettre la notification à l'autorité de contrôle dans les 72 heures ; restitution puis suppression des données en fin de contrat</td>
+</tr>
+</tbody>
+</table>
+<p>Ces trois clauses sont à obtenir avant la fin du contrat en cours, le 30 juin 2029 ; la directrice administrative et financière sait ainsi « quoi demander ».</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Insuffisance de confidentialité et insuffisance relative aux données personnelles traitées séparément, si la réponse en retient trois au total et couvre les trois domaines demandés.</li>
+<li>Mention d'une clause d'audit, d'une clause de réversibilité ou d'ITIL pour la gestion des niveaux de service, en complément.</li>
+<li>Valeur cible de disponibilité proposée librement (par exemple 99,5 % ou plus pendant la paie), si elle est justifiée par l'incident de janvier 2028.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>SLA sans mesure contrôlable ni conséquence</em> ; SLA confondu avec un accord interne entre équipes (OLA) (ET-22 ; F04 § 7).</li>
+<li><em>Externalisation présentée comme un transfert de responsabilité</em> (« c'est à BRUMANDE de gérer ») (F04 § 7 ; <code>JUR-A05</code>).</li>
+<li><em>Clause RGPD oubliée</em>, ou données présentées comme appartenant au prestataire (F04 § 7).</li>
+<li><em>Analyse juridique approfondie du contrat, qualification des parties au regard du RGPD, conduite de la négociation ou choix d'un autre prestataire</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Niveaux de service, pénalités</td>
+<td>SLA mesurables, conséquences du non-respect</td>
+<td>F04 § 3 ; ET-22</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Clauses critiques</td>
+<td>responsabilité et plafond, confidentialité, sous-traitance, localisation</td>
+<td>F04 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>ITIL</td>
+<td>gestion des services et des niveaux de service, en principe</td>
+<td><code>itil</code> ; F02 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>contrat avec un prestataire qui traite des données ; violation notifiée dans les 72 heures, en principe</td>
+<td><code>rgpd</code> ; F15 § 5 et § 6</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--le-cahier-des-charges-de-lapplication--quatre-saisons--15-point">1.5 – Le cahier des charges de l'application « quatre saisons » (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de systèmes d'information : <code>1.5.c</code> « Élaboration d'un cahier des charges fonctionnel et technique ». Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (compte rendu de l'atelier), 1.1 (stations, plan « ALTEVANE 2032 ») et 1.8 (cahier des charges).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Structure du cahier des charges présentée et appliquée au cas : contexte et objectifs, périmètre, acteurs, exigences fonctionnelles priorisées, exigences techniques, contraintes, critères de recette, livrables et modalités de réponse</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deux exigences fonctionnelles tirées de l'annexe 1.6, formulées de façon vérifiable, chacune avec son critère de vérification</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux exigences techniques tirées de l'annexe 1.6, formulées de façon vérifiable, chacune avec son critère de vérification</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La structure du cahier des charges</em> (0,5 pt)</p>
+<p>Le <strong>cahier des charges</strong> exprime le besoin, ce que la solution doit faire (partie fonctionnelle), et les contraintes de son environnement (partie technique), sous forme d'exigences <strong>priorisées</strong> et <strong>vérifiables</strong> ; il est rédigé par la maîtrise d'ouvrage avec les utilisateurs et validé par le commanditaire (annexe 1.8 ; F05 § 3).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Partie</th>
+<th>Contenu pour l'application « quatre saisons »</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Contexte et objectifs</strong></td>
+<td>plan « ALTEVANE 2032 » (objectifs 1 et 2) ; application de 2019 limitée au ski ; objectifs mesurables (part des ventes d'été en ligne, part des forfaits rechargés depuis l'application)</td>
+</tr>
+<tr class="even">
+<td><strong>2. Périmètre</strong></td>
+<td>inclus : achat et rechargement des forfaits, réservation des activités d'été et des cours, information en temps réel, paiement ; exclus : billetterie elle-même, logiciels des écoles de ski</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Acteurs et utilisateurs</strong></td>
+<td>clients skieurs et visiteurs d'été, dont étrangers et personnes handicapées ; services commercial, activités d'été, billetterie ; écoles de ski, office de tourisme ; DSI ; agence web</td>
+</tr>
+<tr class="even">
+<td><strong>4. Exigences fonctionnelles</strong></td>
+<td>par processus (acheter, réserver, s'informer, payer, gérer son compte), priorisées (par exemple selon MoSCoW)</td>
+</tr>
+<tr class="odd">
+<td><strong>5. Exigences techniques</strong></td>
+<td>réseau mobile faible en altitude, pointe du samedi matin de février, accessibilité, langues, sécurité du paiement, interfaces avec la billetterie, le site et les logiciels des partenaires, hébergement et réversibilité, protection des données personnelles</td>
+</tr>
+<tr class="even">
+<td><strong>6. Contraintes</strong></td>
+<td>mise en service en juin 2030 ; RGPD, en principe</td>
+</tr>
+<tr class="odd">
+<td><strong>7. Critères de recette et livrables</strong></td>
+<td>critère de vérification de chaque exigence ; documentation, formation, maintenance</td>
+</tr>
+<tr class="even">
+<td><strong>8. Modalités de réponse</strong></td>
+<td>cadre de réponse des prestataires et critères d'évaluation (sans organiser ici le choix)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Deux exigences fonctionnelles</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Exigence</th>
+<th>Critère de vérification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>EF1 – Panier unique toutes saisons</strong> : le client achète, en un seul paiement, un forfait ou une activité d'été avec un cours d'une école partenaire et une location ; l'achat est transmis à la billetterie et au partenaire concerné</td>
+<td>en recette, une série de scénarios d'achat combinés (hiver et été) aboutit sans erreur : un seul paiement, forfait ou créneau enregistré dans la billetterie, réservation reçue par le partenaire</td>
+</tr>
+<tr class="even">
+<td><strong>EF2 – Ouverture des remontées et des pistes en temps réel</strong> : l'application affiche l'état de chaque remontée et de chaque piste des deux stations, mis à jour dès qu'il change</td>
+<td>lors de la recette, l'état affiché est mis à jour en moins de cinq minutes après chaque changement saisi par le service des pistes, sur une série de changements contrôlés</td>
+</tr>
+</tbody>
+</table>
+<p><em>Deux exigences techniques</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Exigence</th>
+<th>Critère de vérification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>ET1 – Usage avec un réseau mobile faible</strong> : le forfait acheté, les réservations et l'état des pistes au dernier chargement restent consultables sans connexion ; les écrans d'achat fonctionnent avec un faible débit</td>
+<td>essais sur le terrain à Altevane 1800, au-dessus de 2 000 mètres, dans les zones de réseau faible : forfait et réservations affichés sans connexion ; achat d'un rechargement abouti dans un délai fixé au cahier des charges</td>
+</tr>
+<tr class="even">
+<td><strong>ET2 – Accessibilité aux personnes handicapées</strong> : l'application est utilisable avec les fonctions d'accessibilité des téléphones (lecteur d'écran, agrandissement des caractères, contrastes)</td>
+<td>audit d'accessibilité avant la mise en service et parcours d'achat réalisé de bout en bout, sans aide, par des testeurs malvoyants</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres exigences fonctionnelles : réservation d'un créneau d'été dans la limite des places ; rechargement d'un forfait existant ; affichage en quatre langues ; informations de l'office de tourisme.</li>
+<li>Autres exigences techniques : sécurité du paiement en ligne ; tenue de la pointe du samedi matin de février avec un temps de réponse fixé ; interfaces documentées avec la billetterie et les logiciels des écoles ; hébergement et réversibilité ; protection des données personnelles dès la conception.</li>
+<li>Priorisation des exigences selon une autre méthode que MoSCoW, si elle est justifiée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Exigence non vérifiable</em> (« l'application doit être rapide et agréable ») ou sans critère de vérification (F05 § 3).</li>
+<li><em>Exigence fonctionnelle et exigence technique confondues</em> (l'accessibilité présentée comme une fonction de vente, le paiement présenté sans exigence de sécurité).</li>
+<li><em>Choix de méthode, diagramme de Gantt, chiffrage du projet, organisation d'un appel d'offres ou détail technique des échanges avec la billetterie</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cahier des charges</td>
+<td>structure, exigences fonctionnelles et techniques, critères de recette</td>
+<td>F05 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Priorisation MoSCoW</td>
+<td>exigences priorisées</td>
+<td>F05 § 2.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Acteurs du projet</td>
+<td>maîtrise d'ouvrage, utilisateurs, commanditaire</td>
+<td>F05 § 1</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="16--la-gouvernance-du-wiki-technique-2-points">1.6 – La gouvernance du wiki technique (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du système d'information : <code>1.6.c</code> « Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs) ». Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le pilotage nécessite une approche systémique : outils, processus, culture. » « Le lien avec la gestion des compétences (RH) est complémentaire mais distinct. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.7 (note du chef des pistes, extrait de l'outil), 1.1 (saisonniers, automaticiens) et 1.8 (gouvernance d'un dispositif de connaissances).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Gouvernance d'un dispositif de connaissances définie (rôles, règles, indicateurs ; démarche systémique, non un outil) et diagnostic du wiki tiré de l'annexe 1.7 (aucun responsable, 60 % des pages jamais modifiées, saisonniers exclus, savoirs oraux)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Rôles et responsabilités : propriétaire, responsable de l'animation, référents qui valident par rubrique, contributeurs, DSI (0,5 si les quatre fonctions de la question sont attribuées à des acteurs du cas)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Règles de mise à jour : un propriétaire et une date de validation par page, circuit de validation des procédures critiques, revue avant chaque saison, retrait des pages et des fiches imprimées périmées, accès des saisonniers</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe), reliés aux constats (0,5 pour deux indicateurs complets ; 0 si un seul)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La gouvernance d'un dispositif de connaissances et le diagnostic du wiki</em> (0,5 pt)</p>
+<p><strong>Gouverner</strong> un dispositif de gestion des connaissances, c'est fixer qui en répond, qui produit, qui valide et qui anime, selon quelles règles de publication et de mise à jour, et le piloter par des indicateurs ; c'est une démarche <strong>systémique</strong> (outils, processus, culture), et non le seul choix d'un outil (annexe 1.8 ; F06 § 2.2 ; ET-21).</p>
+<p>Le wiki d'ALTEVANE Montagne en est dépourvu : créé en 2025 par un automaticien parti depuis, il n'a <strong>ni responsable ni validation</strong> ; <strong>240 des 400 pages (60 %)</strong> n'ont jamais été modifiées, alors que le matériel a changé (fiche de damage fausse depuis 2026, à l'origine d'un mauvais réglage en janvier 2028) ; 15 comptes sur 120 ont contribué en 2027-2028 ; les <strong>saisonniers</strong>, qui font une grande part du travail des pistes l'hiver, n'y ont pas accès et suivent des procédures imprimées dont personne ne sait si elles sont à jour ; les savoirs des anciens restent <strong>tacites</strong> et trois d'entre eux partent d'ici 2031. Les rubriques les plus sensibles (évacuation d'un télésiège, déclenchement préventif des avalanches) n'ont pas été modifiées depuis décembre 2026 et février 2027.</p>
+<p><em>Rôles et responsabilités</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rôle</th>
+<th>Titulaire proposé</th>
+<th>Responsabilités</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Propriétaire</strong> (sponsor)</td>
+<td>M. Thierry CASTELVOIX, directeur de l'exploitation</td>
+<td>répond du dispositif devant le comité de direction ; fixe les priorités (procédures critiques d'abord) ; arbitre les moyens et le temps des contributeurs</td>
+</tr>
+<tr class="even">
+<td><strong>Responsable de l'animation</strong></td>
+<td>un responsable désigné à l'exploitation, par exemple M. Gilles TERMAVOZ, chef des pistes d'Altevane 1800</td>
+<td>anime le dispositif, organise la revue avant chaque saison, suit les indicateurs, accueille les contributions des saisonniers, relance les référents</td>
+</tr>
+<tr class="odd">
+<td><strong>Référents qui valident</strong></td>
+<td>un référent par rubrique : chef des pistes de chaque station (damage), responsable du déclenchement préventif des avalanches, responsable de l'exploitation des remontées (évacuation), chef nivoculteur (enneigeurs)</td>
+<td>sont propriétaires des pages de leur rubrique ; valident toute création ou modification avant publication ; revoient leurs pages chaque année et après tout changement de matériel ou de procédure</td>
+</tr>
+<tr class="even">
+<td><strong>Contributeurs</strong></td>
+<td>pisteurs, conducteurs d'engins de damage, nivoculteurs, automaticiens, et les anciens, avec l'aide du responsable pour mettre leurs savoirs par écrit</td>
+<td>proposent des pages et des corrections ; les saisonniers signalent une procédure fausse ou incomplète</td>
+</tr>
+<tr class="odd">
+<td><strong>DSI</strong></td>
+<td>votre direction</td>
+<td>met à disposition et maintient l'outil, ouvre des accès aux saisonniers (consultation sur poste partagé ou téléphone), gère les droits (seuls les référents publient), sauvegarde, historique des versions</td>
+</tr>
+</tbody>
+</table>
+<p><em>Règles de mise à jour</em> (0,5 pt)</p>
+<ul>
+<li><strong>Une page, un propriétaire, une date de validation</strong> affichée sur la page et sur toute version imprimée ; une page sans référent n'est pas publiée.</li>
+<li><strong>Circuit de validation</strong> : une modification proposée n'est visible qu'après validation par le référent ; les procédures de sécurité (évacuation, avalanches) sont validées en plus par le responsable de l'exploitation des remontées ou des pistes concerné.</li>
+<li><strong>Revue avant chaque saison</strong> : en octobre et en novembre, chaque référent revoit toutes les pages de sa rubrique ; les pages non revues sont marquées « à vérifier », puis retirées si elles ne sont pas validées avant l'ouverture.</li>
+<li><strong>Mise à jour à chaque changement</strong> de matériel ou de procédure, avant la remise en service.</li>
+<li><strong>Fiches imprimées tirées du wiki</strong>, datées, retirées et remplacées à chaque revue : plus aucune fiche « orpheline » dans les cabanes.</li>
+<li><strong>Externalisation des savoirs des anciens</strong> : chaque hiver, des procédures rédigées avec les plus expérimentés avant leur départ (conversion du tacite vers l'explicite, au sens du modèle SECI).</li>
+</ul>
+<p><em>Deux indicateurs de pilotage</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Part des procédures critiques validées pour la saison</strong></td>
+<td>procédures critiques (damage, avalanches, évacuation, enneigeurs) validées par leur référent depuis le 1er septembre / procédures critiques publiées × 100</td>
+<td>wiki (date de dernière validation de chaque page, rubrique)</td>
+<td>mensuelle de septembre à décembre, puis à chaque saison</td>
+<td>procédures d'évacuation d'un télésiège et de déclenchement préventif des avalanches validées avant l'ouverture de la saison 2028-2029 ; 100 % avant l'ouverture de la saison 2029-2030 (aujourd'hui aucune page n'est validée)</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td><strong>Part des saisonniers des pistes et des remontées ayant consulté les procédures de leur secteur</strong></td>
+<td>saisonniers des pistes et des remontées ayant consulté au moins une procédure de leur secteur dans leur premier mois / saisonniers des pistes et des remontées recrutés × 100</td>
+<td>journaux de consultation du wiki, agrégés par secteur, rapprochés de la liste des saisonniers recrutés</td>
+<td>mensuelle, de décembre à avril</td>
+<td>au moins 80 % pour la saison 2029-2030 (aujourd'hui 0 %, faute d'accès)</td>
+<td>apprentissage</td>
+</tr>
+</tbody>
+</table>
+<p>Les journaux de consultation portent sur des salariés : leur exploitation est limitée au pilotage du dispositif et les données personnelles sont protégées (RGPD, en principe).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Propriétaire différent (directeur général, chef des pistes), si une seule personne en répond et si les fonctions de validation et d'animation sont distinguées.</li>
+<li>Autres indicateurs complets : part des pages jamais modifiées (60 % aujourd'hui, cible inférieure à 10 %) ; nombre de contributeurs actifs par saison ; délai moyen de validation d'une modification ; nombre de signalements de procédures fausses traités dans la semaine ; axe client accepté pour un indicateur de consultation.</li>
+<li>Mention de communautés de pratique, de binômes entre anciens et saisonniers ou du modèle SECI en appui, si la réponse reste centrée sur la gouvernance.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à l'outil</em> (« changer de wiki ») ou à la numérisation (ET-21 ; limite du programme).</li>
+<li><em>Rôles sans responsabilités précises</em>, ou un seul « administrateur » qui fait tout (<code>JUR-T01</code>).</li>
+<li><em>Indicateurs incomplets ou génériques</em> (« nombre de pages »), sans formule, source, fréquence, cible et axe (ET-18 ; <code>JUR-A02</code>).</li>
+<li><em>Gestion des compétences des saisonniers, choix d'un outil, cartographie des savoirs ou réglementation des remontées et des pistes</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance des dispositifs de connaissances</td>
+<td>rôles, règles, indicateurs</td>
+<td>F06 § 2.2 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Modèle SECI (Nonaka et Takeuchi, 1995)</td>
+<td>externalisation des savoirs tacites, en appui</td>
+<td><code>nonaka_takeuchi_seci</code> ; F06 § 1</td>
+<td>publié [V]</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données de consultation des salariés, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
