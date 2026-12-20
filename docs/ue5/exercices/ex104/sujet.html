@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organiser, analyser et gouverner les données et piloter la performance du SI : VELMORANE Analyses : évolution de l'architecture orientée données et interopérabilité des résultats, chaîne de traitement des délais de rendu et représentation visuelle, cycle de vie des données d'analyse et rôles de la gouvernance de l'information, tableau de bord du SI intégrant les critères ESG du fonds actionnaire</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, analyser et gouverner les données et piloter la performance du SI</h1><p class="cas">VELMORANE Analyses : évolution de l'architecture orientée données et interopérabilité des résultats, chaîne de traitement des délais de rendu et représentation visuelle, cycle de vie des données d'analyse et rôles de la gouvernance de l'information, tableau de bord du SI intégrant les critères ESG du fonds actionnaire</p><p><strong>DOSSIER 2 – ORGANISER, ANALYSER ET GOUVERNER LES DONNÉES ET PILOTER LA PERFORMANCE DU SYSTÈME D'INFORMATION (14 points)</strong></p>
+<p>Durée conseillée : 1 h 03 (14 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 35, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en février 2028. VELMORANE Analyses est une société par actions simplifiée fondée en 1994 par M. Bernard VARGNOLLE ; sa famille en détient 65 % du capital et le fonds d'investissement ARDESCAL Partenaires 35 % depuis 2025. Elle exploite neuf laboratoires d'analyses dans l'ouest de la France, dont le laboratoire principal, à Montrévoz, où se trouve son siège : cinq laboratoires historiques et quatre laboratoires rachetés, trois au groupe SOLVÉRIC en 2026 et un laboratoire indépendant en 2027. Ses laboratoires analysent les aliments (microbiologie, contaminants, allergènes), les eaux, les sols et l'air pour 3 200 clients : industriels de l'agroalimentaire, exploitants de réseaux d'eau, bureaux d'études et collectivités. Ils sont accrédités pour la plupart de leurs analyses et n'effectuent aucune analyse médicale. En 2027, VELMORANE Analyses a traité environ 1,4 million d'échantillons, réalisé un chiffre d'affaires de 92 M€ et employé 860 salariés. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « VELMORANE 2031 », adopté par le comité stratégique en novembre 2027, fixe quatre objectifs. Le premier est d'intégrer les laboratoires rachetés en harmonisant les méthodes, les outils et les pratiques. Le deuxième est de rendre les résultats plus vite et sous une forme directement exploitable par les clients. Le troisième est de garantir l'intégrité, la confidentialité et la disponibilité des résultats, dont dépendent l'accréditation et la confiance des clients. Le quatrième est de réduire l'empreinte environnementale de l'activité et de répondre aux attentes environnementales, sociales et de gouvernance du fonds et des clients. Le système d'information comprend trois logiciels de gestion de laboratoire (celui des laboratoires historiques, développé par un éditeur en 2008, et les deux logiciels des laboratoires rachetés), qui enregistrent les échantillons, reçoivent les résultats d'environ 400 instruments connectés et éditent les rapports d'essais ; deux progiciels de gestion intégrés (finance, achats, facturation) ; un portail où les clients téléchargent leurs rapports en PDF ; un entrepôt de données construit en 2019 ; une messagerie et une bureautique en nuage. La direction des systèmes d'information compte 24 personnes, au siège et dans les deux plus grands laboratoires ; les dépenses du système d'information se sont élevées à environ 5,5 M€ en 2027.</p>
+<p>Vous êtes directeur (directrice) des systèmes d'information depuis janvier 2028, membre du comité de direction et rattaché(e) à la présidente, Mme Hélène VARGNOLLE, fille du fondateur ; le directeur des opérations des laboratoires est M. Didier CAMPERNOT. La présidente vous confie trois travaux : planifier, cartographier et conduire l'évolution du système d'information (dossier 1) ; organiser, analyser et gouverner les données et piloter la performance du système d'information (dossier 2) ; auditer, sécuriser et rendre responsable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-velmorane-analyses-et-chiffres-clés">ANNEXE 1.1 – Présentation de VELMORANE Analyses et chiffres clés</h3>
+<p>VELMORANE Analyses est une société par actions simplifiée fondée en 1994 par M. Bernard VARGNOLLE. Son capital est détenu à 65 % par la famille VARGNOLLE et, depuis 2025, à 35 % par le fonds d'investissement ARDESCAL Partenaires, qui siège à son comité stratégique. Son siège est à Montrévoz, dans l'ouest de la France, où se trouve aussi son laboratoire principal. Elle est présidée par Mme Hélène VARGNOLLE, fille du fondateur ; M. Didier CAMPERNOT dirige les opérations des laboratoires. Le directeur (la directrice) des systèmes d'information, en fonction depuis janvier 2028, est membre du comité de direction et rattaché(e) à la présidente. L'exercice correspond à l'année civile : l'exercice 2027, clos le 31 décembre 2027, est le dernier exercice clos.</p>
+<p><strong>Les neuf laboratoires</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Laboratoires</th>
+<th>Nombre</th>
+<th>Origine</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Laboratoires historiques</td>
+<td>5, dont le laboratoire principal de Montrévoz</td>
+<td>historiques</td>
+</tr>
+<tr class="even">
+<td>Laboratoires rachetés au groupe SOLVÉRIC</td>
+<td>3</td>
+<td>rachetés en 2026</td>
+</tr>
+<tr class="odd">
+<td>Laboratoire indépendant racheté</td>
+<td>1</td>
+<td>racheté en 2027</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>9</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Les laboratoires analysent les aliments (microbiologie, contaminants, allergènes), les eaux, les sols et l'air. Ils sont accrédités pour la plupart de leurs analyses et n'effectuent aucune analyse médicale.</p>
+<p><strong>VELMORANE Analyses en quelques chiffres (2027)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Échantillons traités</td>
+<td>environ 1,4 million</td>
+</tr>
+<tr class="even">
+<td>Clients</td>
+<td>3 200 : industriels de l'agroalimentaire, exploitants de réseaux d'eau, bureaux d'études et collectivités</td>
+</tr>
+<tr class="odd">
+<td>Chiffre d'affaires</td>
+<td>92 M€</td>
+</tr>
+<tr class="even">
+<td>Salariés</td>
+<td>860</td>
+</tr>
+<tr class="odd">
+<td>Direction des systèmes d'information (DSI)</td>
+<td>24 personnes, au siège et dans les deux plus grands laboratoires</td>
+</tr>
+<tr class="even">
+<td>Dépenses du système d'information</td>
+<td>environ 5,5 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>trois logiciels de gestion de laboratoire : celui des laboratoires historiques, développé par un éditeur en 2008, et les deux logiciels des laboratoires rachetés ; ils enregistrent les échantillons, reçoivent les résultats d'environ 400 instruments connectés et éditent les rapports d'essais ;</li>
+<li>deux progiciels de gestion intégrés (finance, achats, facturation) ;</li>
+<li>un portail où les clients téléchargent leurs rapports en PDF ;</li>
+<li>un entrepôt de données construit en 2019 ;</li>
+<li>une messagerie et une bureautique en nuage.</li>
+</ul>
+<p><strong>Le plan « VELMORANE 2031 » (novembre 2027)</strong></p>
+<ol type="1">
+<li>Intégrer les laboratoires rachetés en harmonisant les méthodes, les outils et les pratiques.</li>
+<li>Rendre les résultats plus vite et sous une forme directement exploitable par les clients.</li>
+<li>Garantir l'intégrité, la confidentialité et la disponibilité des résultats, dont dépendent l'accréditation et la confiance des clients.</li>
+<li>Réduire l'empreinte environnementale de l'activité et répondre aux attentes environnementales, sociales et de gouvernance du fonds et des clients.</li>
+</ol>
+<h3 id="annexe-21--lentrepôt-de-données-et-les-nouveaux-besoins-note-de-mme-armelle-corvesant-responsable-des-données-à-la-dsi-et-demandes-des-clients-février-2028">ANNEXE 2.1 – L'entrepôt de données et les nouveaux besoins (note de Mme Armelle CORVESANT, responsable des données à la DSI, et demandes des clients, février 2028)</h3>
+<p><strong>A. L'entrepôt de données aujourd'hui</strong></p>
+<ul>
+<li><strong>Ce qu'il contient</strong> : construit en 2019, l'entrepôt de données réunit les échantillons, les résultats validés et les clients des cinq laboratoires historiques. Il est alimenté chaque nuit par le seul logiciel de gestion de laboratoire de ces laboratoires. Les quatre laboratoires rachetés, qui ont traité environ 500 000 des 1,4 million d'échantillons de 2027, en sont absents : leurs chiffres arrivent une fois par mois, dans des tableurs.</li>
+<li><strong>Le chargement</strong> : chaque nuit, l'entrepôt est vidé puis rechargé en totalité, depuis 2019. Le chargement durait deux heures en 2019 ; il en dure sept en 2027. Lancé à 23 h, il s'achève vers 6 h ; trois fois en janvier 2028, il n'était pas terminé à 8 h, quand les laboratoires et la direction commerciale consultent leurs tableaux.</li>
+<li><strong>Les sites des clients</strong> : un même site de prélèvement d'un client (une usine, un captage, une station de traitement) est décrit différemment d'un laboratoire à l'autre : nom saisi librement, adresse ou code interne du client.</li>
+<li><strong>Les données brutes des instruments</strong> : les courbes, les spectres et les images des boîtes de culture produits par les quelque 400 instruments connectés sont conservés sur les disques locaux de chaque laboratoire : environ 60 To, dont la moitié d'images, et environ 10 To de plus chaque année. Le nom des fichiers porte tantôt le numéro de l'échantillon, tantôt seulement la date et l'instrument. Ces données ne sont jamais réutilisées.</li>
+</ul>
+<p><strong>B. Trois nouveaux besoins</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Demandeur</th>
+<th>Besoin</th>
+<th>Ce que permet l'entrepôt actuel</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Un groupe laitier client (40 sites de production, suivis par des laboratoires historiques et par des laboratoires rachetés)</td>
+<td>les tendances de ses résultats de microbiologie, site par site, sur cinq ans</td>
+<td>un historique depuis 2019 pour les seuls laboratoires historiques ; des sites décrits différemment selon les laboratoires</td>
+</tr>
+<tr class="even">
+<td>Un industriel des plats cuisinés client</td>
+<td>être alerté dans l'heure quand un résultat validé dépasse, pour un contaminant, le seuil fixé dans son contrat</td>
+<td>des données disponibles le lendemain matin, au mieux ; le client découvre aujourd'hui le dépassement en lisant son rapport</td>
+</tr>
+<tr class="odd">
+<td>L'équipe de microbiologie de Montrévoz</td>
+<td>réutiliser les images des boîtes de culture pour un projet d'intelligence artificielle de comptage des colonies</td>
+<td>aucune donnée brute dans l'entrepôt</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Les échanges de résultats</strong></p>
+<ul>
+<li><strong>Avec les clients</strong> : les rapports d'essais sont remis en PDF. Les industriels de l'agroalimentaire et les exploitants de réseaux d'eau ressaisissent les résultats dans leurs propres systèmes ; le groupe laitier y consacre l'équivalent de deux personnes à temps plein et a signalé une dizaine d'erreurs de recopie en 2027. Ce groupe et un exploitant de réseaux d'eau demandent à recevoir leurs résultats par une API ; des clients plus petits demandent « au moins un fichier que l'on puisse ouvrir dans un tableur ». D'un laboratoire à l'autre, un même paramètre analysé porte un libellé et une unité différents.</li>
+<li><strong>Avec les instruments</strong> : les quelque 400 instruments connectés, d'une trentaine de fabricants, produisent chacun leurs résultats dans un fichier au format propre à son fabricant. Chaque liaison entre un modèle d'instrument et un logiciel de gestion de laboratoire est une interface particulière : environ 150 interfaces sont à maintenir, et chaque nouvelle version du logiciel d'un instrument en rend quelques-unes inutilisables.</li>
+</ul>
+<p>Aucun détail technique des échanges, aucun schéma technique et aucun nom de logiciel ne sont attendus.</p>
+<h3 id="annexe-22--les-délais-de-rendu-des-résultats-extrait-des-données-et-tableau-de-bord-actuel-février-2028">ANNEXE 2.2 – Les délais de rendu des résultats (extrait des données et tableau de bord actuel, février 2028)</h3>
+<p><strong>A. Comment chaque laboratoire calcule le délai de rendu</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Laboratoires</th>
+<th>Point de départ</th>
+<th>Point d'arrivée</th>
+<th>Unité</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Laboratoires historiques (A, à Montrévoz, et B à E)</td>
+<td>enregistrement de l'échantillon dans le logiciel</td>
+<td>validation du rapport d'essais</td>
+<td>jours ouvrés</td>
+</tr>
+<tr class="even">
+<td>Laboratoires rachetés au groupe SOLVÉRIC (F, G et H)</td>
+<td>réception de l'échantillon</td>
+<td>mise à disposition du rapport au client</td>
+<td>jours calendaires</td>
+</tr>
+<tr class="odd">
+<td>Laboratoire racheté en 2027 (I)</td>
+<td>réception de l'échantillon</td>
+<td>mise à disposition du rapport au client</td>
+<td>jours ouvrés</td>
+</tr>
+</tbody>
+</table>
+<p>Dans les laboratoires historiques, les échantillons reçus le vendredi après-midi ou le samedi ne sont enregistrés que le lundi.</p>
+<p><strong>B. Qualité des données des délais (extraction de l'année 2027, neuf laboratoires)</strong></p>
+<ul>
+<li><strong>Horodatages manquants</strong> : pour 8 % des échantillons, la date de réception n'est pas renseignée (échantillons déposés de nuit dans la boîte de dépôt ou remis par un transporteur) ; dans les laboratoires qui calculent le délai à partir de la réception, ils sont écartés du calcul sans que personne en soit averti.</li>
+<li><strong>Doublons</strong> : 3 % des lignes sont des réanalyses (confirmation d'un résultat positif, nouvel essai après un incident) qui portent le même numéro d'échantillon ; chaque ligne est comptée comme un échantillon distinct, avec son propre délai.</li>
+</ul>
+<p><strong>C. Extrait des données de janvier 2028 (six lignes)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>N° d'échantillon</th>
+<th>Laboratoire</th>
+<th>Famille d'analyses</th>
+<th>Reçu le</th>
+<th>Enregistré le</th>
+<th>Validé le</th>
+<th>Rapport mis à disposition le</th>
+<th>Délai calculé par le laboratoire</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>28-A-01245</td>
+<td>A</td>
+<td>microbiologie</td>
+<td>vendredi 7 janvier, 16 h</td>
+<td>lundi 10 janvier</td>
+<td>mercredi 12 janvier</td>
+<td>mercredi 12 janvier</td>
+<td>2 jours ouvrés</td>
+</tr>
+<tr class="even">
+<td>28-A-01245</td>
+<td>A</td>
+<td>microbiologie (réanalyse)</td>
+<td>vendredi 7 janvier, 16 h</td>
+<td>lundi 10 janvier</td>
+<td>vendredi 14 janvier</td>
+<td>vendredi 14 janvier</td>
+<td>4 jours ouvrés</td>
+</tr>
+<tr class="odd">
+<td>28-C-00877</td>
+<td>C</td>
+<td>allergènes</td>
+<td>jeudi 6 janvier</td>
+<td>jeudi 6 janvier</td>
+<td>lundi 10 janvier</td>
+<td>lundi 10 janvier</td>
+<td>2 jours ouvrés</td>
+</tr>
+<tr class="even">
+<td>28-F-00310</td>
+<td>F</td>
+<td>contaminants</td>
+<td>mardi 4 janvier</td>
+<td>mardi 4 janvier</td>
+<td>lundi 10 janvier</td>
+<td>mardi 11 janvier</td>
+<td>7 jours calendaires</td>
+</tr>
+<tr class="odd">
+<td>28-F-00311</td>
+<td>F</td>
+<td>eaux</td>
+<td>—</td>
+<td>mercredi 5 janvier</td>
+<td>jeudi 6 janvier</td>
+<td>jeudi 6 janvier</td>
+<td>non calculé</td>
+</tr>
+<tr class="even">
+<td>28-I-00052</td>
+<td>I</td>
+<td>sols</td>
+<td>lundi 3 janvier</td>
+<td>mardi 4 janvier</td>
+<td>lundi 17 janvier</td>
+<td>mardi 18 janvier</td>
+<td>11 jours ouvrés</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Le tableau de bord graphique actuel (diffusé chaque mois au comité de direction et aux directeurs de laboratoire)</strong></p>
+<ol type="1">
+<li><strong>« Échantillons par famille d'analyses »</strong> : un camembert à douze parts, de 31 % à 1 % ; sept parts font moins de 3 % chacune et leurs couleurs sont voisines.</li>
+<li><strong>« Délai moyen par groupe de laboratoires, janvier 2028 »</strong> : deux barres, 3,1 jours pour les laboratoires historiques et 3,4 jours pour les laboratoires rachetés ; l'axe des ordonnées commence à 3,0 jours, si bien que la barre des laboratoires rachetés paraît quatre fois plus haute que l'autre.</li>
+<li><strong>« Délai moyen de rendu »</strong> : un seul chiffre pour les neuf laboratoires, 3,2 jours en 2027, affiché en vert à côté de l'objectif « moins de 5 jours ».</li>
+<li><strong>« Évolution mensuelle des délais en 2027 »</strong> : neuf courbes de couleurs différentes, sans légende ni unité.</li>
+</ol>
+<p><strong>E. Ce que l'on sait par ailleurs</strong></p>
+<ul>
+<li>Le délai promis au client dépend de l'analyse : de 2 à 3 jours ouvrés pour la plupart des analyses de microbiologie et d'allergènes, de 5 à 10 jours ouvrés pour les contaminants et les sols.</li>
+<li>Un sondage de la DSI, sur les échantillons de janvier 2028 des laboratoires A et F dont toutes les dates sont renseignées, mesuré en jours calendaires de la réception à la mise à disposition du rapport : 70 % des rapports rendus en trois jours ou moins, 18 % entre quatre et sept jours, 12 % au-delà de sept jours. Ces derniers sont surtout des analyses de contaminants confiées à un autre laboratoire du groupe et des échantillons reçus le vendredi.</li>
+<li>Les réclamations des clients pour retard sont passées d'environ 300 en 2026 à environ 600 en 2027.</li>
+<li><strong>M. Didier CAMPERNOT, directeur des opérations des laboratoires</strong> : « Le tableau dit que tout va bien : 3,2 jours pour un objectif de 5. Les clients, eux, se plaignent. Je veux savoir où et pourquoi nous sommes en retard. »</li>
+<li><strong>Les publics</strong> : le comité de direction, chaque mois ; les neuf directeurs de laboratoire, chaque jour ; les clients, sur le portail, qui demandent « où en est mon échantillon ? ».</li>
+</ul>
+<p>Aucun calcul statistique et aucun nom de logiciel ne sont attendus.</p>
+<h3 id="annexe-23--les-données-danalyse-note-de-m-hervé-lambrusseau-délégué-à-la-protection-des-données-et-de-mme-solène-verdaliac-directrice-qualité-février-2028">ANNEXE 2.3 – Les données d'analyse (note de M. Hervé LAMBRUSSEAU, délégué à la protection des données, et de Mme Solène VERDALIAC, directrice qualité, février 2028)</h3>
+<p><strong>A. Les données et leur conservation</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Données</th>
+<th>Où elles se trouvent</th>
+<th>Conservation aujourd'hui</th>
+<th>Durée exigée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Résultats validés et rapports d'essais</td>
+<td>trois logiciels de gestion de laboratoire ; portail (PDF)</td>
+<td>tout, depuis 2008 dans le logiciel des laboratoires historiques et depuis leur mise en service dans les deux autres</td>
+<td>cinq ans au moins, pour l'accréditation, selon la direction qualité ; dix ans pour environ 300 clients dont le contrat le prévoit</td>
+</tr>
+<tr class="even">
+<td>Données brutes des instruments (courbes, spectres, images de boîtes de culture)</td>
+<td>disques locaux des laboratoires</td>
+<td>tout, sans limite, « au cas où » : environ 60 To</td>
+<td>cinq ans au moins, avec le résultat auquel elles se rapportent</td>
+</tr>
+<tr class="odd">
+<td>Informations sur les échantillons (client, site et date de prélèvement, nature, conditions de transport)</td>
+<td>logiciels de gestion de laboratoire</td>
+<td>aucune règle</td>
+<td>la même durée que le résultat</td>
+</tr>
+<tr class="even">
+<td>Contacts des clients (nom, fonction, téléphone, adresse électronique)</td>
+<td>logiciels de gestion de laboratoire, progiciels, portail</td>
+<td>aucune règle : environ 9 000 contacts, dont une partie a quitté l'entreprise cliente</td>
+<td>aucune durée fixée</td>
+</tr>
+<tr class="odd">
+<td>Préleveurs (nom, téléphone, signature sur la fiche de prélèvement)</td>
+<td>fiches de prélèvement numérisées, logiciels de gestion de laboratoire</td>
+<td>aucune règle</td>
+<td>aucune durée fixée</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Constats</strong></p>
+<ul>
+<li><strong>Aucune règle d'archivage ni de suppression</strong> : rien n'est jamais archivé ni supprimé ; les sauvegardes copient chaque semaine l'ensemble des données, anciennes comprises.</li>
+<li><strong>Aucun propriétaire</strong> : chaque laboratoire gère ses données comme il l'entend. Quand un client demande ses résultats de 2018, ou quand l'équipe de microbiologie veut réutiliser les images des boîtes de culture, personne ne sait qui peut l'autoriser.</li>
+<li><strong>Des définitions différentes</strong> : la « date du résultat » est la date de l'analyse dans les laboratoires historiques et la date de validation dans les laboratoires rachetés ; un résultat inférieur au seuil de quantification est écrit « &lt; LQ », « 0 » ou « non détecté » selon les laboratoires.</li>
+<li><strong>Les données personnelles</strong> se limitent aux contacts des clients, aux préleveurs et aux salariés (identifiant du technicien qui a réalisé l'analyse ou validé le résultat). Les laboratoires n'effectuent aucune analyse médicale : aucune donnée de santé n'est traitée.</li>
+</ul>
+<p>Aucune analyse juridique et aucune exigence d'accréditation ne sont à analyser.</p>
+<h3 id="annexe-24--le-tableau-de-bord-du-si-et-la-charte-du-fonds-extrait-de-la-charte-dardescal-partenaires-et-état-du-suivi-février-2028">ANNEXE 2.4 – Le tableau de bord du SI et la charte du fonds (extrait de la charte d'ARDESCAL Partenaires et état du suivi, février 2028)</h3>
+<p><strong>A. Extrait de la charte d'investissement responsable d'ARDESCAL Partenaires (2025)</strong></p>
+<p>« Chaque semestre, les sociétés du portefeuille présentent à leur comité stratégique des indicateurs environnementaux, sociaux et de gouvernance, chacun avec sa valeur, sa cible et sa tendance. Pour le numérique, nous attendons au moins : la consommation d'énergie et la durée d'usage des équipements ; la cybersécurité (sensibilisation des salariés, incidents) ; l'accessibilité des services numériques offerts aux clients ; la gouvernance éthique des usages de l'intelligence artificielle (inventaire des usages, validation par une instance désignée). »</p>
+<p>Le premier tableau est attendu au comité stratégique de juillet 2028.</p>
+<p><strong>B. Ce que la DSI suit aujourd'hui</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Ce qui est suivi</th>
+<th>Comment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dépenses du système d'information</td>
+<td>une fois par an, à la clôture de l'exercice, par nature (personnel, licences, matériel, prestations) : environ 5,5 M€ en 2027, soit environ 6 % du chiffre d'affaires et environ 4 € par échantillon traité</td>
+</tr>
+<tr class="even">
+<td>Demandes d'assistance</td>
+<td>nombre de tickets reçus chaque mois : environ 14 000 en 2027</td>
+</tr>
+</tbody>
+</table>
+<p>Ce qui n'est pas suivi :</p>
+<ul>
+<li><strong>la disponibilité des trois logiciels de gestion de laboratoire</strong> : en 2027, le logiciel des laboratoires historiques s'est arrêté trois fois pendant les heures d'ouverture des laboratoires, dont neuf heures un lundi de mars ; les échantillons ont alors été enregistrés sur papier ;</li>
+<li><strong>le délai de mise à disposition des rapports</strong> : dans les laboratoires historiques, les rapports validés sont publiés sur le portail par un transfert toutes les heures, de 7 h à 18 h ; selon un sondage de janvier 2028, 75 % des rapports y sont disponibles dans l'heure qui suit leur validation, et ceux validés après 18 h n'y apparaissent que le lendemain matin ;</li>
+<li><strong>les risques</strong> : les incidents de sécurité ne sont pas recensés ; 30 % des salariés, tous au siège, ont suivi une sensibilisation à la cybersécurité depuis 2025 ;</li>
+<li><strong>l'environnement</strong> : la salle informatique du siège consomme environ 400 MWh par an (compteur dédié) ; les postes de travail sont remplacés tous les quatre ans ; ni la consommation des postes ni celle des instruments ne sont mesurées ;</li>
+<li><strong>l'accessibilité</strong> : le portail clients n'a jamais été évalué ; deux clients ont signalé qu'un de leurs salariés malvoyants ne pouvait pas l'utiliser ;</li>
+<li><strong>l'intelligence artificielle</strong> : aucun inventaire de ses usages n'existe ; plusieurs services en utilisent sans que personne les ait validés.</li>
+</ul>
+<p><strong>C. La demande de Mme Hélène VARGNOLLE, présidente</strong></p>
+<p>« Je veux un seul tableau de bord du système d'information, que je présenterai chaque mois au comité de direction et chaque semestre au comité stratégique, où siège le fonds : ce que le système d'information apporte aux laboratoires et aux clients, ce qu'il coûte, les risques qu'il nous fait courir, et ce que le fonds attend de nous. Une page, douze indicateurs au plus. »</p>
+<p>Aucune analyse d'écarts, aucun coût complet et aucun calcul exigeant une calculatrice ne sont attendus.</p>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des contacts des clients, des préleveurs et des salariés sont collectées pour des finalités déterminées, limitées à ce qui est nécessaire, exactes, conservées pendant une durée limitée et protégées par des mesures de sécurité adaptées ; le délégué à la protection des données conseille l'organisme et contrôle la conformité ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="even">
+<td>Gestion des données</td>
+<td>DAMA-DMBOK (<em>Data Management Body of Knowledge</em>), DAMA International, 2e édition (2017), révision lancée en 2024</td>
+<td>référentiel de bonnes pratiques, ni norme ni logiciel : la gouvernance des données y est au centre de onze domaines (dont l'architecture, l'intégration et l'interopérabilité, les données de référence, les métadonnées, la qualité) ; il décrit les rôles de propriétaire et d'intendant des données</td>
+</tr>
+<tr class="odd">
+<td>Qualité des données</td>
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>norme qui décrit les caractéristiques de la qualité des données, dont l'exactitude, la complétude, la cohérence, l'actualité et l'accessibilité</td>
+</tr>
+<tr class="even">
+<td>Tableau de bord du SI</td>
+<td>tableau de bord prospectif appliqué aux systèmes d'information (<em>IT Balanced Scorecard</em>), Van Grembergen, 2001</td>
+<td>modèle théorique qui transpose le tableau de bord prospectif au système d'information selon quatre perspectives : la contribution à l'entreprise, l'orientation vers les utilisateurs, l'excellence opérationnelle et l'orientation vers le futur</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Le plan « VELMORANE 2031 » veut rendre les résultats plus vite et sous une forme directement exploitable par les clients, et répondre aux attentes environnementales, sociales et de gouvernance du fonds. Or l'entrepôt de données ignore les laboratoires rachetés et ne suit plus, les clients ressaisissent leurs résultats, les délais de rendu sont mesurés de trois façons et mal représentés, les données d'analyse n'ont ni règle de conservation ni propriétaire, et la DSI ne suit que son budget et ses tickets. Mme VARGNOLLE vous demande d'organiser, d'analyser et de gouverner les données et de piloter la performance du système d'information. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – L'architecture des données et l'interopérabilité des résultats (4 points)</strong></p>
+<p>a) Après avoir défini l'entrepôt de données, appréciez, à partir de l'annexe 2.1, l'entrepôt actuel au regard des trois nouveaux besoins, puis proposez l'évolution de l'architecture orientée données de VELMORANE Analyses, en justifiant chacune de ses composantes, et présentez-en deux limites. Aucun modèle de données, aucune requête et aucun choix de produit ne sont attendus.</p>
+<p>b) Après avoir précisé ce qu'est l'interopérabilité, proposez l'organisation des échanges de résultats, d'une part avec les clients, d'autre part avec les instruments, en vous appuyant sur les standards d'interopérabilité (API, formats ouverts et normalisés) et sans omettre leur dimension organisationnelle. Aucun détail technique des échanges n'est attendu.</p>
+<p><strong>2.2 – Les délais de rendu des résultats (4 points)</strong></p>
+<p>a) Décrivez, à partir de l'annexe 2.2, la chaîne de traitement des données des délais de rendu, de la collecte à la restitution, en indiquant comment chacun des trois défauts relevés (définitions différentes, horodatages manquants, doublons) est traité.</p>
+<p>b) Critiquez les quatre graphiques du tableau de bord actuel, puis proposez, pour chacun des trois publics (comité de direction, directeurs de laboratoire, clients), une représentation visuelle adaptée et le diagnostic qu'elle permet de formuler. Aucun calcul statistique n'est attendu.</p>
+<p><strong>2.3 – Le cycle de vie et la gouvernance des données d'analyse (2 points)</strong></p>
+<p>Après avoir rappelé les étapes du cycle de vie des données, proposez, à partir des annexes 2.3 et 2.5, les règles du cycle de vie des résultats d'analyse et des données brutes des instruments, de leur création à leur suppression, puis la répartition des rôles de la gouvernance de l'information (propriétaires, intendants des données, comité) en vous appuyant sur le DAMA-DMBOK. Aucune analyse juridique n'est attendue.</p>
+<p><strong>2.4 – Le tableau de bord du système d'information (4 points)</strong></p>
+<p>Après avoir défini le tableau de bord du système d'information, appréciez, à partir de l'annexe 2.4, le suivi actuel de la DSI, puis proposez, en vous appuyant sur l'annexe 2.5, la structure du tableau de bord destiné au comité de direction et au comité stratégique, qui équilibre performance, risques et coûts et intègre les dimensions environnementale, sociale et de gouvernance attendues par le fonds. Définissez enfin quatre indicateurs, dont au moins deux indicateurs environnementaux, sociaux ou de gouvernance, chacun par sa formule, sa source, sa fréquence, sa cible et son axe. Aucune analyse d'écarts n'est attendue.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

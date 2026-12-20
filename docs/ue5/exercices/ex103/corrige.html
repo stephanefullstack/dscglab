@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Planifier, cartographier et conduire l'évolution du système d'information : VELMORANE Analyses : démarche de planification stratégique du SI et priorisation d'un portefeuille de projets, positionnement de la DSI face à la direction et aux laboratoires, cartographie fonctionnelle et applicative après des rachats, relation contractuelle avec un intégrateur, pilotage et risques du projet de logiciel unique de gestion de laboratoire, appropriation d'une base des modes opératoires</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Planifier, cartographier et conduire l'évolution du système d'information</h1><p class="cas">VELMORANE Analyses : démarche de planification stratégique du SI et priorisation d'un portefeuille de projets, positionnement de la DSI face à la direction et aux laboratoires, cartographie fonctionnelle et applicative après des rachats, relation contractuelle avec un intégrateur, pilotage et risques du projet de logiciel unique de gestion de laboratoire, appropriation d'une base des modes opératoires</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 alignement stratégique (§ 3.1, schéma directeur ; § 3.2, portefeuilles applicatif et de projets ; § 4, rôle du DSI et relations avec la direction générale et les métiers ; § 8, pièges), F02 gouvernance et référentiels (§ 6, comitologie), F03 architecture et urbanisation (§ 1, couches ; § 2, cartographies ; § 7, pièges), F04 ESN et contrats (§ 1, typologie ; § 4, clauses critiques ; § 6, risques de la relation ; § 7, pièges), F05 projets (§ 1, acteurs ; § 5, risques ; § 6, qualité, recette, mise en production, maintenance ; § 7, conduite du changement), F06 connaissances (§ 1, modèle SECI ; § 2.3, appropriation ; § 6, pièges), F15 RGPD opérationnel (§ 5, contrat avec un prestataire), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés les 25 et 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 La planification du système d'information et la priorisation des projets</td>
+<td><code>1.1.c</code> Méthodologies de planification stratégique du SI</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>1.2 La place de la DSI auprès de la direction et des laboratoires</td>
+<td><code>1.2.c</code> Enjeux relationnels entre DSI, direction générale et directions métiers</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>1.3 La cartographie du système d'information après les rachats</td>
+<td><code>1.3.b</code> Cartographie applicative et fonctionnelle des SI</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>1.4 La relation contractuelle avec l'intégrateur</td>
+<td><code>1.4.a</code> Concevoir, négocier et sécuriser des relations contractuelles avec des prestataires de services numériques (ESN), en tenant compte des enjeux opérationnels et juridiques</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>1.5 Le pilotage et les risques du projet de logiciel unique</td>
+<td><code>1.5.a</code> Piloter un projet de système d'information, depuis la rédaction du cahier des charges jusqu'à l'analyse des risques et du plan qualité ; <code>1.5.e</code> Identification et gestion des risques (maintenance, évolutivité, sécurité)</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>1.6 L'appropriation de la base partagée des modes opératoires</td>
+<td><code>1.6.e</code> Leviers d'appropriation et de transformation des pratiques professionnelles</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Planifier, cartographier et conduire l'évolution du système d'information</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (démarche de planification stratégique, DSI fournisseur ou partenaire, cartographies fonctionnelle et applicative, principes d'un contrat d'intégration, acteurs et instances d'un projet, cotation des risques, appropriation) environ 3 points (items 1.1 a-1, 1.3 a-1, ainsi que la part de définition des autres items) ; analyse des annexes et recommandations environ 9 points, soit les trois quarts. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<p>Aucun droit des sociétés n'est attendu : le statut, les actionnaires et le comité stratégique sont des faits donnés par l'énoncé. Aucun droit des contrats au-delà du principe, aucun droit du travail, aucune exigence d'accréditation, aucune analyse stratégique générale du groupe ni de ses rachats, aucune valeur, aucun chiffrage et aucune procédure de choix d'un prestataire ne sont demandés.</p>
+<hr />
+<h3 id="11--la-planification-du-système-dinformation-et-la-priorisation-des-projets-35-points">1.1 – La planification du système d'information et la priorisation des projets (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.c</code> « Méthodologies de planification stratégique du SI ». Limite : « Ne pas confondre alignement stratégique et simple adéquation technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (note de la présidente, positions du fonds et du directeur des opérations, démarches en discussion, portefeuille et grille), 1.1 (plan « VELMORANE 2031 », système d'information) et 1.7 (planification stratégique du SI).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Démarche de planification stratégique du SI précisée (planifier l'évolution du SI à partir de la stratégie : diagnostic, orientations, cible, portefeuille priorisé, moyens, pilotage ; distincte d'un plan de projet) ; schéma directeur et feuille de route glissante caractérisés ; constat : plus de plan depuis 2022, demandes au fil de l'eau</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Comparaison des deux démarches au regard des trois critères de la question (attentes du fonds, craintes de la direction des opérations, croissance par rachats), appuyée sur l'annexe 1.2 (1 pt si les deux démarches sont comparées sur les trois critères ; 0,5 si la comparaison est partielle)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Recommandation motivée, qui répond à la fois au besoin de lisibilité du comité stratégique et au risque d'un plan dépassé au prochain rachat</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Classement des six projets cohérent avec la grille et argumenté (1 pt si les six rangs sont justifiés par les critères ; 0,5 si les rangs 4 à 6 sont donnés sans justification)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Justification des trois premiers (P1, P5, P6) par les critères de la grille et les faits des annexes (échéance de 2030, préalable au paramétrage, postes sans mises à jour de sécurité)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>a) La démarche de planification stratégique</em> (0,5 pt)</p>
+<p><strong>Planifier stratégiquement le système d'information</strong>, c'est décider, à partir de la stratégie de l'organisation, de ce que le SI doit devenir et dans quel ordre : diagnostic de l'existant, orientations, cible, <strong>portefeuille de projets priorisé</strong>, moyens en ordre de grandeur, puis pilotage et révision (annexe 1.7 ; F01 § 3.1). Ce n'est pas un plan de projet, qui organise la réalisation d'un seul projet (ET-07). Le <strong>schéma directeur</strong> fixe ce cadre pour trois à cinq ans ; la <strong>feuille de route glissante</strong> ne planifie précisément qu'un horizon court et se révise à intervalles fixes.</p>
+<p>En l'espèce, VELMORANE Analyses n'a plus de plan depuis la fin du schéma directeur 2019-2022 : environ 600 demandes d'évolution ont été traitées en 2027 au fil de l'eau, alors que quatre laboratoires sont arrivés avec leurs logiciels. La présidente veut « savoir dans quel ordre faire les choses ».</p>
+<p><em>Comparaison des deux démarches</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Schéma directeur sur quatre ans (2028-2031)</th>
+<th>Feuille de route glissante révisée chaque semestre</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Attentes du fonds</strong> (plan à quatre ans, lisible, aligné sur « VELMORANE 2031 »)</td>
+<td>y répond directement : cible, portefeuille et moyens sur l'horizon même du plan stratégique ; document unique présentable en juin</td>
+<td>moins lisible si elle se limite à dix-huit mois : le comité stratégique ne voit pas où va le système d'information en 2031</td>
+</tr>
+<tr class="even">
+<td><strong>Craintes de la direction des opérations</strong> (plan figé dépassé au prochain rachat)</td>
+<td>risque réel : une révision à mi-parcours seulement ; en 2026, personne n'avait prévu trois logiciels de gestion de laboratoire</td>
+<td>y répond : les priorités sont revues chaque semestre par le comité de direction</td>
+</tr>
+<tr class="odd">
+<td><strong>Croissance par rachats</strong> (un autre rachat à l'étude pour 2028 ou 2029)</td>
+<td>le rachat d'un laboratoire d'analyses de l'air bouleverserait la cible et le portefeuille avant la mi-parcours</td>
+<td>intègre un rachat à la révision suivante ; mais, sans cible, elle risque de redevenir un traitement au fil de l'eau des demandes</td>
+</tr>
+<tr class="even">
+<td><strong>Bilan</strong></td>
+<td>lisible et aligné, mais rigide</td>
+<td>souple, mais sans cap si elle est utilisée seule</td>
+</tr>
+</tbody>
+</table>
+<p><em>Recommandation</em> (0,5 pt)</p>
+<p>Pour un groupe qui grandit par rachats, la démarche recommandée est la <strong>feuille de route glissante révisée chaque semestre</strong>, à condition de l'ancrer dans un <strong>cadre à l'horizon 2031</strong> : quelques orientations et une cible du système d'information tirées des quatre objectifs de « VELMORANE 2031 », arrêtées en juin 2028 par le comité stratégique, puis une feuille de route de dix-huit mois revue chaque semestre par le comité de direction et présentée au comité stratégique. Chaque rachat déclenche une révision anticipée (inventaire du SI du laboratoire racheté, effets sur le portefeuille). Le fonds obtient la lisibilité à quatre ans, la direction des opérations la souplesse, et les demandes cessent d'être traitées dans l'ordre d'arrivée.</p>
+<p><em>b) Classement des six projets</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rang</th>
+<th>Projet</th>
+<th>Lecture de la grille</th>
+<th>Commentaire</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>P1 – Logiciel unique de gestion de laboratoire</strong></td>
+<td>fort, fort, fort, faible</td>
+<td>le plus structurant ; la capacité faible de la DSI ne justifie pas de le reporter mais d'organiser le pilotage et l'intégrateur (questions 1.4 et 1.5)</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>P5 – Base partagée des modes opératoires</strong></td>
+<td>fort, moyen, fort, fort</td>
+<td>contribue à l'objectif 1, sert de préalable à P1 et reste à la portée de la DSI</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>P6 – Renouvellement des postes des laboratoires rachetés</strong></td>
+<td>moyen, fort, moyen, fort</td>
+<td>projet court, à la portée de la DSI, dont le report est risqué</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><strong>P2 – Portail clients avec échanges de données</strong></td>
+<td>fort, moyen, faible, moyen</td>
+<td>contribue à l'objectif 2, mais dépend de P1 : les données ne seront homogènes qu'avec un seul logiciel de gestion de laboratoire</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><strong>P3 – Convergence des deux progiciels</strong></td>
+<td>moyen partout</td>
+<td>utile mais sans urgence ni effet d'entraînement</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><strong>P4 – Refonte de l'entrepôt de données</strong></td>
+<td>moyen, faible, faible, moyen</td>
+<td>dépend de P1 et peut être reporté sans grand risque</td>
+</tr>
+</tbody>
+</table>
+<p>Lue seule, la grille place P5 légèrement devant P1 (trois « fort » et aucun « faible », contre trois « fort » et un « faible ») ; P1 est placé au premier rang parce que l'échéance du 31 décembre 2030 et sa durée d'environ trois ans imposent de le lancer dès 2028. L'ordre P5, P1 est aussi juste.</p>
+<p><em>Justification des trois premiers</em> (0,5 pt)</p>
+<ul>
+<li><strong>P1</strong> : contribution forte (objectifs 1 et 3 : un seul outil pour harmoniser les pratiques et maîtriser les résultats) ; risque en cas de report fort, car la version de 2008 ne sera plus maintenue après le 31 décembre 2030 et le projet dure environ trois ans : il doit démarrer en 2028 ; P2 et P4 en dépendent.</li>
+<li><strong>P5</strong> : contribution forte (harmoniser les méthodes, objectif 1) ; dépendances fortes, car le logiciel unique se paramètre une seule fois sur des modes opératoires harmonisés ; capacité forte, la base existant depuis 2027. Il peut être placé au premier rang s'il est présenté comme le préalable de P1.</li>
+<li><strong>P6</strong> : risque en cas de report fort, environ 70 postes sur 200 ne recevant plus de mises à jour de sécurité (objectif 3) ; capacité forte ; il prépare aussi le déploiement de P1 dans les laboratoires rachetés.</li>
+</ul>
+<p>Le classement est soumis au comité de direction puis présenté au comité stratégique : il devient la première feuille de route.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Recommandation du schéma directeur sur quatre ans, si la réponse prévoit sa révision à chaque rachat et au moins chaque année, ce qui revient à la démarche recommandée.</li>
+<li>P5 au premier rang et P1 au deuxième (lecture directe de la grille), sans autre condition ; P6 placé avant P1 ou P5, si l'ordre est justifié par les critères (P1 et P6 ont la même somme) ; P2 et P3 inversés aux rangs 4 et 5, si le choix est justifié par la grille.</li>
+<li>Lecture de la grille par simple décompte des « fort », si les égalités sont départagées par un argument tiré du cas.</li>
+<li>Référence à COBIT 2019 (gestion du portefeuille) ou à l'alignement stratégique en appui, si la réponse reste centrée sur la démarche et le classement.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Schéma directeur confondu avec un plan de projet</em>, ou démarche réduite à une liste d'outils (ET-07 ; ET-06 ; F01 § 8).</li>
+<li><em>Démarche choisie sans lien avec les rachats</em> ni avec la demande du fonds, alors que le jury attend les jalons d'un schéma directeur dans une logique de regroupement (<code>JUR-G08</code> ; <code>JUR-T01</code>).</li>
+<li><em>Classement sans les critères de la grille</em> ou projet P1 écarté au motif de la seule capacité faible de la DSI (<code>JUR-T03</code>).</li>
+<li><em>Analyse stratégique des rachats, calcul de rentabilité des projets, pondération chiffrée ou chiffrage</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Schéma directeur et feuille de route</td>
+<td>démarche, horizon, révision</td>
+<td>F01 § 3.1 ; ET-07</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Portefeuille de projets</td>
+<td>arbitrage par la valeur, le risque, les dépendances et les moyens</td>
+<td>F01 § 3.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>COBIT 2019</td>
+<td>gestion du portefeuille, en appui</td>
+<td><code>cobit_2019</code> ; F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--la-place-de-la-dsi-auprès-de-la-direction-et-des-laboratoires-1-point">1.2 – La place de la DSI auprès de la direction et des laboratoires (1 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.c</code> « Enjeux relationnels entre DSI, direction générale et directions métiers ».</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (compte rendu du comité de direction, témoignages), 1.1 (DSI, dépenses du SI) et 1.7 (relations entre la DSI, la direction générale et les métiers).</p>
+<p><strong>Barème indicatif (1 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>DSI « fournisseur » et DSI « partenaire » distinguées ; deux causes de la perception, chacune appuyée sur des faits de l'annexe 1.3</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deux leviers concrets, appliqués au cas, pour faire de la DSI un partenaire des métiers</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>Une <strong>DSI « fournisseur »</strong> répond aux demandes et rend compte de ses coûts ; une <strong>DSI « partenaire »</strong> construit les solutions avec les métiers, participe aux décisions stratégiques et rend compte de la valeur produite (annexe 1.7 ; F01 § 4). La présidente décrit une DSI fournisseur, et même un « centre de coûts qui dit non ».</p>
+<p><em>Deux causes</em> (0,5 pt)</p>
+<ul>
+<li><strong>Un positionnement de fonction support, jugée sur ses coûts</strong> : jusqu'en 2027, l'informatique était rattachée au directeur administratif et financier ; son budget est présenté par nature de dépense (personnel, licences, matériel, prestations), jamais par service rendu ni par projet. La direction voit donc 5,5 M€ de charges, sans savoir « ce qu'ils rapportent ».</li>
+<li><strong>L'absence de dispositif de relation avec les métiers</strong> : pas d'interlocuteur attitré (« ce n'est jamais la même personne »), aucune instance qui examine les demandes ni fixe les priorités (environ 300 demandes ouvertes, dont une centaine depuis plus de six mois ; « passe d'abord celui qui insiste le plus »), aucune association aux rachats. Les laboratoires contournent alors la DSI (au moins 15 logiciels achetés seuls depuis 2025, tableurs de planification), ce qui alourdit son travail et renforce les refus.</li>
+</ul>
+<p><em>Deux leviers</em> (0,5 pt)</p>
+<ul>
+<li><strong>Une instance de priorisation partagée</strong> : un comité mensuel des demandes et du portefeuille, présidé par M. CAMPERNOT et vous, avec des directeurs de laboratoire des trois groupes, qui arbitre selon les critères de la feuille de route (question 1.1) et publie ses décisions ; un « non » devient un « pas maintenant, pour telle raison », décidé avec les métiers (F02 § 6).</li>
+<li><strong>Des interlocuteurs attitrés et une DSI associée aux décisions</strong> : un correspondant de la DSI pour chaque groupe de laboratoires, qui recueille les besoins et suit les demandes, y compris pour les achats d'instruments ; la DSI associée dès l'étude au prochain rachat (laboratoire d'analyses de l'air) pour examiner son système d'information ; un budget présenté aussi par service et par projet, relié aux objectifs de « VELMORANE 2031 ».</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres causes fondées sur l'annexe : DSI absente des rachats, contournement par les laboratoires ; autres leviers : catalogue de services, revue annuelle avec chaque directeur de laboratoire, participation de la DSI au comité stratégique.</li>
+<li>Rattachement actuel à la présidente présenté comme une occasion de changer de posture.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Causes sans faits de l'annexe</em> ou leviers génériques (« mieux communiquer ») (<code>JUR-T01</code> ; <code>JUR-T08</code>).</li>
+<li><em>Réorganisation de la DSI ou recrutements proposés comme réponse</em> (<code>JUR-T07</code>) — l'organisation n'est pas à refondre et la gestion des ressources humaines n'est pas à traiter.</li>
+<li><em>Contournement réduit à une faute des laboratoires</em>, sans voir qu'il naît de l'absence de réponse de la DSI.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rôle du DSI, DSI fournisseur ou partenaire</td>
+<td>positionnement, relations avec la direction générale et les métiers</td>
+<td>F01 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Comitologie</td>
+<td>instance de priorisation des demandes et du portefeuille</td>
+<td>F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--la-cartographie-du-système-dinformation-après-les-rachats-2-points">1.3 – La cartographie du système d'information après les rachats (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des systèmes d'information : <code>1.3.b</code> « Cartographie applicative et fonctionnelle des SI ». Limite : « Ne pas réduire l'urbanisation à une vision strictement technique : elle s'inscrit dans une stratégie globale. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (groupes de laboratoires, applications par processus, constats de la DSI), 1.1 (système d'information) et 1.7 (cartographie du système d'information).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Cartographies fonctionnelle et applicative distinguées ; cartographie fonctionnelle construite à partir des sept processus (fonctions regroupées en domaines, indépendamment des logiciels)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Cartographie applicative lisible et légendée : applications par processus et par groupe de laboratoires, flux automatiques et ressaisies, doublons repérés</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois décisions de rationalisation (conserver, faire évoluer, remplacer, retirer), chacune justifiée par un doublon ou une ressaisie et cohérente avec le portefeuille (1 pt pour trois décisions justifiées ; 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Cartographies fonctionnelle et applicative ; vue fonctionnelle</em> (0,5 pt)</p>
+<p>La <strong>cartographie fonctionnelle</strong> représente ce que le système d'information doit faire (fonctions et informations), indépendamment des logiciels ; la <strong>cartographie applicative</strong> représente les applications qui portent ces fonctions et les flux entre elles (annexe 1.7 ; F03 § 1 et § 2). Leur rapprochement montre où une même fonction est portée plusieurs fois et où les flux sont manuels.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine fonctionnel</th>
+<th>Fonctions (processus de l'annexe 1.4)</th>
+<th>Informations principales</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Relation client</strong></td>
+<td>devis, contrats, réclamations</td>
+<td>clients, contrats</td>
+</tr>
+<tr class="even">
+<td><strong>Gestion des échantillons</strong></td>
+<td>réception et enregistrement ; planification des analyses</td>
+<td>échantillons, demandes d'analyse, plan de charge</td>
+</tr>
+<tr class="odd">
+<td><strong>Production analytique</strong></td>
+<td>acquisition des résultats des instruments ; validation technique</td>
+<td>résultats bruts, résultats validés, méthodes</td>
+</tr>
+<tr class="even">
+<td><strong>Restitution</strong></td>
+<td>édition et diffusion des rapports d'essais</td>
+<td>rapports d'essais</td>
+</tr>
+<tr class="odd">
+<td><strong>Gestion</strong></td>
+<td>facturation, comptabilité, suivi commercial du groupe</td>
+<td>factures, ventes</td>
+</tr>
+<tr class="even">
+<td><strong>Référentiels communs</strong></td>
+<td>clients ; méthodes et modes opératoires</td>
+<td>référentiel des clients, référentiel des méthodes</td>
+</tr>
+</tbody>
+</table>
+<p><em>Vue applicative, doublons et ressaisies</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Laboratoires historiques (5)</th>
+<th>Laboratoires ex-SOLVÉRIC (3)</th>
+<th>Laboratoire racheté en 2027 (1)</th>
+<th>Doublon</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Relation client</td>
+<td>module du progiciel n° 1</td>
+<td>module du progiciel n° 2</td>
+<td>tableurs et messagerie</td>
+<td>3 solutions</td>
+</tr>
+<tr class="even">
+<td>Gestion des échantillons</td>
+<td>logiciel n° 1 ⇢ tableurs</td>
+<td>logiciel n° 2 ⇢ tableurs</td>
+<td>logiciel n° 3 ⇢ tableur</td>
+<td>3 logiciels, 9 tableurs</td>
+</tr>
+<tr class="odd">
+<td>Production analytique</td>
+<td>instruments → logiciel n° 1</td>
+<td>instruments → logiciel n° 2</td>
+<td>instruments → logiciel n° 3</td>
+<td>3 interfaces par modèle d'instrument présent dans les trois groupes</td>
+</tr>
+<tr class="even">
+<td>Restitution</td>
+<td>logiciel n° 1 → portail VELMORANE</td>
+<td>logiciel n° 2 → portail de l'ancien groupe SOLVÉRIC</td>
+<td>logiciel n° 3 → courriel</td>
+<td>2 portails et le courriel</td>
+</tr>
+<tr class="odd">
+<td>Gestion</td>
+<td>logiciel n° 1 → progiciel n° 1 (chaque nuit)</td>
+<td>logiciel n° 2 → progiciel n° 2 (chaque nuit) ⇢ progiciel n° 1 (chaque mois, tableur)</td>
+<td>outil de facturation ⇢ progiciel n° 1 (environ 700 factures par mois)</td>
+<td>2 progiciels et un outil de facturation</td>
+</tr>
+<tr class="even">
+<td>Référentiel des clients</td>
+<td>logiciel n° 1 ⇢ progiciel n° 1</td>
+<td>logiciel n° 2 ⇢ progiciel n° 2</td>
+<td>logiciel n° 3 ⇢ outil de facturation</td>
+<td>environ 400 clients sous deux ou trois codes</td>
+</tr>
+</tbody>
+</table>
+<p>Légende : → flux automatique ; ⇢ ressaisie ou recopie manuelle.</p>
+<p>Le diagnostic est net : une même fonction est portée trois fois dans presque tous les domaines ; il n'existe <strong>aucun référentiel commun</strong> des clients ni des méthodes ; les <strong>ressaisies</strong> (planification chaque jour dans les neuf laboratoires, 700 factures par mois, ventes du progiciel n° 2 chaque mois, clients créés deux fois) coûtent du temps et créent des erreurs ; environ 400 clients reçoivent deux ou trois factures distinctes. Le SI est la juxtaposition de trois SI, ce qui contredit l'objectif 1 de « VELMORANE 2031 ».</p>
+<p><em>Trois décisions de rationalisation</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Décision</th>
+<th>Application concernée</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Retirer le portail de l'ancien groupe SOLVÉRIC</strong> d'ici le 30 juin 2028 et faire passer les clients des laboratoires ex-SOLVÉRIC et du laboratoire racheté en 2027 sur le portail de VELMORANE</td>
+<td>portail de l'ancien groupe SOLVÉRIC ; envois par courriel</td>
+<td>l'accord de transition prend fin le 30 juin 2028 : sans décision, les clients de trois laboratoires perdent l'accès à leurs rapports ; un seul portail prépare P2</td>
+</tr>
+<tr class="even">
+<td><strong>Retirer l'outil de facturation du laboratoire racheté en 2027</strong> et facturer dans le progiciel n° 1, qui tient déjà sa comptabilité</td>
+<td>outil de facturation propre</td>
+<td>supprime la ressaisie d'environ 700 factures par mois ; gain rapide, sans attendre P3</td>
+</tr>
+<tr class="odd">
+<td><strong>Créer un référentiel unique des clients</strong>, alimentant les logiciels de gestion de laboratoire et les progiciels</td>
+<td>fonction aujourd'hui portée par six applications</td>
+<td>un code unique pour les quelque 400 clients communs, une facture par client ; préalable à P1, P2 et P3</td>
+</tr>
+<tr class="even">
+<td><strong>Remplacer les trois logiciels de gestion de laboratoire</strong> par le logiciel unique (P1), qui portera aussi la planification, puis retirer les tableurs</td>
+<td>logiciels n° 1, 2 et 3 ; tableurs de planification</td>
+<td>supprime le doublon principal, les interfaces triplées et la ressaisie quotidienne de la planification</td>
+</tr>
+<tr class="odd">
+<td><strong>Faire converger le progiciel n° 2 vers le progiciel n° 1</strong> (P3)</td>
+<td>progiciel n° 2</td>
+<td>supprime la recopie mensuelle des ventes ; à programmer après les décisions précédentes</td>
+</tr>
+</tbody>
+</table>
+<p>Trois décisions sont attendues ; les deux premières se prennent tout de suite et préparent les projets du portefeuille (question 1.1).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Cartographie présentée sous forme de schéma à blocs et flèches, ou de tableau, si elle est légendée et lisible ; processus regroupés autrement, si chaque processus de l'annexe y figure ; une seule table qui croise les domaines fonctionnels, nommés indépendamment des logiciels, et les applications de chaque groupe, avec flux et ressaisies légendés, vaut les deux vues.</li>
+<li>Autres décisions justifiées par l'annexe : conserver le progiciel n° 1 comme cible ; faire évoluer le logiciel n° 1 dans l'attente de P1 ; mutualiser les interfaces d'un même modèle d'instrument.</li>
+<li>Mention d'ArchiMate ou de TOGAF en appui, si la cartographie reste lisible et commentée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Cartographie réduite à une liste de logiciels</em>, sans fonctions ni flux, ou cartographie technique (serveurs, réseaux) (ET-20 ; <code>JUR-G07</code>).</li>
+<li><em>Schéma sans légende ni commentaire</em>, ressaisies non distinguées des flux automatiques (F03 § 7 ; <code>JUR-T10</code>).</li>
+<li><em>Décisions sans lien avec les constats</em> (« tout remplacer ») ou ignorant l'échéance du 30 juin 2028 (<code>JUR-T03</code>).</li>
+<li><em>Urbanisation par zones et quartiers, scénario détaillé de convergence de deux SI ou détail technique des interfaces</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cartographies fonctionnelle et applicative</td>
+<td>couches, flux, ressaisies</td>
+<td>F03 § 1 et § 2 ; ET-20</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Portefeuille applicatif</td>
+<td>conserver, faire évoluer, remplacer, retirer</td>
+<td>F01 § 3.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>TOGAF, ArchiMate</td>
+<td>méthode et langage d'architecture, en appui</td>
+<td><code>togaf_10</code> ; <code>archimate_3_2</code> ; F02 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--la-relation-contractuelle-avec-lintégrateur-1-point">1.4 – La relation contractuelle avec l'intégrateur (1 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.a</code> « Concevoir, négocier et sécuriser des relations contractuelles avec des prestataires de services numériques (ESN), en tenant compte des enjeux opérationnels et juridiques ». Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (note de lancement, proposition de QUARVELIS Intégration, note de la directrice qualité), 1.1 (logiciels de gestion de laboratoire) et 1.7 (contrat avec un intégrateur, RGPD).</p>
+<p><strong>Barème indicatif (1 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Deux dispositions pertinentes, chacune répondant à une lacune de la proposition de QUARVELIS Intégration et justifiée par un enjeu opérationnel et un enjeu juridique, en principe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Troisième disposition, répondant à une autre lacune et justifiée par ses deux enjeux</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>Le contrat d'intégration au forfait engage le prestataire sur un résultat défini par un cahier des charges ; le client ne délègue pas pour autant la maîtrise de ses données ni de son système : ses garanties ne tiennent qu'aux clauses du contrat, qu'il faut prévoir avant la signature (F04 § 1, § 4 et § 7). La proposition de QUARVELIS Intégration laisse à VELMORANE Analyses tous les risques. Trois dispositions sont attendues parmi les suivantes.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Disposition</th>
+<th>Lacune de la proposition</th>
+<th>Enjeu opérationnel</th>
+<th>Enjeu juridique (principe)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Données : reprise et réversibilité</strong></td>
+<td>aucune clause sur la reprise des données des trois anciens logiciels</td>
+<td>conserver l'historique des échantillons et des résultats des neuf laboratoires, dont dépendent l'accréditation et la confiance des clients (objectif 3 de « VELMORANE 2031 ») ; pouvoir changer de prestataire</td>
+<td>les données restent la propriété de VELMORANE Analyses ; la reprise est incluse dans le forfait avec des critères de contrôle ; restitution dans un format ouvert et documenté en fin de contrat</td>
+</tr>
+<tr class="even">
+<td><strong>Propriété des paramétrages et des développements spécifiques, documentation</strong></td>
+<td>rien sur la propriété ; documentation livrée en fin de projet ; maintenance par QUARVELIS Intégration seule</td>
+<td>pouvoir maintenir et faire évoluer le logiciel, l'étendre à un laboratoire racheté, sans dépendre d'un seul prestataire</td>
+<td>cession ou licence des droits sur les paramétrages et les spécifiques à VELMORANE Analyses ; documentation remise à chaque étape et transfert de compétences à la DSI ; dépôt du code des spécifiques chez un tiers</td>
+</tr>
+<tr class="odd">
+<td><strong>Engagement de résultat, recette et paiement</strong></td>
+<td>cahier des charges rédigé par l'intégrateur « à partir de ses modèles » ; recette faite par ses consultants ; moitié du prix payée à la signature</td>
+<td>un logiciel conforme aux besoins des laboratoires, livré avant le 31 décembre 2030</td>
+<td>forfait adossé à un cahier des charges validé par VELMORANE Analyses et annexé au contrat ; recette prononcée par VELMORANE Analyses ; paiement par jalons après chaque recette ; pénalités de retard</td>
+</tr>
+<tr class="even">
+<td><strong>Sécurité des accès et données personnelles</strong></td>
+<td>accès permanent à distance par un compte commun ; copie complète des bases de production chez l'intégrateur</td>
+<td>protéger les résultats et les données des clients ; savoir qui a fait quoi</td>
+<td>accès nominatifs, ouverts à la demande et tracés ; tests sur des données fictives ou rendues anonymes ; confidentialité ; contrat encadrant le traitement des données personnelles des contacts des clients et des préleveurs (RGPD, en principe ; annexe 1.7)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Niveaux de service de la maintenance (délais de correction selon la gravité) en troisième disposition, si elle est justifiée par la maintenance confiée à QUARVELIS Intégration seule.</li>
+<li>Mention d'ITIL pour la gestion des niveaux de service, en appui.</li>
+<li>Disposition sur la bascule progressive inscrite au contrat, si elle est reliée à la note de la directrice qualité.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Externalisation présentée comme un transfert de responsabilité</em> (« la qualité est l'affaire de l'intégrateur ») (<code>JUR-A05</code> ; F04 § 7).</li>
+<li><em>Données ou développements présentés comme appartenant au prestataire</em> ; réversibilité oubliée (F04 § 7 ; ET-31).</li>
+<li><em>Dispositions sans enjeu opérationnel</em>, récitées sans les faits de l'annexe 1.5 (<code>JUR-T01</code>).</li>
+<li><em>Analyse juridique approfondie, choix d'un autre type de contrat, négociation ou consultation d'autres intégrateurs</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contrat d'intégration, forfait</td>
+<td>engagement de résultat, recette, paiement par étapes</td>
+<td>F04 § 1 ; ET-31</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Clauses critiques</td>
+<td>données, propriété intellectuelle, réversibilité, confidentialité, sous-traitance</td>
+<td>F04 § 4 et § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>ITIL</td>
+<td>gestion des niveaux de service, en appui</td>
+<td><code>itil</code> ; F02 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>contrat avec un prestataire qui traite des données personnelles, en principe</td>
+<td><code>rgpd</code> ; F15 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--le-pilotage-et-les-risques-du-projet-de-logiciel-unique-35-points">1.5 – Le pilotage et les risques du projet de logiciel unique (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de systèmes d'information : <code>1.5.a</code> « Piloter un projet de système d'information, depuis la rédaction du cahier des charges jusqu'à l'analyse des risques et du plan qualité, dans une logique de performance durable » ; <code>1.5.e</code> « Identification et gestion des risques (maintenance, évolutivité, sécurité) ». Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (note de lancement, proposition de l'intégrateur, note de la directrice qualité, échelles), 1.4 (trois groupes de laboratoires, instruments), 1.6 (modes opératoires) et 1.7 (pilotage d'un projet, risques d'un projet).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Étapes et jalons du cahier des charges à la clôture (cadrage, cahier des charges validé par les laboratoires, paramétrage et interfaces, recette, pilote, déploiement, arrêt des anciens logiciels), datés par rapport à l'échéance du 31 décembre 2030</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Instances et rôles : sponsor, comité de pilotage, comité de projet, maîtrise d'ouvrage, maîtrise d'œuvre et intégrateur, chacun avec sa composition et son rôle</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Rôle des laboratoires (maîtrise d'ouvrage, utilisateurs clés des trois groupes, recette) et de la direction qualité (plan qualité, validation des paramétrages des calculs, vérification des méthodes, accord avant chaque bascule)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Bascule progressive, laboratoire par laboratoire, après un pilote, avec vérification des méthodes et plan de retour arrière, au lieu de la bascule en une fois</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Quatre risques identifiés à partir de l'annexe 1.5, dont au moins un de maintenance, un d'évolutivité et un de sécurité</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Évaluation de chaque risque avec les échelles fournies (probabilité, gravité, criticité lue dans la matrice), justifiée par le cas</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-3</td>
+<td>Une mesure adaptée pour chaque risque (éviter, réduire, transférer, accepter), cohérente avec le dispositif de pilotage</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>a) Le dispositif de pilotage</em></p>
+<p>Piloter un projet, c'est fixer qui décide, qui exprime le besoin, qui réalise et qui contrôle, et organiser des étapes closes par des jalons de décision, du cahier des charges jusqu'au plan qualité et à la mise en service (annexe 1.7 ; F05 § 1 et § 6). Le projet en est dépourvu : aucun cahier des charges validé, aucun comité, aucun plan qualité, une recette faite par l'intégrateur et une bascule en une fois.</p>
+<p><em>Étapes et jalons</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Contenu</th>
+<th>Jalon de décision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Cadrage</td>
+<td>objectifs, périmètre (neuf laboratoires, environ 400 instruments), acteurs, risques</td>
+<td>note de cadrage validée par la présidente (mars 2028)</td>
+</tr>
+<tr class="even">
+<td>2. Harmonisation et cahier des charges</td>
+<td>méthodes harmonisées avec P5 (question 1.1) ; besoins exprimés par les laboratoires des trois groupes</td>
+<td>cahier des charges validé par M. CAMPERNOT et Mme VERDALIAC et annexé au contrat : la signature prévue en avril 2028 est reportée à cette validation (été 2028)</td>
+</tr>
+<tr class="odd">
+<td>3. Paramétrage et interfaces</td>
+<td>paramétrage sur les méthodes harmonisées ; interfaces par famille d'instruments</td>
+<td>dossier de paramétrage validé ; interfaces recettées famille par famille (2029)</td>
+</tr>
+<tr class="even">
+<td>4. Recette</td>
+<td>technique par QUARVELIS Intégration, puis fonctionnelle par les utilisateurs clés, sur des cas de test reliés aux exigences</td>
+<td>procès-verbal de recette prononcé par VELMORANE Analyses (fin 2029)</td>
+</tr>
+<tr class="odd">
+<td>5. Pilote</td>
+<td>un laboratoire historique autre que Montrévoz</td>
+<td>décision de généraliser après vérification des méthodes du laboratoire pilote (début 2030)</td>
+</tr>
+<tr class="even">
+<td>6. Déploiement</td>
+<td>les autres laboratoires historiques d'abord (échéance de leur logiciel), puis les laboratoires ex-SOLVÉRIC et le laboratoire racheté en 2027</td>
+<td>accord de la direction qualité avant chaque bascule</td>
+</tr>
+<tr class="odd">
+<td>7. Clôture</td>
+<td>arrêt des trois anciens logiciels, bilan, passage en maintenance</td>
+<td>anciens logiciels arrêtés avant le 31 décembre 2030</td>
+</tr>
+</tbody>
+</table>
+<p><em>Instances et rôles</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance ou rôle</th>
+<th>Composition</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Sponsor</strong></td>
+<td>Mme Hélène VARGNOLLE, présidente</td>
+<td>porte le projet, arbitre, valide les jalons majeurs</td>
+</tr>
+<tr class="even">
+<td><strong>Comité de pilotage</strong> (mensuel)</td>
+<td>présidente, M. CAMPERNOT, vous, Mme VERDALIAC, un directeur de laboratoire par groupe (par exemple M. TARNOUVEL, Mme ESCOURVAL, M. PERDRIGEAN), directeur de projet de QUARVELIS Intégration</td>
+<td>décide aux jalons, arbitre les développements spécifiques, suit les risques</td>
+</tr>
+<tr class="odd">
+<td><strong>Comité de projet</strong> (hebdomadaire)</td>
+<td>chef de projet des laboratoires, chef de projet de la DSI, chef de projet de QUARVELIS Intégration</td>
+<td>coordonne les travaux, traite les anomalies</td>
+</tr>
+<tr class="even">
+<td><strong>Maîtrise d'ouvrage</strong></td>
+<td>direction des opérations (M. CAMPERNOT) et laboratoires</td>
+<td>exprime le besoin, valide le cahier des charges, prononce la recette</td>
+</tr>
+<tr class="odd">
+<td><strong>Maîtrise d'œuvre</strong></td>
+<td>QUARVELIS Intégration, pilotée par la DSI</td>
+<td>paramètre, développe, intègre ; la DSI coordonne, contrôle et prépare la reprise de la maintenance</td>
+</tr>
+</tbody>
+</table>
+<p><em>Rôle des laboratoires et de la direction qualité</em> (0,5 pt)</p>
+<ul>
+<li><strong>Les laboratoires</strong> : un <strong>utilisateur clé</strong> dans chacun des neuf laboratoires, y compris les quatre rachetés, participe au cahier des charges, aux tests et à la formation de ses collègues ; les directeurs de laboratoire siègent au comité de pilotage. Associer les laboratoires rachetés dès le cahier des charges évite qu'on leur dise encore ce qui sera possible « après le logiciel unique ».</li>
+<li><strong>La direction qualité</strong> : Mme VERDALIAC établit avec la DSI le <strong>plan qualité</strong> du projet (organisation, revues aux jalons, plan de tests, critères d'acceptation, gestion des versions du paramétrage) ; elle désigne qui valide les paramétrages des calculs de résultats ; elle planifie la vérification des quelque 300 méthodes, laboratoire par laboratoire ; elle donne son accord avant chaque bascule. La qualité est ainsi intégrée au projet et non contrôlée après coup.</li>
+</ul>
+<p><em>Mode de bascule</em> (0,5 pt)</p>
+<p>La bascule « en une fois » des neuf laboratoires est à écarter : vérifier environ 300 méthodes en un week-end est impossible, et un incident arrêterait tous les laboratoires en même temps, avec des échantillons en cours d'analyse. La bascule est <strong>progressive</strong> : un laboratoire pilote, puis des vagues par groupe ; pour chaque laboratoire, reprise des données testée à blanc, vérification des méthodes avant d'émettre des résultats sous accréditation, quelques jours de fonctionnement en parallèle pour les analyses les plus sensibles, <strong>plan de retour arrière</strong> vers l'ancien logiciel et assistance renforcée sur place. Le calendrier tient avant la fin 2030 si le pilote a lieu début 2030.</p>
+<p><em>b) Quatre risques du projet</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque (type)</th>
+<th>Cause dans l'annexe 1.5</th>
+<th>Probabilité</th>
+<th>Gravité</th>
+<th>Criticité</th>
+<th>Mesure</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>R1 – Dépendance de la maintenance</strong> (maintenance)</td>
+<td>maintenance corrective et évolutive par QUARVELIS Intégration seule ; documentation en fin de projet ; aucune propriété des paramétrages</td>
+<td>3 – probable</td>
+<td>3 – grave : corrections lentes ou coûteuses, impossibilité de changer de prestataire</td>
+<td>élevée</td>
+<td><strong>réduire</strong> : documentation à chaque étape, deux ou trois personnes de la DSI formées au paramétrage pendant le projet, propriété des paramétrages et des spécifiques (question 1.4)</td>
+</tr>
+<tr class="even">
+<td><strong>R2 – Logiciel figé par les développements spécifiques</strong> (évolutivité)</td>
+<td>paramétrage et spécifiques demandés par neuf laboratoires aux pratiques différentes ; un dixième laboratoire possible en 2028 ou 2029</td>
+<td>3 – probable</td>
+<td>3 – grave : nouvelles versions du progiciel inapplicables, intégration d'un laboratoire ou d'un instrument longue et coûteuse</td>
+<td>élevée</td>
+<td><strong>éviter</strong> autant que possible : méthodes harmonisées avant le paramétrage (P5), règle « le standard d'abord », chaque spécifique arbitré par le comité de pilotage ; interfaces conçues pour être réutilisées par un nouveau laboratoire</td>
+</tr>
+<tr class="odd">
+<td><strong>R3 – Accès et données de production mal protégés</strong> (sécurité)</td>
+<td>accès permanent à distance par un compte commun ; copie complète des bases de production dans l'environnement de l'intégrateur</td>
+<td>3 – probable</td>
+<td>4 – critique : modification non tracée de résultats, fuite des données des clients</td>
+<td>critique</td>
+<td><strong>réduire</strong> : comptes nominatifs, accès ouverts à la demande et tracés, tests sur des données fictives ou rendues anonymes, clauses de sécurité et de confidentialité ; données personnelles protégées (RGPD, en principe)</td>
+</tr>
+<tr class="even">
+<td><strong>R4 – Bascule en une fois des neuf laboratoires</strong> (mise en service et qualité)</td>
+<td>bascule un même week-end ; environ 300 méthodes à vérifier ; anciens logiciels arrêtés le lundi</td>
+<td>4 – quasi certaine</td>
+<td>4 – critique : résultats non émis ou faux, accréditation et confiance des clients mises en jeu</td>
+<td>critique</td>
+<td><strong>éviter</strong> : bascule progressive après un pilote, vérification des méthodes avant chaque bascule, plan de retour arrière</td>
+</tr>
+</tbody>
+</table>
+<p>Les deux risques critiques (R3 et R4) sont traités avant la signature du contrat ; les deux risques élevés sont suivis à chaque comité de pilotage dans un registre des risques.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres risques tirés de l'annexe : reprise incomplète des données des trois anciens logiciels ; interfaces avec 400 instruments d'une trentaine de fabricants qui prennent du retard ; rejet du logiciel par les laboratoires rachetés ; cahier des charges rédigé par l'intégrateur qui ne couvre pas les besoins ; dépassement de l'échéance du 31 décembre 2030.</li>
+<li>Évaluations différentes d'un niveau, si elles sont justifiées par le cas et lues correctement dans la matrice.</li>
+<li>Recette fonctionnelle, procès-verbal et anomalies classées par gravité développés dans le plan qualité ; mention de la maintenance adaptative.</li>
+<li>Mention d'un RACI ou d'une analyse des modes de défaillance (AMDEC) en appui.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Dispositif sans jalons de décision</em> ou sans place pour les laboratoires rachetés et la qualité (<code>JUR-P03</code> ; F05 § 8).</li>
+<li><em>Risques génériques</em> (« risque technique ») sans cause tirée de l'annexe, ou évalués sans l'échelle fournie (<code>JUR-P02</code> ; <code>JUR-T08</code>).</li>
+<li><em>Bascule en une fois acceptée</em> sans examen de la vérification des méthodes.</li>
+<li><em>Choix d'une méthode de projet, diagramme de Gantt, chiffrage du projet ou analyse des exigences d'accréditation</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Acteurs et instances d'un projet</td>
+<td>sponsor, maîtrise d'ouvrage, maîtrise d'œuvre, comités</td>
+<td>F05 § 1 ; F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Plan qualité, recette, mise en production</td>
+<td>plan qualité, recette par le client, bascule progressive, retour arrière ; maintenance corrective et évolutive</td>
+<td>F05 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Risques d'un projet</td>
+<td>identification, cotation, traitement, suivi</td>
+<td>F05 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>données des contacts des clients et des préleveurs, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="16--lappropriation-de-la-base-partagée-des-modes-opératoires-1-point">1.6 – L'appropriation de la base partagée des modes opératoires (1 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du système d'information : <code>1.6.e</code> « Leviers d'appropriation et de transformation des pratiques professionnelles ». Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le lien avec la gestion des compétences (RH) est complémentaire mais distinct. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (note de la directrice qualité, témoignage), 1.1 (plan « VELMORANE 2031 ») et 1.7 (appropriation d'un dispositif de connaissances).</p>
+<p><strong>Barème indicatif (1 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Appropriation précisée (usage intégré aux pratiques, au-delà de la mise en ligne d'un outil) et premier levier, appliqué aux faits de l'annexe 1.6</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Second levier, distinct du premier, appliqué aux faits de l'annexe 1.6</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>S'approprier</strong> un dispositif de gestion des connaissances, c'est en faire un élément ordinaire de son travail : en comprendre l'intérêt, y contribuer, s'y fier et le consulter au moment où l'on en a besoin. Mettre une base en ligne ne suffit pas : la gestion des connaissances ne se réduit pas à un outil documentaire et repose sur les outils, les processus et la culture (annexe 1.7 ; F06 § 2.3 ; ET-21). La base de VELMORANE Analyses n'est pas appropriée : 70 % des consultations viennent du siège et 5 % des laboratoires rachetés, qui emploient pourtant 150 des quelque 500 techniciens ; les techniciens impriment des modes opératoires sans savoir s'ils sont à jour et consultent oralement leurs experts.</p>
+<p>Deux leviers sont attendus parmi les suivants (0,5 pt chacun).</p>
+<ul>
+<li><strong>Associer les laboratoires rachetés et leurs experts à l'harmonisation</strong> : les deux ou trois techniciens reconnus de chaque laboratoire deviennent des <strong>référents</strong> qui comparent leurs méthodes à celles de Montrévoz, contribuent aux modes opératoires harmonisés et les présentent à leurs collègues. On répond ainsi au témoignage (« personne ne nous a demandé notre avis ») et à l'attachement à des méthodes « accréditées depuis quinze ans » : le désir d'adopter vient de la participation (ADKAR, en appui). Les experts, aujourd'hui consultés oralement, deviennent les relais de la base.</li>
+<li><strong>Intégrer la base au geste de travail en zone d'analyse</strong> : le mode opératoire en vigueur doit être accessible là où il sert, près de l'instrument, sans retirer les gants (accès direct depuis le poste de l'instrument ou affichage au poste de travail, sans choix d'outil ici) ; toute copie imprimée porte sa version et sa date et est retirée à chaque révision. La base devient le seul mode opératoire de référence, ce qui sert aussi l'harmonisation des méthodes (objectif 1).</li>
+<li><strong>Donner le sens et accompagner sur place</strong> : expliquer aux techniciens des laboratoires rachetés pourquoi harmoniser (même résultat quel que soit le laboratoire, préparation du logiciel unique), puis montrer la base dans chaque laboratoire, en courtes séances au rythme des séries d'analyses (« on ne nous a jamais montré la base ») ; reconnaître les contributions des référents.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres leviers fondés sur l'annexe : mise à jour signalée aux techniciens concernés à chaque révision ; temps dédié des référents ; communauté de pratique entre laboratoires par famille d'analyses.</li>
+<li>Référence au modèle SECI (socialisation et externalisation des savoirs des experts) ou aux huit étapes de Kotter en appui, si chaque levier reste appliqué au cas.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à l'outil</em> (« changer de logiciel », « ajouter un moteur de recherche ») (ET-21 ; F06 § 6).</li>
+<li><em>Leviers génériques</em> (« former », « communiquer ») sans les faits de l'annexe : gants, poste partagé, experts, techniciens des laboratoires rachetés (<code>JUR-P04</code> ; <code>JUR-T01</code>).</li>
+<li><em>Obligation imposée sans accompagnement</em>, qui renforce les résistances des laboratoires rachetés (<code>JUR-G09</code>).</li>
+<li><em>Gestion des compétences, plan de formation individuel ou choix d'un outil</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Appropriation d'un dispositif de connaissances</td>
+<td>culture, participation, intégration au travail, reconnaissance</td>
+<td>F06 § 2.3 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ADKAR (Prosci)</td>
+<td>conscience, désir, connaissance, capacité, renforcement, en appui</td>
+<td><code>adkar</code> ; F05 § 7</td>
+<td>publié [V]</td>
+</tr>
+<tr class="odd">
+<td>Huit étapes de Kotter</td>
+<td>conduite du changement, en appui</td>
+<td><code>kotter_8_etapes</code> ; F05 § 7</td>
+<td>publié [V]</td>
+</tr>
+<tr class="even">
+<td>Modèle SECI (Nonaka et Takeuchi, 1995)</td>
+<td>savoirs tacites des experts, en appui</td>
+<td><code>nonaka_takeuchi_seci</code> ; F06 § 1</td>
+<td>publié [V]</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
