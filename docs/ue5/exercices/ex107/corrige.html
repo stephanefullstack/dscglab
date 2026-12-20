@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Organiser et analyser les données et maîtriser les coûts du système d'information : Autocars ESTRALVE : organisation des données de référence de l'offre, qualité et dictionnaire des données de fréquentation, démarche d'analyse et visualisations pour restructurer des lignes, limites d'un classeur de suivi, Big Data, nuage et souveraineté de la géolocalisation, coût total de possession de deux options d'équipement</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser et analyser les données et maîtriser les coûts du système d'information</h1><p class="cas">Autocars ESTRALVE : organisation des données de référence de l'offre, qualité et dictionnaire des données de fréquentation, démarche d'analyse et visualisations pour restructurer des lignes, limites d'un classeur de suivi, Big Data, nuage et souveraineté de la géolocalisation, coût total de possession de deux options d'équipement</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F03 architecture, urbanisation et informatique en nuage (§ 5.1, modèles de service et de déploiement ; § 5.2, responsabilité partagée ; § 5.3, réversibilité, portabilité et souveraineté), F07 données et gouvernance (§ 1, données de référence, dictionnaire, métadonnées ; § 7, interopérabilité ; § 8.1, rôles ; § 8.3, qualité ; § 8.4, cycle de vie ; § 8.5, souveraineté et portabilité), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 2, méthodes d'analyse ; § 3, indicateurs ; § 5, choix des graphiques et biais de lecture ; § 6, outils décisionnels), F09 performance du SI (§ 2, coûts directs, indirects et cachés ; § 3, TCO, CAPEX et OPEX, ROI et délai de récupération), F15 RGPD opérationnel, <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25 et le 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les données de référence de l'offre</td>
+<td><code>2.1.a</code> Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>2.2 La qualité et le cycle de vie des données de fréquentation et de ponctualité</td>
+<td><code>2.1.e</code> Gouvernance de la donnée : qualité, cycle de vie, dictionnaire de données</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td>2.3 La démarche d'analyse pour les quatre lignes les moins fréquentées</td>
+<td><code>2.2.a</code> Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.4 Le classeur de suivi et l'outil de visualisation des données</td>
+<td><code>2.2.d</code> Outils décisionnels : Excel avancé, Power BI, Tableau, etc.</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>2.5 L'hébergement des données du futur SAE</td>
+<td><code>2.3.d</code> Enjeux du Big Data, cloud computing, datacenters et souveraineté numérique</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>2.6 Le coût total de possession des deux options d'équipement des conducteurs</td>
+<td><code>3.1.c</code> Analyse des coûts directs et indirects : TCO, coûts cachés, ROI des projets SI</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Organiser et analyser les données et maîtriser les coûts du système d'information</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (données de référence, dimensions de la qualité des données, dictionnaire, cycle de vie, chaîne de valeur des données, choix d'un graphique et biais de lecture, informatique décisionnelle, Big Data, modèles de l'informatique en nuage, souveraineté numérique, TCO, coûts directs, indirects et cachés, ROI et délai de récupération) environ 3 points (la moitié des items 2.1-1, 2.2-1, 2.2-3, 2.2-4, 2.3-1, 2.4-2, 2.5-1, 2.5-2, 2.5-3, 2.6-1 et 2.6-4, qui mêlent définition et application) ; analyse des annexes et recommandations environ 10 points, soit plus de 75 %. Durée conseillée : 13 points × 4,5 minutes, soit environ 58 minutes.</p>
+<p>Aucune règle de droit n'est attendue : le droit applicable au fournisseur de nuage est un fait donné par l'annexe 2.3, l'offre des lignes est décidée par la région (fait donné, sans négociation à analyser) et les textes de l'annexe 2.5 ne se citent qu'en principe. Aucun modèle de données, aucune requête, aucun détail technique des échanges, aucun calcul statistique, aucune expertise technique des infrastructures, aucun calcul actualisé, aucune analyse d'écarts et aucune règle comptable ne sont demandés.</p>
+<hr />
+<h3 id="21--les-données-de-référence-de-loffre-2-points">2.1 – Les données de référence de l'offre (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.a</code> « Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes ». Limites : aucun détail technique des échanges ; « L'interopérabilité doit être abordée à la fois sur le plan technique et sur le plan organisationnel. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (données de l'offre décrites dans le logiciel d'exploitation, le SAE, le site de réservation, le tableur des circuits et par la région ; un même arrêt sous quatre désignations ; arrêt déplacé mis à jour dans le seul SAE ; horaires publiés décalés ; 250 arrêts sans code régional connu ; douze autocars inconnus du SAE ; responsabilités dispersées ; fichier unique demandé par la région) ; annexe 1.1 (applications, données partagées avec la région, plan « ESTRALVE 2032 »).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Données de référence définies (stables, partagées par plusieurs applications, un seul propriétaire, saisies une fois) et diagnostic appliqué : quatre descriptions de l'offre, codes différents, conséquences de 2027</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Référentiel unique de l'offre et identifiants : système maître désigné, identifiant unique et stable par objet, code régional porté par chaque arrêt, dates de validité</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Responsabilités de mise à jour : propriétaire par domaine, intendant du référentiel, circuit de modification des arrêts provisoires et des horaires</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Diffusion aux logiciels (saisie unique, interfaces, fin des ressaisies) et interopérabilité avec la région sur les plans technique, sémantique et organisationnel (fichier unique produit par le référentiel, contrôle avant envoi, calendrier, interlocuteur)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les données de référence</strong> (item 1) sont les données stables et partagées par plusieurs applications et plusieurs services, qui décrivent les objets de base de l'activité : ici les lignes, les arrêts, les horaires théoriques, les circuits scolaires et les autocars. Elles se gèrent dans un <strong>référentiel unique</strong> : chaque donnée a un seul propriétaire, elle est saisie une seule fois, puis diffusée aux applications qui l'utilisent (F07 § 1). Elles se distinguent des données de mouvement (validations, positions, courses réalisées), qui s'y rattachent.</p>
+<p>Diagnostic : l'offre d'ESTRALVE est décrite quatre fois, plus une cinquième par la région, avec des identifiants différents (« COLL-L6 », arrêt n° 2215, « parking du collège », « R06-0412 » pour un même arrêt). Les conséquences sont visibles : un arrêt déplacé pendant six semaines sans que la région le sache, des fiches horaires fausses pendant deux mois, 250 arrêts du SAE impossibles à relier aux validations, douze autocars inconnus du SAE. La région rejettera en 2029 tout fichier qui contiendrait un arrêt inconnu.</p>
+<p><strong>L'organisation proposée</strong>, en quatre éléments :</p>
+<ol type="1">
+<li><strong>Le référentiel unique de l'offre</strong> (item 2) : le logiciel d'exploitation, où le service des méthodes construit déjà les lignes, les horaires et les circuits, devient le <strong>système maître</strong> de l'offre ; les arrêts y sont complétés de leur position et les circuits y sont décrits avec leurs arrêts (le tableur des circuits disparaît pour la description de l'offre ; les élèves restent hors de ce référentiel). Si le logiciel ne le permet pas, un référentiel dédié des données de l'offre joue ce rôle. Les autres outils (SAE, site de réservation, logiciel de l'atelier) deviennent <strong>consommateurs</strong> : ils ne créent plus d'arrêt ni d'horaire.</li>
+<li><strong>Les identifiants</strong> (item 2) : un identifiant unique et stable par objet, jamais réutilisé. Chaque arrêt porte son <strong>code régional</strong> comme identifiant d'échange (la table de correspondance tenue à la main disparaît ; les 250 arrêts sans code sont rapprochés une fois pour toutes avec la région) ; chaque autocar a un identifiant unique (le numéro de parc, par exemple), avec l'immatriculation et le numéro de boîtier comme attributs, ce qui fait entrer les douze autocars du tourisme dans le SAE ; chaque ligne, course et circuit a un code commun à tous les outils. Les objets portent des <strong>dates de début et de fin de validité</strong> : un arrêt provisoire pour travaux est créé avec sa date de fin, au lieu d'écraser l'arrêt habituel.</li>
+<li><strong>Les responsabilités de mise à jour</strong> (item 3), à titre illustratif : le <strong>service des méthodes</strong>, propriétaire des lignes, des horaires et des arrêts ; le <strong>service du transport scolaire</strong>, propriétaire des circuits ; l'<strong>atelier</strong>, propriétaire des autocars ; un <strong>intendant des données de l'offre</strong> au service des méthodes (Mme DOUVRESSAC ou une personne de son service) tient le référentiel au quotidien et contrôle sa qualité. Le poste de commandement ne modifie plus le SAE : il <strong>demande</strong> un arrêt provisoire, que l'intendant crée dans le référentiel et qui est diffusé partout. La DSI fournit les outils et les interfaces ; elle n'est pas propriétaire du contenu.</li>
+<li><strong>La diffusion et l'interopérabilité</strong> (item 4) : à l'intérieur, chaque modification saisie dans le référentiel est diffusée automatiquement, par des interfaces, au SAE, au site de réservation et au logiciel de l'atelier : les ressaisies des 1 200 modifications annuelles d'horaires disparaissent. Vers la région :
+<ul>
+<li>plan <strong>technique et syntaxique</strong> : le fichier unique de l'offre est produit par le référentiel, dans le format d'échange publié par la région, et non plus par des tableurs envoyés par courriel ;</li>
+<li>plan <strong>sémantique</strong> : les codes d'arrêts de la région et des définitions partagées (ligne, course, circuit, arrêt provisoire) ;</li>
+<li>plan <strong>organisationnel</strong> : contrôle de cohérence avant chaque envoi (aucun arrêt inconnu, horaires identiques à ceux du SAE), envoi chaque trimestre et à chaque modification, un interlocuteur désigné de part et d'autre, un traitement des rejets dans un délai convenu.</li>
+</ul></li>
+</ol>
+<p>Ce référentiel sert aussi les questions suivantes : sans codes d'arrêts communs, les validations ne se rattachent ni aux arrêts ni aux courses.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Référentiel de données maîtres dédié, distinct du logiciel d'exploitation, si le système maître et le sens des échanges sont clairs.</li>
+<li>Référentiel des arrêts tenu en commun avec la région (la région maître des codes, ESTRALVE maître des positions et des arrêts provisoires), si les responsabilités sont réparties sans ambiguïté.</li>
+<li>Proposition d'un comité des données de l'offre réunissant les propriétaires, si ce n'est pas la seule réponse sur les responsabilités.</li>
+<li>Mention des API comme moyen de diffusion, sans détail technique.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Interopérabilité traitée sur le seul plan technique</em> (ET-36 ; limite du programme).</li>
+<li><em>Réponse réduite à « acheter un outil »</em>, sans propriétaire ni règle de mise à jour (<code>JUR-T03</code> analyser et argumenter ; ET-01).</li>
+<li><em>Modèle de données ou détail technique des échanges</em>, non demandés (<code>JUR-T07</code>).</li>
+<li><em>Référentiel unique proposé sans traiter le cas réel de l'arrêt provisoire ni la demande de la région</em> (<code>JUR-T08</code> exploiter toutes les annexes).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données de référence, référentiel unique</td>
+<td>définition, système maître, diffusion</td>
+<td>F07 § 1 et § 6.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Interopérabilité</td>
+<td>niveaux technique, syntaxique, sémantique, organisationnel</td>
+<td>F07 § 7 ; F03 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Propriétaire et intendant des données</td>
+<td>rôles illustratifs</td>
+<td>F07 § 8.1</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--la-qualité-et-le-cycle-de-vie-des-données-de-fréquentation-et-de-ponctualité-25-points">2.2 – La qualité et le cycle de vie des données de fréquentation et de ponctualité (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.e</code> « Gouvernance de la donnée : qualité, cycle de vie, dictionnaire de données ». Limite : aucune durée légale de conservation à rechercher ; aucun modèle de données.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (sources : validations, comptages, ponctualité calculée par le SAE ; défauts relevés : validations sans arrêt, autocars sans boîtier actif, doublons, autocars sans valideur sur la ligne 13 ; tableaux 1 à 3) ; annexe 2.5 (ISO/IEC 25012, RGPD) ; annexe 1.1 (valideurs de la région, SAE, plan « ESTRALVE 2032 »).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Qualité des données définie ; trois défauts tirés de l'annexe 2.2, chacun rattaché à une dimension de la qualité et assorti de sa conséquence pour l'analyse (1 pt pour trois défauts complets, 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Trois règles de qualité précises et contrôlables, reliées aux défauts relevés</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Dictionnaire de données défini (rubriques) et trois entrées, dont la ponctualité d'une course précisée comme indicateur à cinq champs (formule, source, fréquence, cible, axe)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Étapes du cycle de vie appliquées aux données de fréquentation et de ponctualité, avec les données personnelles en principe</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La qualité des données</strong> (item 1) est leur aptitude à servir l'usage qu'on en attend, ici décider de l'offre des lignes et suivre la ponctualité. ISO/IEC 25012 la décrit par des caractéristiques (annexe 2.5 ; F07 § 8.3) : exactitude, complétude, cohérence, actualité, accessibilité, auxquelles on ajoute l'unicité. Trois défauts, parmi :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Défaut (annexe 2.2)</th>
+<th>Dimension</th>
+<th>Conséquence pour l'analyse</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>6 % des validations sans arrêt identifié, 15 % au dépôt D ; 5 % des courses sans mesure de ponctualité, 25 % sur la ligne 13</td>
+<td><strong>complétude</strong></td>
+<td>la fréquentation par arrêt est inconnue pour une part des voyages ; la ponctualité de la ligne 13 (86 %) ne porte que sur trois courses sur quatre, peut-être les moins perturbées</td>
+</tr>
+<tr class="even">
+<td>environ 30 000 validations reçues deux fois en mars et en avril 2027, jamais retirées</td>
+<td><strong>unicité</strong></td>
+<td>fréquentation surestimée sur ces deux mois et évolutions faussées (de l'ordre de 1 % du total annuel, mais davantage sur une ligne ou un mois)</td>
+</tr>
+<tr class="odd">
+<td>retard mesuré au départ (Tarvenne, B) ou à chaque arrêt (C, D, E) ; seuil de 3 ou de 5 minutes selon le document ; avances non comptées</td>
+<td><strong>cohérence</strong></td>
+<td>les taux ne sont pas comparables : 92 à 95 % au départ contre 78 à 86 % à chaque arrêt ; deux chiffres différents pour une même course ; un autocar en avance, qui fait manquer l'arrêt, est compté « à l'heure »</td>
+</tr>
+<tr class="even">
+<td>les validations ne comptent qu'environ trois voyages sur quatre, de 60 % à 85 % selon la ligne ; tickets vendus à bord sur la ligne 13 pendant quatre mois</td>
+<td><strong>exactitude</strong></td>
+<td>la fréquentation est sous-estimée, et inégalement d'une ligne à l'autre : le classement des lignes et la baisse de la ligne 13 sont faussés</td>
+</tr>
+<tr class="odd">
+<td>validations reçues une fois par mois ; comptages un seul jour par an</td>
+<td><strong>actualité</strong></td>
+<td>pas de suivi réactif, comptages peu représentatifs d'une année</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trois règles de qualité</strong> (item 2), parmi :</p>
+<ul>
+<li><strong>rattachement</strong> : toute validation porte un code d'arrêt connu du référentiel de l'offre ; à défaut, elle est rattachée à la course par la ligne et l'heure, et signalée ; le taux de validations rattachées est suivi par dépôt ;</li>
+<li><strong>unicité</strong> : chaque envoi de la région porte un numéro de lot, et un lot ou une ligne identique en tous points déjà reçus sont rejetés à la réception ; les doublons de 2027 sont retirés et inscrits dans un journal des rejets ;</li>
+<li><strong>définition unique de la ponctualité</strong> : une seule mesure pour les cinq dépôts (à chaque arrêt, seuil unique, avances comptées), et aucun taux publié sans la part des courses mesurées ;</li>
+<li><strong>complétude de la mesure</strong> : un autocar ne part pas sans boîtier actif, contrôlé à la sortie du dépôt, et les autocars de remplacement sont équipés ;</li>
+<li><strong>fréquentation corrigée</strong> : toute comparaison entre lignes utilise les validations corrigées par la part des voyageurs qui valident, mesurée par les comptages.</li>
+</ul>
+<p><strong>Le dictionnaire de données</strong> (item 3) est le référentiel qui décrit chaque donnée de façon partagée : nom, définition, format et domaine de valeurs, règle de calcul ou de contrôle, source (système maître), propriétaire, fréquence de mise à jour, caractère personnel ou non (F07 § 1). Ce n'est pas un modèle de données. Trois entrées, par exemple :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Définition et règle</th>
+<th>Format</th>
+<th>Source</th>
+<th>Propriétaire</th>
+<th>Caractère personnel</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Validation</td>
+<td>passage d'un titre de transport sur un valideur, rattaché à une course et à un arrêt ; jamais enregistrée deux fois</td>
+<td>date, heure, valideur, code régional de l'arrêt, ligne, course, type de titre</td>
+<td>fichier mensuel de la région</td>
+<td>service des méthodes (propriétaire) ; intendant des données de l'offre</td>
+<td>non : le fichier ne comporte aucun identifiant de voyageur</td>
+</tr>
+<tr class="even">
+<td>Voyageurs comptés</td>
+<td>montées comptées sur une course un jour donné</td>
+<td>nombre entier par course et par arrêt</td>
+<td>comptages manuels</td>
+<td>service des méthodes</td>
+<td>non</td>
+</tr>
+<tr class="odd">
+<td>Ponctualité d'une course</td>
+<td>voir l'indicateur ci-dessous</td>
+<td>pourcentage</td>
+<td>horaires réalisés du SAE</td>
+<td>direction de l'exploitation</td>
+<td>non dans l'indicateur ; les positions détaillées sont rattachées au conducteur</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'indicateur de ponctualité</strong>, dans le dictionnaire :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Champ</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Formule</td>
+<td>courses parties de chaque arrêt avec moins de 5 minutes de retard et sans avance / courses dont la ponctualité est mesurée × 100, par ligne, dépôt, tranche horaire et mois, publié avec le taux de courses mesurées</td>
+</tr>
+<tr class="even">
+<td>Source</td>
+<td>horaires réalisés du SAE, rapprochés des horaires théoriques du référentiel de l'offre</td>
+</tr>
+<tr class="odd">
+<td>Fréquence</td>
+<td>quotidienne pour l'exploitation, mensuelle pour le comité de direction et la région</td>
+</tr>
+<tr class="even">
+<td>Cible</td>
+<td>au moins 90 % des courses mesurées à l'heure en 2029 sur chaque ligne, avec au moins 98 % des courses mesurées</td>
+</tr>
+<tr class="odd">
+<td>Axe</td>
+<td>client (BSC) ; il sert l'objectif 2 d'« ESTRALVE 2032 »</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le cycle de vie</strong> (item 4) des données de fréquentation et de ponctualité (F07 § 8.4) :</p>
+<ul>
+<li><strong>création et collecte</strong> : validations par les valideurs de la région, positions et horaires réalisés par les boîtiers, comptages par les agents ;</li>
+<li><strong>contrôle et stockage</strong> : à la réception, dédoublonnage, rattachement aux arrêts et aux courses du référentiel, puis stockage dans une base unique et historisée (et non dans des classeurs) ;</li>
+<li><strong>usage et partage</strong> : analyses des lignes, tableau de bord de ponctualité, rapport à la région, chiffres des chefs de dépôt ;</li>
+<li><strong>archivage</strong> : conservation des agrégats par ligne, course et mois, qui suffisent aux comparaisons sur plusieurs années ;</li>
+<li><strong>suppression</strong> : purge des données détaillées au terme d'une durée fixée par une règle interne, selon la finalité. Les positions rattachées aux conducteurs sont des données personnelles protégées par le RGPD : seules les données nécessaires sont conservées, pour une durée limitée (annexe 2.5, en principe).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres dimensions (traçabilité, conformité, représentativité des comptages rattachée à l'exactitude), si le rattachement est justifié.</li>
+<li>Défaut « codes d'arrêts différents de ceux de la région » (annexe 2.1) rattaché à la cohérence, s'il est relié aux données de validation.</li>
+<li>Autre cible justifiée (par exemple 95 % au départ du terminus, si la définition retenue est la mesure au départ), ou axe processus.</li>
+<li>Seuil de 3 minutes retenu dans la définition unique, si le choix est expliqué.</li>
+<li>Cycle de vie en sept étapes du guide (collecte, stockage, traitement, partage, archivage, destruction…), si les étapes sont appliquées au cas.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Défauts cités sans dimension ni conséquence, ou dimensions récitées sans les annexes</em> (<code>JUR-T01</code> ; ET-39).</li>
+<li><em>Dictionnaire de données confondu avec un modèle de données</em> (ET-23) ; indicateur sans cible ni source (ET-18).</li>
+<li><em>Suppression proposée des courses sans mesure ou des valeurs gênantes, sans les tracer</em> (F08 § 7).</li>
+<li><em>Durées légales de conservation recherchées ou analyse juridique</em> (<code>JUR-T07</code>) — non demandées.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ISO/IEC 25012:2008</td>
+<td>modèle de qualité des données, en principe</td>
+<td><code>iso_iec_25012</code> / F07 § 8.3</td>
+<td>en vigueur [S]</td>
+</tr>
+<tr class="even">
+<td>Dictionnaire de données, cycle de vie</td>
+<td>rubriques, étapes</td>
+<td>F07 § 1 et § 8.4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Indicateur à cinq champs</td>
+<td>formule, source, fréquence, cible, axe</td>
+<td>F08 § 3 ; F09 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>minimisation et conservation limitée des positions rattachées aux conducteurs, en principe</td>
+<td><code>rgpd</code> / F15</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--la-démarche-danalyse-pour-les-quatre-lignes-les-moins-fréquentées-25-points">2.3 – La démarche d'analyse pour les quatre lignes les moins fréquentées (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.a</code> « Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation ». Limites : « L'usage des outils ne dispense pas d'une lecture critique des corrélations et biais. » « L'interprétation doit être reliée à la stratégie globale, non isolée de son contexte. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (question de la gérante ; comité de suivi de juin 2028 ; offre décidée par la région ; transport à la demande dans les communautés de communes A et B, une demande sur cinq refusée, huit places ; tableaux 1 à 3 ; défauts relevés) ; annexe 1.1 (objectifs 1 et 2 d'« ESTRALVE 2032 »).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Chaîne de valeur des données présentée et appliquée : trois questions à traiter et données à mobiliser, tirées de l'annexe 2.2</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Analyses adaptées (description par ligne et par tranche horaire, correction des validations par les comptages, offre rapportée à la fréquentation, capacité du transport à la demande, scénarios)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Deux visualisations construites sur les données de l'annexe (type, axes, message, piège de lecture évité)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Restitution au comité de suivi : support court, message, limites, scénarios et recommandation, décision laissée à la région</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Ce que les données permettent de conclure et ce qu'elles ne permettent pas, argumenté par les chiffres de l'annexe (biais de mesure, artefact de la ligne 13, comparabilité, données manquantes)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La chaîne de valeur des données</strong> (item 1) conduit de la donnée brute à la décision : collecte, préparation et contrôle de la qualité, stockage, analyse, visualisation et restitution, puis décision et suivi (F08 § 1). Chaque maillon ajoute de la valeur ou en perd : une analyse sur des données biaisées conduit à une mauvaise décision. Appliquée à la question de la gérante :</p>
+<ul>
+<li><strong>trois questions à traiter</strong>, parmi : quelle est la fréquentation réelle de chacune des quatre lignes, par tranche horaire, et son évolution ? Quelles courses pourraient être assurées par le transport à la demande sans dégrader le service (capacité de huit places, demandes déjà refusées) ? Quel rôle ces lignes jouent-elles dans le réseau (déplacements domicile-travail et domicile-études aux heures de pointe, communes sans transport à la demande, ponctualité) ?</li>
+<li><strong>données à mobiliser</strong> : validations dédoublonnées et rattachées aux courses (question 2.2) ; comptages manuels, pour corriger les validations ; courses et kilomètres du logiciel d'exploitation ; ponctualité recalculée selon une définition unique ; réservations et demandes refusées du transport à la demande ; périmètre du transport à la demande (communauté de communes A pour les lignes 13 et 14).</li>
+</ul>
+<p><strong>Les analyses</strong> (item 2) sont descriptives et exploratoires, sans calcul statistique (F08 § 2) :</p>
+<ul>
+<li>fréquentation par ligne et par tranche horaire, et évolution depuis 2025 ;</li>
+<li>correction des validations par la part des voyageurs qui valident (comptages) avant de classer les lignes ;</li>
+<li>offre rapportée à la fréquentation : les quatre lignes représentent 16 % des kilomètres pour 6 % des validations ;</li>
+<li>comparaison des validations par course de chaque tranche à la capacité d'un véhicule du transport à la demande (huit places) ;</li>
+<li>examen des anomalies avant toute conclusion (ligne 13 sans valideur l'été, courses sans mesure) ;</li>
+<li>construction de scénarios gradués (maintien des pointes, transport à la demande aux heures creuses là où il existe) et de leurs effets sur les voyageurs.</li>
+</ul>
+<p><strong>Deux visualisations</strong> (item 3), parmi :</p>
+<ul>
+<li><strong>barres groupées</strong> des validations par course des quatre lignes, par tranche horaire (tableau 2), avec une ligne horizontale à huit places : elles montrent que la journée, la soirée et le week-end comptent 2 à 8 validations par course, de l'ordre de la capacité d'un véhicule du transport à la demande, alors que les pointes la dépassent nettement (14 à 22, sauf la ligne 13 : 8 et 9). Une fois corrigées par la part des voyageurs qui valident, les courses de journée de la ligne 12 dépassent toutefois dix voyageurs (8 / 0,7) et celles de la ligne 11 atteignent huit (7 / 0,85) : seules les heures creuses des lignes 13 et 14 restent nettement sous huit places (5 environ en journée, 3 en soirée) ;</li>
+<li><strong>barres côte à côte</strong> de la part des kilomètres et de la part des validations des quatorze lignes (tableau 1), triées par validations : l'écart des lignes 11 à 14 (16 % de l'offre pour 6 % des validations) apparaît, ainsi que celui de la ligne 13 (5 % des kilomètres pour 1 % des validations) ;</li>
+<li><strong>barres comparant validations et voyageurs comptés</strong> pour les quatre lignes (tableaux 1 et 3) : à validations égales, la ligne 12 transporte plus de voyageurs (230 par jour) que la ligne 11 (190), et la ligne 13 plus que la ligne 14.</li>
+</ul>
+<p>Pièges à éviter : axe tronqué qui exagère les écarts, valeurs absolues au lieu de valeurs par course, ponctualité de dépôts différents présentée sur un même graphique sans avertissement (F08 § 5).</p>
+<p><strong>La restitution au comité de suivi</strong> (item 4) : une note d'une ou deux pages, construite autour d'un message (« les heures creuses des lignes 13 et 14, même corrigées des voyageurs qui ne valident pas, transportent moins de voyageurs qu'un véhicule du transport à la demande ne peut en prendre ; les pointes des quatre lignes doivent être maintenues »), des deux visualisations, des limites des données dites clairement, et de scénarios gradués : par exemple, transport à la demande aux heures creuses des lignes 13 et 14, où il existe déjà, en renforçant sa capacité ; maintien de la ligne 11, en croissance ; amélioration de la ponctualité de la ligne 12 avant toute décision ; nouveaux comptages avant de trancher. Elle sert l'objectif 1 d'« ESTRALVE 2032 » (développer le transport à la demande sans dégrader le service rendu pour la région). La décision appartient à la région : la note l'éclaire, elle ne la prend pas.</p>
+<p><strong>Ce que les données permettent et ne permettent pas de conclure</strong> (item 5) :</p>
+<ul>
+<li><strong>elles permettent</strong> de dire que les heures creuses des quatre lignes sont très peu fréquentées (2 à 8 validations par course), que les pointes concentrent 65 à 80 % de leurs validations, que l'offre de ces lignes est forte au regard de leur fréquentation (16 % des kilomètres, 6 % des validations), et que la ligne 11 progresse (+ 20 % de validations, + 19 % de voyageurs comptés) : la réduire irait à contre-courant ;</li>
+<li><strong>elles ne permettent pas</strong> :
+<ul>
+<li>de <strong>classer</strong> sûrement les quatre lignes : les validations ne couvrent que 60 % à 85 % des voyageurs selon la ligne ; d'après les comptages, la ligne 12 transporte plus que la ligne 11, la ligne 13 plus que la ligne 14 ;</li>
+<li>de conclure à l'<strong>effondrement de la ligne 13</strong> : sa baisse de 20 % des validations vient en partie des autocars sans valideur de l'été ; les comptages ne baissent que de 7 % ; et un quart de ses courses n'a aucune mesure de ponctualité ;</li>
+<li>de <strong>comparer la ponctualité</strong> des lignes : la ligne 12 (78 %, mesurée à chaque arrêt) n'est pas forcément moins ponctuelle que la ligne 11 (92 %, mesurée au départ). Le recul de la ligne 12 (− 10 %) va avec une ponctualité faible, mais une corrélation ne prouve pas que les retards font fuir les voyageurs ;</li>
+<li>de connaître les <strong>trajets</strong> (montées seulement, aucune descente, aucune correspondance), les voyageurs qui ne prennent pas l'autocar faute d'horaire adapté, ni la capacité du transport à la demande à absorber des voyageurs nouveaux, alors qu'il refuse déjà une demande sur cinq ; les lignes 11 et 12 desservent d'ailleurs des communes où il n'existe pas ;</li>
+<li>d'extrapoler à l'année un comptage d'un seul jour de novembre.</li>
+</ul></li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres questions, données ou visualisations (carte de chaleur des validations par course, ligne × tranche ; nuage de points kilomètres et validations), si elles s'appuient sur les tableaux de l'annexe et portent un message.</li>
+<li>Proposition de comptages complémentaires ou d'une enquête auprès des voyageurs avant la décision.</li>
+<li>Restitution sous forme de tableau de bord commenté, si le message et les limites y figurent.</li>
+<li>Recommandation différente (expérimentation sur une seule ligne), si elle découle des données et de leurs limites.</li>
+<li>Remarque que les validations comptent des montées et non la charge du véhicule (les voyageurs descendent en route) : la comparaison à huit places est un ordre de grandeur.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Validations prises pour la fréquentation, classement des lignes accepté sans critique</em> (ET-26 ; <code>JUR-D06</code> prudence d'interprétation).</li>
+<li><em>Corrélation entre ponctualité et baisse de fréquentation présentée comme une causalité</em> (ET-26).</li>
+<li><em>Visualisation citée sans données de l'annexe ni message</em> (<code>JUR-T01</code>).</li>
+<li><em>Analyse prédictive, calcul statistique ou négociation avec la région</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne de valeur des données, chaîne décisionnelle</td>
+<td>collecte, préparation, stockage, analyse, restitution, décision</td>
+<td>F08 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Analyses descriptive et exploratoire</td>
+<td>méthodes, sans calcul statistique</td>
+<td>F08 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Choix d'un graphique, biais de lecture, corrélation et causalité</td>
+<td>barres, axes, biais de sélection</td>
+<td>F08 § 5</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--le-classeur-de-suivi-et-loutil-de-visualisation-des-données-15-point">2.4 – Le classeur de suivi et l'outil de visualisation des données (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.d</code> « Outils décisionnels : Excel avancé, Power BI, Tableau, etc. ». Limite : aucune manipulation d'un outil n'est demandée ; aucun produit du marché n'est à choisir.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (classeur de suivi des lignes : quatre extractions fusionnées à la main en trois jours, macros d'un salarié parti, graphiques recopiés, aucune mise à jour automatique, quatre versions aux totaux différents, chefs de dépôt sans chiffres ; doublons jamais retirés) ; annexe 2.1 (table de correspondance des arrêts non mise à jour depuis 2025).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Trois limites du classeur tirées de l'annexe et argumentées (fiabilité, dépendance et maintenance, absence de version unique, délai et diffusion)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Apports d'un outil de visualisation des données appliqués au cas, présenté comme l'outil d'une démarche décisionnelle et non comme une solution en soi</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Conditions : données sources, droits d'accès, compétences, gouvernance des rapports, appliquées au cas</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Trois limites du classeur</strong> (item 1), parmi :</p>
+<ul>
+<li><strong>fiabilité</strong> : quatre extractions fusionnées à la main chaque mois, des arrêts rapprochés par une table de correspondance de 2025, des doublons jamais retirés : chaque mois peut introduire des erreurs, que personne ne voit ;</li>
+<li><strong>dépendance et maintenance</strong> : des macros écrites par un salarié parti, que personne ne sait modifier ; le contrôleur de gestion y passe trois jours par mois ; une seule personne sait produire les chiffres ;</li>
+<li><strong>absence de version unique</strong> : quatre versions aux totaux différents en janvier 2028 ; des graphiques recopiés dans une présentation, figés et sans lien avec les données : le comité de direction peut décider sur des chiffres faux ;</li>
+<li><strong>délai et diffusion</strong> : des chiffres mensuels, tardifs, sans détail par tranche horaire ni possibilité d'approfondir ; les chefs de dépôt, qui pourraient agir sur la ponctualité, ne reçoivent rien.</li>
+</ul>
+<p><strong>Ce qu'apporterait un outil de visualisation des données</strong> (item 2) : un outil de visualisation se connecte directement aux sources, prépare les données selon des règles écrites, les réunit dans un modèle unique et publie des tableaux de bord interactifs, rafraîchis automatiquement (F08 § 6). Pour ESTRALVE : la fin des fusions manuelles et des macros ; une <strong>version unique</strong> des chiffres, fondée sur les définitions du dictionnaire (question 2.2) ; des filtres par ligne, dépôt, tranche horaire et mois, avec la possibilité d'approfondir d'un total à une course ; des tableaux publiés en ligne pour le comité de direction et les chefs de dépôt, et des visualisations prêtes pour le comité de suivi avec la région. Mais l'outil ne vaut que dans une démarche décisionnelle : collecte, préparation, stockage, restitution, décision (ET-05).</p>
+<p><strong>Les conditions</strong> (item 3) :</p>
+<ul>
+<li><strong>données sources</strong> : des données fiabilisées à la source et préparées automatiquement (dédoublonnage, rattachement aux arrêts par le référentiel de l'offre de la question 2.1, définition unique de la ponctualité), stockées dans une base historisée ; sinon, l'outil diffusera plus vite des chiffres faux ;</li>
+<li><strong>droits d'accès</strong> : des droits par rôle (chaque chef de dépôt voit son dépôt ; le comité de direction voit tout ; la région ne reçoit que les données de son réseau) ; aucune donnée rattachée à un conducteur dans les tableaux de suivi des lignes (RGPD, en principe) ;</li>
+<li><strong>compétences</strong> : un référent de l'outil (à la DSI ou au contrôle de gestion), qui ne soit plus une seule personne irremplaçable ; une formation des utilisateurs à la lecture des tableaux et à leurs limites ; une culture de la donnée au comité de direction ;</li>
+<li><strong>gouvernance des rapports</strong> : un propriétaire pour chaque tableau de bord, un catalogue des rapports qui distingue les rapports validés des analyses personnelles, un circuit de demande d'évolution, et l'abandon du classeur à une date annoncée, pour qu'aucune version parallèle ne survive.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Mention d'un tableur avancé connecté aux sources comme étape transitoire, si ses limites sont dites.</li>
+<li>Conditions de coût et d'hébergement de l'outil, en plus des quatre demandées.</li>
+<li>Autres limites tirées de l'annexe (aucune mise à jour automatique, aucun détail par tranche horaire).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Informatique décisionnelle réduite à un outil ou à un produit du marché</em> (ET-05 ; <code>JUR-D02</code>).</li>
+<li><em>Limites génériques des tableurs, sans les faits de l'annexe</em> (<code>JUR-T01</code>).</li>
+<li><em>Conditions oubliées : un outil branché sur des données non fiabilisées</em> (<code>JUR-D03</code> culture de la donnée et gouvernance).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Outils décisionnels</td>
+<td>tableur avancé, outils de visualisation : fonctions, limites, critères</td>
+<td>F08 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Démarche décisionnelle</td>
+<td>collecte, préparation, stockage, restitution</td>
+<td>F08 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données rattachées aux conducteurs exclues des tableaux, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="25--lhébergement-des-données-du-futur-sae-2-points">2.5 – L'hébergement des données du futur SAE (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.d</code> « Enjeux du Big Data, cloud computing, datacenters et souveraineté numérique ». Limites : « L'expertise technique des infrastructures (serveurs, réseaux) n'est pas attendue. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (données produites, volumes, temps réel, historique sans limite, rattachement aux conducteurs, hébergement chez un fournisseur de nuage établi hors de l'Union européenne, sauvegardes non localisées, support depuis plusieurs pays, droit applicable signalé par la région, exigences de la région, point de vue du directeur de l'exploitation) ; annexe 2.5 (RGPD, Data Act, SecNumCloud, référentiel du Cigref) ; annexe 1.1 (DSI de sept personnes, données partagées avec la région).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Big Data défini (volume, vitesse, variété, véracité, valeur) et appliqué aux données du futur SAE ; « tout conserver » discuté (valeur, coût, minimisation)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Informatique en nuage et centres de données : modèle SaaS sur nuage public, apports et dépendances (éditeur et fournisseur de nuage, continuité du temps réel, responsabilité partagée) appliqués au cas</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Souveraineté numérique définie (localisation, droit applicable, dépendance, maîtrise des données) et appliquée : fournisseur établi hors de l'Union, sauvegardes non localisées, exigences de la région, repères de l'annexe 2.5</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Trois conditions précises à poser à MOBIRANDE Systèmes, reliées aux enjeux</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Le Big Data</strong> (item 1) désigne des données dont le volume, la vitesse de production et la variété dépassent les outils habituels ; on y ajoute la véracité et la valeur (F07). Le futur SAE en présente tous les traits :</p>
+<ul>
+<li><strong>volume</strong> : jusqu'à 1,3 million de positions par jour, de l'ordre de 300 millions par an, un demi-téraoctet par an, soit environ 5 téraoctets en dix ans d'historique ;</li>
+<li><strong>vitesse</strong> : une position toutes les dix secondes, une information des voyageurs mise à jour toutes les trente secondes ;</li>
+<li><strong>variété</strong> : positions, événements de conduite et d'ouverture des portes, horaires réalisés, messages, et demain les validations rattachées aux courses ;</li>
+<li><strong>véracité</strong> : des autocars sans boîtier actif certains jours (annexe 2.2) ;</li>
+<li><strong>valeur</strong> : ponctualité, information des voyageurs, analyse des lignes (question 2.3).</li>
+</ul>
+<p>La valeur ne vient pas de la quantité : « tout conserver sans limite » (l'éditeur, M. ORBEZAC) accroît les coûts de stockage et les risques, et se heurte au RGPD pour les positions et les événements rattachés aux conducteurs : finalités déterminées, données limitées au nécessaire, conservation limitée (annexe 2.5, en principe). Des agrégats par course et par ligne suffisent pour les analyses de plusieurs années.</p>
+<p><strong>L'informatique en nuage et les centres de données</strong> (item 2) : le futur SAE est fourni en <strong>SaaS</strong> par MOBIRANDE Systèmes, sur l'infrastructure d'un <strong>nuage public</strong>, c'est-à-dire des ressources mutualisées dans les centres de données d'un grand fournisseur (F03 § 5.1). Apports : capacité qui suit les volumes, disponibilité, aucune infrastructure à exploiter pour une DSI de sept personnes. Limites : une <strong>double dépendance</strong>, envers l'éditeur et envers son fournisseur de nuage, que l'entreprise ne choisit pas ; un service temps réel, qui conditionne la régulation et l'information des voyageurs de 5 h 30 à 21 h 30, dépendant du réseau et de ces deux prestataires ; des coûts qui croissent avec l'historique. Le modèle de <strong>responsabilité partagée</strong> s'applique : même en SaaS, ESTRALVE reste responsable de ses données et de leur usage (F03 § 5.2 ; RGPD, en principe).</p>
+<p><strong>La souveraineté numérique</strong> (item 3) est la capacité à garder la maîtrise de ses données : savoir où elles sont, quel droit s'applique à ceux qui les hébergent, qui peut y accéder, et pouvoir les récupérer ou changer de prestataire (F07 § 8.5). Elle ne se réduit pas à la localisation (ET-37) :</p>
+<ul>
+<li>les données de production sont dans l'Union, mais le fournisseur a son siège hors de l'Union : selon la région, le droit de son pays peut l'obliger à communiquer des données, où qu'elles soient stockées ;</li>
+<li>les sauvegardes ne sont pas localisées, et le support intervient depuis plusieurs pays ;</li>
+<li>les données sont en partie celles du réseau de la région, qui exige de les récupérer à tout moment, dans un format ouvert, et de connaître leur lieu de stockage ;</li>
+<li>repères (annexe 2.5) : une offre <strong>qualifiée SecNumCloud</strong> par l'ANSSI est protégée contre les lois extra-européennes ; le <strong>référentiel du Cigref</strong> permet d'apprécier une offre selon la sécurité, l'immunité aux lois extra-européennes et la maîtrise de la dépendance ; le <strong>Data Act</strong> facilite le changement de fournisseur de services en nuage et l'accès aux données des produits connectés, comme les boîtiers (en principe).</li>
+</ul>
+<p><strong>Trois conditions à poser à MOBIRANDE Systèmes</strong> (item 4), parmi :</p>
+<ul>
+<li><strong>localisation et droit applicable</strong> : toutes les données, sauvegardes comprises, stockées dans l'Union européenne, avec la liste des prestataires et des lieux d'accès du support ; pour les données du réseau, une offre qualifiée SecNumCloud ou qui réponde aux critères d'immunité du référentiel du Cigref, ou, à défaut, une évaluation écrite du risque présentée à la gérante et à la région ;</li>
+<li><strong>récupération des données</strong> : un export régulier et à la demande des données du réseau (horaires réalisés, positions, ponctualité), sans frais, dans un format ouvert, à ESTRALVE et à la région, et la possibilité de changer de prestataire sans perte ;</li>
+<li><strong>conservation et minimisation</strong> : des durées de conservation fixées par ESTRALVE selon la finalité (positions détaillées pendant une durée courte, puis agrégats par course), des données de conduite rattachées aux conducteurs limitées à une finalité définie et à quelques personnes, et une purge effective ;</li>
+<li><strong>continuité du temps réel</strong> : un engagement mesurable de disponibilité aux heures d'exploitation, sept jours sur sept, et un fonctionnement dégradé connu en cas de coupure.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Proposition d'un hébergement de l'éditeur chez un prestataire européen, si elle est présentée comme une condition et non comme un choix entre plusieurs hébergements.</li>
+<li>Mention des cinq V réduite à trois (volume, vitesse, variété), si la valeur est discutée.</li>
+<li>Mention, en principe, de l'encadrement des transferts de données hors de l'Union par le RGPD, sans analyse juridique.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Hébergement « souverain » réduit à la localisation des serveurs</em> (ET-37).</li>
+<li><em>Confusion entre SaaS, PaaS et IaaS, ou « le nuage, c'est la sécurité du fournisseur »</em> (ET-30 ; <code>JUR-G11</code>).</li>
+<li><em>Analyse juridique du transfert ou des droits des conducteurs</em> (<code>JUR-T07</code>) — non demandée.</li>
+<li><em>Conditions générales, sans lien avec les volumes, la région ou les conducteurs</em> (<code>JUR-N01</code> diagnostiquer puis proposer).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Big Data</td>
+<td>volume, vitesse, variété, véracité, valeur</td>
+<td>F07 § 0</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Informatique en nuage</td>
+<td>SaaS, nuage public, responsabilité partagée, réversibilité</td>
+<td>F03 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>finalités, minimisation, conservation limitée, responsabilité envers les prestataires, en principe</td>
+<td><code>rgpd</code> / F15</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="even">
+<td>Data Act</td>
+<td>changement de fournisseur en nuage, accès aux données des produits connectés, en principe</td>
+<td><code>data_act</code> / F07 § 8.5</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>SecNumCloud 3.2</td>
+<td>qualification d'une offre, protection contre les lois extra-européennes</td>
+<td><code>secnumcloud_3_2</code> / F03 § 5.3</td>
+<td>en vigueur [S]</td>
+</tr>
+<tr class="even">
+<td>Référentiel du cloud de confiance du Cigref</td>
+<td>sécurité, immunité, maîtrise de la dépendance ; ni label ni certification</td>
+<td><code>cigref_cloud_confiance</code> / F03 § 5.3</td>
+<td>publié [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="26--le-coût-total-de-possession-des-deux-options-déquipement-des-conducteurs-25-points">2.6 – Le coût total de possession des deux options d'équipement des conducteurs (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.c</code> « Analyse des coûts directs et indirects : TCO, coûts cachés, ROI des projets SI », appliquée à la comparaison de deux options d'équipement : coûts sur cinq ans additionnés de tête, coûts directs, indirects et cachés distingués, retour annoncé apprécié. Limites : aucun calcul actualisé, aucune analyse d'écarts, aucune règle comptable ; ce n'est pas le coût complet d'un produit au sens du contrôle de gestion.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (deux options ; coûts des offres et coûts non mentionnés ; garantie et durée d'usage des tablettes ; loyer et renouvellement des smartphones ; argumentaire de QUENDRALE Mobilité ; remarques de la directrice administrative et financière ; position de la gérante) ; annexe 1.1 (250 conducteurs, 220 autocars, dépenses du SI d'environ 1,5 M€).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>TCO défini (tous les coûts du cycle de vie, y compris ceux que personne ne facture, sans actualisation) et opposé au prix des offres</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Coûts directs, indirects et cachés distingués pour les deux options, avec les montants de l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Comparaison : 1 000 k€ contre 1 050 k€ (offre B moins chère de 180 k€ mais coût total supérieur de 50 k€), lecture (par an, investissement et fonctionnement, au-delà de cinq ans, postes non chiffrés)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>ROI et délai de récupération définis ; retour « en un an » apprécié (prix de l'offre au lieu du coût total, gains non monétaires, première année incomplète, gains identiques pour les deux options)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Option recommandée et justifiée, avec une condition</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Le coût total de possession (TCO)</strong> (item 1) est la somme de tous les coûts d'un équipement ou d'un service sur sa durée de vie : acquisition ou loyer, mise en œuvre, exploitation, support, formation, remplacements et sortie, y compris les coûts que personne ne facture (F09 § 3.1). Il ne s'actualise pas ; il se compare entre options sur un même horizon. Les offres ne donnent que leur prix (780 k€ et 600 k€) : ce n'est pas ce que chaque option coûtera à ESTRALVE.</p>
+<p><strong>Les trois catégories de coûts</strong> (item 2), sur cinq ans, en milliers d'euros :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Catégorie</th>
+<th>Option A : tablettes achetées</th>
+<th>Option B : smartphones loués</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Coûts directs</strong>, imputables au seul projet</td>
+<td>tablettes 330, installation 50, licence 120, maintenance du logiciel 100, formation 30, données mobiles 120 : <strong>750</strong></td>
+<td>loyer 400, déploiement 20, abonnement 150, formation 30 : <strong>600</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Coûts indirects</strong>, ressources partagées dont une part revient au projet</td>
+<td>support par l'ESN, qui gère déjà le réseau et les postes : <strong>150</strong></td>
+<td>assistance aux conducteurs par la DSI : <strong>100</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Coûts cachés</strong>, absents de tout budget</td>
+<td>remplacements après casse ou vol 60, temps des chefs de dépôt 40 : <strong>100</strong></td>
+<td>remplacements après casse ou vol 150, temps des chefs de dépôt 200 : <strong>350</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Coût total sur cinq ans</strong></td>
+<td><strong>1 000</strong>, soit 200 par an</td>
+<td><strong>1 050</strong>, soit 210 par an</td>
+</tr>
+</tbody>
+</table>
+<p><strong>La comparaison</strong> (item 3) :</p>
+<ul>
+<li>le prix affiché de l'option B est inférieur de 180 k€, mais son coût total est <strong>supérieur de 50 k€</strong> : ses coûts non mentionnés (450 k€) représentent les trois quarts de son offre, contre 220 k€ pour l'option A. Les smartphones confiés à chaque conducteur se perdent, se cassent, s'oublient, et doivent être remis et repris à chaque arrivée de saisonnier ; les tablettes restent dans l'autocar ;</li>
+<li>chaque option coûte environ 200 k€ par an, soit plus du huitième des dépenses du SI de 2027 (1,5 M€) : c'est une décision de comité de direction ;</li>
+<li><strong>investissement et fonctionnement</strong> : l'option A demande 500 k€ la première année (tablettes, installation, licence), la moitié de son coût, puis des dépenses de fonctionnement ; l'option B n'est faite que de dépenses de fonctionnement, plus souples, sans immobiliser de capitaux ;</li>
+<li><strong>au-delà de cinq ans</strong> : les tablettes, d'une durée d'usage estimée à sept ans, restent utilisables (seuls la maintenance, le support et les données continuent) ; le loyer de l'option B continue et les appareils sont rendus ;</li>
+<li><strong>postes non chiffrés</strong> : la sortie (récupérer les données de l'application de QUENDRALE en fin d'abonnement), le renouvellement des tablettes après sept ans, les interfaces avec le logiciel d'exploitation et la paie si elles ne sont pas comprises.</li>
+</ul>
+<p><strong>Le retour sur investissement</strong> (item 4) rapporte le gain net au coût : ROI = (gains − coûts) / coûts ; le délai de récupération est le temps nécessaire pour que les gains cumulés couvrent le coût (F09 § 3.3). L'argumentaire de QUENDRALE Mobilité ne résiste pas à l'examen :</p>
+<ul>
+<li><strong>le mauvais coût</strong> : il rapporte son prix (600 k€ sur cinq ans) à 500 k€ de gains annuels, soit un peu plus d'un an ; avec le coût total de l'option B (1 050 k€), il faut un peu plus de deux années de gains annoncés ;</li>
+<li><strong>des gains qui ne sont pas des économies</strong> : les 10 minutes des conducteurs (300 k€) ne réduisent la paie que si les services sont replanifiés, ce qui n'est pas prévu ; les deux agents (100 k€) ne sont pas remplacés mais affectés au standard du transport à la demande ; les erreurs de paie évitées (60 k€) sont une estimation du fournisseur. Seuls le papier, l'impression et l'archivage (40 k€ par an, 200 k€ sur cinq ans) sont une économie certaine, soit le cinquième du coût total ; même en y ajoutant les erreurs de paie, les économies monétaires (500 k€ sur cinq ans) ne couvrent que la moitié du coût ;</li>
+<li><strong>une première année incomplète</strong> : six mois de déploiement pendant lesquels le papier et le numérique coexistent ;</li>
+<li><strong>des gains qui ne départagent pas les options</strong> : ils viennent de la fin du papier, que les deux options procurent ; le retour annoncé ne justifie pas le choix de l'option B ;</li>
+<li><strong>ce que le calcul oublie</strong> : la valeur des données (heures fiables pour la paie, incidents saisis à la source, données pour la ponctualité), le renfort du standard du transport à la demande, qui refuse une demande sur cinq (objectif 1 d'« ESTRALVE 2032 »). Le projet se justifie par ces gains, plus que par un retour financier en un an.</li>
+</ul>
+<p><strong>La recommandation</strong> (item 5) : <strong>l'option A</strong>, tablettes durcies achetées. Elle a le coût total le plus faible sur cinq ans (1 000 k€ contre 1 050 k€), des coûts cachés plus faibles et plus prévisibles (100 k€ contre 350 k€), un appareil qui reste dans l'autocar (aucune remise ni reprise par les chefs de dépôt), une durée d'usage qui dépasse l'horizon de comparaison, et un support par l'ESN déjà en place. Condition : financer 500 k€ la première année et vérifier que les interfaces avec le logiciel d'exploitation et la paie sont comprises. L'option B se défend si QUENDRALE Mobilité inclut dans son loyer la casse, le vol et le support, et si la souplesse des dépenses de fonctionnement est jugée prioritaire.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre classement justifié : support de l'ESN classé parmi les coûts directs (contrat propre au projet), données mobiles parmi les coûts cachés (non mentionnées par l'offre), assistance de la DSI parmi les coûts cachés ; l'essentiel est le total de chaque option et la distinction argumentée.</li>
+<li>Recommandation de l'option B, si elle s'appuie sur la souplesse des dépenses de fonctionnement et sur des conditions qui réduisent ses coûts cachés.</li>
+<li>Proposition d'équiper les téléphones professionnels existants, écartée si le candidat relève qu'ils ne permettent pas d'installer l'application (annexe 2.4).</li>
+<li>Coût ramené par appareil ou par conducteur, si la différence entre 220 tablettes et 250 smartphones est expliquée.</li>
+<li>Mention qu'un ratio simple ne tient pas compte du moment où gains et coûts surviennent.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>TCO confondu avec le prix de l'offre</em> (ET-33) ; coûts cachés oubliés.</li>
+<li><em>Retour du fournisseur accepté sans critique, ou gains de temps traités comme des économies de trésorerie</em> (<code>JUR-T03</code> ; F09 § 3.3).</li>
+<li><em>Choix fondé sur le seul total, sans investissement, fonctionnement ni durée de vie</em> (<code>JUR-A03</code>).</li>
+<li><em>Calcul actualisé, analyse d'écarts ou traitement comptable de l'achat</em> — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TCO, coûts directs, indirects et cachés, dépenses d'investissement et de fonctionnement</td>
+<td>définition, postes, horizon</td>
+<td>F09 § 2 et 3.1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ROI et délai de récupération</td>
+<td>définitions, calcul de tête, limites</td>
+<td>F09 § 3.3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
