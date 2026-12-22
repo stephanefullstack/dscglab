@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Auditer, sécuriser et rendre durable le système d'information : TALMARÈNE Habitat : régularisation des charges évaluée selon quatre critères d'audit, registre partagé et jetons de récompense, analyse d'impact d'une indisponibilité du progiciel de gestion locative, politique de sécurité couvrant les systèmes techniques des bâtiments, bonnes pratiques Green IT</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 3</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Auditer, sécuriser et rendre durable le système d'information</h1><p class="cas">TALMARÈNE Habitat : régularisation des charges évaluée selon quatre critères d'audit, registre partagé et jetons de récompense, analyse d'impact d'une indisponibilité du progiciel de gestion locative, politique de sécurité couvrant les systèmes techniques des bâtiments, bonnes pratiques Green IT</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F10 audit et fiabilisation (§ 0 et § 1.1, audit du SI et critères de performance et de conformité ; § 3.1 et § 3.2, séparation des tâches, habilitations et piste d'audit ; § 4, impact des risques SI sur les états financiers), F11 blockchain et cryptoactifs (§ 1, registre distribué, consensus et typologie ; § 2.2, grille d'opportunité ; § 2.3, limites ; § 3.1 et § 3.2, ce que MiCA régit et ne régit pas ; § 3.4, ISO 22739), F12 sécurité et résilience (§ 1, CID et traçabilité, politique de sécurité, acteurs ; § 2, ISO/IEC 27001:2022 et EBIOS Risk Manager ; § 4, analyse d'impact sur l'activité, PCA, PRA, durée d'interruption et perte de données admissibles), F14 numérique responsable (§ 2, RGESN ; § 3, Green IT, sobriété et actions par domaine ; § 4, EcoIndex et durée de vie ; § 5, mutualisation et cloud), F15 RGPD opérationnel (§ 2, registre des traitements ; § 4, protection des données dès la conception ; § 5, prestataires qui traitent des données pour le compte de l'office), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition. Les réponses attendues sont volontairement complètes et dépassent ce qu'une copie peut écrire en 58 minutes : chaque item est acquis dès que son contenu essentiel est présent et appliqué au cas. À la question 3.2 notamment (1,5 point, environ 7 minutes), une copie peut traiter chaque item en quelques lignes.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3.1 Les critères d'audit de la régularisation des charges</td>
+<td><code>3.2.c</code> Critères de performance et de conformité : fiabilité, efficacité, sécurité, conformité RGPD, etc.</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>3.2 Le carnet numérique partagé et les jetons de PREUVALIS</td>
+<td><code>3.3.a</code> Évaluer les opportunités, les risques et le cadre réglementaire associés à la mise en œuvre de solutions fondées sur la blockchain et les cryptoactifs dans les organisations ; <code>3.3.d</code> Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), NEP, normes ISO</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>3.3 L'analyse d'impact d'une panne du progiciel en début de mois</td>
+<td><code>4.1.c</code> Méthodes d'analyse d'impact sur les processus, la continuité de service et les états financiers</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>3.4 Une politique de sécurité qui couvre les chaufferies et les ascenseurs</td>
+<td><code>4.2.a</code> Définir et piloter une politique de sécurité du SI, en intégrant les enjeux de cybersécurité, de résilience organisationnelle et de gouvernance des systèmes critiques</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>3.5 Les bonnes pratiques Green IT</td>
+<td><code>4.3.d</code> Bonnes pratiques Green IT : éco-conception, mutualisation, cycle de vie des équipements</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 3 – Auditer, sécuriser et rendre durable le système d'information</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (critère d'audit, registre distribué et consensus, MiCA et ISO 22739, analyse d'impact sur l'activité et durée maximale d'interruption admissible, politique de sécurité et résilience organisationnelle, Green IT) environ 2,5 points (les items 3.1-1, 3.3-1, 3.4-1 et 3.5-1, et la moitié de l'item 3.2-2) ; analyse des annexes et recommandations environ 10,5 points, soit environ 81 %. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, arrondies à 58 minutes.</p>
+<hr />
+<h3 id="31--les-critères-daudit-de-la-régularisation-des-charges-25-points">3.1 – Les critères d'audit de la régularisation des charges (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.2 – Auditer, contrôler et évaluer la performance et la conformité des systèmes d'information : <code>3.2.c</code> « Critères de performance et de conformité : fiabilité, efficacité, sécurité, conformité RGPD, etc. » (critère d'audit, appréciation fondée sur un constat, recommandation ; conformité au RGPD : registre, délégué à la protection des données, prestataires ; piste d'audit en principe). Limites : ni démarche complète de la mission, ni facteurs de succès de l'audit, ni note de synthèse ; aucune règle de récupération des charges ; aucun audit légal ; aucune norme d'audit.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.1 (processus, constats de l'auditrice interne, avis de la déléguée à la protection des données), annexe 3.6 (RGPD) et annexe 1.1 (progiciel de gestion locative en mode SaaS, PGI, deuxième et troisième objectifs de « Talmarène Habitat 2032 »).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Critère d'audit défini (référence fixée avant les travaux, au regard de laquelle l'auditeur apprécie une situation : objectif, règle interne, norme, texte) ; l'appréciation naît de l'écart entre le constat et le critère, la recommandation traite la cause de l'écart</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Fiabilité : appréciation (insuffisante) justifiée par un constat (3 % des relevés, environ 240 logements, rattachés à la main sans trace ou estimés ; total réparti jamais rapproché des factures du PGI ; un tiers des réclamations suivies d'un nouveau décompte) et recommandation (contrôle et rejet des relevés à l'import, identifiant commun du logement avec l'exploitant, rapprochement obligatoire des totaux avant envoi)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Efficacité : appréciation justifiée (décomptes de 2026 envoyés en septembre au lieu de juin, trois mois de retard ; réclamations passées d'environ 500 à environ 900 ; deux gestionnaires mobilisés tout l'été) et recommandation (calendrier à jalons suivi par le responsable du service, réception des relevés dans un format convenu, analyse des réclamations par cause)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Sécurité : appréciation justifiée (clés modifiables par six personnes, dont un développeur, sans validation ni trace : intégrité et traçabilité non assurées ; relevés nominatifs sur un espace ouvert à tous les salariés et envoyés par courriel : confidentialité non assurée) et recommandation (droits réduits au strict nécessaire, double validation et journal des modifications des clés, espace réservé au service, échange sécurisé avec l'exploitant)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Conformité au RGPD : appréciation justifiée (registre muet sur les relevés et sur leur échange avec l'exploitant ; aucune durée de conservation, fichiers gardés depuis 2016 ; aucun document écrit avec l'exploitant qui reçoit la liste des locataires) et recommandation (registre complété, durée de conservation fixée et anciens fichiers purgés, contrat écrit avec l'exploitant sur l'usage, la protection et la suppression des données, données transmises limitées au nécessaire, déléguée associée)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p>Les items 2 à 5 rémunèrent chacun un critère appliqué : appréciation, constat de l'annexe et recommandation. Un critère sans constat ou sans recommandation vaut au plus la moitié de l'item.</p>
+<p><strong>Réponse attendue</strong></p>
+<p>Un <strong>critère d'audit</strong> est la référence, fixée avant les travaux, au regard de laquelle l'auditeur apprécie une situation : un objectif (le calendrier interne de juin), une règle interne, une norme ou un texte (le RGPD). L'auditeur rapproche ses <strong>constats</strong>, fondés sur des faits vérifiables, de ce critère : l'<strong>écart</strong> fonde son appréciation, et sa <strong>recommandation</strong> traite la cause de l'écart, et non le seul symptôme (F10 § 0 et § 1.1) (item 1).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Ce que le critère exige du processus</th>
+<th>Appréciation et constat tiré de l'annexe 3.1</th>
+<th>Recommandation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Fiabilité</strong> (item 2)</td>
+<td>des décomptes exacts, complets et vérifiables</td>
+<td><strong>insuffisante</strong> : environ <strong>3 % des relevés</strong>, soit environ 240 logements, ne se rapprochent d'aucun logement du progiciel ; ils sont rattachés à la main sans trace ou remplacés par une <strong>estimation</strong> ; le <strong>total réparti</strong> n'est jamais rapproché du total des factures du PGI, si bien qu'un oubli ou un doublon de facture passerait inaperçu ; environ un tiers des 900 réclamations, soit environ 300, ont donné lieu à un <strong>nouveau décompte</strong> : les erreurs sortent jusqu'aux locataires</td>
+<td><strong>contrôle à l'import</strong> : tout relevé qui ne se rattache à aucun logement est rejeté et traité, avec trace, avant le calcul ; <strong>identifiant commun</strong> du logement et du compteur dans le fichier de l'exploitant, mis à jour après chaque remplacement de compteur ou renumérotation ; <strong>rapprochement obligatoire</strong>, résidence par résidence, du total réparti et du total des factures du PGI, signé par le responsable du service avant tout envoi</td>
+</tr>
+<tr class="even">
+<td><strong>Efficacité</strong> (item 3)</td>
+<td>des décomptes envoyés à la date prévue, qui atteignent leur objectif sans réclamations évitables</td>
+<td><strong>insuffisante</strong> : les décomptes de la régularisation de 2026 sont partis en <strong>septembre 2027 au lieu de juin</strong>, avec trois mois de retard ; les <strong>réclamations</strong> sont passées d'environ 500 à environ 900, soit presque deux fois plus ; deux gestionnaires ont passé l'été à corriger des rapprochements : le processus consomme beaucoup de travail pour un résultat contesté, ce qui contredit le deuxième objectif (service rendu) et le troisième (coûts de gestion)</td>
+<td><strong>calendrier à jalons</strong> (réception des relevés, contrôles, validation, envoi en juin), suivi par le responsable du service et présenté au comité de direction ; <strong>réception des relevés dans un format convenu</strong> avec l'exploitant et intégré sans ressaisie ; <strong>analyse des réclamations par cause</strong> (relevé, clé, estimation) pour corriger la source des erreurs avant la campagne suivante</td>
+</tr>
+<tr class="odd">
+<td><strong>Sécurité</strong> (item 4)</td>
+<td>l'intégrité, la confidentialité et la traçabilité des données et des paramètres de calcul</td>
+<td><strong>insuffisante</strong> : <strong>six personnes</strong>, dont un <strong>développeur de la DSI</strong>, peuvent modifier les <strong>clés de répartition</strong> sans validation par une autre personne et <strong>sans trace</strong> : une clé a été modifiée en 2027 pendant le calcul sans que l'on sache par qui (intégrité et traçabilité, séparation des tâches) ; les <strong>fichiers des relevés</strong>, nominatifs, sont rangés depuis 2016 sur un <strong>espace ouvert à tous les salariés</strong> du siège et des agences et circulent par <strong>courriel</strong> (confidentialité)</td>
+<td><strong>moindre privilège</strong> : modification des clés réservée à deux personnes du service, retrait des droits du développeur sur les données de production ; <strong>double validation</strong> de toute modification de clé et <strong>journal des modifications</strong> (piste d'audit : qui, quand, quoi) (F10 § 3.1 et § 3.2) ; <strong>espace réservé</strong> au service des charges ; <strong>échange sécurisé</strong> des fichiers avec l'exploitant plutôt que le courriel</td>
+</tr>
+<tr class="even">
+<td><strong>Conformité au RGPD</strong> (item 5)</td>
+<td>des traitements inscrits au registre, limités à leur finalité et au nécessaire, conservés pour une durée définie et confiés à des prestataires encadrés par un contrat écrit (annexe 3.6)</td>
+<td><strong>non conforme</strong> : le <strong>registre</strong> ne décrit ni les relevés des compteurs ni leur <strong>échange avec l'exploitant</strong> ; <strong>aucune durée de conservation</strong> n'est fixée et les relevés sont gardés depuis 2016 ; l'exploitant reçoit chaque année la <strong>liste des locataires</strong> (nom, adresse, logement, téléphone) <strong>sans aucun document écrit</strong> sur l'usage, la protection et la suppression de ces données ; leur exposition à tous les salariés aggrave le défaut de sécurité</td>
+<td><strong>compléter le registre</strong> (finalité, données, personnes concernées, destinataires dont l'exploitant, durée de conservation, mesures de sécurité) avec la déléguée à la protection des données ; <strong>fixer une durée de conservation</strong> des relevés et <strong>purger</strong> les fichiers anciens ; <strong>contrat écrit</strong> avec l'exploitant, qui traite ces données pour le compte de l'office : usage limité aux relevés, sécurité, suppression en fin de campagne ; <strong>limiter</strong> les données transmises à ce qui est nécessaire pour organiser les relevés (F15 § 2 et § 5)</td>
+</tr>
+</tbody>
+</table>
+<p>Les critères se renforcent : les droits trop larges sur les clés sont à la fois un défaut de sécurité et une cause possible d'erreurs ; la fiabilité conditionne l'efficacité, puisque chaque erreur produit une réclamation et un nouveau décompte. Les recommandations sur la fiabilité et sur les droits relatifs aux clés sont prioritaires : elles doivent être en place avant la campagne de juin 2028.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Efficience mentionnée en plus des quatre critères (travail consommé au regard du résultat), sans être exigée.</li>
+<li>Autres constats correctement rattachés : consommation estimée à défaut de rattachement (fiabilité) ; courriel non protégé (sécurité ou RGPD) ; téléphone des locataires transmis à l'exploitant sans nécessité démontrée (RGPD, minimisation).</li>
+<li>Recommandations présentées en plan d'action avec un responsable et une échéance, ou rattachées à un référentiel (mesures relatives aux accès et aux fournisseurs d'ISO/IEC 27001:2022), si chacune répond à un constat.</li>
+<li>Appréciation graduée (« partiellement satisfaisant ») si elle est justifiée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Critères récités sans application</em> au processus des charges, ou appréciation sans constat de l'annexe (<code>JUR-T01</code>, <code>ET-39</code>).</li>
+<li><em>Démarche complète de la mission</em> ou facteurs de succès de l'audit à la place de l'évaluation demandée (<code>JUR-T07</code>).</li>
+<li><em>Audit du SI confondu avec l'audit légal des comptes</em> (<code>ET-34</code>).</li>
+<li><em>Analyse des règles de récupération des charges</em> ou du droit des locataires — hors sujet.</li>
+<li><em>Dérive vers le droit des données personnelles</em> (base légale, droits des personnes, pouvoirs de l'autorité de contrôle) ; <em>déléguée à la protection des données présentée comme responsable du traitement</em> (<code>ET-29</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Audit du SI, critères de performance et de conformité</td>
+<td>critère, constat, appréciation, recommandation ; fiabilité, efficacité, sécurité, conformité</td>
+<td>F10 § 0 et § 1.1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Séparation des tâches et piste d'audit</td>
+<td>moindre privilège, double validation, journal des modifications</td>
+<td>F10 § 3.1 et § 3.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>registre des traitements, durée de conservation, minimisation, prestataire encadré par un contrat écrit</td>
+<td><code>rgpd</code> ; F15 § 2 et § 5</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="32--le-carnet-numérique-partagé-et-les-jetons-de-preuvalis-15-point">3.2 – Le carnet numérique partagé et les jetons de PREUVALIS (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.3 – Appréhender les usages et les enjeux des technologies de la blockchain et des cryptoactifs : <code>3.3.a</code> « Évaluer les opportunités, les risques et le cadre réglementaire associés à la mise en œuvre de solutions fondées sur la blockchain et les cryptoactifs dans les organisations » ; <code>3.3.d</code> « Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), NEP, normes ISO ». Limites : aucun développement ; aucun jeton à classer dans une catégorie juridique ; aucune analyse juridique ; ni typologie des applications, ni chiffrage.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.2 (proposition de PREUVALIS, situation actuelle, réactions), annexe 3.6 (MiCA, ISO 22739:2024, RGPD) et annexe 1.1 (logiciel de gestion des interventions, premier, deuxième et quatrième objectifs de « Talmarène Habitat 2032 »).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Opportunités et risques appréciés à partir de l'annexe, pour le carnet (preuve horodatée partagée entre acteurs multiples, environ 400 contestations par an ; mais la chaîne garantit l'inscription et non la réalité de l'intervention, gouvernance du consortium, dépendance envers une jeune pousse, inaltérabilité face aux durées de conservation, besoin réel au regard d'une base de données partagée) et pour les jetons (incitation aux économies de charges ; mais locataires modestes exposés à des cryptoactifs, plateforme au statut inconnu, suivi des consommations), y compris l'énergie (validation entre participants identifiés, sobre ; cryptoactifs d'échange non précisés)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>MiCA en principe (offre au public, prestataires agréés ; conversion des jetons en cryptoactifs : plateforme à vérifier, office qui ne doit pas devenir offreur de cryptoactifs ; le règlement ne garantit aucune valeur) et ISO 22739 (vocabulaire commun pour spécifier le projet entre bailleurs, non norme d'exigences : aucune « conformité » à revendiquer)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Recommandation motivée (par exemple : essai limité du carnet avec les autres bailleurs, sous conditions de gouvernance, de validation des interventions et d'absence de données personnelles en clair, comparé à une base partagée ; refus de la conversion des jetons en cryptoactifs)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Opportunités et risques</em> (item 1)</p>
+<p>Un <strong>registre distribué</strong> est un registre répliqué entre plusieurs nœuds, mis à jour selon une règle de consensus ; dans une chaîne de blocs, chaque inscription est horodatée et chaînée aux précédentes, ce qui la rend pratiquement inaltérable. Il se justifie quand <strong>plusieurs acteurs qui ne se font pas spontanément confiance</strong> écrivent dans un même registre sans tiers de confiance accepté ; sinon, une <strong>base de données partagée</strong>, administrée par un acteur de confiance, suffit (F11 § 1 et § 2.2).</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Opportunités</th>
+<th>Risques et limites</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Carnet numérique partagé</strong></td>
+<td>preuve <strong>horodatée et partagée</strong> des interventions entre l'office, les entreprises et les locataires, susceptible de réduire une partie des <strong>400 contestations</strong> annuelles ; historique du logement qui suit le patrimoine d'un bailleur à l'autre ; transparence pour les locataires (deuxième objectif) ; registre de <strong>consortium</strong> dont les participants sont identifiés : validation sans calcul intensif, <strong>consommation d'énergie faible</strong>, compatible avec le quatrième objectif</td>
+<td>la chaîne garantit l'<strong>intégrité de l'inscription, pas la réalité de l'intervention</strong> : si l'entreprise inscrit elle-même qu'elle est venue, la contestation demeure (question de M. CALMONTEIL ; « la preuve est inviolable » est excessif) ; <strong>gouvernance</strong> du consortium à construire (qui admet les participants, qui paie, comment en sortir) ; <strong>dépendance</strong> envers une jeune pousse créée en 2025 ; <strong>double saisie</strong> avec le logiciel des interventions ; l'inaltérabilité se heurte aux <strong>durées de conservation</strong> des données des ménages (question de la déléguée) ; <strong>besoin réel incertain</strong> : les autres bailleurs n'échangent aujourd'hui aucune donnée avec l'office, et un portail des entreprises adossé au logiciel des interventions, ou une base partagée entre bailleurs, pourrait suffire</td>
+</tr>
+<tr class="even">
+<td><strong>Jetons de récompense</strong></td>
+<td>incitation aux économies d'eau et de chauffage, donc à la baisse des charges des locataires (premier objectif) ; avantages chez les commerçants du quartier</td>
+<td>locataires aux <strong>revenus modestes</strong> poussés vers des <strong>cryptoactifs</strong> volatils, sur une plateforme dont le <strong>statut n'est pas précisé</strong> (position de Mme ORDANCHE) : risque de pertes et risque d'image pour un office public ; mesure des consommations de chaque ménage, qui touche à sa <strong>vie privée</strong> ; récompense injuste quand la baisse vient d'une rénovation et non des gestes du ménage ; <strong>énergie</strong> des cryptoactifs de la plateforme inconnue : une validation par preuve de travail serait très consommatrice</td>
+</tr>
+</tbody>
+</table>
+<p><em>MiCA et ISO 22739, en principe</em> (item 2)</p>
+<ul>
+<li>Le <strong>règlement MiCA</strong>, applicable depuis le 30 décembre 2024, encadre l'offre au public de cryptoactifs, l'émission de jetons stables et les <strong>prestataires de services sur cryptoactifs</strong>, qui doivent être <strong>agréés</strong> ; depuis le 2 juillet 2026, seuls les prestataires agréés selon ce règlement peuvent exercer en France (annexe 3.6 ; F11 § 3.1). Appliqué au cas, sans classer les jetons :
+<ul>
+<li>tant que les jetons ne servent qu'à obtenir des réductions chez des commerçants, le projet reste un programme de récompense ;</li>
+<li>leur <strong>conversion en cryptoactifs</strong> sur une plateforme fait entrer le projet dans le champ des services sur cryptoactifs : il faudrait au minimum vérifier que la plateforme est un <strong>prestataire agréé</strong>, et l'office ne doit pas se retrouver à offrir lui-même des cryptoactifs au public ;</li>
+<li>le règlement protège contre les prestataires non autorisés, pas contre la <strong>volatilité</strong> : il ne garantit aucune valeur aux locataires.</li>
+</ul></li>
+<li>La <strong>norme ISO 22739:2024</strong> fixe le <strong>vocabulaire</strong> commun des chaînes de blocs et des registres distribués (nœud, consensus, jeton) ; elle aide les quatre bailleurs à décrire le même projet et à rédiger leurs exigences ; ce n'est <strong>pas une norme d'exigences</strong> : PREUVALIS ne peut s'en prévaloir comme d'une garantie (F11 § 3.4).</li>
+</ul>
+<p><em>Recommandation</em> (item 3)</p>
+<p>Je recommande de <strong>ne pas adopter la proposition en l'état</strong> :</p>
+<ul>
+<li><strong>carnet</strong> : un <strong>essai limité</strong> avec les bailleurs intéressés, par exemple sur les interventions d'une agence ou sur les diagnostics des logements rénovés, à quatre conditions : une <strong>charte de gouvernance</strong> du consortium (admission, coûts, sortie, réversibilité des données) ; une <strong>validation de l'intervention</strong> par le locataire ou le gardien avant inscription, pour répondre au risque des données inexactes ; <strong>aucune donnée personnelle en clair</strong> dans le registre (identifiant du logement et empreinte des documents seulement), avec l'avis de la déléguée ; une <strong>comparaison</strong> avec une base partagée, la décision de généraliser n'étant prise qu'au vu des contestations évitées ;</li>
+<li><strong>jetons</strong> : <strong>refus de la conversion en cryptoactifs</strong>, incompatible avec la protection de locataires modestes ; si une incitation est conservée, des avantages locaux non convertibles, ou mieux une information sur les consommations et des conseils d'économie.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Refus complet du carnet, si le candidat justifie qu'aucun besoin de confiance entre acteurs multiples n'existe aujourd'hui et qu'une base partagée ou un portail des entreprises suffit.</li>
+<li>Distinction des registres publics, privés et de consortium, ou mention de la preuve d'enjeu comme alternative sobre à la preuve de travail, sans être exigée.</li>
+<li>Mention du contrat intelligent (déclenchement automatique de la récompense) en principe, sans développement.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Chaîne de blocs confondue avec une base de données distribuée</em>, ou présentée comme garantissant la vérité des données saisies (<code>ET-08</code>).</li>
+<li><em>Opportunités sans risques</em> ou l'inverse ; énergie oubliée (<code>ET-19</code>).</li>
+<li><em>Attribuer au règlement sur les cryptoactifs des questions qu'il ne traite pas</em> ou le présenter comme une garantie de valeur (<code>ET-35</code>).</li>
+<li><em>ISO 22739 présentée comme une norme d'exigences</em> ou comme une garantie de qualité : c'est un vocabulaire.</li>
+<li><em>Classement des jetons dans une catégorie juridique</em>, <em>analyse juridique</em> ou <em>fonctionnement technique développé</em> — non attendus (<code>JUR-T07</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Registre distribué, chaîne de blocs</td>
+<td>registre répliqué, consensus, horodatage, consortium, alternative d'une base partagée, limites (données saisies, gouvernance, énergie, RGPD)</td>
+<td>F11 § 1, § 2.2 et § 2.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>MiCA</td>
+<td>offre au public, jetons stables, prestataires agréés, fin de la période transitoire des anciens prestataires français</td>
+<td><code>mica</code> ; F11 § 3.1 et § 3.2</td>
+<td>applicable depuis le 30/12/2024</td>
+</tr>
+<tr class="odd">
+<td>ISO 22739:2024</td>
+<td>vocabulaire des chaînes de blocs et des registres distribués, non norme d'exigences</td>
+<td><code>iso_22739_2024</code> ; F11 § 3.4</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>durée de conservation, données des ménages</td>
+<td><code>rgpd</code> ; F15 § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="33--lanalyse-dimpact-dune-panne-du-progiciel-en-début-de-mois-3-points">3.3 – L'analyse d'impact d'une panne du progiciel en début de mois (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.1 – Identifier et analyser les risques liés aux systèmes d'information : <code>4.1.c</code> « Méthodes d'analyse d'impact sur les processus, la continuité de service et les états financiers » (analyse d'impact sur l'activité, processus critiques, périodes critiques ; EBIOS Risk Manager cité comme démarche). Limites : aucune écriture, aucune règle comptable, aucune quantification des effets sur les comptes au-delà d'additions simples ; aucun plan de continuité complet ; ni gouvernance de la relation avec l'éditeur.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.3 (calendrier, chiffres d'un mois ordinaire, scénario, remarque de la directrice administrative et financière) et annexe 1.1 (progiciel de gestion locative en mode SaaS édité par BAILORNE, extranet et application, PGI, 58 M€ de loyers quittancés, deuxième et troisième objectifs de « Talmarène Habitat 2032 »).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Analyse d'impact sur l'activité définie (identifier les processus critiques, évaluer les conséquences de leur interruption selon sa durée et sa date, en déduire une durée maximale d'interruption et une perte de données admissibles, base des plans de continuité et de reprise)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Impact sur les processus, en distinguant un jour (avis d'échéance et paiements par carte décalés d'un jour, fichier des prélèvements encore remis le 3) et six jours (fichier non remis le 3 : environ 2,6 M€ de prélèvements non présentés le 5 ; paiements non rapprochés ; relances du 15 faussées ; contrats non édités) ; durée maximale d'interruption admissible en début de mois déduite du 3 à midi (moins de deux jours), plus longue en milieu de mois</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Continuité du service rendu aux locataires : avis et paiement en ligne inaccessibles, environ 1 500 appels par jour contre 500, agences et gardiens sans accès aux comptes, réclamations non enregistrées, une vingtaine de nouveaux locataires sans contrat ; un jour reste supportable, six jours dégradent fortement le service</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>États financiers : postes exposés identifiés (loyers et charges quittancés du mois ; créances sur les locataires faussées ; trésorerie : environ 3,6 M€ d'encaissements retardés face à 1,5 M€ d'échéances d'emprunts le 10 ; montants non transmis au PGI ; en janvier, créances au 31 décembre à arrêter sur des données incomplètes), sans écriture ni quantification</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Trois mesures organisationnelles ou contractuelles justifiées par l'analyse (par exemple : fichier des prélèvements produit plus tôt et copie quotidienne des données essentielles conservée par l'office ; engagements de BAILORNE sur la durée de rétablissement, la perte de données et la restitution d'une copie ; procédure de mode dégradé et de communication de crise) ; deux mesures justifiées valent 0,5</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>L'analyse d'impact sur l'activité</em> (item 1)</p>
+<p>L'<strong>analyse d'impact sur l'activité</strong> identifie les processus critiques, évalue les conséquences de leur interruption (sur les opérations, le service rendu, la situation financière, l'image) selon la <strong>durée</strong> de l'interruption et le <strong>moment</strong> où elle survient, et en déduit pour chacun une <strong>durée maximale d'interruption admissible</strong> et une <strong>perte de données maximale admissible</strong>. Elle fonde les plans de continuité (maintenir l'activité, au besoin en mode dégradé) et de reprise (rétablir le système) (F12 § 4). Une méthode d'appréciation des risques comme EBIOS Risk Manager (annexe 3.6) dit <strong>ce qui peut arriver</strong> ; l'analyse d'impact dit <strong>ce que coûte l'interruption</strong> et combien de temps l'office peut la supporter.</p>
+<p><em>Les processus, une journée et six jours</em> (item 2)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Processus (annexe 3.3)</th>
+<th>Indisponibilité d'une journée (le 1er)</th>
+<th>Indisponibilité de six jours (du 1er au 6)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Avis d'échéance</td>
+<td>mis en ligne et transmis à l'imprimeur le 2 : un jour de retard</td>
+<td>indisponibles en ligne, avis papier envoyés après le 7</td>
+</tr>
+<tr class="even">
+<td>Prélèvements (55 %, environ 5 800 ménages, environ 2,6 M€)</td>
+<td>fichier produit le 2 et remis le 3 avant midi : <strong>aucun effet</strong></td>
+<td>fichier <strong>non remis le 3</strong> : prélèvements <strong>non présentés le 5</strong> ; nouvelle date à fixer après le 7 et à annoncer aux ménages, avec un risque de rejet ou de double prélèvement si la reprise est mal préparée</td>
+</tr>
+<tr class="odd">
+<td>Paiements par carte (20 %, environ 1,0 M€)</td>
+<td>décalés d'un jour</td>
+<td>impossibles six jours, extranet et application étant indisponibles</td>
+</tr>
+<tr class="even">
+<td>Chèques, espèces et virements</td>
+<td>reçus, rapprochés le lendemain</td>
+<td>reçus sans pouvoir être rattachés aux comptes : reçus manuels, ressaisie au retour, risque d'erreurs</td>
+</tr>
+<tr class="odd">
+<td>Rapprochement nocturne et envoi au PGI</td>
+<td>une nuit à rattraper</td>
+<td>six nuits à rattraper</td>
+</tr>
+<tr class="even">
+<td>Relances du 15 (environ 1 200 ménages)</td>
+<td>aucun effet</td>
+<td>comptes faux au moment des relances : des ménages qui ont payé, ou dont le prélèvement n'a pas été présenté, seraient relancés à tort, sauf suspension</td>
+</tr>
+<tr class="odd">
+<td>Nouveaux contrats (une vingtaine du 1er au 6)</td>
+<td>quelques signatures reportées</td>
+<td>une vingtaine de contrats non édités : entrées dans les lieux retardées</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Durée maximale d'interruption admissible en début de mois</strong> : le seuil est fixé par la remise du fichier des prélèvements le <strong>3 avant midi</strong>, puisque le fichier ne peut être produit que par le progiciel ; compte tenu du temps de production et de contrôle, l'interruption admissible est d'<strong>environ un jour, et en tout cas moins de deux jours</strong>, entre le 1er et le 3. En milieu de mois, plusieurs jours seraient supportables : la criticité du progiciel dépend de la période, comme une période fiscale pour un cabinet. La perte de données admissible peut être d'une journée, les paiements du jour pouvant être repris à partir des relevés de la banque.</p>
+<p><em>La continuité du service rendu aux locataires</em> (item 3)</p>
+<ul>
+<li>Les locataires ne peuvent ni consulter leur avis ni payer en ligne pendant six jours ; ceux qui viennent à l'agence n'obtiennent pas de réponse sur leur solde.</li>
+<li>Le centre d'appels recevrait environ <strong>1 500 appels par jour</strong>, trois fois plus que les quelque 500 appels habituels du début de mois, sans pouvoir consulter les comptes : saturation, attente, mécontentement, réclamations notées sur papier.</li>
+<li>Les agences et les gardiens perdent l'accès aux comptes ; une vingtaine de <strong>nouveaux locataires</strong> attendent leur contrat.</li>
+<li>Une journée de panne reste supportable (un afflux d'appels d'un jour, un léger retard) ; six jours dégradent fortement le service promis par le deuxième objectif et l'image de l'office auprès des représentants des locataires au conseil d'administration.</li>
+</ul>
+<p><em>Les états financiers</em> (item 4)</p>
+<p>L'analyse identifie les postes exposés, sans écriture ni calcul d'incidence :</p>
+<ul>
+<li><strong>loyers et charges quittancés du mois</strong> (environ 4,8 M€) : le quittancement reprend après le 7, avec un risque d'oubli ou de doublon à la reprise ; les montants doivent être rattachés au bon mois ;</li>
+<li><strong>créances sur les locataires</strong> : pendant six jours, les comptes ne reflètent pas les paiements ; les impayés apparents sont gonflés par les 2,6 M€ de prélèvements non présentés, et l'ancienneté des impayés est faussée ;</li>
+<li><strong>trésorerie</strong> : environ 2,6 + 1,0 = <strong>3,6 M€</strong> d'encaissements retardés, alors que l'office paie environ <strong>1,5 M€</strong> d'échéances d'emprunts le 10 ;</li>
+<li><strong>information de gestion</strong> : six nuits de montants quittancés et encaissés manquent au PGI, ce qui retarde le suivi mensuel ;</li>
+<li><strong>en début janvier</strong> (remarque de Mme VALPRÉAU) : les créances sur les locataires au 31 décembre doivent être arrêtées à partir de données de décembre complètes et rattachées au bon exercice ; une panne à ce moment fragilise l'arrêté des comptes annuels et oblige à reconstituer les données.</li>
+</ul>
+<p>Avec une journée de panne, aucun de ces effets ne dure : le fichier des prélèvements part à temps et les rapprochements sont rattrapés en une nuit.</p>
+<p><em>Trois mesures de réduction de l'impact</em> (item 5)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Mesure</th>
+<th>Nature</th>
+<th>Ce qu'elle réduit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Desserrer le calendrier et garder une copie</strong> : produire le fichier des prélèvements dès la fin du mois précédent, par exemple le 28, ce qui donne plusieurs jours de marge avant le 3 ; conserver chaque nuit, à l'office, une copie des données essentielles (comptes des locataires, échéancier, mandats de prélèvement) consultable sans le progiciel</td>
+<td>organisationnelle</td>
+<td>l'effet le plus coûteux, les prélèvements non présentés ; l'absence de réponse aux locataires</td>
+</tr>
+<tr class="even">
+<td><strong>Engagements de BAILORNE</strong> : une durée maximale de rétablissement compatible avec le début du mois (moins d'une journée), une perte de données maximale, la restitution régulière d'une copie exploitable des données, l'information de l'office dans un délai fixé, l'absence de changement de version du 1er au 6, et un essai de reprise mené avec l'office</td>
+<td>contractuelle</td>
+<td>la durée de la panne et la perte de données ; la dépendance envers un seul hébergement</td>
+</tr>
+<tr class="odd">
+<td><strong>Mode dégradé et communication de crise</strong> : procédure écrite (paiements notés sur un registre provisoire, reçus manuels, relances du 15 suspendues tant que les comptes ne sont pas à jour, nouvelle date de prélèvement annoncée) ; cellule de crise réunissant la direction administrative et financière, la direction de la clientèle et la DSI ; message d'attente téléphonique, SMS aux locataires, consignes aux agences et aux gardiens</td>
+<td>organisationnelle</td>
+<td>la saturation du centre d'appels, les relances à tort, l'atteinte à l'image</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Durée maximale d'interruption exprimée autrement (« moins de 48 heures du 1er au 3 », « une demi-journée en début de mois »), si elle est déduite de la remise du fichier des prélèvements.</li>
+<li>Analyse présentée par catégorie d'impact (opérationnel, client, financier, image) plutôt que par processus, si les deux durées sont distinguées.</li>
+<li>Autres mesures justifiées : saisie des paiements reçus pendant la panne à partir des relevés de la banque ; plan de continuité et plan de reprise à formaliser et à exercer chaque année (en principe) ; deuxième circuit de production du fichier des prélèvements.</li>
+<li>Mention d'EBIOS Risk Manager ou de l'analyse d'impact d'un plan de continuité, sans développement de leurs étapes.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Analyse sans distinction des deux durées</em> ou sans repérer que la date du 3 fait basculer l'impact (<code>JUR-T03</code>).</li>
+<li><em>Plan de continuité et plan de reprise confondus</em> ; durée d'interruption et perte de données admissibles inversées (<code>ET-02</code>, <code>ET-03</code>).</li>
+<li><em>Impact sur les comptes traité par des écritures ou des calculs d'incidence</em> — hors programme (UE 4) ; ou impact réduit à la perte d'un chiffre d'affaires, alors que les loyers restent dus et que le risque porte sur les créances, la trésorerie et l'arrêté des comptes.</li>
+<li><em>Mesures purement techniques</em> (second hébergement, architecture), sans les mesures organisationnelles et contractuelles demandées (<code>JUR-T12</code>).</li>
+<li><em>Retour sur la gouvernance de la relation avec l'éditeur</em> (instances, revues) à la place des mesures de réduction de l'impact (<code>JUR-T07</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Analyse d'impact sur l'activité, PCA, PRA</td>
+<td>processus critiques, période critique, durée maximale d'interruption et perte de données admissibles, mode dégradé</td>
+<td>F12 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Impact des risques SI sur les états financiers</td>
+<td>postes exposés, calendrier de clôture, sans écriture</td>
+<td>F10 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>EBIOS Risk Manager</td>
+<td>méthode d'appréciation des risques, distincte de l'analyse d'impact</td>
+<td><code>ebios_rm_1_5</code> ; F12 § 2</td>
+<td>en vigueur (version 1.5, 2024)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="34--une-politique-de-sécurité-qui-couvre-les-chaufferies-et-les-ascenseurs-3-points">3.4 – Une politique de sécurité qui couvre les chaufferies et les ascenseurs (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.2 – Définir et piloter la politique de cybersécurité : <code>4.2.a</code> « Définir et piloter une politique de sécurité du SI, en intégrant les enjeux de cybersécurité, de résilience organisationnelle et de gouvernance des systèmes critiques ». Limites : aucune mise en œuvre technique, aucun test technique de sécurité, aucun paramétrage d'équipement, aucune démarche de reconnaissance formelle d'une norme ; aucun assujettissement à déterminer ; aucune architecture du réseau.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.4 (systèmes connectés, incident de la nuit du 15 au 16 janvier 2027, constats, position de la directrice générale), annexe 3.6 (ISO/IEC 27001:2022, EBIOS Risk Manager, RGPD) et annexe 1.1 (chaufferies et ascenseurs suivis par les plateformes des exploitants, TRÉVANSYS, quatre agences, troisième objectif de « Talmarène Habitat 2032 »).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Politique de sécurité du SI définie (document approuvé par la direction qui fixe les objectifs de confidentialité, d'intégrité, de disponibilité et de traçabilité, le périmètre, les principes, les rôles, les règles et le contrôle) et résilience organisationnelle définie (capacité de l'organisation à maintenir ses missions essentielles pendant un incident et à s'en rétablir, par ses rôles, ses procédures et ses exercices) ; application : pour les chaufferies et les ascenseurs, la disponibilité touche la sécurité des personnes</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Principes appliqués au cas : approche par les risques étendue aux exploitants, comptes nominatifs et moindre privilège (fin du compte unique et du code commun), séparation des systèmes techniques et des postes des agences (en principe), changements annoncés et réversibles, traçabilité des accès, protection des données dès la conception pour les capteurs</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Périmètre : SI de gestion et systèmes techniques connectés (120 chaufferies, plus de 200 ascenseurs, équipements raccordés dans les agences des Rives et des Forges, capteurs envisagés), données des locataires, acteurs internes et prestataires (exploitants, TRÉVANSYS, BAILORNE, jeune pousse) ; liste des systèmes critiques avec leur propriétaire</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Résilience organisationnelle : classement des systèmes critiques et durées d'arrêt admissibles (chauffage en hiver, téléalarme), retour arrière et intervention sur place prévus avant toute mise à jour, alerte de l'astreinte par l'exploitant, gestion de crise, retour d'expérience commun, exercices annuels avec les exploitants</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Gouvernance des systèmes critiques avec les exploitants : rôles (direction générale, responsable de la sécurité à désigner, directeur du patrimoine propriétaire des systèmes techniques, DSI, TRÉVANSYS, déléguée à la protection des données), engagements attendus des exploitants (accès nominatifs et tracés, mots de passe changés, mises à jour annoncées et réversibles, information sur les incidents, exercices, clause d'audit) et instances (comité de sécurité des systèmes techniques, revue en comité de direction)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Pilotage : revue périodique et amélioration continue, contrôles, et un indicateur complet (formule, source, fréquence, cible, axe)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Définitions</em> (item 1)</p>
+<p>La <strong>politique de sécurité du système d'information</strong> est le document de référence, approuvé par la direction générale, qui fixe les <strong>objectifs</strong> de sécurité (confidentialité, intégrité, disponibilité et traçabilité de l'information et des systèmes), le <strong>périmètre</strong>, les <strong>principes</strong>, l'<strong>organisation</strong> et les rôles, les <strong>règles</strong> et le <strong>dispositif de contrôle</strong> ; elle se décline en charte des utilisateurs et en procédures (F12 § 1). La <strong>résilience organisationnelle</strong> est la capacité de l'organisation à continuer d'assurer ses missions essentielles pendant un incident, puis à s'en rétablir et à en tirer les leçons ; elle repose sur des rôles, des procédures de fonctionnement dégradé, une gestion de crise et des exercices, et pas seulement sur la technique. Chez TALMARÈNE Habitat, la sécurité ne se limite pas aux données : une chaufferie arrêtée une nuit d'hiver ou une téléalarme d'ascenseur muette touchent la <strong>sécurité des personnes</strong>, comme le dit la directrice générale.</p>
+<p><em>Principes</em> (item 2)</p>
+<ul>
+<li><strong>Approche par les risques</strong> : appréciation des risques avec une méthode comme EBIOS Risk Manager, qui prend en compte l'écosystème (annexe 3.6), donc les deux exploitants et la jeune pousse ; les mesures sont choisies au regard de ces risques, en s'appuyant sur les mesures de l'annexe A d'ISO/IEC 27001:2022 (accès, fournisseurs, incidents).</li>
+<li><strong>Comptes nominatifs et moindre privilège</strong> : fin du compte unique des quarante techniciens et du code commun des boîtiers d'ascenseurs ; chacun n'accède qu'à ce dont il a besoin.</li>
+<li><strong>Séparation</strong> des systèmes techniques et des postes de travail : dans les agences des Rives et des Forges, les automates et les boîtiers ne doivent plus partager le réseau des postes (principe posé par la politique ; sa réalisation relève de TRÉVANSYS et des exploitants).</li>
+<li><strong>Maîtrise des changements</strong> : aucune mise à jour sans annonce à l'office, sans retour arrière prévu et hors des périodes critiques (une nuit d'hiver, un vendredi soir).</li>
+<li><strong>Traçabilité</strong> des accès à distance et des interventions.</li>
+<li><strong>Protection des données dès la conception</strong> pour les capteurs installés dans les logements, avec la déléguée à la protection des données : leurs mesures renseignent sur la vie des ménages (annexe 3.6).</li>
+<li><strong>Responsabilité de l'office</strong> : confier l'exploitation à des tiers ne transfère pas le risque.</li>
+</ul>
+<p><em>Périmètre</em> (item 3)</p>
+<ul>
+<li>Le <strong>système d'information de gestion</strong> : progiciel de gestion locative en SaaS, PGI, extranet et application, tablettes, messagerie et bureautique en nuage.</li>
+<li>Les <strong>systèmes techniques connectés</strong> : télégestion des <strong>120 chaufferies</strong>, télésurveillance de <strong>plus de 200 ascenseurs</strong>, équipements raccordés au réseau des <strong>agences des Rives et des Forges</strong>, <strong>capteurs</strong> envisagés dans les logements.</li>
+<li>Les <strong>données</strong> des locataires et des salariés.</li>
+<li>Les <strong>acteurs</strong> : salariés et gardiens, les deux exploitants, TRÉVANSYS, BAILORNE, la jeune pousse.</li>
+<li>Première mesure : <strong>dresser la liste des systèmes critiques</strong>, ceux dont l'arrêt met en cause le service aux locataires ou leur sécurité, avec pour chacun un <strong>propriétaire</strong> désigné ; elle n'existe pas aujourd'hui.</li>
+</ul>
+<p><em>Résilience organisationnelle</em> (item 4)</p>
+<ul>
+<li><strong>Durées d'arrêt admissibles</strong> par système critique : quelques heures au plus pour le chauffage en hiver, aucune interruption admissible pour la téléalarme des cabines d'ascenseurs.</li>
+<li><strong>Toute mise à jour à distance</strong> est planifiée en heures ouvrées, annoncée à l'office, assortie d'un <strong>retour arrière</strong> testé et d'une possibilité d'<strong>intervention sur place</strong> ; en janvier 2027, l'exploitant n'a pas su revenir à la version précédente.</li>
+<li><strong>Alerte</strong> : l'exploitant prévient l'astreinte de l'office dès qu'un système critique s'arrête ; l'office ne doit plus l'apprendre par les locataires, trois heures après les faits.</li>
+<li><strong>Gestion de crise</strong> : rôles, information des locataires, moyens d'appoint pour une résidence privée de chauffage.</li>
+<li><strong>Retour d'expérience</strong> commun après chaque incident, qui n'a pas eu lieu après janvier 2027, et <strong>exercice annuel</strong> avec les exploitants (scénario d'une chaufferie arrêtée une nuit d'hiver).</li>
+</ul>
+<p><em>Gouvernance des systèmes critiques avec les exploitants</em> (item 5)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Acteur</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Directrice générale et comité de direction</td>
+<td>approuvent la politique, acceptent les risques résiduels, arbitrent entre DSI et patrimoine ; compte rendu annuel au conseil d'administration</td>
+</tr>
+<tr class="even">
+<td>Responsable de la sécurité du SI, <strong>à désigner</strong></td>
+<td>pilote la politique, sur le SI de gestion comme sur les systèmes techniques ; rattaché à la directrice générale pour arbitrer entre DSI et patrimoine</td>
+</tr>
+<tr class="odd">
+<td>Directeur du patrimoine</td>
+<td><strong>propriétaire</strong> des systèmes techniques : définit leur criticité et suit les exploitants</td>
+</tr>
+<tr class="even">
+<td>DSI et TRÉVANSYS</td>
+<td>réseau de l'office, inventaire de ce qui y est raccordé, séparation des systèmes techniques</td>
+</tr>
+<tr class="odd">
+<td>Déléguée à la protection des données</td>
+<td>conseille sur les capteurs et les données des locataires</td>
+</tr>
+<tr class="even">
+<td>Exploitants</td>
+<td>appliquent les exigences de sécurité de l'office</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Engagements attendus des exploitants</strong>, inscrits par avenant aux contrats : comptes nominatifs et accès à distance tracés ; changement des mots de passe et des codes ; liste des techniciens habilités ; mises à jour annoncées, planifiées et réversibles ; information de l'office sur tout incident dans un délai fixé ; participation aux exercices et aux retours d'expérience ; clause d'audit. <strong>Instances</strong> : un comité de sécurité des systèmes techniques, chaque trimestre, réunissant le responsable de la sécurité, le directeur du patrimoine, la DSI et les deux exploitants ; une revue annuelle en comité de direction.</p>
+<p><em>Pilotage</em> (item 6)</p>
+<p>La politique est revue chaque année et après tout incident grave (amélioration continue), contrôlée par des revues des accès et par l'audit interne, et suivie par un tableau de bord présenté au comité de direction. Indicateur proposé :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Taux d'accès à distance nominatifs des exploitants</td>
+<td>nombre de comptes d'accès à distance des exploitants nominatifs et revus au cours du trimestre / nombre total de comptes d'accès à distance des exploitants</td>
+<td>inventaire des accès tenu par le responsable de la sécurité, listes fournies par les exploitants</td>
+<td>trimestrielle</td>
+<td>100 % à la fin de 2028</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p>Autre indicateur possible : part des mises à jour des systèmes techniques annoncées et validées par l'office avant leur installation (nombre de mises à jour annoncées et validées avant installation / nombre de mises à jour installées ; source : registre des changements tenu avec les exploitants ; mensuelle ; cible 100 % ; axe processus).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Politique présentée selon une autre trame (objectifs, organisation, règles, contrôle), si les principes, le périmètre, la résilience, la gouvernance avec les exploitants et le pilotage y figurent.</li>
+<li>Responsable de la sécurité rattaché autrement (DSI), si le candidat justifie comment il arbitre avec le patrimoine et contrôle la DSI.</li>
+<li>Autre indicateur complet et relié au cas : délai d'alerte de l'astreinte après l'arrêt d'une chaufferie, part des systèmes critiques ayant fait l'objet d'un exercice dans l'année, part des avenants de sécurité signés.</li>
+<li>Mention du modèle Zero Trust comme cadre d'architecture pour les accès à distance, sans développement.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Politique de sécurité réduite à une charte ou à une liste d'outils</em> (<code>ET-27</code>, <code>ET-01</code>).</li>
+<li><em>Systèmes techniques laissés hors du périmètre</em> au motif qu'ils sont exploités par des tiers ; disponibilité ignorée au profit de la seule confidentialité (<code>JUR-S01</code>).</li>
+<li><em>Mesures purement techniques</em> (paramétrage, architecture détaillée, test technique de sécurité) — hors programme (<code>JUR-T12</code>).</li>
+<li><em>Responsable de la sécurité présenté comme un technicien</em> ou placé sous la seule autorité de la DSI sans pouvoir d'arbitrage (<code>ET-15</code>).</li>
+<li><em>Indicateur incomplet</em> (sans formule, source, fréquence, cible ou axe) ou générique (<code>ET-18</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Politique de sécurité du SI, résilience</td>
+<td>objectifs (CID et traçabilité), périmètre, principes, rôles, contrôle ; acteurs et responsable de la sécurité</td>
+<td>F12 § 1 et § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ISO/IEC 27001:2022</td>
+<td>système de management de la sécurité de l'information, annexe A de 93 mesures (fournisseurs, accès, incidents), en principe</td>
+<td><code>iso_27001_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>EBIOS Risk Manager</td>
+<td>appréciation des risques en cinq ateliers, écosystème des prestataires</td>
+<td><code>ebios_rm_1_5</code> ; F12 § 2</td>
+<td>en vigueur (version 1.5, 2024)</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>protection des données dès la conception pour les capteurs</td>
+<td><code>rgpd</code> ; F15 § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="35--les-bonnes-pratiques-green-it-3-points">3.5 – Les bonnes pratiques Green IT (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.3 – Intégrer les enjeux de durabilité et de sobriété numérique dans le management des SI : <code>4.3.d</code> « Bonnes pratiques Green IT : éco-conception, mutualisation, cycle de vie des équipements ». Limites : aucun calcul d'empreinte, aucun chiffre d'étude nationale, aucune analyse de coûts, aucun assujettissement.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.5 (constats de la DSI, témoignages), annexe 3.6 (RGESN, EcoIndex) et annexe 1.1 (extranet, application, tablettes des gardiens, TRÉVANSYS, deuxième et quatrième objectifs de « Talmarène Habitat 2032 »).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Green IT défini (réduire l'empreinte environnementale du système d'information lui-même sur tout le cycle de vie : concevoir, acheter, utiliser, faire durer, recycler), distingué de la seule économie d'énergie ; fabrication des équipements souvent prépondérante</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Écoconception de l'extranet et de l'application (RGESN) : pages allégées, vidéo et carrousel supprimés, compatibilité avec les téléphones anciens ; effet (moins de données, locataires qui gardent leur téléphone, inclusion) et limite (refonte longue, note EcoIndex relative)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Mutualisation des serveurs : serveurs des agences sous-utilisés regroupés, applications peu utilisées retirées, serveurs du siège consolidés ; effet (moins de machines à fabriquer et à alimenter) et limite (dépendance des agences au lien avec le siège, travaux de TRÉVANSYS, empreinte déplacée si hébergement en nuage)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Cycle de vie des tablettes et des postes : durée portée à cinq ans pour les tablettes (14 achats par an au lieu d'environ 23) et à six ans pour les postes (50 au lieu de 75), réparation des écrans, renouvellement selon l'état, réemploi ; effet (moins d'équipements fabriqués) et limite (fin des mises à jour de sécurité et compatibilité des logiciels, contrat de TRÉVANSYS à revoir)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Impressions : recto verso et noir et blanc par défaut, impression libérée au copieur, retrait des imprimantes individuelles, documents versés directement dans la gestion électronique des documents ; effet et limite (habitudes, documents papier nécessaires aux locataires éloignés du numérique)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Pratique prioritaire désignée et justifiée (par exemple le cycle de vie des tablettes, décision immédiate avant le renouvellement de juin 2028 ; ou l'écoconception, qui sert aussi l'inclusion)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p>Les items 2 à 5 rémunèrent chacun une pratique appliquée à l'annexe, avec son effet attendu et une limite ; une pratique sans limite ou sans effet vaut au plus la moitié de l'item.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Le Green IT</em> (item 1)</p>
+<p>Le <strong>Green IT</strong> regroupe les pratiques qui réduisent l'empreinte environnementale du <strong>système d'information lui-même</strong> sur tout son <strong>cycle de vie</strong> : concevoir des services sobres, acheter des équipements durables, les utiliser au juste besoin, les faire durer, puis les réemployer ou les recycler. Il se distingue de l'IT for green (le numérique au service de la réduction de l'empreinte de l'organisation, comme les capteurs de chauffage) et ne se réduit pas à une économie d'énergie : pour les terminaux, c'est souvent la <strong>fabrication</strong> qui pèse le plus, d'où l'importance de leur durée de vie (F14 § 3). Il sert directement le quatrième objectif de « Talmarène Habitat 2032 ».</p>
+<p><em>Quatre bonnes pratiques</em> (items 2 à 5)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Bonne pratique appliquée à l'annexe 3.5</th>
+<th>Effet attendu</th>
+<th>Limite</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Écoconception de l'extranet et de l'application</strong> (item 2)</td>
+<td>appliquer le RGESN (annexe 3.6) : supprimer la vidéo en lecture automatique et le carrousel, alléger la page d'accueil de 6 Mo, limiter les fonctions aux usages réels (avis, solde, paiement, réclamation), rendre le service utilisable sur des téléphones de plus de cinq ans, espacer les mises à jour, proposer une version web légère sans application ; suivre la note EcoIndex (F aujourd'hui)</td>
+<td>moins de données transférées et traitées ; surtout, les locataires n'ont plus à changer de téléphone pour accéder au service, alors qu'un tiers ont un appareil de plus de cinq ans ; <strong>inclusion</strong> des locataires éloignés du numérique (deuxième objectif) et moins de visites en agence pour un simple avis</td>
+<td>refonte d'un service de 2016 longue et coûteuse en compétences ; l'EcoIndex est un indicateur <strong>relatif</strong> d'une page, qui ne mesure pas l'empreinte du service ; un service plus simple peut susciter plus d'usages (effet rebond)</td>
+</tr>
+<tr class="even">
+<td><strong>Mutualisation des serveurs</strong> (item 3)</td>
+<td>regrouper au siège les serveurs de fichiers et d'impression des agences, en commençant par ceux des Rives et des Forges, utilisés à environ 10 % de leur capacité ; retirer ou regrouper la dizaine de serveurs du siège qui n'hébergent qu'une application ancienne ou peu utilisée (virtualisation) ; ajuster la climatisation de la salle</td>
+<td>moins de serveurs à fabriquer, à renouveler et à alimenter ; moins de climatisation</td>
+<td>les agences dépendent alors de leur liaison avec le siège : une coupure les prive de leurs fichiers ; travaux à confier à TRÉVANSYS dans le cadre de son contrat ; un transfert vers un hébergement en nuage déplacerait l'empreinte chez le fournisseur sans la supprimer (F14 § 5)</td>
+</tr>
+<tr class="odd">
+<td><strong>Cycle de vie des tablettes et des postes</strong> (item 4)</td>
+<td>porter la durée d'usage des tablettes de trois à cinq ans (environ 70 / 3 ≈ 23 tablettes achetées par an, contre 70 / 5 = 14) et celle des postes de quatre à six ans (300 / 4 = 75 postes par an, contre 300 / 6 = 50, soit un tiers de moins) ; renouveler selon l'état et non par lots ; prévoir la <strong>réparation</strong> des écrans cassés et des coques de protection ; confier les appareils repris à une filière de <strong>réemploi</strong> après effacement des données ; introduire des critères de durabilité, de réparabilité et de reconditionnement dans les achats</td>
+<td>environ 40 % de tablettes et un tiers de postes achetés en moins, donc moins d'équipements fabriqués, ce qui agit sur le premier poste de l'empreinte des terminaux</td>
+<td>fin des mises à jour de sécurité et compatibilité avec le module mobile des interventions à vérifier ; contrat de TRÉVANSYS à adapter ; satisfaction des utilisateurs à préserver (écran, rapidité)</td>
+</tr>
+<tr class="even">
+<td><strong>Impressions</strong> (item 5)</td>
+<td>impression recto verso et en noir et blanc par défaut ; impression libérée au copieur par le badge de l'utilisateur, qui supprime les documents jamais retirés ; retrait progressif de la plupart des 110 imprimantes individuelles au profit des 12 copieurs partagés ; versement direct dans la gestion électronique des documents des dossiers qui y finissent déjà</td>
+<td>moins de papier, d'encre et d'appareils à fabriquer et à entretenir ; confidentialité améliorée par l'impression libérée</td>
+<td>habitudes des agences ; certains documents restent nécessaires sur papier pour les locataires éloignés du numérique : la dématérialisation ne doit pas les exclure</td>
+</tr>
+</tbody>
+</table>
+<p><em>La pratique par laquelle commencer</em> (item 6)</p>
+<p>Je commencerais par le <strong>cycle de vie des tablettes et des postes</strong> : le renouvellement complet des 70 tablettes est prévu en juin 2028, alors qu'elles fonctionnent (témoignage du gardien) ; le suspendre et prévoir la réparation est une <strong>décision immédiate</strong>, qui agit sur la fabrication des équipements, souvent le premier poste de l'empreinte des terminaux ; l'avenant au contrat de TRÉVANSYS sur la durée des postes peut suivre. L'<strong>écoconception</strong> de l'extranet et de l'application est lancée en parallèle, car elle demande plus de temps et sert aussi l'inclusion des locataires.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Écoconception désignée comme prioritaire, si le choix est justifié par son double effet, environnemental et social (un tiers des locataires, témoignage de Mme PELLEVRAT, deuxième objectif), et par le renouvellement de téléphones évité chez les locataires.</li>
+<li>Durées cibles différentes (quatre ou six ans pour les tablettes, cinq ans pour les postes) si elles sont justifiées ; ordres de grandeur exprimés qualitativement.</li>
+<li>Autres pratiques en complément : sensibilisation des salariés et des gardiens ; extinction des postes la nuit, présentée comme un geste d'efficacité et non comme toute la démarche ; purge des fichiers inutiles ; un seul écran au siège quand deux ne sont pas nécessaires.</li>
+<li>Distinction avec la sobriété numérique (interroger le besoin avant l'efficacité), sans être exigée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Green IT ou sobriété confondus avec la seule économie d'énergie</em> (<code>ET-12</code>).</li>
+<li><em>Empreinte réduite à l'électricité</em>, fabrication des équipements oubliée (<code>ET-38</code>).</li>
+<li><em>Pratiques génériques</em> sans lien avec l'annexe, ou sans effet ni limite (<code>JUR-T01</code>).</li>
+<li><em>Chiffre d'étude nationale, calcul d'empreinte ou analyse de coûts introduits</em> — non attendus.</li>
+<li><em>Dématérialisation imposée à tous les locataires</em>, sans égard pour ceux qui sont éloignés du numérique (deuxième objectif).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Green IT, sobriété, IT for green</td>
+<td>définition, actions par domaine (matériel, hébergement, logiciels, usages, achats), fabrication souvent prépondérante pour les terminaux</td>
+<td>F14 § 1 et § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGESN</td>
+<td>écoconception, juste besoin, compatibilité avec des équipements anciens</td>
+<td><code>rgesn_2024</code> ; F14 § 2</td>
+<td>en vigueur (version 2, 17/05/2024)</td>
+</tr>
+<tr class="odd">
+<td>EcoIndex</td>
+<td>note de A à G d'une page web, indicateur relatif</td>
+<td><code>ecoindex</code> ; F14 § 4</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Durée de vie des équipements, mutualisation</td>
+<td>achats évités par l'allongement de la durée de vie ; virtualisation ; empreinte déplacée vers le fournisseur en nuage</td>
+<td>F14 § 4 et § 5</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

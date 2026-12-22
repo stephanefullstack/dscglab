@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Organiser, analyser et valoriser les données et piloter les coûts du système d'information : TALMARÈNE Habitat : organisation, qualité, dictionnaire et cycle de vie des données du patrimoine, constats sur la vacance et outil décisionnel en libre-service, patrimoine immatériel des maquettes et des données, analyse des coûts du SI et leviers d'optimisation</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, analyser et valoriser les données et piloter les coûts du système d'information</h1><p class="cas">TALMARÈNE Habitat : organisation, qualité, dictionnaire et cycle de vie des données du patrimoine, constats sur la vacance et outil décisionnel en libre-service, patrimoine immatériel des maquettes et des données, analyse des coûts du SI et leviers d'optimisation</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1, vocabulaire : dictionnaire de données, données de référence, métadonnées ; § 6.2, référentiel de données de référence ; § 7, interopérabilité ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité des données ; § 8.4, cycle de vie et archivage ; § 8.5, souveraineté, portabilité et Data Act ; § 8.6, valeur des données et donnée comme actif), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 2, méthodes d'analyse ; § 3, tableau de bord et indicateurs ; § 5, biais et corrélation ; § 6, outils décisionnels et libre-service ; § 7, pièges), F09 performance du SI (§ 2, contrôle de gestion appliqué aux SI, structure des dépenses, coûts cachés, ratio de cadrage ; § 4, tableau de bord et indicateurs à cinq champs ; § 7, benchmark fictif), F15 RGPD opérationnel (§ 4, protection des données dès la conception), <code>erreurs_types.md</code>, le glossaire et la base des référentiels datés (vérifiés le 25 et le 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les données de référence du patrimoine</td>
+<td><code>2.1.a</code> Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes ; <code>2.1.e</code> Gouvernance de la donnée : qualité, cycle de vie, dictionnaire de données</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.2 La vacance et l'outil décisionnel en libre-service</td>
+<td><code>2.2.a</code> Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation ; <code>2.2.d</code> Outils décisionnels : Excel avancé, Power BI, Tableau, etc.</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>2.3 Le patrimoine immatériel des données du patrimoine</td>
+<td><code>2.3.f</code> Notions de valeur, de patrimoine immatériel et de risque lié aux actifs numériques</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.4 Le pilotage des coûts du système d'information</td>
+<td><code>3.1.a</code> Mettre en œuvre des dispositifs de pilotage de la performance SI, en intégrant une analyse fine des coûts, des indicateurs et des leviers d'optimisation via des tableaux de bord</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Organiser, analyser et valoriser les données et piloter les coûts du système d'information</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (dimensions de la qualité des données, données de référence, propriétaire et intendant, dictionnaire de données, cycle de vie, informatique décisionnelle en libre-service, corrélation et causalité, patrimoine immatériel, valeur d'usage et valeur d'échange, structure des dépenses du SI, indicateur à cinq champs) environ 3,5 points (la moitié des items 2.1-2, 2.1-4 et 2.1-5, l'item 2.2-3, la moitié des items 2.3-1 et 2.3-2, et la part de définition des items 2.2-2, 2.4-1 et 2.4-3) ; analyse des annexes et recommandations environ 9,5 points, soit 73 %. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, soit 58 minutes.</p>
+<hr />
+<h3 id="21--les-données-de-référence-du-patrimoine-4-points">2.1 – Les données de référence du patrimoine (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.a</code> « Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes », et <code>2.1.e</code> « Gouvernance de la donnée : qualité, cycle de vie, dictionnaire de données », appliqués aux données du patrimoine (résidences, logements, équipements) tenues dans quatre sources qui se contredisent. Limites : aucun modèle de données (ni modèle conceptuel, ni modèle relationnel), aucune requête, aucun schéma XML ni détail technique des échanges ; l'architecture cible en zones n'est pas en cause (dossier 1) : la question organise les données de référence, pas les applications ; aucun droit de la construction ni des diagnostics : l'étiquette énergétique n'est qu'une donnée à gérer.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (11 000, 11 150 et 11 300 logements actifs selon la source ; 150 logements démolis ou vendus encore actifs ; quatre identifiants sans table de correspondance ; environ 150 logements en double dans le logiciel des interventions ; surfaces différentes pour environ 600 logements rénovés depuis 2025 ; étiquettes d'avant travaux pour les 350 logements rénovés en 2027 ; 300 chaudières et 20 ascenseurs de plus dans le logiciel des interventions ; aucun responsable ; maquettes et capteurs envisagés ; conclusion de Mme TORVESSAC) ; annexe 1.1 (11 000 logements dans 380 résidences, applications de l'office, BAILORNE, plan « Talmarène Habitat 2032 ») ; annexe 2.5 (ISO/IEC 25012, DAMA-DMBOK, RGPD).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Trois défauts tirés de l'annexe 2.1, chacun rattaché à une dimension de la qualité et assorti de sa conséquence (logements sortis encore actifs : exactitude et actualité ; identifiants différents et doublons : unicité et cohérence ; surfaces et étiquettes divergentes ou périmées : cohérence, actualité, complétude ; équipements comptés deux fois : unicité ; aucun responsable) ; 0,5 pt par défaut</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Données de référence définies et organisation proposée : identifiant unique du logement (et de la résidence, de l'équipement), attribué une fois, jamais réutilisé, avec table de correspondance des anciens identifiants ; outil de gestion du patrimoine comme application maîtresse</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Circulation vers les autres applications sans ressaisie (progiciel, logiciel des interventions, maquettes, capteurs) et mise à jour après rénovation par un circuit validé ; responsables : propriétaire (direction du patrimoine) et intendant des données, rôle de la DSI</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Dictionnaire de données défini et quatre entrées complètes pour l'objet « logement » (définition, format, règle de contrôle, source, propriétaire) ; 0,5 pt pour deux entrées complètes et appliquées au cas, 1 pt pour quatre</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Cycle de vie de l'objet « logement » de la création à la sortie et à l'archivage, avec les statuts, les événements qui les déclenchent et la règle de clôture dans toutes les applications</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Trois défauts</strong> (1,5 pt, 0,5 par défaut rattaché à une dimension de la qualité et appliqué) parmi :</p>
+<ol type="1">
+<li><strong>Des logements sortis du patrimoine encore actifs</strong> (<em>exactitude</em> et <em>actualité</em>) : les 120 logements de la résidence démolie en 2026 et les 30 logements vendus restent actifs dans le progiciel et dans le logiciel des interventions ; le progiciel compte 11 150 logements, le logiciel des interventions 11 300, pour 11 000 réels. <em>Conséquence</em> : le rapport d'activité de 2026 a annoncé un chiffre faux au conseil d'administration, et tout ratio rapporté au logement (coût de gestion, taux de vacance) varie selon la source.</li>
+<li><strong>Des identifiants différents et des doublons</strong> (<em>unicité</em> et <em>cohérence</em>) : code de douze caractères, numéro de lot, adresse et étage, nom de la résidence et numéro de porte ; aucune table de correspondance ; environ 150 logements rénovés figurent deux fois dans le logiciel des interventions, et les techniciens créent un équipement à chaque remplacement (300 chaudières et 20 ascenseurs de trop). <em>Conséquence</em> : impossible de rapprocher les applications ou de suivre un logement de bout en bout ; l'historique d'un logement ou d'un équipement est éclaté.</li>
+<li><strong>Des surfaces et des étiquettes divergentes ou périmées</strong> (<em>cohérence</em>, <em>actualité</em>, <em>complétude</em>) : pour environ 600 logements rénovés, la surface diffère entre l'outil de gestion du patrimoine et le progiciel ; les 350 logements rénovés en 2027 portent encore leur étiquette d'avant travaux ; l'étiquette manque pour 2 000 logements dans l'outil de gestion du patrimoine et pour environ 4 000 dans le progiciel. <em>Conséquence</em> : la part des logements rénovés et les priorités du programme de rénovation (objectif 1 du plan) reposent sur des données fausses.</li>
+<li><strong>Aucun responsable des données</strong> (dimension transversale : sans propriétaire, aucune qualité ne se maintient) : chaque direction corrige « ses » données dans « son » application ; aucune ne dit quelle valeur fait foi ; aucune règle n'est écrite. <em>Conséquence</em> : les écarts se reproduisent après chaque correction, et les projets de maquettes et de capteurs, qui devront rattacher chaque mesure à un logement, hériteraient de ces défauts.</li>
+</ol>
+<p>Les dimensions de la qualité (ISO/IEC 25012, annexe 2.5 ; F07 § 8.3) : l'<strong>exactitude</strong> (la valeur correspond au réel), la <strong>complétude</strong> (la donnée est renseignée), la <strong>cohérence</strong> (même valeur partout), l'<strong>actualité</strong> (la valeur est à jour), l'<strong>accessibilité</strong> ; les démarches de qualité des données y ajoutent l'<strong>unicité</strong> (un objet n'est décrit qu'une fois, F07 § 8.3).</p>
+<p><strong>Les données de référence du patrimoine</strong> (items 2 et 3) : les <strong>données de référence</strong> (données maîtres) sont des données partagées et stables qui décrivent les objets dont se servent plusieurs applications (ici les résidences, les logements, les équipements) ; elles sont tenues en un seul point qui fait foi, gouvernées et diffusées aux autres applications (F07 § 1 et 6.2 ; domaine « données de référence et données maîtres » du DAMA-DMBOK, annexe 2.5).</p>
+<ul>
+<li><strong>Un identifiant unique</strong> (item 2) : chaque résidence, chaque logement et chaque équipement reçoit un identifiant attribué une seule fois par le référentiel, à la création, jamais modifié ni réutilisé, même après une rénovation, une vente ou une démolition ; le code de douze caractères de l'outil de gestion du patrimoine peut servir de base. Une <strong>table de correspondance</strong> relie cet identifiant au numéro de lot du progiciel, à l'adresse du logiciel des interventions et aux références des tableurs, le temps de reprendre l'existant ; les 150 doublons et les équipements remplacés sont fusionnés ou clôturés.</li>
+<li><strong>Une application maîtresse</strong> (item 2) : l'<strong>outil de gestion du patrimoine</strong>, où les logements sont déjà saisis à l'origine et qui seul a clôturé les 150 logements sortis, devient le référentiel du patrimoine : seul point de création, de modification et de clôture d'une résidence, d'un logement ou d'un équipement. Les tableurs de la maîtrise d'ouvrage disparaissent comme source : la surface remesurée et l'étiquette après travaux sont saisies dans le référentiel.</li>
+<li><strong>La circulation</strong> (item 3) : le progiciel de gestion locative, le logiciel des interventions, la plateforme des maquettes et la future plateforme des capteurs <strong>reçoivent</strong> les données de référence du référentiel, sans ressaisie, à chaque création ou modification, et les désignent par l'identifiant unique ; ils ne peuvent plus créer un logement ni un équipement. Après une rénovation, la maîtrise d'ouvrage transmet la surface et l'étiquette ; l'intendant les valide et les enregistre dans le référentiel, qui les diffuse. Un contrôle périodique compare le nombre de logements actifs des applications à celui du référentiel (11 000) et signale tout écart. Aucun détail technique des échanges n'est attendu.</li>
+<li><strong>Les responsables</strong> (item 3) : un <strong>propriétaire</strong> des données du patrimoine, le directeur du patrimoine, fixe les définitions, les règles et la qualité attendue et arbitre en cas de désaccord ; un <strong>intendant</strong> des données dans sa direction tient le référentiel au quotidien (créations, clôtures, contrôles, corrections) ; des <strong>correspondants</strong> dans les agences et à la maîtrise d'ouvrage signalent les changements ; la <strong>DSI</strong> assure les outils, les échanges et les contrôles automatiques (rôles décrits par le DAMA-DMBOK : annexe 2.5 ; F07 § 8.1). La contrôleuse de gestion est la première utilisatrice : le chiffre présenté au conseil vient du référentiel.</li>
+</ul>
+<p><strong>Le dictionnaire de données</strong> (item 4 : 0,5 pt pour deux entrées complètes, 1 pt pour quatre) : le <strong>dictionnaire de données</strong> décrit chaque donnée de façon que tous l'entendent de la même manière : nom, définition, format, domaine de valeurs, règle de contrôle, source et propriétaire (F07 § 1 ; il ne se confond pas avec un modèle de données). Quatre entrées possibles pour l'objet « logement » :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Définition</th>
+<th>Format</th>
+<th>Règle de contrôle</th>
+<th>Source (application maîtresse)</th>
+<th>Propriétaire</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Identifiant du logement</td>
+<td>code qui désigne un logement de façon unique et permanente dans toutes les applications</td>
+<td>12 caractères (résidence, bâtiment, escalier, logement)</td>
+<td>obligatoire, unique, attribué par le référentiel, jamais modifié ni réutilisé</td>
+<td>outil de gestion du patrimoine</td>
+<td>directeur du patrimoine</td>
+</tr>
+<tr class="even">
+<td>Statut du logement</td>
+<td>situation du logement dans son cycle de vie</td>
+<td>liste fermée : en projet, en service, sorti (vendu ou démoli) ; situation locative en service : occupé, vacant, en travaux</td>
+<td>obligatoire ; « sorti » ferme le logement dans toutes les applications à la date de la vente ou de la démolition</td>
+<td>outil de gestion du patrimoine (situation locative : progiciel de gestion locative)</td>
+<td>directeur du patrimoine (situation locative : directrice de la clientèle)</td>
+</tr>
+<tr class="odd">
+<td>Surface habitable</td>
+<td>surface habitable du logement, en mètres carrés, mesurée et datée</td>
+<td>nombre décimal à une décimale, en m², avec la date du mesurage</td>
+<td>obligatoire ; comprise dans une fourchette plausible pour le type de logement ; toute modification après une rénovation est justifiée par un mesurage et validée par l'intendant</td>
+<td>outil de gestion du patrimoine, à partir du mesurage transmis par la maîtrise d'ouvrage</td>
+<td>directeur du patrimoine</td>
+</tr>
+<tr class="even">
+<td>Étiquette énergétique</td>
+<td>classe de performance énergétique du logement en vigueur, avec la date du diagnostic</td>
+<td>liste fermée de A à G et date</td>
+<td>obligatoire pour un logement en service ; mise à jour dans le mois qui suit la fin d'une rénovation ; une étiquette antérieure à la dernière rénovation est signalée</td>
+<td>outil de gestion du patrimoine</td>
+<td>directeur du patrimoine, sur proposition de la maîtrise d'ouvrage</td>
+</tr>
+</tbody>
+</table>
+<p>Autres entrées admises : résidence de rattachement, type de logement (nombre de pièces), date de mise en service, date de la dernière rénovation, agence de rattachement, équipement (chaudière individuelle) relié au logement.</p>
+<p><strong>Le cycle de vie de l'objet « logement »</strong> (item 5) : le cycle de vie décrit les états successifs d'une donnée ou d'un objet, de sa création à sa suppression, avec les événements qui les déclenchent et le responsable de chaque étape (F07 § 8.4 : création, stockage, usage, archivage, suppression). Pour le logement :</p>
+<ol type="1">
+<li><strong>Création</strong> : le logement est créé dans le référentiel, avec son identifiant, à la livraison d'une construction ou à l'acquisition (statut « en projet » puis « en service ») ; il est diffusé aux autres applications.</li>
+<li><strong>Vie en service</strong> : il alterne entre « occupé », « vacant » et « en travaux » au gré des départs, des remises en état et des nouvelles locations (progiciel) ; à chaque <strong>rénovation</strong>, la surface, l'étiquette et les équipements sont mis à jour dans le référentiel, avec leur date, sans création d'un nouveau logement ; les équipements remplacés sont clôturés.</li>
+<li><strong>Sortie</strong> : à la vente ou à la démolition, le statut « sorti » est saisi dans le référentiel à la date de l'acte ou de la fin de la démolition et le logement est <strong>fermé dans toutes les applications</strong> : la faille qui a laissé 150 logements actifs disparaît.</li>
+<li><strong>Archivage</strong> : l'historique du logement (interventions, travaux, étiquettes successives) est conservé, consultable mais non modifiable, pour l'analyse et le patrimoine de données (question 2.3).</li>
+<li><strong>Suppression</strong> : les données personnelles liées au logement (occupants, candidats) ne sont conservées que le temps nécessaire, conformément au RGPD (annexe 2.5) ; les données techniques du logement, qui ne sont pas personnelles, peuvent être conservées plus longtemps selon une durée fixée par le propriétaire.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Progiciel de gestion locative retenu comme application maîtresse pour la situation locative (occupé, vacant), si l'outil de gestion du patrimoine reste maître de l'existence et des caractéristiques du logement.</li>
+<li>Référentiel du patrimoine distinct des applications existantes (outil de gestion des données de référence), s'il est justifié et gouverné, et si les applications ne créent plus de logements.</li>
+<li>Directeur de la maîtrise d'ouvrage propriétaire des données de surface et d'étiquette après rénovation, si un seul propriétaire arbitre en dernier ressort.</li>
+<li>Cycle de vie présenté selon les cinq étapes de la fiche (création, stockage, usage, archivage, suppression) appliquées au logement, ou selon un schéma d'états, s'il traite la sortie du patrimoine.</li>
+<li>Défaut « absence de responsable » retenu comme l'un des trois défauts, s'il est relié à ses effets sur la qualité.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Modèle conceptuel ou relationnel construit</em> (<code>ET-23</code>, <code>JUR-T07</code> répondre à la seule question posée) — non demandé : l'organisation et le dictionnaire se décrivent.</li>
+<li><em>Dictionnaire de données réduit à une liste de noms de champs</em>, sans définition, format, règle, source ni propriétaire, ou confondu avec un modèle de données.</li>
+<li><em>Défauts cités sans dimension de la qualité ni chiffre de l'annexe</em> (<code>JUR-T01</code> contextualiser chaque notion, <code>JUR-T08</code> exploiter toutes les annexes).</li>
+<li><em>Référentiel de données maîtres évoqué sous son sigle</em> sans le développer (<code>ET-13</code>) — il se confond avec la gestion des terminaux mobiles.</li>
+<li><em>Solution réduite à un outil à acheter</em> (<code>JUR-S06</code> confondre référentiels, normes et solutions) — sans identifiant, sans règles ni responsables, le nouvel outil hériterait des mêmes défauts.</li>
+<li><em>Architecture cible en zones décrite</em> — objet du dossier 1 ; la question porte sur l'organisation des données de référence.</li>
+<li><em>Responsable des données confié à la seule DSI</em> — la propriété des données est métier ; la DSI fournit les outils et les contrôles.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>exactitude, complétude, cohérence, actualité, accessibilité</td>
+<td><code>iso_iec_25012</code> ; F07 § 8.3 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>gouvernance des données, données de référence, rôles de propriétaire et d'intendant</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.1 et 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>conservation limitée des données personnelles liées au logement, en principe</td>
+<td><code>rgpd</code> ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Données de référence, dictionnaire de données, cycle de vie</td>
+<td>définitions</td>
+<td>F07 § 1, 6.2 et 8.4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--la-vacance-et-loutil-décisionnel-en-libre-service-4-points">2.2 – La vacance et l'outil décisionnel en libre-service (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.a</code> « Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation », appliquée à la lecture critique d'un tableau de vacance par agence et d'une affirmation de direction ; <code>2.2.d</code> « Outils décisionnels : Excel avancé, Power BI, Tableau, etc. », appliqués à un outil en libre-service pour les agences, présenté comme une démarche et non comme un produit. Limites : aucun calcul statistique, aucune requête, aucune manipulation d'outil, aucun produit à choisir ; aucune réglementation des attributions ni des loyers : les refus de propositions sont des faits ; RGPD en principe.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (logements, vacants, taux de vacance 2025 et 2027, délais de relocation, part des vacants en travaux, durée des travaux, part des propositions refusées, relocations par agence ; extraction manuelle mensuelle, quatre tableurs, deux jours de consolidation ; délais comptés de deux façons ; motifs de refus en texte libre ; quatre résidences des années 1960 classées E ou F ; positions de Mme ORDANCHE, de Mme ROUQUEVILLE, du responsable de l'agence des Rives et de Mme TORVESSAC) ; annexe 1.1 (quatre agences, 1 100 ménages relogés, objectifs 1 et 2 du plan) ; annexe 2.1 (étiquettes énergétiques incomplètes ou périmées, nombres de logements divergents) ; annexe 2.5 (RGPD).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Trois constats chiffrés tirés du tableau (vacance concentrée et en hausse aux Rives ; délai de relocation qui s'y allonge ; refus élevés et faible part de travaux aux Rives ; amélioration ou stabilité ailleurs ; données peu comparables) ; 0,5 pt par constat</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Affirmation appréciée avec prudence : non confirmée là où la vacance augmente (Rives : 20 % des vacants en travaux, travaux de 15 jours, 45 % de refus), plausible ailleurs ; corrélation et causalité, définitions différentes du délai, données manuelles ; vérifications à mener (motifs de refus codés, délais harmonisés, lien avec les étiquettes)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Outil décisionnel en libre-service défini comme démarche (données préparées et gouvernées, indicateurs communs, exploration autonome) et apports appliqués aux agences (suivi quotidien des vacants, détail par résidence et par motif, fin des extractions manuelles)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Deux conditions de réussite appliquées (données fiables et définitions communes certifiées ; gouvernance, droits d'accès et RGPD ; formation et culture de la donnée)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Deux limites appliquées (multiplication de tableaux divergents ; dépendance à la qualité des données ; décrit sans expliquer ; risque d'interprétation hâtive ; coût et sous-utilisation)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Trois constats</strong> (1,5 pt, 0,5 par constat chiffré et interprété) parmi :</p>
+<ol type="1">
+<li><strong>Une vacance concentrée et en hausse dans une agence</strong> : l'agence des Rives gère environ un quart des logements (2 800 sur 11 000) mais près de la moitié des logements vacants (196 sur 434) ; son taux passe de 4 % à 7 % en deux ans, quand les trois autres agences restent stables (2 %, 3 %, 4 %). La hausse du taux de l'office, de 3 % à environ 4 %, vient presque entièrement des Rives.</li>
+<li><strong>Un délai de relocation qui s'allonge fortement aux Rives</strong> : 70 jours contre 45 deux ans plus tôt ; il augmente un peu aux Forges (de 40 à 45) et baisse aux Coteaux (de 35 à 30) et au Plateau (de 40 à 35) ; le délai de l'office passe de 40 à 45 jours. Chaque jour de vacance est un loyer perdu et un ménage qui attend un logement.</li>
+<li><strong>Des refus élevés là où les travaux pèsent le moins</strong> : aux Rives, 45 % des propositions sont refusées (15 % à 20 % ailleurs), alors que seuls 20 % des logements vacants y sont en travaux (45 % à 50 % ailleurs) et que les travaux y durent le moins (15 jours, contre 20 à 25). Les trois quarts des vacants des Rives se trouvent dans quatre résidences non rénovées classées E ou F, et les candidats invoquent les charges de chauffage.</li>
+<li><strong>Des données peu comparables et produites à la main</strong> : extraction manuelle de deux applications par chaque agence, quatre tableurs, un mois et demi de décalage, deux jours de consolidation ; délai compté depuis la fin des travaux aux Coteaux et au Plateau, depuis le départ du locataire aux Rives et aux Forges ; motifs de refus en texte libre ; nombre de logements dépendant de l'application (annexe 2.1).</li>
+</ol>
+<p><strong>L'affirmation de la directrice de la clientèle</strong> (1 pt) : « la vacance vient des travaux trop longs » n'est <strong>pas confirmée</strong> par les données, et il faut la nuancer.</p>
+<ul>
+<li><em>Là où la vacance augmente, les travaux pèsent le moins</em> : aux Rives, seuls 20 % des vacants sont en travaux, les travaux durent 15 jours, le plus court des quatre agences ; même compté depuis le départ, le délai de 70 jours laisse environ 55 jours hors travaux. De plus, le délai moyen ne porte que sur les logements reloués : aux Rives, on compte presque autant de logements vacants au 31 décembre (196) que de relocations dans l'année (280), signe d'une vacance durable de logements qui ne trouvent pas preneur, que le délai ne mesure pas. Les données orientent plutôt vers les <strong>refus</strong> (45 %), liés selon l'agence aux charges de chauffage et à l'image de quatre résidences non rénovées : la vacance des Rives paraît tenir à l'<strong>attractivité</strong> des logements, donc au programme de rénovation (objectif 1 du plan), plus qu'aux entreprises de remise en état.</li>
+<li><em>Ailleurs, l'affirmation peut contenir une part de vérité</em> : aux Coteaux, au Plateau et aux Forges, la moitié environ des vacants sont en travaux, pour 20 à 25 jours ; réduire ces délais réduirait la vacance, mais ces agences ont des taux faibles et stables.</li>
+<li><em>Prudence d'interprétation</em> (<code>JUR-D06</code> ; F08 § 5) : une coïncidence entre deux chiffres n'est pas une cause (corrélation et causalité) ; les délais ne sont pas comptés de la même façon (ceux des Coteaux et du Plateau, comptés depuis la fin des travaux, sont sous-estimés par rapport aux autres) ; les motifs de refus ne sont pas codés ; les étiquettes énergétiques sont incomplètes ou périmées (annexe 2.1) ; les moyennes par agence masquent la dispersion entre résidences. Une affirmation générale, qui ne distingue pas les agences, relève du biais de confirmation.</li>
+<li><em>Vérifications à mener avant de décider</em> : harmoniser la définition du délai (depuis le départ du locataire, en distinguant la durée des travaux et la durée de commercialisation) ; coder les motifs de refus dans une liste fermée ; analyser la vacance par résidence, en la croisant avec l'étiquette fiabilisée et l'année de construction. Conclusion : presser les entreprises de remise en état ne réglerait pas l'essentiel du problème des Rives.</li>
+</ul>
+<p><strong>L'outil décisionnel en libre-service</strong> (item 3, 0,5 pt) : l'informatique décisionnelle est une <strong>démarche</strong> qui collecte les données des applications, les nettoie et les rapproche, les historise et les restitue pour décider (F08 § 1) ; en <strong>libre-service</strong>, les utilisateurs métier explorent eux-mêmes, sans passer par la DSI ni par un tableur, des données <strong>préparées et gouvernées</strong> et des indicateurs <strong>définis en commun</strong>, avec des filtres et un forage du plus agrégé au plus détaillé (F08 § 6 ; un tableur avancé ou un outil de visualisation n'en est que le support). <strong>Apports</strong> pour les agences :</p>
+<ul>
+<li>les responsables voient chaque matin leurs logements vacants, depuis quand, à quelle étape (travaux, commercialisation, proposition refusée), par résidence et par motif, comme le demande Mme ROUQUEVILLE, au lieu d'un fichier mensuel reçu jusqu'à six semaines plus tard ;</li>
+<li>les données viennent directement du progiciel, du logiciel des interventions et du référentiel du patrimoine (question 2.1) : fin des extractions manuelles, des quatre tableurs et des deux jours de consolidation ;</li>
+<li>les mêmes indicateurs servent aux agences, à la direction de la clientèle et à la contrôleuse de gestion : un seul taux de vacance ;</li>
+<li>le siège peut comparer les agences et les résidences et orienter le programme de rénovation vers les résidences où la vacance et les refus se concentrent.</li>
+</ul>
+<p><strong>Deux conditions</strong> (item 4, 0,5 pt) parmi :</p>
+<ul>
+<li><strong>Des données fiables et des définitions communes</strong> : le nombre de logements vient du référentiel du patrimoine ; le taux de vacance, le délai de relocation (compté depuis le départ, détaillé en durée des travaux et durée de commercialisation) et les motifs de refus (liste fermée) sont définis une fois, documentés dans un dictionnaire et <strong>certifiés</strong> par leur propriétaire (directrice de la clientèle) : les agences construisent leurs vues sur ces indicateurs certifiés, ce qui répond à la crainte de Mme TORVESSAC.</li>
+<li><strong>Une gouvernance et des droits d'accès</strong> : un responsable de l'outil à la direction de la clientèle, la DSI pour les flux et la sécurité ; chaque agence voit ses données ; les données personnelles des candidats et des locataires (identité, motif du refus) sont limitées à ce qui est nécessaire et protégées, conformément au RGPD (annexe 2.5) : les vues de pilotage restent agrégées, sans nom, les listes nominatives réservées à l'agence concernée.</li>
+<li><strong>Une formation et une culture de la donnée</strong> : apprendre aux responsables d'agence à lire un taux, à se méfier d'une moyenne et d'une corrélation, à partir d'un cas réel ; un référent par agence ; une revue mensuelle de la vacance qui s'appuie sur l'outil.</li>
+</ul>
+<p><strong>Deux limites</strong> (item 5, 0,5 pt) parmi :</p>
+<ul>
+<li><strong>Des tableaux qui se multiplient et se contredisent</strong> si chacun construit ses propres indicateurs, comme le demande le responsable des Rives : quatre taux de vacance au lieu d'un.</li>
+<li><strong>Une dépendance à la qualité des données</strong> : l'outil montre plus vite des données fausses si le référentiel n'est pas fiabilisé (11 000, 11 150 ou 11 300 logements).</li>
+<li><strong>Il décrit sans expliquer</strong> : il montre où et depuis quand les logements sont vacants, pas pourquoi les candidats refusent ; les motifs exigent un codage et une analyse humaine, voire une enquête auprès des candidats.</li>
+<li><strong>Un risque d'interprétation hâtive</strong> : un utilisateur peut conclure trop vite d'une coïncidence (l'affirmation de la directrice en est l'exemple).</li>
+<li><strong>Un coût et un risque de sous-utilisation</strong> : licences, préparation des données, formation ; un outil que les agences n'ouvrent pas n'apporte rien.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Constat sur les agences qui s'améliorent (Coteaux, Plateau) retenu comme l'un des trois constats, s'il est chiffré et interprété.</li>
+<li>Affirmation jugée « partiellement fondée », si la réponse distingue les Rives des autres agences et appelle à vérifier.</li>
+<li>Outil cité en exemple (tableur avancé, outil de visualisation du marché), s'il ne remplace pas la démarche, les définitions et la gouvernance.</li>
+<li>Tableau de bord de la vacance commun à toutes les agences, avec exploration libre limitée, présenté comme une forme maîtrisée de libre-service.</li>
+<li>Condition « appui de la direction et utilisation dans les réunions de pilotage » ou limite « charge de maintenance pour la DSI », si elles sont appliquées au cas.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Affirmation acceptée ou rejetée sans les chiffres de l'annexe</em> (<code>JUR-T03</code> analyser et argumenter, ne pas décrire).</li>
+<li><em>Corrélation présentée comme causalité</em>, <em>moyenne de l'office lue sans le détail par agence</em> (<code>ET-26</code>, <code>JUR-D06</code> prudence d'interprétation).</li>
+<li><em>Définitions différentes du délai ignorées</em> — les délais des Coteaux et du Plateau ne se comparent pas directement à ceux des Rives et des Forges.</li>
+<li><em>Informatique décisionnelle réduite à un produit</em> (<code>ET-05</code>, <code>JUR-D02</code> BI réduite à un simple outil) — sans données préparées, définitions communes ni gouvernance.</li>
+<li><em>Calcul statistique, requête ou manipulation d'un outil</em> — non demandés.</li>
+<li><em>Liste nominative des candidats diffusée à toutes les agences</em> — contraire aux principes du RGPD (annexe 2.5).</li>
+<li><em>Réglementation des attributions discutée</em> — hors du sujet : les refus sont des faits.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne décisionnelle, outils décisionnels et libre-service</td>
+<td>définitions, rôle et limites des outils</td>
+<td>F08 § 1 et 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Méthodes d'analyse, biais, corrélation et causalité</td>
+<td>prudence d'interprétation</td>
+<td>F08 § 2, 5 et 7</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>minimisation et protection des données des candidats et des locataires, en principe</td>
+<td><code>rgpd</code> ; F15 § 4 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--le-patrimoine-immatériel-des-données-du-patrimoine-25-points">2.3 – Le patrimoine immatériel des données du patrimoine (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.f</code> « Notions de valeur, de patrimoine immatériel et de risque lié aux actifs numériques », appliquées aux maquettes numériques de 40 résidences, à vingt ans d'historique des interventions et aux données de consommation de 120 chaufferies, détenues en partie par des tiers et convoitées par un énergéticien. Limites : aucune analyse juridique des contrats ni de la propriété des données, aucune valorisation chiffrée, aucun traitement comptable ; Data Act et RGPD en principe ; la confidentialité des plans est un risque pour le patrimoine, pas l'objet d'une politique de sécurité (dossier 3) ; la maquette comme technologie et composant d'architecture relève du dossier 1 ; aucune certification des données (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (40 maquettes, plateforme d'un éditeur, format propre, export en images et PDF seulement, abonnement jusqu'en décembre 2028, aucune mise à jour ; relevés évités en 2027 ; environ 2 000 logements à rénover d'ici 2032 ; 700 000 interventions sur vingt ans, celles de 2008 à 2014 sans équipement ; données horaires de 120 chaufferies chez l'exploitant, bilan annuel en PDF ; proposition de THERMAVIGE ; 25 entreprises ayant accès aux plans des locaux techniques ; extraits de trois contrats ; inquiétude de M. LACHAUVIER) ; annexe 1.1 (plan « Talmarène Habitat 2032 », objectifs 1 et 3) ; annexe 2.1 (projets d'extension des maquettes et de capteurs) ; annexe 2.5 (Data Act, DAMA-DMBOK, RGPD).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Patrimoine immatériel défini (actif non physique qui a une valeur, un coût, des risques, à inventorier et gouverner) et appliqué aux trois ensembles de données</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Valeur appréciée : valeur d'usage (rénovation de 2 000 logements, maintenance, charges des locataires) et valeur d'échange (intérêt de THERMAVIGE et de l'exploitant), toutes deux amoindries par la dépendance et l'absence de mise à jour</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Trois risques appliqués aux faits (dépendance et perte en fin d'abonnement ou de contrat ; obsolescence ; fuite et confidentialité des plans ; captation de la valeur par des tiers)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Trois mesures de protection et de valorisation appliquées, avec une position argumentée sur la proposition de THERMAVIGE</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Un patrimoine immatériel</strong> (0,5 pt) : un <strong>patrimoine immatériel</strong> est un ensemble d'actifs non physiques que l'organisation détient ou contrôle, qui ont une <strong>valeur</strong> parce qu'ils servent ses activités ou intéressent des tiers, qui ont un <strong>coût</strong> de production et d'entretien et qui portent des <strong>risques</strong> ; ils doivent être inventoriés, classés, protégés et gouvernés comme les autres actifs (F07 § 8.6 ; sans traitement comptable). Les trois ensembles de l'annexe en relèvent :</p>
+<ul>
+<li>les <strong>maquettes numériques</strong> des 40 résidences rénovées décrivent le bâti, les réseaux et les équipements : un savoir sur le patrimoine physique que l'office a payé dans le prix des opérations ;</li>
+<li>l'<strong>historique des interventions</strong> (700 000 interventions sur vingt ans) est la mémoire technique de l'office : pannes, équipements, entreprises, délais, coûts ;</li>
+<li>les <strong>données de consommation de chauffage</strong> (relevés horaires de 120 chaufferies) mesurent la performance énergétique réelle des résidences. Ce sont des actifs <strong>stratégiques</strong> : ils servent directement le premier objectif du plan (rénover et réduire les charges des locataires) et le troisième (maîtriser les coûts, sécuriser les données). Mais l'office ne les inventorie pas, ne les exploite pas et n'en détient pas toujours l'usage (« je ne sais dire ni à qui elles appartiennent, ni comment les récupérer, ni ce qu'elles valent »).</li>
+</ul>
+<p><strong>Leur valeur</strong> (0,5 pt) :</p>
+<ul>
+<li><em>Valeur d'usage</em>, celle que l'office tire de ses propres données : les maquettes ont déjà évité des relevés lors des études de 2027 et peuvent accélérer la rénovation d'environ 2 000 logements d'ici 2032 ; croisés, l'historique des interventions et les consommations permettraient de classer les résidences selon leur état et leur performance réelle, donc d'<strong>ordonner le programme de rénovation</strong>, de prévoir les remplacements d'équipements et de réduire les charges de chauffage des locataires (objectif 1), ce qui agit aussi sur l'attractivité des logements. Cette valeur reste <strong>largement inexploitée</strong> (aucune analyse de l'historique, un bilan annuel en PDF pour les consommations) et <strong>amoindrie</strong> par l'absence de mise à jour des maquettes et par la reprise de l'historique de 2008 à 2014 sans les équipements.</li>
+<li><em>Valeur d'échange</em>, celle que des tiers y voient : THERMAVIGE est prêt à fournir gratuitement une étude en échange du droit de réutiliser les données sans limite de durée, et l'exploitant s'en sert déjà pour préparer ses offres. Ces données ont donc une valeur marchande, que l'office ne capte pas aujourd'hui ; aucune valorisation chiffrée n'est attendue (F07 § 8.6, approche critique).</li>
+</ul>
+<p><strong>Trois risques</strong> (0,5 pt) parmi :</p>
+<ol type="1">
+<li><strong>Dépendance et perte</strong> : les maquettes sont dans un format propre à l'éditeur, exportables seulement en images et en PDF, et l'abonnement s'achève en décembre 2028 sans clause de restitution ; les données détaillées de consommation restent sur la plateforme de l'exploitant, sans clause d'accès ni de restitution, jusqu'à la fin du contrat en 2029. L'office peut perdre l'usage de données qu'il a payées, ou devoir payer pour les récupérer.</li>
+<li><strong>Obsolescence</strong> : aucune maquette n'a été mise à jour après les interventions réalisées depuis la livraison ; l'historique de 2008 à 2014 a perdu le lien avec les équipements ; un format propriétaire peut ne plus être lisible si l'éditeur disparaît. Une donnée périmée perd sa valeur et peut induire en erreur.</li>
+<li><strong>Fuite et atteinte à la confidentialité</strong> : les plans des locaux techniques sont consultables par toute personne disposant du lien, et 25 entreprises y ont encore accès, y compris pour des chantiers terminés ; ces plans faciliteraient une intrusion ou une malveillance dans les chaufferies et les locaux des compteurs, au détriment des habitants. C'est un risque pour le patrimoine de données ; la politique de sécurité n'est pas l'objet de la question.</li>
+<li><strong>Captation de la valeur par des tiers</strong> : l'exploitant utilise les données pour ses propres offres ; THERMAVIGE demande un droit de réutilisation illimité pour vendre ses services à d'autres bailleurs. L'office fournirait la matière première d'une valeur dont il ne profiterait qu'une fois.</li>
+</ol>
+<p><strong>Trois mesures de protection et de valorisation</strong> (1 pt) parmi, avec une position sur THERMAVIGE :</p>
+<ol type="1">
+<li><strong>Inventorier, classer et confier</strong> : établir un inventaire de ces données (contenu, lieu de conservation, format, détenteur, sensibilité, mise à jour) et leur désigner un propriétaire (directeur de la maîtrise d'ouvrage pour les maquettes, directeur du patrimoine pour l'historique et les consommations) et un intendant, dans la gouvernance des données décrite par le DAMA-DMBOK (annexe 2.5 ; F07 § 8.1 et 8.2) ; classer les plans des locaux techniques comme données sensibles.</li>
+<li><strong>Récupérer et sécuriser l'usage des données détenues par des tiers</strong> : avant décembre 2028, obtenir de l'éditeur la restitution des 40 maquettes dans un format ouvert et documenté, réutilisable par un autre outil ; obtenir de l'exploitant un accès régulier aux données détaillées de consommation, dans un format exploitable, et leur restitution en fin de contrat ; inscrire ces exigences (format ouvert, restitution, usage par l'office, mise à jour) dans les futurs contrats des architectes, des bureaux d'études, de la plateforme et de l'exploitation. Le Data Act va dans ce sens, en principe, pour l'accès aux données des équipements connectés et le changement de fournisseur de services en nuage (annexe 2.5 ; F07 § 8.5), sans analyse juridique.</li>
+<li><strong>Mettre à jour et protéger</strong> : faire mettre à jour les maquettes après chaque intervention importante et les rattacher à l'identifiant unique des résidences et des équipements (question 2.1) ; restreindre l'accès aux plans aux seules entreprises intervenant sur un chantier en cours, pour la durée du chantier, avec des comptes nominatifs et non un lien ouvert ; fermer les accès des chantiers terminés.</li>
+<li><strong>Valoriser d'abord par l'usage interne</strong> : réunir maquettes, historique et consommations pour ordonner le programme de rénovation et suivre les charges, avec la direction du patrimoine et la maîtrise d'ouvrage ; ces données nourrissent les décisions du plan.</li>
+<li><strong>Encadrer la proposition de THERMAVIGE</strong> : ne pas l'accepter en l'état, car un droit de réutilisation illimité céderait durablement la valeur d'échange pour une étude ponctuelle, et l'office ne peut céder des données dont il n'a pas encore la maîtrise (maquettes, consommations). Une position argumentée : accepter un partage <strong>limité</strong> (données nécessaires à l'étude, durée et usage définis par une convention, pas de réutilisation commerciale ou une contrepartie pour l'office, résultats et données enrichies remis à l'office), après avoir récupéré les données et <strong>sans les plans des locaux techniques</strong> ; les données de consommation par chaufferie ne sont pas des données personnelles, mais des données détaillées par logement le deviendraient (RGPD en principe, annexe 2.5).</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Refus de la proposition de THERMAVIGE, ou acceptation sous conditions, si la position est argumentée par la valeur, les risques et la maîtrise des données.</li>
+<li>Responsable des données de l'office (administrateur des données) proposé pour porter l'inventaire, si le rôle est défini et articulé avec les propriétaires métier.</li>
+<li>Risque « données inexploitées » (valeur perdue faute d'usage) retenu comme l'un des trois risques, s'il est appliqué aux faits.</li>
+<li>Mesure « faire réaliser l'étude par l'office lui-même ou avec l'exploitant, à partir des données récupérées », si elle est reliée à la valorisation.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Patrimoine immatériel défini sans application</em> aux maquettes, à l'historique et aux consommations (<code>JUR-T01</code> contextualiser chaque notion).</li>
+<li><em>Valeur chiffrée</em>, <em>données présentées comme un actif à inscrire dans les comptes</em> — aucune valorisation chiffrée ni aucun traitement comptable ne sont demandés.</li>
+<li><em>Analyse juridique de la propriété des maquettes ou des contrats</em> — exclue par l'énoncé ; les contrats montrent seulement ce qui n'est pas prévu.</li>
+<li><em>Proposition de THERMAVIGE acceptée sans regard critique</em>, parce qu'elle est gratuite — la contrepartie est un droit illimité sur les données.</li>
+<li><em>Mesures purement techniques</em> sans inventaire ni responsables (<code>JUR-T03</code> analyser et argumenter) ; <em>politique de sécurité développée</em> — objet du dossier 3.</li>
+<li><em>Data Act présenté comme réglant à lui seul la récupération des données</em>, ou cité sans l'entrée datée (<code>ET-41</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Donnée comme actif, patrimoine immatériel, valeur d'usage et valeur d'échange, approche critique de la valorisation</td>
+<td>définitions</td>
+<td>F07 § 8.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2023/2854 (Data Act), applicable depuis le 12/09/2025</td>
+<td>accès aux données des objets connectés, changement de fournisseur de services en nuage, en principe</td>
+<td><code>data_act</code> ; F07 § 8.5 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>gouvernance des données, rôles</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>données détaillées par logement : données personnelles, en principe</td>
+<td><code>rgpd</code> ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Souveraineté, portabilité, réversibilité</td>
+<td>notions</td>
+<td>F07 § 8.5</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--le-pilotage-des-coûts-du-système-dinformation-25-points">2.4 – Le pilotage des coûts du système d'information (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.a</code> « Mettre en œuvre des dispositifs de pilotage de la performance SI, en intégrant une analyse fine des coûts, des indicateurs et des leviers d'optimisation via des tableaux de bord », appliqué aux dépenses du SI d'un office (3,3 M€ en 2027) suivies facture par facture. Limites : additions simples ; aucune analyse d'écarts, aucun coût complet au sens du contrôle de gestion (UE 3), aucune règle comptable, aucun calcul actualisé, aucun coût total de possession ; aucune procédure de choix d'un prestataire ; la relation avec BAILORNE et TRÉVANSYS et le tableau de bord du conseil d'administration relèvent du dossier 1 ; les impressions comme pratique de numérique responsable relèvent du dossier 3 : la question traite leur coût.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (dépenses 2025 à 2027 par nature, de 2 980 à 3 300 k€ ; coût par logement de 271 à 300 € contre un repère fictif de 280 € ; 240 comptes payés pour 190 utilisateurs actifs, environ 1 k€ par compte ; 290 comptes de messagerie pour 260 collaborateurs ; 40 % des ménages recevant un avis papier malgré un compte en ligne ; 330 lignes mobiles, trois contrats, une quarantaine de lignes inactives ; dépenses engagées hors de la DSI ; aucun tableau de bord ; demande de Mme VALPRÉAU) ; annexe 1.1 (11 000 logements, 260 collaborateurs dont 70 gardiens, DSI de 9 personnes, TRÉVANSYS, objectif 3 du plan) ; annexe 2.1 (nombre de logements différent selon la source).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Trois constats sur les coûts (hausse de 11 % en deux ans, dont la moitié par les abonnements SaaS ; coût par logement passé au-dessus du repère, à lire avec prudence ; dépenses subies et coûts cachés : comptes inutiles, avis papier, lignes dormantes ; pilotage par facture, dépenses hors DSI)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Trois leviers d'optimisation appliqués, chacun avec son responsable (comptes et licences ajustés à l'usage ; avis papier supprimé pour les ménages qui ont un compte ; téléphonie mobile regroupée ; dépenses du SI centralisées et suivies par nature), coupe uniforme écartée ; 0,5 pt pour deux leviers, 1 pt pour trois</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe) reliés à un constat de l'annexe : un de coût, un d'optimisation ; 0,5 pt par indicateur complet</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Trois constats</strong> (0,5 pt) parmi :</p>
+<ol type="1">
+<li><strong>Des dépenses en hausse, tirées par les abonnements</strong> : de 2 980 k€ en 2025 à 3 300 k€ en 2027, soit 320 k€ de plus (environ 11 % en deux ans) ; les abonnements SaaS en expliquent la moitié (de 700 à 860 k€). Les abonnements et l'ESN représentent ensemble 1 800 k€, plus de la moitié des dépenses : l'essentiel est fait de dépenses récurrentes, qui reviennent chaque année si on ne les pilote pas.</li>
+<li><strong>Un coût par logement passé au-dessus du repère, à lire avec prudence</strong> : 271 € en 2025, 285 € en 2026, 300 € en 2027, contre 280 € pour des bailleurs comparables (valeur fictive), soit environ 20 € ou 7 % de plus. Un repère se lit avec prudence : il dépend du périmètre compté et du nombre de logements retenu (11 000 ici, mais 11 150 ou 11 300 selon l'application : annexe 2.1) ; un écart n'est pas mauvais en soi s'il finance des services utiles. Ce qui doit alerter, c'est la tendance et la part des dépenses qui ne servent à rien (F09 § 2 et 7).</li>
+<li><strong>Des dépenses subies et des coûts cachés</strong> : 50 comptes du progiciel payés pour rien (240 pour 190 utilisateurs actifs, environ 50 k€ par an), 30 comptes de messagerie de trop ; 40 % des ménages reçoivent un avis papier alors qu'ils ont un compte en ligne, soit au moins 100 k€ par an sur 250 (le montant exclut les ménages qui ont déjà refusé le papier) ; une quarantaine de lignes mobiles dormantes et trois contrats négociés séparément. Personne ne ferme les comptes des partants ni ne vérifie l'usage.</li>
+<li><strong>Un pilotage par facture, sans vue d'ensemble</strong> : la direction administrative et financière suit les factures fournisseur par fournisseur ; personne ne suit les dépenses par nature ni l'usage ; une partie des dépenses (plateforme des maquettes, deux contrats de téléphonie) est engagée hors de la DSI, qui ne les voit pas ; aucun tableau de bord des coûts. On ne peut donc ni expliquer la hausse ni dire « où agir ».</li>
+</ol>
+<p><strong>Trois leviers d'optimisation, avec leur responsable</strong> (1 pt) parmi, en écartant une coupe uniforme, que refuse d'ailleurs Mme VALPRÉAU (« je ne veux pas couper au hasard ») et qui risquerait de dégrader le service rendu (objectif 2) :</p>
+<ol type="1">
+<li><strong>Ajuster les comptes et les licences à l'usage</strong> : revue trimestrielle des comptes du progiciel, de la messagerie et des autres logiciels ; fermeture des comptes à chaque départ, intégrée à la procédure de sortie des salariés, des stagiaires et des intérimaires ; renégociation du nombre de comptes à l'échéance. Gain de l'ordre de 50 k€ par an sur le seul progiciel. <em>Responsable</em> : la DSI (gestion des comptes), avec la direction des ressources humaines pour signaler les départs.</li>
+<li><strong>Supprimer l'avis papier pour les ménages qui ont un compte en ligne</strong> : recueillir en ligne l'accord des ménages qui ont un compte pour ne plus recevoir le papier (campagne d'information, demande à la connexion sur l'extranet et l'application), et maintenir l'avis papier pour les locataires éloignés du numérique (objectif 2). Gain d'au moins 100 k€ par an si tous ces ménages y renoncent. <em>Responsable</em> : la directrice de la clientèle, avec la DSI pour le paramétrage du progiciel et de l'extranet.</li>
+<li><strong>Regrouper la téléphonie mobile</strong> : un seul contrat, renégocié pour les 330 lignes, et résiliation de la quarantaine de lignes dormantes ; un inventaire des lignes par utilisateur. <em>Responsable</em> : la DSI, avec la direction administrative et financière pour la négociation (aucune procédure de choix d'un prestataire n'est à organiser).</li>
+<li><strong>Centraliser et suivre les dépenses du SI</strong> : toute dépense numérique, y compris celles des directions (plateforme des maquettes, téléphonie), est validée et suivie par la DSI, classée par nature et rapportée à son usage ; un tableau de bord des coûts est présenté chaque trimestre au comité de direction. <em>Responsable</em> : le DSI, avec la directrice administrative et financière.</li>
+</ol>
+<p><strong>Deux indicateurs complets</strong> (1 pt, 0,5 par indicateur complet et relié à un constat de l'annexe) : un <strong>indicateur</strong> de pilotage se définit par sa formule, sa source, sa fréquence, sa cible et son axe, et se relie à une décision ; l'un suit le niveau des coûts, l'autre leur optimisation (F09 § 4 ; F08 § 3) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Coût du système d'information par logement géré</strong> (coût)</td>
+<td>dépenses du SI de l'année, toutes natures, y compris celles engagées hors de la DSI / nombre de logements en service au 31 décembre, tiré du référentiel du patrimoine</td>
+<td>PGI (factures classées par nature, direction administrative et financière) ; outil de gestion du patrimoine (référentiel, question 2.1)</td>
+<td>trimestrielle, en cumul annuel</td>
+<td>revenir à 280 € au plus d'ici 2030 (repère fictif ; 300 € en 2027), sans baisse de la satisfaction des locataires</td>
+<td>financier</td>
+</tr>
+<tr class="even">
+<td><strong>Taux d'utilisation des comptes payés</strong> (optimisation)</td>
+<td>comptes utilisés au moins une fois dans les 90 derniers jours / comptes payés × 100, pour le progiciel, la messagerie et les autres logiciels facturés par utilisateur</td>
+<td>consoles d'administration des applications ; annuaire des salariés ; factures</td>
+<td>mensuelle</td>
+<td>au moins 95 % fin 2028 (190 comptes actifs pour 240 payés, environ 80 %, pour le progiciel en 2027)</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p>Ces indicateurs se lisent ensemble : le coût par logement suit le niveau des dépenses, le taux d'utilisation montre si la baisse vient de la suppression du gaspillage plutôt que d'une réduction du service. Chacun a un responsable (directrice administrative et financière pour le premier, DSI pour le second) et un seuil d'alerte.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Indicateur « part des ménages ayant un compte en ligne qui reçoivent encore un avis papier » (ménages avec compte recevant un avis papier / ménages avec compte × 100 ; progiciel ; mensuelle ; au plus 10 % fin 2029 contre 40 % des ménages en 2027 ; axe financier, ou environnement s'il est justifié), s'il porte ses cinq champs.</li>
+<li>Indicateur « part des dépenses du SI suivies par la DSI » ou « dépenses du SI par nature, en évolution », s'il porte ses cinq champs et une cible.</li>
+<li>Avis dématérialisé par défaut pour les ménages qui ont un compte, avec information préalable et maintien du papier sur demande, comme variante du levier 2.</li>
+<li>Coût du SI rapporté aux loyers quittancés (3,3 M€ sur 58 M€, un peu moins de 6 %), s'il est accompagné d'un indicateur d'usage ou d'optimisation.</li>
+<li>Axe « financier » pour le taux d'utilisation des comptes, s'il est justifié.</li>
+<li>Levier « rationaliser les abonnements SaaS » (doublons entre outils, niveaux de service souscrits), s'il est appliqué aux faits et assorti d'un responsable.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Indicateurs génériques, sans formule, source, fréquence ou cible</em> (<code>ET-18</code>, <code>JUR-A02</code> distinguer performance et qualité et justifier chaque choix).</li>
+<li><em>Repère lu comme une norme</em> — il est fictif, dépend du périmètre et du nombre de logements retenu (F09 § 7).</li>
+<li><em>Coupe uniforme proposée</em>, ou leviers sans responsable (<code>JUR-T03</code> analyser et argumenter).</li>
+<li><em>Analyse d'écarts, coût complet d'un service, coût total de possession ou calcul actualisé</em> — exclus par l'énoncé.</li>
+<li><em>Indicateurs de coûts limités au montant total</em> (<code>JUR-A03</code> indicateurs de coûts dans une logique ouverte) — sans rapport à l'usage ni au logement, ils ne disent pas où agir.</li>
+<li><em>Suppression de l'avis papier pour tous</em> — elle laisserait de côté les locataires éloignés du numérique (objectif 2 du plan).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contrôle de gestion appliqué aux SI : structure des dépenses, dépenses récurrentes, coûts cachés, ratio de cadrage, benchmark fictif</td>
+<td>méthode</td>
+<td>F09 § 2 et 7</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Tableau de bord SI, indicateur à cinq champs</td>
+<td>définitions et méthode</td>
+<td>F09 § 4 ; F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
