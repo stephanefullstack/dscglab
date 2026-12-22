@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Échanger, analyser et gouverner les données et piloter le système d'information : QUENTREVAL : échanges avec les grands clients (formats ouverts, API), qualité et dictionnaire du référentiel des conteneurs, méthodes d'analyse et outils décisionnels pour les tournées, cycle de vie et rôles de gouvernance des données, tableau de bord du système d'information au comité de suivi</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Échanger, analyser et gouverner les données et piloter le système d'information</h1><p class="cas">QUENTREVAL : échanges avec les grands clients (formats ouverts, API), qualité et dictionnaire du référentiel des conteneurs, méthodes d'analyse et outils décisionnels pour les tournées, cycle de vie et rôles de gouvernance des données, tableau de bord du système d'information au comité de suivi</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1, vocabulaire et dictionnaire de données ; § 7, interopérabilité ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité des données ; § 8.4, cycle de vie), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 2, méthodes d'analyse ; § 3, tableau de bord et indicateurs ; § 6, outils décisionnels ; § 7, corrélation et causalité), F09 performance du SI (§ 4.1, structure du tableau de bord du SI et axes ; § 4.2, indicateurs à cinq champs ; § 4.3, critique d'un reporting), F02 § 1 (norme, référentiel, modèle), F15 § 1 (délégué à la protection des données), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25 et le 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les échanges de données avec les grands clients</td>
+<td><code>2.1.d</code> Normes et standards d'interopérabilité (XML, API, formats ouverts)</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>2.2 La qualité du référentiel des points de collecte et des conteneurs</td>
+<td><code>2.1.e</code> Gouvernance de la donnée : qualité, cycle de vie, dictionnaire de données</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>2.3 Les méthodes d'analyse et les outils décisionnels des tournées</td>
+<td><code>2.2.c</code> Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model ; <code>2.2.d</code> Outils décisionnels : Excel avancé, Power BI, Tableau, etc.</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.4 Le cycle de vie et la gouvernance des données des tournées</td>
+<td><code>2.3.b</code> Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression ; <code>2.3.c</code> Gouvernance de l'information : rôles, responsabilités, référentiels (ex. : DAMA-DMBOK)</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>2.5 Le tableau de bord du système d'information pour le comité de suivi</td>
+<td><code>3.1.d</code> Construction et suivi de tableaux de bord SI (KPI, équilibrage performance / risques / coûts)</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 2 – Échanger, analyser et gouverner les données et piloter le système d'information</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (interopérabilité et ses niveaux, formats ouverts et API ; dimensions de la qualité des données et dictionnaire de données ; méthodes d'analyse descriptive, exploratoire et prédictive, corrélation et causalité ; outils décisionnels et informatique décisionnelle comme démarche ; étapes du cycle de vie ; rôles de la gouvernance des données et DAMA-DMBOK ; tableau de bord du SI et indicateur à cinq champs) environ 3,5 points (l'item 2.1-1, l'item 2.3 a-4, la moitié des items 2.2-2, 2.4-1, 2.4-2 et 2.5-2, le quart des items 2.2-1, 2.3 b-1 et 2.5-3) ; analyse des annexes et recommandations environ 8,5 points, soit plus de 70 %. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<hr />
+<h3 id="21--les-échanges-de-données-avec-les-grands-clients-2-points">2.1 – Les échanges de données avec les grands clients (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.d</code> « Normes et standards d'interopérabilité (XML, API, formats ouverts) », choix d'un mode d'échange pour deux demandes de clients (une transmission quotidienne, une consultation à tout moment) et conditions sémantiques et organisationnelles de l'interopérabilité. Limites : aucun détail technique des échanges, aucun schéma de données, aucun nom de logiciel ; la cartographie interne du système d'information et le remplacement du logiciel métier relèvent du dossier 1 ; la traçabilité des lots de matières entre recycleurs et industriels relève du dossier 3.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (CORBELLANE : 300 supermarchés, pesées de la veille et taux de valorisation par magasin et par matière, chaque jour, dans son outil de pilotage environnemental ; 300 PDF recopiés chaque mois par deux personnes ; libellés et unités différents ; bennes pesées magasin par magasin ; SOLMARDEN Plastiques : balles disponibles à tout moment, par matière, qualité, date ; tableur du lundi périmé le mardi ; échanges actuels : PDF construits à la main, environ 300 heures par mois, trois semaines de délai ; fichiers tableur aux libellés différents ; portail sans téléchargement structuré ; stocks dans un tableur par centre ; huit grands clients et deux industriels demandeurs ; logiciel métier sans interface d'accès) ; annexe 1.1 (objectifs 1 et 3 de « QUENTREVAL 2030 », portail des clients, six centres de tri).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Interopérabilité définie, avec ses niveaux (technique, syntaxique, sémantique, organisationnel) ; rôle des formats ouverts et des API</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Mode d'échange adapté et justifié pour chaque demande : transmission quotidienne automatisée en format ouvert (ou API) pour CORBELLANE ; API de consultation pour SOLMARDEN Plastiques, avec le préalable des stocks tenus dans un système (0,5 par demande)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Deux conditions, sémantiques ou organisationnelles, appliquées au cas : nomenclature commune des matières et des unités, correspondance des magasins et des points de collecte, contrat d'interface, responsable, confidentialité</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>L'interopérabilité, les formats ouverts et les API</strong> (0,5 pt) : l'interopérabilité est la capacité de systèmes hétérogènes, ici ceux de QUENTREVAL et de ses clients, à <strong>échanger des données et à les utiliser sans intervention manuelle</strong> (F07 § 7). Elle se joue à quatre niveaux : <strong>technique</strong> (le moyen d'échange), <strong>syntaxique</strong> (le format), <strong>sémantique</strong> (le même sens des données : nomenclatures, unités, codes) et <strong>organisationnel</strong> (processus, responsabilités, engagements entre les parties). Un <strong>format ouvert</strong> (CSV, XML, JSON) a une spécification publique : n'importe quel système peut le lire sans dépendre d'un éditeur. Une <strong>API</strong> est une interface documentée par laquelle un système interroge un autre, ou lui transmet des données, de façon automatique, avec des droits d'accès et des versions annoncées. Aujourd'hui, QUENTREVAL n'est interopérable avec aucun client : des PDF faits pour être lus par un humain, des tableurs aux colonnes variables, et des clients qui recopient.</p>
+<p><strong>Le mode d'échange adapté à chaque demande</strong> (1 pt) :</p>
+<ul>
+<li><strong>CORBELLANE : une transmission quotidienne automatisée</strong> des pesées de la veille et des taux de valorisation, magasin par magasin et par matière, dans un <strong>format ouvert et structuré</strong> (fichier CSV, XML ou JSON), déposée chaque nuit sur un espace d'échange sécurisé ou envoyée par une API vers l'outil de l'enseigne. Justification : le besoin est <strong>quotidien et non instantané</strong>, le volume est régulier (300 magasins), l'enseigne veut intégrer les données dans son propre outil, comme le font ses fournisseurs d'énergie et d'eau ; un envoi programmé suffit et reste simple à mettre en place, puisque les données du logiciel métier sortent déjà chaque nuit par des exports. La pesée étant propre à chaque magasin (bennes et compacteurs pesés un par un), le rattachement est possible. Effet : la fin de 300 PDF recopiés chaque mois par deux personnes chez le client, et une partie des quelque 300 heures mensuelles que les assistantes commerciales consacrent aux rapports ; un même dispositif peut servir les huit autres grands clients demandeurs. Le rapport mensuel en PDF peut rester comme document de synthèse.</li>
+<li><strong>SOLMARDEN Plastiques : une API de consultation</strong>, que le système d'achats de l'industriel interroge <strong>à tout moment</strong> pour connaître les balles disponibles par centre et par matière, avec leur qualité et leur date de disponibilité, et, à terme, pour réserver. Justification : la donnée change en permanence ; un fichier hebdomadaire est périmé le lendemain, et l'industriel menace d'acheter ailleurs, alors que vendre davantage de matières recyclées est le premier objectif de « QUENTREVAL 2030 ». <strong>Préalable</strong> : une API ne publie que ce qui existe ; or les stocks de balles sont tenus dans un tableur par centre, mis à jour le lundi, sauf au principal centre. Il faut d'abord <strong>enregistrer les balles dans un système</strong> (le système de pilotage de la chaîne pour le principal centre, un enregistrement commun pour les cinq autres), sinon l'API diffusera des stocks faux. Le logiciel métier n'ayant aucune interface d'accès, l'API est publiée à partir de cet enregistrement des stocks, et non du logiciel métier.</li>
+</ul>
+<p><strong>Deux conditions sans lesquelles les échanges ne fonctionneront pas</strong> (0,5 pt), parmi :</p>
+<ul>
+<li><strong>sémantique : une nomenclature commune des matières, des qualités et des unités</strong> pour les 22 agences et les six centres (aujourd'hui « cartons », « carton-papier », « emballages carton », en kilogrammes ou en tonnes) ; sans elle, l'API ou le fichier transmettent les ambiguïtés actuelles ;</li>
+<li><strong>sémantique : une table de correspondance entre les magasins de CORBELLANE et les points de collecte</strong> du référentiel, lui-même fiabilisé (un même magasin y figure aujourd'hui sous deux codes : annexe 2.2) ;</li>
+<li><strong>organisationnelle : un contrat d'interface</strong> avec chaque client raccordé : données transmises, fréquence et heure, format et version, traitement des corrections (une pesée rectifiée), interlocuteurs, niveau de service ;</li>
+<li><strong>organisationnelle : un responsable désigné</strong> des échanges (la direction commerciale pour la relation, la DSI pour le service) et un catalogue des échanges ouverts aux clients ;</li>
+<li><strong>organisationnelle : la confidentialité</strong> : chaque client n'accède qu'à ses propres données ; les données transmises ne comportent pas de données personnelles (pesées par magasin), sauf les contacts des interlocuteurs, protégés par le RGPD (annexe 2.6).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>API proposée aussi pour CORBELLANE, si le candidat montre que le besoin quotidien la permet sans l'exiger et qu'elle sert d'autres clients.</li>
+<li>Échange de données informatisé entre entreprises cité pour CORBELLANE, s'il est présenté en principe, avec un format normalisé et sans détail technique.</li>
+<li>Téléchargement d'un fichier structuré sur le portail des clients proposé en complément pour les clients moins équipés.</li>
+<li>Plateforme d'échange commune à tous les clients (couche d'intégration) proposée comme cible, si les deux demandes y trouvent leur mode d'échange.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Interopérabilité traitée sur le seul plan technique</em> (<code>ET-36</code>) : une API sans nomenclature commune transmet des données que le client ne peut pas utiliser.</li>
+<li><em>Même mode d'échange pour les deux demandes, sans justification par la fréquence et l'usage</em> — analyser et argumenter, ne pas décrire (<code>JUR-T03</code>).</li>
+<li><em>API proposée pour SOLMARDEN Plastiques sans voir que les stocks sont dans des tableurs</em> — lire et exploiter toutes les annexes (<code>JUR-T08</code>).</li>
+<li><em>Détail technique des échanges ou schéma de données</em> — exclus par l'énoncé ; répondre à la seule question posée (<code>JUR-T07</code>).</li>
+<li><em>Remplacement du logiciel métier proposé comme réponse</em> — hors de la question (dossier 1).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Interopérabilité : niveaux technique, syntaxique, sémantique, organisationnel ; formats ouverts ; API</td>
+<td>principes, sans détail technique</td>
+<td>F07 § 7</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>domaine de l'intégration et de l'interopérabilité ; données de référence</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2 ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD)</td>
+<td>contacts des clients protégés, en principe</td>
+<td><code>rgpd</code> ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--la-qualité-du-référentiel-des-points-de-collecte-et-des-conteneurs-2-points">2.2 – La qualité du référentiel des points de collecte et des conteneurs (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.e</code> « Gouvernance de la donnée : qualité, cycle de vie, dictionnaire de données », diagnostic d'un référentiel selon les dimensions de la qualité (ISO/IEC 25012), dictionnaire de données de deux attributs, règles de maintien de la qualité. Limites : aucune requête, aucun calcul, aucun modèle de données ; les contrôles de la chaîne pesée – facturation relèvent du dossier 3.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (extrait de dix lignes : magasin 112 de CORBELLANE sous deux codes et deux graphies d'adresse ; restaurant 40213 sous deux codes, adresse « zone d'activités » ; capteur rattaché au conteneur C-11-30551 retiré le 15/03/2027, conteneur de remplacement sans capteur ; adresse vide du chantier 52004 ; « Benne 30m3 », « bne 30 », « BAC 770 », « bac 660 l » ; dates de mise à jour vides ou de 2021 ; trois formats de code ; bureaux 60321 sous « 17/0088 » et « 17/0088-A » ; constats sur 2 000 points : 12 % d'adresses incomplètes, 5 % de doublons, 35 libellés pour 9 types, environ 400 capteurs rattachés à des conteneurs retirés, 30 % de dates vides, aucune définition partagée, saisie par les 22 agences sans responsable) ; annexe 2.6 (ISO/IEC 25012, DAMA-DMBOK) ; annexe 1.1 (45 000 conteneurs dont 30 % équipés de capteurs, 22 agences, logiciel d'optimisation des tournées).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Quatre défauts, chacun rattaché à une dimension de la qualité, illustré par l'extrait ou les constats et assorti de sa conséquence pour l'exploitation (0,25 par défaut)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Dictionnaire de données de deux attributs : nom, définition, type et format, domaine de valeurs ou règle, caractère obligatoire, source, propriétaire</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Deux règles de maintien de la qualité, appliquées au cas (contrôle à la saisie, liste fermée, unicité, cohérence conteneur – capteur, responsable, revue périodique)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Quatre défauts du référentiel</strong> (1 pt), parmi les suivants ; la qualité des données s'apprécie selon des dimensions (exactitude, complétude, cohérence, actualité, accessibilité : ISO/IEC 25012, annexe 2.6 ; unicité, dimension usuelle : F07 § 8.3) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Défaut constaté</th>
+<th>Dimension</th>
+<th>Illustration</th>
+<th>Conséquence pour l'exploitation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Adresses vides, sans numéro ou réduites à « zone d'activités »</td>
+<td>complétude et exactitude</td>
+<td>chantier 52004, restaurant 40213 ; 12 % des points contrôlés</td>
+<td>le logiciel d'optimisation place mal les points, les remplaçants ne les trouvent pas : passages manqués, kilomètres perdus</td>
+</tr>
+<tr class="even">
+<td>Même point de collecte saisi deux fois</td>
+<td>unicité</td>
+<td>magasin 112 de CORBELLANE sous « 03-001245 » et « 03-001246 », avec deux graphies d'adresse ; 5 % des points</td>
+<td>deux arrêts planifiés pour un même lieu, données d'un client éclatées (pesées et taux de valorisation par magasin faux)</td>
+</tr>
+<tr class="odd">
+<td>Type de conteneur en saisie libre</td>
+<td>cohérence (et exactitude)</td>
+<td>« Benne 30m3 », « bne 30 », « BAC 770 » ; 35 libellés pour 9 types ; volume parfois absent</td>
+<td>impossible de calculer un taux de remplissage fiable ou d'affecter le bon camion</td>
+</tr>
+<tr class="even">
+<td>Capteur rattaché à un conteneur retiré</td>
+<td>exactitude et cohérence</td>
+<td>C-11-30551 retiré le 15/03/2027 avec son capteur, remplaçant sans capteur ; environ 400 cas</td>
+<td>mesures attribuées à un conteneur qui n'existe plus ; données des capteurs inutilisables pour anticiper les remplissages</td>
+</tr>
+<tr class="odd">
+<td>Date de dernière mise à jour vide ou ancienne</td>
+<td>actualité</td>
+<td>30 % de dates vides, une mise à jour de 2021</td>
+<td>impossible de savoir si une ligne est encore vraie</td>
+</tr>
+<tr class="even">
+<td>Codes différents selon les agences et aucune définition partagée du « point de collecte »</td>
+<td>cohérence</td>
+<td>« 03-001245 », « PT11-0457 », « 17/0088 » ; bureaux 60321 sous « 17/0088 » et « 17/0088-A » (un site ou deux emplacements ?)</td>
+<td>consolidation entre agences impossible, comptages non comparables, correspondance avec les magasins d'un client incertaine</td>
+</tr>
+</tbody>
+</table>
+<p>La cause commune est <strong>organisationnelle</strong> : 22 agences créent et modifient les lignes, sans définition commune ni responsable au niveau de l'entreprise.</p>
+<p><strong>Le dictionnaire de données de deux attributs</strong> (0,5 pt) : le dictionnaire décrit chaque donnée par son nom, sa définition, son type et son format, son domaine de valeurs ou sa règle, sa source et son propriétaire (F07 § 1). Exemple :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rubrique</th>
+<th>Point de collecte (code du point)</th>
+<th>Type de conteneur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Définition</td>
+<td>emplacement unique, à une adresse donnée, où un camion s'arrête pour vider un ou plusieurs conteneurs d'un même client ; un site qui a deux emplacements distincts (cour et quai) a deux points</td>
+<td>modèle de conteneur, défini par sa catégorie et son volume</td>
+</tr>
+<tr class="even">
+<td>Type et format</td>
+<td>texte, format unique pour toute l'entreprise (par exemple « PC-agence-numéro », attribué par le système)</td>
+<td>code choisi dans une liste fermée de 9 valeurs (« benne 30 m3 », « bac 770 L »…), volume en m3 ou en litres déduit du code</td>
+</tr>
+<tr class="odd">
+<td>Règle</td>
+<td>unique ; obligatoire ; non réutilisable ; rattaché à un client et à une adresse complète et contrôlée</td>
+<td>obligatoire ; aucune saisie libre ; un nouveau type n'est créé que par l'intendant des données</td>
+</tr>
+<tr class="even">
+<td>Source</td>
+<td>créé dans le logiciel métier par l'agence, à la signature du contrat</td>
+<td>catalogue des conteneurs tenu par la direction de l'exploitation</td>
+</tr>
+<tr class="odd">
+<td>Propriétaire</td>
+<td>direction de l'exploitation</td>
+<td>direction de l'exploitation</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Deux règles de maintien de la qualité</strong> (0,5 pt), parmi :</p>
+<ul>
+<li><strong>contrôle à la saisie</strong> : adresse vérifiée et complète obligatoire (numéro, voie, commune, position du point), liste fermée des types de conteneurs, code attribué par le système et non par l'agence ;</li>
+<li><strong>unicité</strong> : avant toute création, recherche d'un point existant pour le même client à la même adresse ; fusion des doublons existants par l'intendant ;</li>
+<li><strong>cohérence conteneur – capteur</strong> : le retrait d'un conteneur oblige à détacher son capteur ou à le rattacher au conteneur de remplacement, dans la même opération ;</li>
+<li><strong>responsabilités</strong> : un propriétaire (la direction de l'exploitation) et un intendant des données par agence, qui valide les créations et corrige les anomalies ;</li>
+<li><strong>revue périodique</strong> : contrôle trimestriel des lignes non mises à jour depuis un an et suivi d'indicateurs de qualité (part d'adresses complètes, part de doublons, capteurs rattachés à des conteneurs retirés), avec une cible.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Dimension différente pour un même défaut (adresse incomplète classée en exactitude, codes différents classés en unicité), si le rattachement est justifié.</li>
+<li>Autres attributs du dictionnaire (adresse du point, statut du conteneur, capteur), si les rubriques sont renseignées.</li>
+<li>Définition du point de collecte comme le site du client, si elle est unique et appliquée par toutes les agences.</li>
+<li>Projet de données de référence (gestion des données de référence, écrite en toutes lettres) évoqué en complément.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Défauts listés sans dimension ni conséquence pour l'exploitation</em> — contextualiser chaque notion (<code>JUR-T01</code>).</li>
+<li><em>Correction ponctuelle des dix lignes proposée comme solution</em> — sans règle à la source ni responsable, les défauts reviennent.</li>
+<li><em>Dictionnaire de données confondu avec un modèle conceptuel</em> ; <em>requête ou modèle de données</em> — exclus par l'énoncé (<code>ET-23</code>).</li>
+<li><em>Abréviation « MDM » employée seule</em> (<code>ET-13</code>).</li>
+<li><em>Contrôles de la facturation traités</em> — hors de la question (dossier 3).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>dimensions de la qualité</td>
+<td><code>iso_iec_25012</code> ; F07 § 8.3 ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Dictionnaire de données</td>
+<td>rubriques d'un attribut</td>
+<td>F07 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>domaines de la qualité, des données de référence et des métadonnées</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2 ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--les-méthodes-danalyse-et-les-outils-décisionnels-des-tournées-4-points">2.3 – Les méthodes d'analyse et les outils décisionnels des tournées (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.c</code> « Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model », association de trois demandes à trois méthodes, avec les données et une limite, dans une entreprise largement payée au passage ; <code>2.2.d</code> « Outils décisionnels : Excel avancé, Power BI, Tableau, etc. », comparaison de trois outils et recommandation, l'informatique décisionnelle étant une démarche et non un outil. Limites : aucun calcul statistique, aucun modèle de prévision à construire, aucun nom de produit ; la chaîne de traitement et les représentations graphiques ne sont pas demandées ; la gestion des compétences n'est pas à traiter.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (remplissage de 72 % en 2025 à 69 % en 2027 ; cartons et papiers de 64 % à 57 %, plastiques de 58 % à 51 % ; 20 % et 24 % de passages « à vide » ; 11 % au total, environ 120 000 passages, dont près de 100 000 pour les cartons, papiers et plastiques ; biodéchets à 86 % ; environ 1,1 million de passages ; remplissage mesuré par capteur pour 13 500 conteneurs, déclaré par le chauffeur pour les autres ; conteneurs à capteur aussi peu remplis que les autres ; mesures des capteurs horaires depuis 2024, historique des tournées depuis 2023, pesées et contrats depuis 2009 ; trois demandes ; hypothèse des 1 500 contrats de bureaux ; contrats facturés au passage ; 25 tableurs à macros d'un seul contrôleur, quatre jours par mois, trois semaines de délai, six semaines sans analyse ; 15 rapports standards rigides, à jour chaque matin ; outil en libre-service : environ 50 000 € par an pour 60 utilisateurs, aucun utilisateur formé, aucune définition commune) ; annexe 2.2 (qualité du référentiel, capteurs rattachés à des conteneurs retirés) ; annexe 1.1 (objectif 2 de « QUENTREVAL 2030 », 380 camions, 45 000 conteneurs, logiciel d'optimisation en mode SaaS).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Demande 1 « comprendre ce qui s'est passé » : analyse descriptive (et diagnostique), données (historique des tournées, remplissage, contrats, référentiel), limite (corrélation n'est pas causalité, remplissage déclaré)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Demande 2 « repérer des profils » : analyse exploratoire (segmentation, recherche de groupes), données (contrats, volumes, fréquences, remplissage observé, activité), limite (couverture des capteurs, qualité du référentiel, profils à interpréter)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Demande 3 « anticiper les remplissages » : analyse prédictive, données (historique horaire des capteurs, calendrier, historique des tournées), limite (30 % de conteneurs équipés, fiabilité à mesurer, prévision non infaillible)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Usage des analyses orienté par le mode de facturation (question posée) et méthodes situées l'une par rapport à l'autre : moins de passages réduit les coûts mais aussi le chiffre d'affaires facturé au passage ; offres à revoir</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Comparaison des trois outils selon quatre critères, avec les faits de l'annexe</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Recommandation (outil en libre-service, à titre principal, avec les rapports standards pour l'opérationnel) et ses conditions de réussite (données préparées et définitions communes, référentiel fiabilisé, formation, gouvernance, rôle du contrôleur)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.3 a) – Trois demandes, trois méthodes</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Demande</th>
+<th>Méthode</th>
+<th>Données mobilisées</th>
+<th>Une limite</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Comprendre ce qui s'est passé (baisse du remplissage des cartons, papiers et plastiques depuis 2025) (0,5 pt)</td>
+<td><strong>descriptive</strong>, prolongée par une analyse diagnostique : agréger, comparer et décomposer (par agence, client, activité, mois) pour dire <strong>ce qui s'est passé</strong> et où</td>
+<td>historique des tournées depuis 2023 (passages, remplissage déclaré), mesures des capteurs, contrats (activité, fréquence, date de signature), référentiel des points de collecte</td>
+<td><strong>corrélation n'est pas causalité</strong> : si la baisse coïncide avec les 1 500 contrats de bureaux, cela ne prouve pas qu'ils en sont la cause ; il faut comparer, à fréquence égale, les bureaux et les autres clients, et vérifier les autres explications (saisonnalité, baisse d'activité des clients, conteneurs agrandis). Autre limite : pour 70 % des conteneurs, le remplissage est <strong>déclaré par le chauffeur</strong> en quarts, donc approximatif</td>
+</tr>
+<tr class="even">
+<td>2. Repérer des profils de clients (0,5 pt)</td>
+<td><strong>exploratoire</strong> : rechercher, sans hypothèse posée à l'avance, des groupes de clients aux comportements semblables (segmentation, fouille de données) : conteneurs surdimensionnés, passages trop fréquents, clients qui débordent</td>
+<td>contrats (type et volume des conteneurs, fréquence prévue, activité), remplissage observé (capteurs, déclarations), pesées des clients collectés un par un, historique des débordements (photographies)</td>
+<td>les profils dépendent de la <strong>qualité des données</strong> (doublons, types de conteneurs en saisie libre, capteurs rattachés à des conteneurs retirés : annexe 2.2) et de la part de conteneurs équipés ; un groupe n'a de sens que s'il est interprété avec l'exploitation et les commerciaux</td>
+</tr>
+<tr class="odd">
+<td>3. Anticiper les remplissages (0,5 pt)</td>
+<td><strong>prédictive</strong> : estimer, à partir de l'historique, le remplissage de chaque conteneur le lendemain, pour planifier les passages là où il le faut (le passage à une recommandation automatique des tournées relève de l'analyse prescriptive)</td>
+<td>mesures horaires des capteurs depuis 2024, calendrier (jours ouvrés, saisons, fêtes), historique des tournées et des pesées, activité du client</td>
+<td>seuls <strong>30 % des conteneurs</strong> (environ 13 500) ont un capteur, et depuis peu : pour les autres, la prévision s'appuie sur des déclarations approximatives ; une prévision <strong>n'est pas infaillible</strong> (événement inhabituel chez le client) : elle doit être mesurée (part des conteneurs prévus pleins effectivement pleins) et laisser un recours aux agences ; une erreur coûte un débordement et une réclamation</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Des méthodes adaptées au modèle d'affaires</strong> (0,5 pt) : les trois méthodes se suivent, de la question « que s'est-il passé ? » (descriptive) à « quels groupes se dessinent ? » (exploratoire) puis à « que va-t-il se passer ? » (prédictive) (F08 § 2). Elles servent l'objectif 2 de « QUENTREVAL 2030 » : environ 120 000 passages « à vide » en 2027, dont près de 100 000 pour les cartons, papiers et plastiques, sont autant de kilomètres et d'heures de camion à économiser. Mais <strong>la plupart des contrats sont facturés au passage</strong> : passer moins souvent réduit les coûts <strong>et</strong> le chiffre d'affaires. L'analyse doit donc être reliée à l'offre (fréquence ajustée, facturation à la levée réellement utile ou au poids, conteneur mieux dimensionné) et conduite avec la direction commerciale, comme le demande M. BALANDRAC.</p>
+<p><em>2.3 b) – Trois outils comparés</em></p>
+<p><strong>Comparaison</strong> (1,5 pt), quatre critères parmi ceux-ci (outils présentés en principe, sans produit : F08 § 6) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Tableurs à macros</th>
+<th>Rapports standards du logiciel d'optimisation</th>
+<th>Outil décisionnel en libre-service</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sources de données croisées</td>
+<td>exports du logiciel métier et du logiciel d'optimisation, sans les capteurs</td>
+<td>données des tournées seulement : ni pesées, ni contrats, ni capteurs</td>
+<td>logiciel métier, logiciel d'optimisation et plateforme des capteurs : les trois demandes deviennent possibles</td>
+</tr>
+<tr class="even">
+<td>Autonomie et souplesse</td>
+<td>souples, mais pour une seule personne</td>
+<td>aucune : 15 rapports prédéfinis, non modifiables</td>
+<td>élevée : les responsables d'agence construisent leurs analyses et descendent dans le détail</td>
+</tr>
+<tr class="odd">
+<td>Fraîcheur des résultats</td>
+<td>trois semaines après la fin du mois, quatre jours de travail mensuel</td>
+<td>chaque matin</td>
+<td>rafraîchissement automatique, quotidien ou plus fréquent</td>
+</tr>
+<tr class="even">
+<td>Fiabilité, traçabilité et dépendance</td>
+<td>dépendance à une personne (six semaines sans analyse en 2027), formules et macros non documentées, versions multiples</td>
+<td>fiables mais limités au périmètre de l'éditeur</td>
+<td>dépend de définitions communes et de données préparées ; sans elles, chaque utilisateur calcule « son » taux de remplissage</td>
+</tr>
+<tr class="odd">
+<td>Coût et charge</td>
+<td>faible coût apparent, mais quatre jours par mois et un risque élevé</td>
+<td>inclus dans l'abonnement SaaS</td>
+<td>environ 50 000 € par an pour 60 utilisateurs, plus la préparation des données et la formation (aucun utilisateur formé)</td>
+</tr>
+</tbody>
+</table>
+<p>Conclusion de la comparaison : les tableurs ne passent pas à l'échelle et concentrent le savoir sur une personne ; les rapports standards sont fiables mais aveugles aux pesées, aux contrats et aux capteurs ; l'outil en libre-service est le seul qui réponde aux trois demandes, à condition d'être gouverné.</p>
+<p><strong>Recommandation et conditions de réussite</strong> (0,5 pt) : retenir l'<strong>outil décisionnel en libre-service</strong> comme outil principal d'analyse des tournées, en conservant les <strong>rapports standards</strong> pour le suivi opérationnel quotidien des tournées, et abandonner progressivement les tableurs à macros. Conditions :</p>
+<ul>
+<li><strong>l'informatique décisionnelle est une démarche, pas un outil</strong> : un jeu de données préparé et partagé (alimenté par le logiciel métier, le logiciel d'optimisation et les capteurs) et des <strong>définitions communes</strong> (taux de remplissage, passage « à vide ») documentées, avant d'ouvrir l'outil aux 60 utilisateurs ;</li>
+<li><strong>un référentiel fiabilisé</strong> (question 2.2) : sans points de collecte uniques ni rattachement exact des capteurs, les analyses seront fausses ;</li>
+<li><strong>la formation</strong> des responsables d'agence et une montée en charge progressive (direction de l'exploitation et quelques agences pilotes, puis toutes) ;</li>
+<li><strong>une gouvernance</strong> : droits d'accès par agence, indicateurs certifiés distingués des analyses personnelles, propriétaire des données d'exploitation ;</li>
+<li><strong>le rôle de M. TRESSAUD</strong> évolue : sa connaissance des analyses est précieuse ; il devient référent de l'outil et garant des définitions, et ses tableurs sont documentés avant d'être abandonnés.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Demande 1 rattachée à une analyse « diagnostique », présentée comme variante de l'exploratoire, si la dimension descriptive est vue.</li>
+<li>Demande 3 rapprochée de l'analyse prescriptive (recommander les passages), si la prévision est d'abord identifiée.</li>
+<li>Autres critères pertinents : sécurité et droits d'accès, montée en charge, capacité à partager les résultats, adoption par les utilisateurs.</li>
+<li>Recommandation d'un entrepôt de données alimentant l'outil, si elle est présentée comme une condition et non comme une réponse à la place de la comparaison.</li>
+<li>Recommandation d'une phase pilote avant l'abonnement pour 60 utilisateurs.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>) : conclure que les contrats de bureaux expliquent la baisse sans le vérifier ; les données d'avant ne s'extrapolent pas sans précaution (<code>JUR-D06</code>).</li>
+<li><em>Informatique décisionnelle réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>) : choisir l'outil sans données préparées, définitions communes ni formation.</li>
+<li><em>Science des données confondue avec l'informatique décisionnelle</em> (<code>ET-25</code>) ou <em>prévision présentée comme infaillible</em>.</li>
+<li><em>Modèle de prévision décrit techniquement</em> ou <em>calcul statistique</em> — exclus par l'énoncé.</li>
+<li><em>Modèle d'affaires oublié</em> : réduire les passages sans voir l'effet sur le chiffre d'affaires facturé au passage.</li>
+<li><em>Nom de produit cité comme solution</em> — exclu par l'énoncé.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Méthodes d'analyse descriptive, exploratoire, prédictive (et prescriptive)</td>
+<td>définitions et choix</td>
+<td>F08 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Corrélation et causalité</td>
+<td>prudence d'interprétation</td>
+<td>F08 § 7 ; <code>erreurs_types.md</code></td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Outils décisionnels : tableur avancé, outils en libre-service, informatique décisionnelle comme démarche</td>
+<td>fonctions, limites, critères de choix</td>
+<td>F08 § 1 et 6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--le-cycle-de-vie-et-la-gouvernance-des-données-des-tournées-2-points">2.4 – Le cycle de vie et la gouvernance des données des tournées (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.b</code> « Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression », appliquées à deux catégories de données des tournées à partir des usages et des durées données comme faits ; <code>2.3.c</code> « Gouvernance de l'information : rôles, responsabilités, référentiels (ex. : DAMA-DMBOK) », attribution des rôles de propriétaire, d'intendant et de dépositaire. Limites : RGPD en principe d'après l'annexe 2.6, sans fondement des traitements, sans droits des personnes, sans qualification des parties, sans formalité ni sanction ; aucun droit du travail ; aucune donnée de santé ; les risques des caméras embarquées et la sobriété du stockage relèvent du dossier 3.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (positions toutes les 30 secondes, conservées sans limite depuis 2023, plus de 100 millions par an, utilisées dans les trois mois des réclamations, puis seulement kilomètres et durées ; photographies, environ 1,1 million par an, sans limite, utilisées dans les trois mois ; images des caméras de dix camions, durée réglée par défaut par le fournisseur ; pesées sans limite, à conserver aussi longtemps que les factures ; fichiers des clients sans règle ; environ 3 000 tableurs ; personne ne décide ; données des chauffeurs, des équipiers, de passants et des contacts ; aucune donnée de santé) ; annexe 2.6 (RGPD, DAMA-DMBOK) ; annexe 1.1 (logiciel métier, logiciel d'optimisation en mode SaaS, application embarquée, ponts-bascules, 700 chauffeurs et équipiers, DSI de 28 personnes).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Étapes du cycle de vie rappelées et appliquées à deux catégories de données des tournées, de la création à la suppression, avec des durées fondées sur les usages de l'annexe, les copies dans les tableurs et le principe de conservation limitée</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Rôles de propriétaire, d'intendant et de dépositaire attribués au sein de QUENTREVAL (propriétaire et intendant d'après le DAMA-DMBOK, dépositaire comme notion de cours) ; l'instance qui décide est appréciée en complément</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Deux catégories traitées à chaque étape et les trois rôles demandés suffisent pour la note entière ; les autres catégories sont appréciées en complément.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Le cycle de vie de deux catégories de données</strong> (1 pt) : les données passent par cinq étapes, <strong>création, stockage, usage, archivage et suppression</strong> (F07 § 8.4) ; pour chaque catégorie, on fixe une durée d'usage courant, une durée de conservation, un sort final et un responsable. Aujourd'hui, le cycle s'arrête à l'usage : tout est gardé « sans limite », personne ne décide, et des copies circulent dans environ 3 000 tableurs. Exemple, avec des durées illustratives à arrêter par les propriétaires :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Positions des camions</th>
+<th>Photographies des conteneurs</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Création</td>
+<td>boîtier de géolocalisation, toutes les 30 secondes, rattachées à la tournée et au chauffeur</td>
+<td>application embarquée, au passage, rattachées au point de collecte</td>
+</tr>
+<tr class="even">
+<td>Stockage</td>
+<td>logiciel d'optimisation des tournées (SaaS), chez l'éditeur</td>
+<td>serveurs du logiciel métier</td>
+</tr>
+<tr class="odd">
+<td>Usage</td>
+<td>suivi en direct par les agences ; réponse aux réclamations des clients, déposées dans les trois mois</td>
+<td>preuve du passage et litiges, dans les trois mois</td>
+</tr>
+<tr class="even">
+<td>Archivage</td>
+<td>au-delà de trois mois, seules les données agrégées sont gardées (kilomètres et durées par tournée), seules utilisées par l'exploitation ; les positions liées à une réclamation en cours sont conservées jusqu'à son règlement</td>
+<td>photographies liées à un litige ouvert conservées jusqu'à son règlement</td>
+</tr>
+<tr class="odd">
+<td>Suppression</td>
+<td>positions détaillées supprimées au-delà de trois mois, purge programmée et tracée, y compris dans les copies (tableurs) ; fin de la conservation sans limite (plus de 100 millions de positions par an)</td>
+<td>supprimées au-delà de trois mois, sauf litige ; fin de la conservation sans limite (environ 1,1 million par an)</td>
+</tr>
+</tbody>
+</table>
+<p>Les positions se rapportent aux chauffeurs et aux équipiers : ce sont des données personnelles, que le RGPD veut limitées à ce qui est nécessaire et <strong>conservées pendant une durée limitée</strong> (annexe 2.6) ; garder sans limite des positions toutes les 30 secondes ne correspond à aucun usage constaté. Pour les <strong>pesées</strong>, la durée est celle des factures, fixée par la direction financière : archivage en lecture seule après la période d'usage courant, puis suppression au terme. Pour les <strong>images des caméras</strong> en test, la durée doit être <strong>choisie</strong> par un propriétaire, et non laissée au réglage par défaut du fournisseur. Pour les <strong>fichiers des clients</strong>, les contacts des clients partis sont supprimés dans un délai fixé.</p>
+<p><strong>Les rôles de la gouvernance des données</strong> (1 pt) : le DAMA-DMBOK, référentiel de bonnes pratiques et non norme (annexe 2.6 ; F02 § 1), place la gouvernance au centre de la gestion des données et distingue celui qui <strong>décide</strong> des données de celui qui les <strong>tient</strong> au quotidien (F07 § 8.1 et 8.2) ; le dépositaire, notion de cours qui ne figure pas dans l'annexe 2.6, en assure la <strong>garde technique</strong>. Répartition proposée, illustrative et non normative :</p>
+<ul>
+<li><strong>propriétaires</strong> (décident des définitions, de la qualité attendue, des accès, des durées et des suppressions) : le <strong>directeur de l'exploitation</strong>, M. BALANDRAC, pour les positions, les photographies, les images des caméras et les tournées ; la <strong>direction financière</strong> pour les pesées facturées ; la <strong>direction commerciale</strong> pour les fichiers des clients ;</li>
+<li><strong>intendants des données</strong> (appliquent les règles au quotidien : dictionnaire, contrôles de qualité, déclenchement des purges, recensement et nettoyage des copies dans les tableurs) : un référent par agence pour les données d'exploitation, coordonnés au siège (par exemple par le contrôleur de gestion de l'exploitation ou une personne de la DSI chargée des données) ;</li>
+<li><strong>dépositaires</strong> (stockent, sécurisent, sauvegardent et exécutent les archivages et les suppressions décidés, sans décider de l'usage) : la <strong>DSI</strong> de M. CASTERMONT pour le logiciel métier et les dossiers partagés ; l'<strong>éditeur du logiciel d'optimisation</strong> et le <strong>fournisseur des caméras</strong> pour les données qu'ils hébergent, la DSI veillant à ce que leurs réglages de conservation appliquent les durées décidées ;</li>
+<li><strong>une instance</strong> (comité des données, réuni chaque trimestre, présidé par un membre de la direction) arbitre les durées, les réutilisations et les définitions communes ; le délégué à la protection des données, s'il est désigné, est consulté sur les données personnelles, sans être propriétaire des données (F15 § 1).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres catégories traitées (pesées, images des caméras, fichiers des clients), si chaque étape est renseignée.</li>
+<li>Durées différentes, si elles sont justifiées par les usages de l'annexe (trois mois pour les réclamations et les litiges).</li>
+<li>Anonymisation ou agrégation des positions au-delà de trois mois au lieu de leur suppression, si les données gardées ne permettent plus de retrouver le chauffeur.</li>
+<li>Responsable des données de l'entreprise (<em>Chief Data Officer</em>) proposé pour coordonner les intendants, à titre illustratif.</li>
+<li>Présidente de QUENTREVAL proposée pour présider l'instance.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Cycle de vie réduit à l'archivage</em> ou <em>durées fixées sans lien avec les usages de l'annexe</em>.</li>
+<li><em>Conservation illimitée défendue « au cas où »</em> — contraire à une gestion du cycle de vie et au principe de conservation limitée.</li>
+<li><em>DSI présentée comme propriétaire des données</em> : elle en est dépositaire ; <em>délégué à la protection des données présenté comme propriétaire ou responsable de la sécurité</em> (<code>ET-29</code>).</li>
+<li><em>Gouvernance réduite à un outil ou à la seule conformité au RGPD</em>.</li>
+<li><em>Analyse juridique</em> (fondement des traitements, droits des personnes, surveillance des salariés) ou <em>analyse des risques des caméras</em> — exclues par l'énoncé (<code>JUR-T07</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cycle de vie des données</td>
+<td>création, stockage, usage, archivage, suppression</td>
+<td>F07 § 8.4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>gouvernance au centre de onze domaines ; propriétaire et intendant</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.1 et 8.2 ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>finalités, minimisation, conservation limitée, sécurité, en principe</td>
+<td><code>rgpd</code> ; F15 § 1 ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="25--le-tableau-de-bord-du-système-dinformation-pour-le-comité-de-suivi-2-points">2.5 – Le tableau de bord du système d'information pour le comité de suivi (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance (budgets, indicateurs, tableaux de bord) : <code>3.1.d</code> « Construction et suivi de tableaux de bord SI (KPI, équilibrage performance / risques / coûts) », critique d'un reporting limité aux coûts et aux tickets, structure d'un tableau de bord du SI pour le comité de suivi et quatre indicateurs complets. Limites : aucune analyse d'écarts, aucun calcul de coûts complets, aucun calcul exigeant une calculatrice ; la politique de sécurité et le numérique responsable relèvent du dossier 3 ; la relation entre la DSI et le fonds relève du dossier 1.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.5 (dépenses de 6,6 M€ en 2026 et 7,0 M€ en 2027, environ 2,9 % du chiffre d'affaires, par nature ; tickets reçus 9 600 puis 10 800, résolus 9 400 puis 10 500 ; interruptions du logiciel d'optimisation et de l'application embarquée vers 5 h, non mesurées, tournées sur papier ; aucun recensement des incidents de sécurité ni liste des risques ; aucun suivi des projets ; satisfaction jamais mesurée ; demande de Mme ROSTERVAL : tableau équilibré, cinq minutes, huit indicateurs au plus, cible et tendance, chaque comité trimestriel) ; annexe 1.1 (comité de suivi trimestriel, objectifs de « QUENTREVAL 2030 », 22 agences, 380 camions, DSI de 28 personnes).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Reporting actuel apprécié avec les chiffres de l'annexe : moyens seulement, nombre de tickets ambigu, ni performance, ni risques, ni projets, ni cibles</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Structure équilibrant performance, risques et coûts : perspectives, huit indicateurs au plus, cible, tendance et seuil d'alerte, responsable, rythme trimestriel, détail mensuel à la DSI</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Quatre indicateurs complets (formule, source, fréquence, cible, axe), couvrant performance, risques et coûts, chacun relié à un constat de l'annexe (0,25 par indicateur)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Le reporting actuel</strong> (0,5 pt) : un tableau de bord du SI est un <strong>ensemble restreint d'indicateurs</strong>, reliés aux objectifs, assortis de cibles, de seuils d'alerte et de responsables, présentés pour décider (F08 § 3 ; F09 § 4.1). La page actuelle n'en est pas un :</p>
+<ul>
+<li>elle ne mesure que des <strong>moyens</strong> : des dépenses par nature (7,0 M€ en 2027, environ 2,9 % du chiffre d'affaires) et des volumes de tickets, sans cible ni lien avec le plan ;</li>
+<li>le <strong>nombre de tickets</strong> est ambigu : une hausse de plus de 10 % (de 9 600 à 10 800) peut traduire plus de pannes ou plus d'usages ; il ne dit ni le délai de résolution ni la satisfaction, jamais mesurée ;</li>
+<li>elle ignore la <strong>performance</strong> qui compte pour l'exploitation : les interruptions au départ des camions, vers 5 h, ne sont ni comptées ni mesurées, et les tournées partent sur papier ;</li>
+<li>elle ignore les <strong>risques</strong> (aucun incident de sécurité recensé, aucune liste des risques) et l'<strong>avancement des projets</strong> de « QUENTREVAL 2030 ». C'est un reporting de coûts, non un outil de pilotage : il ne répond pas à la question du fonds, « le SI tient-il et sert-il le plan ? » (F09 § 4.3).</li>
+</ul>
+<p><strong>La structure du tableau de bord</strong> (0,5 pt) : une page, <strong>huit indicateurs au plus</strong>, organisée selon les perspectives du tableau de bord prospectif appliqué au SI (F09 § 4.1), qui équilibrent :</p>
+<ul>
+<li><strong>coûts</strong> (contribution à l'entreprise) : ce que coûte le SI rapporté à l'activité, et la part consacrée aux projets du plan ;</li>
+<li><strong>performance</strong> (utilisateurs, excellence opérationnelle et orientation vers le futur) : disponibilité des applications critiques pour l'exploitation, résolution des demandes, satisfaction, avancement des projets du plan ;</li>
+<li><strong>risques</strong> (excellence opérationnelle et gouvernance) : incidents de sécurité, traitement des risques majeurs. Chaque indicateur porte sa <strong>valeur, sa cible, sa tendance</strong> (flèche sur quatre trimestres) et un <strong>seuil d'alerte</strong> (code couleur), avec un <strong>responsable</strong> et, en cas d'alerte, l'action décidée. Le tableau est présenté à <strong>chaque comité de suivi trimestriel</strong> ; la DSI suit chaque mois un tableau de pilotage plus détaillé, dont il est tiré.</li>
+</ul>
+<p>Les axes des indicateurs ci-dessous reprennent ceux du tableau de bord prospectif (financier, client, processus, apprentissage) et, pour la liste des risques, l'axe de gouvernance.</p>
+<p><strong>Quatre indicateurs</strong> (1 pt, 0,25 par indicateur complet et justifié), parmi :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Constat de l'annexe 2.5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>processus</td>
+<td>Disponibilité des applications critiques de la collecte</td>
+<td>minutes de fonctionnement du logiciel d'optimisation et de l'application embarquée entre 4 h et 20 h / minutes prévues sur la même plage × 100</td>
+<td>supervision des applications et journal des incidents de la DSI</td>
+<td>mensuelle, présentée chaque trimestre</td>
+<td>au moins 99,5 % chaque mois et aucune tournée partie sur papier faute d'application</td>
+<td>interruptions vers 5 h, non mesurées</td>
+</tr>
+<tr class="even">
+<td>client</td>
+<td>Part des tickets résolus dans le délai convenu</td>
+<td>tickets résolus dans le délai fixé pour leur priorité / tickets reçus × 100</td>
+<td>outil de gestion des tickets</td>
+<td>mensuelle, présentée chaque trimestre</td>
+<td>au moins 90 % fin 2028</td>
+<td>tickets comptés sans délai ni priorité</td>
+</tr>
+<tr class="odd">
+<td>financier</td>
+<td>Dépenses du SI rapportées au chiffre d'affaires</td>
+<td>dépenses du SI des douze derniers mois / chiffre d'affaires des douze derniers mois × 100</td>
+<td>progiciel de gestion intégré</td>
+<td>trimestrielle</td>
+<td>au plus 3 % (environ 2,9 % en 2027) pendant la mise en œuvre du plan</td>
+<td>dépenses présentées sans rapport à l'activité ni cible</td>
+</tr>
+<tr class="even">
+<td>processus</td>
+<td>Nombre d'incidents de sécurité, dont incidents ayant arrêté la collecte ou exposé des données</td>
+<td>nombre d'incidents de sécurité recensés sur le trimestre, dont nombre d'incidents ayant arrêté une agence ou exposé des données</td>
+<td>registre des incidents de sécurité, à créer par la DSI</td>
+<td>mensuelle, présentée chaque trimestre</td>
+<td>tous les incidents recensés et analysés dès le troisième trimestre 2028 ; aucun incident ayant arrêté une agence plus d'une demi-journée</td>
+<td>incidents non recensés</td>
+</tr>
+<tr class="odd">
+<td>gouvernance</td>
+<td>Part des risques majeurs du SI dotés d'un plan de traitement à jour</td>
+<td>risques majeurs dotés d'un plan de traitement revu dans le trimestre / risques majeurs recensés × 100</td>
+<td>liste des risques du SI tenue par la DSI</td>
+<td>trimestrielle</td>
+<td>liste établie fin 2028 ; 100 % des risques majeurs traités ou acceptés par la direction en 2029</td>
+<td>aucune liste des risques</td>
+</tr>
+<tr class="even">
+<td>apprentissage</td>
+<td>Part des projets du plan dont les jalons du trimestre sont tenus</td>
+<td>projets du plan ayant atteint leurs jalons du trimestre / projets du plan en cours × 100</td>
+<td>portefeuille des projets de la DSI</td>
+<td>trimestrielle</td>
+<td>au moins 80 %</td>
+<td>aucun suivi de l'avancement des projets</td>
+</tr>
+</tbody>
+</table>
+<p>Le nombre de tickets n'est pas retenu comme indicateur de performance : il devient un indicateur de suivi à la DSI, rapporté au nombre d'utilisateurs.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres indicateurs complets et reliés à l'annexe : satisfaction des utilisateurs des agences (note moyenne d'une enquête semestrielle), durée moyenne de rétablissement des applications critiques, part des dépenses du SI consacrées aux projets du plan, coût du SI par camion ou par client.</li>
+<li>Perspectives nommées comme les axes du tableau de bord prospectif (financier, clients, processus internes, apprentissage), si performance, risques et coûts sont couverts.</li>
+<li>Indicateur d'incidents classé en gouvernance, ou indicateur de projets classé en processus, si le choix est justifié.</li>
+<li>Un indicateur environnemental, social ou de gouvernance ajouté, au titre du reporting demandé par le fonds, s'il reste dans la limite de huit.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Indicateurs génériques ou seulement techniques</em> (<code>ET-18</code>), <em>sans les cinq champs ni justification</em> ; ne pas distinguer performance et qualité du SI (<code>JUR-A02</code>).</li>
+<li><em>Tableau de bord limité aux coûts</em>, ou <em>plus de huit indicateurs</em>, contre la demande de Mme ROSTERVAL.</li>
+<li><em>Nombre de tickets présenté comme une mesure de la performance</em>.</li>
+<li><em>Analyse d'écarts budgétaires</em> ou <em>coûts complets</em> — exclus par l'énoncé.</li>
+<li><em>Constats cités sans les chiffres de l'annexe</em> (<code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tableau de bord prospectif appliqué aux SI (<em>IT Balanced Scorecard</em>), Van Grembergen, 2001</td>
+<td>perspectives : contribution à l'entreprise, orientation vers les utilisateurs, excellence opérationnelle, orientation vers le futur</td>
+<td><code>van_grembergen_it_bsc</code> ; F09 § 4.1</td>
+<td>publié (modèle théorique)</td>
+</tr>
+<tr class="even">
+<td>Tableau de bord du SI, indicateurs à cinq champs, critique d'un reporting</td>
+<td>structure, cibles, destinataires, revue</td>
+<td>F09 § 4.1 à 4.3 ; F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

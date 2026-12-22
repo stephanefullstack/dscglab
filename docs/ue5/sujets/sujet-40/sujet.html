@@ -1,0 +1,1415 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sujet complet n° 40</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Sujet complet</p><p>3 heures</p><p>40 points</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Sujet d'entraînement n° 40</h1><p class="cas">dossier 1, QUENTREVAL, collecte et valorisation des déchets des entreprises détenue par un fonds de capital-investissement : alignement du système d'information sur le plan de création de valeur du fonds (modèle SAM), relations entre la DSI, la présidence, le fonds et les métiers, cartographie de la commande à la facture, renégociation de la maintenance applicative avec l'ESN historique, risques du projet d'application embarquée, appropriation du partage des savoir-faire du terrain ; dossier 2, QUENTREVAL : échanges avec les grands clients (formats ouverts, API), qualité et dictionnaire du référentiel des conteneurs, méthodes d'analyse et outils décisionnels pour les tournées, cycle de vie et rôles de gouvernance des données, tableau de bord du système d'information au comité de suivi ; dossier 3, QUENTREVAL : méthodologie d'audit de la chaîne pesée – facturation, fonctionnement d'un registre distribué des matières recyclées, IA embarquée et référentiels, politique de sécurité et résilience des systèmes critiques, gouvernance RSE et transition numérique responsable.</p><p>Durée de l'épreuve : 3 heures – Coefficient : 1</p>
+<p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026.</p>
+<p><strong>Document et matériel autorisés</strong> : Aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Le sujet se présente sous la forme de 3 dossiers indépendants :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dossier</th>
+<th>Intitulé</th>
+<th style="text-align: right;">Points</th>
+<th>Durée conseillée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DOSSIER 1</td>
+<td>ALIGNER, ORGANISER ET FAIRE ÉVOLUER LE SYSTÈME D'INFORMATION</td>
+<td style="text-align: right;">14 points</td>
+<td>1 h 03</td>
+</tr>
+<tr class="even">
+<td>DOSSIER 2</td>
+<td>ÉCHANGER, ANALYSER ET GOUVERNER LES DONNÉES ET PILOTER LE SYSTÈME D'INFORMATION</td>
+<td style="text-align: right;">12 points</td>
+<td>54 min</td>
+</tr>
+<tr class="odd">
+<td>DOSSIER 3</td>
+<td>AUDITER, SÉCURISER ET RENDRE RESPONSABLE LE SYSTÈME D'INFORMATION</td>
+<td style="text-align: right;">14 points</td>
+<td>1 h 03</td>
+</tr>
+</tbody>
+</table>
+<p>Le sujet comporte 20 annexes, dont 1 communes aux dossiers.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dossier</th>
+<th>Annexe</th>
+<th>Intitulé</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tous les dossiers</td>
+<td>Annexe 1.1</td>
+<td>Présentation de QUENTREVAL et chiffres clés</td>
+</tr>
+<tr class="even">
+<td>DOSSIER 1</td>
+<td>Annexe 1.2</td>
+<td>Le plan de création de valeur et le système d'information (extraits du plan présenté par Ombrevelle Capital en 2025 et commentaires de M. Romain CASTERMONT, avril 2028)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.3</td>
+<td>« Personne ne nous écoute » (verbatims recueillis par le cabinet et constats, avril 2028)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 1.4</td>
+<td>De la commande à la facture (description du système d'information par la DSI, avril 2028)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.5</td>
+<td>La maintenance du logiciel métier (extraits du contrat avec CORVEZAN Informatique et notes de la DSI, avril 2028)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 1.6</td>
+<td>Le projet NOMADE (fiche de lancement, avril 2028)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.7</td>
+<td>Les savoir-faire du terrain (témoignages recueillis dans les agences et les centres de tri, et constat de Mme Hélène VARDOUSSE, responsable qualité-sécurité-environnement, avril 2028)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 1.8</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+<tr class="odd">
+<td>DOSSIER 2</td>
+<td>Annexe 2.1</td>
+<td>Ce que demandent nos grands clients (courriels reçus par la direction commerciale et état des échanges établi par la DSI, avril 2028)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.2</td>
+<td>Le référentiel des points de collecte et des conteneurs (extrait du logiciel métier et constats de la DSI, avril 2028)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 2.3</td>
+<td>Optimiser les tournées (note de M. Thierry BALANDRAC, directeur de l'exploitation, et données 2025-2027, avril 2028)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.4</td>
+<td>Que deviennent les données des tournées ? (inventaire de la DSI, avril 2028)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 2.5</td>
+<td>Le reporting du SI au comité de suivi (extrait présenté par M. Romain CASTERMONT au comité de suivi de mars 2028 et remarques de Mme Clémence ROSTERVAL, associée opérationnelle d'Ombrevelle Capital)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.6</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+<tr class="odd">
+<td>DOSSIER 3</td>
+<td>Annexe 3.1</td>
+<td>Pesées et factures : des doutes (note de Mme Laure ESTARDIN, directrice financière, et constats du service de facturation, avril 2028)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 3.2</td>
+<td>Tracer les matières recyclées (proposition de VIRMALDE, papetier client de QUENTREVAL, et de deux autres recycleurs, mars 2028)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 3.3</td>
+<td>L'IA dans les camions et au centre de tri (note de M. Hugo DESCARVIL, responsable de l'innovation, et position de Mme Sophie LARQUEMIN, déléguée à la protection des données, avril 2028)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 3.4</td>
+<td>L'arrêt de la chaîne de tri (récit de M. Didier GASPELLE, responsable des centres de tri, et constats du cabinet, avril 2028)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 3.5</td>
+<td>Le numérique dans le reporting ESG (questions de Mme Clémence ROSTERVAL et constats de la DSI, avril 2028)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 3.6</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en mai 2028. QUENTREVAL est une entreprise de collecte, de tri et de valorisation des déchets des entreprises : commerces, industries, chantiers, bureaux et grande distribution. Fondée en 1991, elle a son siège à Faverlis, une ville de l'est de la France. C'est une société par actions simplifiée, détenue depuis 2025 à 65 % par le fonds de capital-investissement Ombrevelle Capital et à 35 % par sa présidente et une douzaine de cadres dirigeants. Depuis 22 agences, elle collecte les déchets de 14 000 clients avec 380 camions et 45 000 conteneurs, dont 30 % sont équipés de capteurs de remplissage, puis les trie dans six centres de tri. En 2027, elle a réalisé un chiffre d'affaires de 240 M€ et employé en moyenne 1 300 salariés, dont 700 chauffeurs et équipiers de collecte. Le fonds lui demande chaque année un reporting environnemental, social et de gouvernance. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « QUENTREVAL 2030 », adopté avec le fonds en 2025, fixe quatre objectifs. Le premier est d'augmenter la part des déchets valorisés et de vendre davantage de matières recyclées aux industriels. Le deuxième est d'optimiser les tournées et la productivité des centres de tri. Le troisième est d'offrir aux clients une traçabilité complète de leurs déchets, de la collecte à la valorisation. Le quatrième est de sécuriser l'exploitation et de réduire l'empreinte environnementale de l'entreprise, y compris celle de son numérique. Le système d'information comprend un logiciel métier développé en 2009 par une entreprise de services du numérique et maintenu par elle (contrats, ordres de collecte, pesées, facturation), un progiciel de gestion intégré pour la comptabilité et les achats, un logiciel d'optimisation des tournées en mode SaaS, une application embarquée sur les tablettes des camions, les ponts-bascules connectés des six centres, le système de pilotage de la chaîne de tri automatisée du principal centre, un portail des clients, un outil de gestion de la relation client et de nombreux tableurs. La direction des systèmes d'information compte 28 personnes ; les dépenses du système d'information se sont élevées à environ 7 M€ en 2027.</p>
+<p>Vous êtes associé(e) dans un cabinet d'audit et de conseil en systèmes d'information. La présidente de QUENTREVAL, Mme Agnès MALVERTIN, et le fonds Ombrevelle Capital ont confié à votre cabinet une revue du système d'information à mi-parcours du plan ; vous travaillez avec le directeur des systèmes d'information, M. Romain CASTERMONT. Trois travaux vous sont demandés : aligner, organiser et faire évoluer le système d'information (dossier 1) ; échanger, analyser et gouverner les données et piloter le SI (dossier 2) ; auditer, sécuriser et rendre responsable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-quentreval-et-chiffres-clés">ANNEXE 1.1 – Présentation de QUENTREVAL et chiffres clés</h3>
+<p>QUENTREVAL est une entreprise de collecte, de tri et de valorisation des déchets des entreprises (commerces, industries, chantiers, bureaux et grande distribution), fondée en 1991 ; son siège est à Faverlis, une ville de l'est de la France. C'est une société par actions simplifiée non cotée, détenue depuis 2025 à 65 % par le fonds de capital-investissement Ombrevelle Capital et à 35 % par sa présidente et une douzaine de cadres dirigeants ; un comité de suivi réunit chaque trimestre la direction et le fonds. Mme Agnès MALVERTIN est la présidente de QUENTREVAL ; M. Romain CASTERMONT en est le directeur des systèmes d'information. L'exercice correspond à l'année civile : l'exercice 2027 est le dernier exercice clos.</p>
+<p><strong>Les activités</strong></p>
+<ul>
+<li>Collecte des déchets des entreprises : cartons, papiers, plastiques, bois, métaux, déchets non dangereux en mélange et biodéchets.</li>
+<li>Tri dans six centres de tri, dont le principal est équipé d'une chaîne de tri automatisée (tri optique).</li>
+<li>Vente de matières recyclées aux industriels.</li>
+</ul>
+<p>QUENTREVAL ne collecte ni les ordures ménagères pour des collectivités, ni les déchets dangereux, ni les déchets d'activités de soins.</p>
+<p><strong>QUENTREVAL en quelques chiffres (2027)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Agences</td>
+<td>22</td>
+</tr>
+<tr class="even">
+<td>Clients</td>
+<td>14 000</td>
+</tr>
+<tr class="odd">
+<td>Camions</td>
+<td>380</td>
+</tr>
+<tr class="even">
+<td>Conteneurs</td>
+<td>45 000, dont 30 % équipés de capteurs de remplissage</td>
+</tr>
+<tr class="odd">
+<td>Centres de tri</td>
+<td>6, dont 1 équipé d'une chaîne de tri automatisée</td>
+</tr>
+<tr class="even">
+<td>Chiffre d'affaires</td>
+<td>240 M€</td>
+</tr>
+<tr class="odd">
+<td>Salariés (effectif moyen)</td>
+<td>1 300, dont 700 chauffeurs et équipiers de collecte</td>
+</tr>
+<tr class="even">
+<td>Direction des systèmes d'information (DSI)</td>
+<td>28 personnes</td>
+</tr>
+<tr class="odd">
+<td>Dépenses du système d'information</td>
+<td>environ 7 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>un logiciel métier développé en 2009 par une entreprise de services du numérique (ESN), qui en assure toujours la maintenance : contrats, ordres de collecte, pesées, facturation au poids et au passage ;</li>
+<li>un progiciel de gestion intégré (PGI) pour la comptabilité et les achats ;</li>
+<li>un logiciel d'optimisation des tournées en mode SaaS ;</li>
+<li>une application embarquée sur les tablettes des camions : ordres de passage, photographies des conteneurs, signature ;</li>
+<li>les ponts-bascules connectés des six centres de tri ;</li>
+<li>le système de pilotage de la chaîne de tri automatisée du principal centre ;</li>
+<li>un portail des clients ;</li>
+<li>un outil de gestion de la relation client ;</li>
+<li>de nombreux tableurs.</li>
+</ul>
+<p><strong>Le plan « QUENTREVAL 2030 » (2025)</strong></p>
+<ol type="1">
+<li>Augmenter la part des déchets valorisés et vendre davantage de matières recyclées aux industriels.</li>
+<li>Optimiser les tournées et la productivité des centres de tri.</li>
+<li>Offrir aux clients une traçabilité complète de leurs déchets, de la collecte à la valorisation.</li>
+<li>Sécuriser l'exploitation et réduire l'empreinte environnementale de l'entreprise, y compris celle de son numérique.</li>
+</ol>
+<p><strong>Le reporting demandé par le fonds</strong></p>
+<p>Ombrevelle Capital demande chaque année à QUENTREVAL un reporting environnemental, social et de gouvernance (ESG).</p>
+<hr />
+<h2 id="dossier-1--aligner-organiser-et-faire-évoluer-le-système-dinformation-14-points">DOSSIER 1 – ALIGNER, ORGANISER ET FAIRE ÉVOLUER LE SYSTÈME D'INFORMATION (14 points)</h2>
+<h3 id="annexe-12--le-plan-de-création-de-valeur-et-le-système-dinformation-extraits-du-plan-présenté-par-ombrevelle-capital-en-2025-et-commentaires-de-m-romain-castermont-avril-2028">ANNEXE 1.2 – Le plan de création de valeur et le système d'information (extraits du plan présenté par Ombrevelle Capital en 2025 et commentaires de M. Romain CASTERMONT, avril 2028)</h3>
+<p><strong>A. Les quatre leviers du plan de création de valeur</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Levier</th>
+<th>Ce que prévoit le plan</th>
+<th>Ce que le plan dit du système d'information</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Vendre davantage de matières recyclées</td>
+<td>porter la part des déchets valorisés de 55 % en 2025 à 70 % en 2030 (58 % en 2027) ; signer des contrats pluriannuels avec des industriels acheteurs de matières</td>
+<td>rien</td>
+</tr>
+<tr class="even">
+<td>2. Améliorer la productivité des tournées</td>
+<td>réduire de 10 % d'ici 2030 les kilomètres parcourus par tonne collectée</td>
+<td>« le logiciel d'optimisation des tournées est déjà en place »</td>
+</tr>
+<tr class="odd">
+<td>3. Lancer une offre de traçabilité « premium », facturée aux grands clients</td>
+<td>un rapport mensuel par site du client : tonnages collectés par matière, part valorisée, destination des matières ; offre lancée en janvier 2028</td>
+<td>« les données existent déjà dans les logiciels »</td>
+</tr>
+<tr class="even">
+<td>4. Réduire les coûts du système d'information</td>
+<td>ramener les dépenses du système d'information d'environ 7 M€ en 2027 à 6 M€ en 2030</td>
+<td>« le système d'information est un poste de frais généraux, à réduire comme les autres »</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Commentaires de M. Romain CASTERMONT</strong></p>
+<ul>
+<li>« Dans ce plan, le système d'information n'apparaît que comme un coût. Personne ne s'est demandé ce qu'il devait rendre possible. »</li>
+<li>« Les projets numériques du plan ont été décidés à partir des besoins exprimés par les directions métiers, sans examen de ce que notre système d'information sait faire. »</li>
+<li>« La traçabilité premium suppose de relier, pour chaque client, les passages des camions, les pesées et les tonnages triés par matière. Notre logiciel métier, développé en 2009, ne le fait pas, et chaque évolution demande plusieurs mois à l'ESN qui le maintient. »</li>
+<li>« J'ai appris le lancement de l'offre de traçabilité premium en janvier 2028 par un client, qui m'appelait pour obtenir son premier rapport. »</li>
+<li>« Les capteurs de remplissage équipent 30 % des conteneurs, mais leurs mesures restent sur la plateforme de leur fabricant : ni les tournées ni les commerciaux ne s'en servent. Le plan n'en parle pas, alors qu'elles permettraient de collecter un conteneur quand il est plein et de proposer de nouveaux services aux clients. »</li>
+<li>« En 2027, environ 70 % du temps des équipes de la DSI est allé à la maintenance de l'existant. »</li>
+</ul>
+<p>Aucun calcul de rentabilité, aucune valorisation et aucune analyse stratégique générale du secteur ne sont attendus.</p>
+<h3 id="annexe-13---personne-ne-nous-écoute--verbatims-recueillis-par-le-cabinet-et-constats-avril-2028">ANNEXE 1.3 – « Personne ne nous écoute » (verbatims recueillis par le cabinet et constats, avril 2028)</h3>
+<p><strong>A. Verbatims</strong></p>
+<ul>
+<li><strong>Mme Agnès MALVERTIN, présidente</strong> : « Quand je demande quelque chose à la DSI, on me répond en termes techniques et en mois. J'ai besoin de savoir ce qui est possible, quand et à quel prix. »</li>
+<li><strong>Mme Clémence ROSTERVAL, associée opérationnelle d'Ombrevelle Capital</strong> : « Le plan prévoit 1 M€ d'économies sur le système d'information d'ici 2030. À chaque comité de suivi, je veux voir des résultats. Un projet de deux ans ne m'intéresse que s'il rapporte vite. »</li>
+<li><strong>M. Thierry BALANDRAC, directeur de l'exploitation</strong> : « La DSI est trop lente. Dix agences n'ont pas attendu : en 2026, six ont acheté un outil de planification des bennes en mode SaaS et quatre en ont acheté un autre, sur leur budget. Ces outils marchent, même s'ils ne communiquent pas avec le logiciel métier. »</li>
+<li><strong>Mme Nadia KERVALOT, directrice commerciale</strong> : « Nous avons vendu la traçabilité premium à 40 grands clients, qui attendent un rapport mensuel par site. Mes assistantes le construisent à la main. La DSI dit que ce n'est pas dans ses priorités : mais qui fixe ses priorités ? »</li>
+<li><strong>M. Didier GASPELLE, responsable des centres de tri</strong> : « Nos demandes passent toujours après celles du commerce et de l'exploitation, et personne ne nous explique pourquoi. »</li>
+<li><strong>M. Romain CASTERMONT, directeur des systèmes d'information</strong> : « Je découvre les demandes au comité de suivi, quand le fonds demande où en est un projet dont je n'ai jamais entendu parler. Les demandes m'arrivent par courriel ou dans un couloir : 120 attendent, toutes « urgentes ». Personne ne m'a demandé mon avis avant de vendre la traçabilité premium. »</li>
+</ul>
+<p><strong>B. Constats du cabinet</strong></p>
+<ul>
+<li>M. CASTERMONT est rattaché à la directrice financière, Mme Laure ESTARDIN ; il ne siège pas au comité de direction. Il est invité au comité de suivi trimestriel pour le seul point consacré au budget du système d'information.</li>
+<li>Aucune instance ne réunit la DSI et les directions métiers pour arbitrer entre les demandes ; aucune direction n'a d'interlocuteur désigné à la DSI, et la DSI n'a d'interlocuteur désigné dans aucune direction.</li>
+<li>Les achats de logiciels par les agences ne sont soumis à aucun avis de la DSI.</li>
+</ul>
+<p>La gestion des compétences n'est pas à traiter et aucun droit des sociétés n'est attendu.</p>
+<h3 id="annexe-14--de-la-commande-à-la-facture-description-du-système-dinformation-par-la-dsi-avril-2028">ANNEXE 1.4 – De la commande à la facture (description du système d'information par la DSI, avril 2028)</h3>
+<ol type="1">
+<li><strong>La demande du client</strong> : les demandes de collecte arrivent à l'agence par le portail des clients (environ 20 %), par téléphone (50 %) ou par courriel (30 %) ; les demandes déposées sur le portail parviennent elles aussi à l'agence par courriel. Les assistantes d'agence saisissent toutes les demandes dans le logiciel métier, qui crée l'ordre de collecte. Les contrats négociés par les commerciaux dans l'outil de gestion de la relation client sont ressaisis dans le logiciel métier.</li>
+<li><strong>La planification</strong> : chaque soir, le logiciel métier exporte dans un fichier les ordres de collecte du lendemain, que la DSI charge dans le logiciel d'optimisation des tournées, en mode SaaS, qui calcule les tournées. Dans dix agences, les bennes des chantiers sont planifiées dans l'un des deux outils achetés par les agences en 2026 (annexe 1.3) ; ces ordres sont ensuite ressaisis dans le logiciel métier pour être facturés.</li>
+<li><strong>La collecte</strong> : le logiciel d'optimisation envoie les tournées aux tablettes des camions. L'application embarquée affiche les ordres de passage ; le chauffeur photographie le conteneur et fait signer le client. Les passages réalisés, avec les photographies et les signatures, reviennent au logiciel d'optimisation, puis, chaque nuit, au logiciel métier.</li>
+<li><strong>Les capteurs</strong> : les capteurs de remplissage (environ 13 500 conteneurs) transmettent leurs mesures à la plateforme de leur fabricant, que quelques agences consultent à la demande ; aucune mesure ne rejoint le logiciel métier ni le logiciel d'optimisation.</li>
+<li><strong>La pesée</strong> : à l'entrée du centre de tri, le camion est pesé sur le pont-bascule connecté, qui envoie la pesée (camion, date, heure, poids) au logiciel métier. Un camion contient les déchets de plusieurs clients : la pesée n'est rattachée à aucun client.</li>
+<li><strong>Le tri</strong> : le système de pilotage de la chaîne de tri automatisée enregistre les tonnages triés par matière ; les cinq autres centres les notent dans des tableurs. Aucun de ces tonnages ne rejoint le logiciel métier.</li>
+<li><strong>Le rapprochement</strong> : chaque mois, le service de facturation rapproche dans un tableur les pesées et les passages pour répartir les tonnages entre les clients facturés au poids ; quatre personnes y consacrent environ dix jours.</li>
+<li><strong>La facturation</strong> : le logiciel métier calcule les factures, au poids et au passage, et les envoie aux clients par courrier ou par courriel.</li>
+<li><strong>La comptabilité</strong> : une fois par mois, le logiciel métier produit un fichier des écritures de facturation, que le service comptable contrôle puis charge dans le PGI.</li>
+<li><strong>Les rapports de traçabilité</strong> : les rapports mensuels des 40 grands clients de l'offre premium sont construits à la main, dans des tableurs, à partir d'exports du logiciel métier, des tableurs des centres de tri et du système de pilotage de la chaîne de tri.</li>
+</ol>
+<p>Aucune solution du marché n'est à proposer et aucun détail technique des échanges n'est attendu.</p>
+<h3 id="annexe-15--la-maintenance-du-logiciel-métier-extraits-du-contrat-avec-corvezan-informatique-et-notes-de-la-dsi-avril-2028">ANNEXE 1.5 – La maintenance du logiciel métier (extraits du contrat avec CORVEZAN Informatique et notes de la DSI, avril 2028)</h3>
+<p><strong>A. Extraits du contrat de maintenance</strong></p>
+<p>CORVEZAN Informatique est l'ESN qui a développé le logiciel métier en 2009 et qui en assure la maintenance.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Article</th>
+<th>Extrait</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Article 1 – Objet</td>
+<td>« CORVEZAN Informatique assure la maintenance corrective et évolutive du logiciel métier de QUENTREVAL. »</td>
+</tr>
+<tr class="even">
+<td>Article 3 – Durée</td>
+<td>« Le contrat est conclu pour un an à compter du 1er janvier 2012. Il est reconduit tacitement d'année en année, sauf dénonciation par l'une des parties six mois avant son échéance. »</td>
+</tr>
+<tr class="odd">
+<td>Article 4 – Prix</td>
+<td>« Les interventions sont facturées au temps passé, au tarif journalier en vigueur. »</td>
+</tr>
+<tr class="even">
+<td>Article 5 – Délais</td>
+<td>« CORVEZAN Informatique intervient dans les meilleurs délais. »</td>
+</tr>
+<tr class="odd">
+<td>Article 6 – Évolutions</td>
+<td>« Chaque évolution fait l'objet d'un devis accepté par QUENTREVAL. »</td>
+</tr>
+</tbody>
+</table>
+<p>Le contrat ne contient aucune clause sur le code source, la documentation, les niveaux de service, le suivi de la prestation ni la fin du contrat. Son échéance actuelle est le 31 décembre 2028.</p>
+<p><strong>B. Notes de la DSI</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée 2027</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Montant facturé par CORVEZAN Informatique</td>
+<td>900 000 €</td>
+</tr>
+<tr class="even">
+<td>Jours facturés</td>
+<td>1 200, dont 700 de corrections et 500 d'évolutions</td>
+</tr>
+<tr class="odd">
+<td>Délai moyen de correction d'une anomalie bloquante</td>
+<td>9 jours ouvrés</td>
+</tr>
+<tr class="even">
+<td>Part de QUENTREVAL dans le chiffre d'affaires de CORVEZAN Informatique</td>
+<td>environ un quart</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Une seule personne de CORVEZAN Informatique connaît l'ensemble du code du logiciel ; les autres intervenants s'appuient sur elle pour toute correction complexe. Elle doit partir à la retraite en 2030.</li>
+<li>Le code source et la documentation sont conservés par CORVEZAN Informatique ; QUENTREVAL n'en détient aucune copie.</li>
+<li>Aucun indicateur et aucun comité ne suivent la prestation ; les factures sont contrôlées une à une.</li>
+<li>Le fonds demande de réduire de 20 % le coût de la maintenance, soit environ 180 000 € par an.</li>
+<li>M. CASTERMONT : « Avant d'envisager le remplacement du logiciel métier, qui ne sera pas décidé avant 2029, je veux renégocier ce contrat. Si la négociation échoue, nous devons pouvoir le dénoncer avant la fin du mois de juin. »</li>
+</ul>
+<p>Aucune analyse juridique au-delà du principe n'est attendue et aucune procédure de choix d'un prestataire n'est à organiser.</p>
+<h3 id="annexe-16--le-projet-nomade-fiche-de-lancement-avril-2028">ANNEXE 1.6 – Le projet NOMADE (fiche de lancement, avril 2028)</h3>
+<p><strong>A. La fiche de lancement</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Rubrique</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Objet</td>
+<td>remplacer l'application embarquée des 380 camions par une nouvelle application, installée sur 400 tablettes neuves, dont 20 de secours</td>
+</tr>
+<tr class="even">
+<td>Pourquoi maintenant</td>
+<td>l'application actuelle, mise en service en 2016, ne reçoit plus de mises à jour de sécurité depuis 2027 ; ses tablettes ne sont plus fabriquées</td>
+</tr>
+<tr class="odd">
+<td>Sponsor</td>
+<td>M. Thierry BALANDRAC, directeur de l'exploitation</td>
+</tr>
+<tr class="even">
+<td>Chef de projet</td>
+<td>une cheffe de projet de la DSI</td>
+</tr>
+<tr class="odd">
+<td>Éditeur retenu</td>
+<td>PIXALBE, éditeur créé en 2023, 15 salariés ; QUENTREVAL serait de loin son plus gros client</td>
+</tr>
+<tr class="even">
+<td>Intégrations</td>
+<td>avec le logiciel d'optimisation des tournées (tournées, passages réalisés) et avec le logiciel métier (ordres de collecte, photographies, signatures) ; l'interface avec le logiciel métier sera développée par CORVEZAN Informatique (annexe 1.5)</td>
+</tr>
+<tr class="odd">
+<td>Calendrier</td>
+<td>contrat avec PIXALBE en juin 2028 ; déploiement dans les 22 agences de mars à juin 2029, avant l'été</td>
+</tr>
+<tr class="even">
+<td>Terrain</td>
+<td>environ 15 % des points de collecte sont situés dans des zones sans couverture du réseau mobile (sous-sols, zones industrielles isolées) ; l'application actuelle y perd parfois les passages saisis</td>
+</tr>
+<tr class="odd">
+<td>Utilisateurs</td>
+<td>les chauffeurs et équipiers n'ont pas été consultés ; deux chefs d'équipe ont assisté à une démonstration ; environ un tiers des chauffeurs est peu à l'aise avec l'écrit (annexe 1.7)</td>
+</tr>
+<tr class="even">
+<td>Données traitées</td>
+<td>positions des camions, photographies des conteneurs, signatures des clients, identité des chauffeurs</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. L'échelle d'évaluation des risques de la DSI</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Niveau</th>
+<th>Probabilité</th>
+<th>Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>faible : peu probable avant la fin du projet</td>
+<td>faible : gêne limitée, sans effet sur les clients</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>moyenne : possible</td>
+<td>moyen : retard du déploiement ou service dégradé dans quelques agences</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>forte : probable</td>
+<td>fort : collectes ou facturation perturbées dans de nombreuses agences, ou données exposées</td>
+</tr>
+</tbody>
+</table>
+<p>Criticité d'un risque (lecture de la matrice, sans calcul) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Impact \ Probabilité</th>
+<th>1 – faible</th>
+<th>2 – moyenne</th>
+<th>3 – forte</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3 – fort</td>
+<td>moyenne</td>
+<td>élevée</td>
+<td>élevée</td>
+</tr>
+<tr class="even">
+<td>2 – moyen</td>
+<td>faible</td>
+<td>moyenne</td>
+<td>élevée</td>
+</tr>
+<tr class="odd">
+<td>1 – faible</td>
+<td>faible</td>
+<td>faible</td>
+<td>moyenne</td>
+</tr>
+</tbody>
+</table>
+<p>Aucun chiffrage du projet n'est attendu, aucune méthode de projet n'est à choisir et aucun test technique de sécurité n'est à décrire.</p>
+<h3 id="annexe-17--les-savoir-faire-du-terrain-témoignages-recueillis-dans-les-agences-et-les-centres-de-tri-et-constat-de-mme-hélène-vardousse-responsable-qualité-sécurité-environnement-avril-2028">ANNEXE 1.7 – Les savoir-faire du terrain (témoignages recueillis dans les agences et les centres de tri, et constat de Mme Hélène VARDOUSSE, responsable qualité-sécurité-environnement, avril 2028)</h3>
+<p><strong>A. Témoignages</strong></p>
+<ul>
+<li><strong>M. Kévin LOMBRAIL, chef d'équipe dans une agence</strong> : « Les accès difficiles, le code du portail, le quai trop étroit, l'heure à éviter, on se les passe de bouche à oreille. Quand un remplaçant part seul, il revient avec des passages manqués. Alors j'ai filmé avec mon téléphone 25 vidéos d'une minute, une par accès difficile. Elles circulent sur le groupe de messagerie de l'agence et tout le monde les regarde. »</li>
+<li><strong>Un chauffeur</strong> : « Les consignes de tri de chaque client, je les connais par cœur : celui-ci ne veut pas de carton dans la benne à bois, celui-là sort ses bacs le jeudi. L'intranet, je ne l'ai jamais ouvert : il faut un ordinateur, un identifiant, et lire des pages. »</li>
+<li><strong>Une trieuse du principal centre de tri</strong> : « Le geste pour repérer un plastique qui va bloquer la chaîne, ça ne s'écrit pas : on l'apprend à côté d'une ancienne. »</li>
+</ul>
+<p><strong>B. Constat de Mme Hélène VARDOUSSE</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Intranet documentaire créé par le siège en 2026</td>
+<td>350 documents (procédures, fiches clients), rédigés au siège</td>
+</tr>
+<tr class="even">
+<td>Accès à l'intranet</td>
+<td>depuis les ordinateurs des agences, avec un identifiant personnel</td>
+</tr>
+<tr class="odd">
+<td>Chauffeurs et équipiers connectés au moins une fois en 2027</td>
+<td>4 %</td>
+</tr>
+<tr class="even">
+<td>Départs à la retraite de chauffeurs, d'équipiers et de trieurs prévus d'ici 2030</td>
+<td>environ 120</td>
+</tr>
+<tr class="odd">
+<td>Chauffeurs peu à l'aise avec l'écrit</td>
+<td>environ un tiers</td>
+</tr>
+<tr class="even">
+<td>Part des passages manqués de 2027 imputables à des chauffeurs remplaçants</td>
+<td>environ 60 %</td>
+</tr>
+</tbody>
+</table>
+<p>« Personne n'a demandé aux chauffeurs ce dont ils avaient besoin. Les vidéos de M. LOMBRAIL sont précieuses, mais elles restent sur des téléphones personnels et montrent parfois des visages et des plaques d'immatriculation. »</p>
+<p>Aucune règle de sécurité des machines n'est à exposer, aucun droit du travail n'est attendu, la gestion des compétences n'est pas à traiter et aucun choix de produit n'est attendu.</p>
+<h3 id="annexe-18--repères-au-31122026">ANNEXE 1.8 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom et statut</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alignement stratégique ; modèle SAM</td>
+<td>modèle théorique de Henderson et Venkatraman (1993)</td>
+<td>l'alignement est la mise en cohérence permanente de la stratégie du système d'information avec celle de l'organisation ; le modèle croise un axe externe / interne et un axe métier / technologies de l'information, soit quatre domaines ; il décrit des perspectives d'alignement : exécution de la stratégie, transformation technologique, potentiel concurrentiel, niveau de service</td>
+</tr>
+<tr class="even">
+<td>Relations entre la DSI, la direction générale et les métiers</td>
+<td>notions de cours ; COBIT 2019, référentiel de gouvernance et de management de l'informatique publié par l'ISACA, en vigueur</td>
+<td>DSI « fournisseur » ou « partenaire » des métiers ; instances (comité stratégique du SI, comité d'arbitrage du portefeuille), rôles (interlocuteurs désignés des métiers), règles d'arbitrage ; la gouvernance évalue, oriente et surveille, le management exécute</td>
+</tr>
+<tr class="odd">
+<td>Cartographie du système d'information</td>
+<td>notion de cours</td>
+<td>vue fonctionnelle (fonctions regroupées en blocs, indépendamment des logiciels), vue applicative (applications et flux : nature, sens, fréquence, mode), vue technique ; ressaisies, doublons et ruptures</td>
+</tr>
+<tr class="even">
+<td>Contrat de maintenance applicative</td>
+<td>notions de cours (principes) ; ITIL, référentiel de gestion des services informatiques</td>
+<td>maintenance corrective et évolutive ; facturation au temps passé, au forfait ou par unités d'œuvre ; niveaux de service (SLA) mesurables et pénalités ; mise à disposition du code source et de la documentation ; réversibilité ; comités de suivi ; une négociation se prépare par des objectifs hiérarchisés, des marges et des contreparties</td>
+</tr>
+<tr class="odd">
+<td>Risques d'un projet</td>
+<td>notion de cours</td>
+<td>identifier, évaluer (probabilité et impact sur l'échelle donnée), traiter (éviter, réduire, transférer, accepter) et suivre chaque risque, avec un responsable ; risques de maintenance, d'évolutivité et de sécurité</td>
+</tr>
+<tr class="even">
+<td>Appropriation d'un dispositif de connaissances</td>
+<td>notions de cours ; modèle SECI de Nonaka et Takeuchi (1995) ; ADKAR (Prosci)</td>
+<td>la gestion des connaissances ne se réduit pas à un outil documentaire ; savoirs tacites et explicites ; leviers : sens, participation, intégration au travail quotidien, relais de proximité, reconnaissance ; ADKAR : conscience, désir, connaissance, capacité, renforcement</td>
+</tr>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des contacts des clients, des chauffeurs et équipiers (identité, positions des camions, images) et des salariés sont protégées ; elles ne sont utilisées que pour des finalités déterminées</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>À mi-parcours du plan « QUENTREVAL 2030 », le système d'information reste vu comme un coût : un plan de création de valeur qui ne dit pas ce qu'il doit rendre possible, une DSI que les métiers contournent, une chaîne de la commande à la facture faite de ressaisies et de tableurs, un contrat de maintenance qui rend QUENTREVAL dépendante d'une seule personne, un projet embarqué lancé vite et des savoir-faire du terrain qui ne circulent que de bouche à oreille. Mme MALVERTIN et le fonds vous demandent d'aligner, d'organiser et de faire évoluer le système d'information. Vous mobiliserez pour cela les annexes 1.1 à 1.8 ainsi que vos connaissances professionnelles.</p>
+<p><strong>1.1 – Le plan de création de valeur au regard de l'alignement stratégique (3 points)</strong></p>
+<p>Présentez le modèle d'alignement stratégique (SAM) de Henderson et Venkatraman et ses perspectives d'alignement. À partir de l'annexe 1.2, identifiez la perspective d'alignement implicite du plan de création de valeur, relevez deux désalignements entre la stratégie de QUENTREVAL et son système d'information, en les situant entre les domaines du modèle, puis recommandez une perspective d'alignement en la justifiant. Aucune analyse stratégique générale du secteur et aucun calcul de rentabilité ne sont attendus.</p>
+<p><strong>1.2 – Les relations entre la DSI, la présidence, le fonds et les directions métiers (3 points)</strong></p>
+<p>Après avoir présenté les positionnements possibles de la DSI à l'égard de la direction générale et des métiers, analysez, à partir de l'annexe 1.3, trois sources de tension entre la DSI, la présidence, le fonds et les directions métiers. Proposez ensuite trois dispositifs de relation (instance, rôle ou règle d'arbitrage), en précisant pour chacun la tension qu'il traite. La gestion des compétences n'est pas à traiter et aucun droit des sociétés n'est attendu.</p>
+<p><strong>1.3 – La cartographie du système d'information de la demande du client à la facture (2,5 points)</strong></p>
+<p>Établissez, à partir de l'annexe 1.4, la cartographie fonctionnelle (blocs fonctionnels) puis la cartographie applicative (applications et flux principaux) du système d'information de QUENTREVAL, de la demande du client à la facture. Relevez ensuite trois faiblesses que cette cartographie révèle. Le format est libre ; aucune solution du marché et aucun détail technique des échanges ne sont attendus.</p>
+<p><strong>1.4 – La renégociation du contrat de maintenance applicative (1,5 point)</strong></p>
+<p>Préparez, à partir de l'annexe 1.5, la renégociation du contrat avec CORVEZAN Informatique : trois objectifs de QUENTREVAL, classés par priorité, deux contreparties envisageables pour l'ESN et deux mesures qui sécurisent la relation, l'une sur le plan opérationnel, l'autre sur le plan juridique. Aucune analyse juridique au-delà du principe n'est attendue et aucune procédure de choix d'un prestataire n'est à organiser.</p>
+<p><strong>1.5 – Les risques du projet NOMADE (2 points)</strong></p>
+<p>Après avoir rappelé les étapes de la gestion des risques d'un projet, identifiez, à partir de l'annexe 1.6, quatre risques du projet NOMADE, dont au moins un risque de maintenance, un risque d'évolutivité et un risque de sécurité. Évaluez chacun avec l'échelle fournie, puis proposez pour chacun une mesure de traitement et son responsable. Aucun chiffrage du projet n'est attendu et aucune méthode de projet n'est à choisir.</p>
+<p><strong>1.6 – L'appropriation d'un dispositif de partage des savoir-faire du terrain (2 points)</strong></p>
+<p>Après avoir précisé ce qu'est l'appropriation d'un dispositif de gestion des connaissances, expliquez, à partir de l'annexe 1.7, pourquoi l'intranet documentaire n'a pas été adopté par les chauffeurs et les équipiers. Proposez ensuite quatre leviers d'appropriation d'un dispositif de partage des savoir-faire du terrain adaptés à des personnels peu à l'aise avec l'écrit, ainsi qu'un indicateur d'appropriation précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucune règle de sécurité des machines n'est à exposer et aucun choix de produit n'est attendu.</p>
+<hr />
+<h2 id="dossier-2--échanger-analyser-et-gouverner-les-données-et-piloter-le-système-dinformation-12-points">DOSSIER 2 – ÉCHANGER, ANALYSER ET GOUVERNER LES DONNÉES ET PILOTER LE SYSTÈME D'INFORMATION (12 points)</h2>
+<h3 id="annexe-21--ce-que-demandent-nos-grands-clients-courriels-reçus-par-la-direction-commerciale-et-état-des-échanges-établi-par-la-dsi-avril-2028">ANNEXE 2.1 – Ce que demandent nos grands clients (courriels reçus par la direction commerciale et état des échanges établi par la DSI, avril 2028)</h3>
+<p><strong>A. Deux courriels</strong></p>
+<ul>
+<li><strong>De la directrice de l'environnement de CORBELLANE, enseigne de 300 supermarchés, cliente de QUENTREVAL dans les 22 agences</strong> : « Nos actionnaires et nos clients nous interrogent sur nos déchets, magasin par magasin. Nous voulons recevoir <strong>chaque jour</strong>, directement dans notre propre outil de pilotage environnemental, les pesées de la veille et le taux de valorisation de chacun de nos 300 magasins, par matière. Aujourd'hui, nous recevons chaque mois 300 rapports en PDF que deux personnes de notre siège recopient à la main ; les noms des matières et les unités changent d'une agence à l'autre. Nos fournisseurs d'énergie et d'eau nous transmettent déjà leurs données automatiquement. »</li>
+<li><strong>Du directeur des achats de SOLMARDEN Plastiques, fabricant d'emballages, acheteur de balles de plastique et de carton triés</strong> : « Pour planifier notre production, nous avons besoin de connaître <strong>à tout moment</strong>, depuis notre système d'achats, les quantités de balles disponibles dans vos six centres de tri, par matière, avec leur qualité et leur date de disponibilité. Aujourd'hui, nous téléphonons à vos centres, et le tableur que vous nous envoyez le lundi est périmé dès le mardi. Si nous ne pouvons pas réserver vite, nous achèterons ailleurs. »</li>
+</ul>
+<p>Les bennes et les compacteurs des magasins de CORBELLANE sont collectés un par un et pesés à chaque passage : chaque pesée se rapporte à un seul magasin.</p>
+<p><strong>B. Les échanges actuels avec les clients</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Échange</th>
+<th>Comment</th>
+<th>Constat de la DSI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rapports de collecte et de valorisation</td>
+<td>rapports en PDF construits à la main chaque mois par les assistantes commerciales, à partir d'exports du logiciel métier et des tableurs des centres de tri</td>
+<td>environ 300 heures par mois ; rapport disponible trois semaines après la fin du mois</td>
+</tr>
+<tr class="even">
+<td>Fichiers de pesées</td>
+<td>fichiers tableur envoyés par courriel aux clients qui les demandent</td>
+<td>colonnes, libellés des matières (« cartons », « carton-papier », « emballages carton ») et unités (kilogrammes ou tonnes) différents selon les agences</td>
+</tr>
+<tr class="odd">
+<td>Portail des clients</td>
+<td>consultation des passages et des factures</td>
+<td>aucun téléchargement de données structurées</td>
+</tr>
+<tr class="even">
+<td>Stocks de balles des centres de tri</td>
+<td>un tableur par centre, mis à jour chaque lundi ; seul le principal centre enregistre ses balles dans le système de pilotage de la chaîne de tri</td>
+<td>aucun accès des clients industriels</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Huit autres grands clients et deux autres industriels ont fait des demandes semblables en 2027.</li>
+<li>Le logiciel métier n'offre aucune interface d'accès à ses données : elles en sortent par des exports chaque nuit.</li>
+</ul>
+<p>Aucun détail technique des échanges, aucun schéma de données et aucun nom de logiciel ne sont attendus.</p>
+<h3 id="annexe-22--le-référentiel-des-points-de-collecte-et-des-conteneurs-extrait-du-logiciel-métier-et-constats-de-la-dsi-avril-2028">ANNEXE 2.2 – Le référentiel des points de collecte et des conteneurs (extrait du logiciel métier et constats de la DSI, avril 2028)</h3>
+<p><strong>A. Extrait du référentiel (dix lignes, trois agences)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Code du point</th>
+<th>Agence</th>
+<th>Client</th>
+<th>Adresse du point</th>
+<th>Conteneur</th>
+<th>Type de conteneur (saisie libre)</th>
+<th>Capteur</th>
+<th>Statut du conteneur</th>
+<th>Dernière mise à jour</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>03-001245</td>
+<td>03</td>
+<td>CORBELLANE, magasin 112</td>
+<td>14 rue des Tanneurs</td>
+<td>C-03-88412</td>
+<td>compacteur 20 m3</td>
+<td>oui</td>
+<td>en service</td>
+<td>12/01/2028</td>
+</tr>
+<tr class="even">
+<td>03-001246</td>
+<td>03</td>
+<td>CORBELLANE, magasin 112</td>
+<td>14, r. des Tanneurs</td>
+<td>C-03-88413</td>
+<td>Benne 30m3</td>
+<td>non</td>
+<td>en service</td>
+<td>(vide)</td>
+</tr>
+<tr class="odd">
+<td>03-002310</td>
+<td>03</td>
+<td>client 40213 (restaurant)</td>
+<td>zone d'activités</td>
+<td>C-03-90127</td>
+<td>bac 770 L</td>
+<td>non</td>
+<td>en service</td>
+<td>05/09/2021</td>
+</tr>
+<tr class="even">
+<td>03-002311</td>
+<td>03</td>
+<td>client 40213 (restaurant)</td>
+<td>zone d'activités, cour arrière</td>
+<td>C-03-90128</td>
+<td>BAC 770</td>
+<td>non</td>
+<td>en service</td>
+<td>(vide)</td>
+</tr>
+<tr class="odd">
+<td>PT11-0457</td>
+<td>11</td>
+<td>client 51877 (usine)</td>
+<td>2 route de la Gare</td>
+<td>C-11-30551</td>
+<td>benne 30 m3</td>
+<td>oui</td>
+<td>retiré le 15/03/2027</td>
+<td>15/03/2027</td>
+</tr>
+<tr class="even">
+<td>PT11-0457</td>
+<td>11</td>
+<td>client 51877 (usine)</td>
+<td>2 route de la Gare</td>
+<td>C-11-30899</td>
+<td>bne 30</td>
+<td>non</td>
+<td>en service</td>
+<td>16/03/2027</td>
+</tr>
+<tr class="odd">
+<td>PT11-0912</td>
+<td>11</td>
+<td>client 52004 (chantier)</td>
+<td>(vide)</td>
+<td>C-11-31200</td>
+<td>Benne TP 15</td>
+<td>non</td>
+<td>en service</td>
+<td>02/02/2028</td>
+</tr>
+<tr class="even">
+<td>17/0088</td>
+<td>17</td>
+<td>client 60321 (bureaux)</td>
+<td>8 allée des Tilleuls, bâtiment B</td>
+<td>C-17-12004</td>
+<td>bac 660 l</td>
+<td>non</td>
+<td>en service</td>
+<td>(vide)</td>
+</tr>
+<tr class="odd">
+<td>17/0088-A</td>
+<td>17</td>
+<td>client 60321 (bureaux)</td>
+<td>8 allée des Tilleuls, quai</td>
+<td>C-17-12005</td>
+<td>bac 660 l</td>
+<td>non</td>
+<td>en service</td>
+<td>11/11/2027</td>
+</tr>
+<tr class="even">
+<td>17/0091</td>
+<td>17</td>
+<td>client 60458 (supermarché)</td>
+<td>21 avenue du Lac</td>
+<td>C-17-12100</td>
+<td>compacteur</td>
+<td>oui</td>
+<td>en service</td>
+<td>03/04/2028</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Constats de la DSI (contrôle de 2 000 points de collecte tirés au hasard, mars 2028)</strong></p>
+<ul>
+<li>12 % des adresses sont incomplètes (vides, sans numéro ou réduites à « zone d'activités ») : le logiciel d'optimisation des tournées place mal ces points, et les chauffeurs remplaçants ne les trouvent pas.</li>
+<li>5 % des points de collecte sont saisis deux fois, avec deux codes différents.</li>
+<li>35 libellés différents désignent les 9 types de conteneurs réellement utilisés ; le volume n'est pas toujours indiqué.</li>
+<li>Environ 400 capteurs sont encore rattachés à des conteneurs retirés : leurs mesures ne correspondent à aucun conteneur en service.</li>
+<li>La date de dernière mise à jour est vide pour 30 % des lignes.</li>
+<li>Chaque agence a son propre format de code : « 03-001245 », « PT11-0457 », « 17/0088 ».</li>
+<li>Aucune définition partagée du « point de collecte » : pour certaines agences, c'est l'adresse du client ; pour d'autres, chaque emplacement de conteneurs sur un même site (cour, quai, bâtiment).</li>
+<li>Les points de collecte et les conteneurs sont créés et modifiés par les assistantes de chacune des 22 agences ; personne n'en est responsable au niveau de l'entreprise.</li>
+</ul>
+<p>Aucune requête, aucun calcul et aucun modèle de données ne sont attendus.</p>
+<h3 id="annexe-23--optimiser-les-tournées-note-de-m-thierry-balandrac-directeur-de-lexploitation-et-données-2025-2027-avril-2028">ANNEXE 2.3 – Optimiser les tournées (note de M. Thierry BALANDRAC, directeur de l'exploitation, et données 2025-2027, avril 2028)</h3>
+<p><strong>A. Taux de remplissage moyen des conteneurs au moment de la collecte</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Famille de déchets</th>
+<th>2025</th>
+<th>2026</th>
+<th>2027</th>
+<th>Part des passages « à vide » en 2027</th>
+<th>Passages en 2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cartons et papiers</td>
+<td>64 %</td>
+<td>61 %</td>
+<td>57 %</td>
+<td>20 %</td>
+<td>environ 300 000</td>
+</tr>
+<tr class="even">
+<td>Plastiques</td>
+<td>58 %</td>
+<td>55 %</td>
+<td>51 %</td>
+<td>24 %</td>
+<td>environ 150 000</td>
+</tr>
+<tr class="odd">
+<td>Bois</td>
+<td>70 %</td>
+<td>71 %</td>
+<td>70 %</td>
+<td>8 %</td>
+<td>environ 100 000</td>
+</tr>
+<tr class="even">
+<td>Métaux</td>
+<td>68 %</td>
+<td>67 %</td>
+<td>68 %</td>
+<td>9 %</td>
+<td>environ 50 000</td>
+</tr>
+<tr class="odd">
+<td>Déchets non dangereux en mélange</td>
+<td>79 %</td>
+<td>80 %</td>
+<td>80 %</td>
+<td>4 %</td>
+<td>environ 300 000</td>
+</tr>
+<tr class="even">
+<td>Biodéchets</td>
+<td>84 %</td>
+<td>85 %</td>
+<td>86 %</td>
+<td>2 %</td>
+<td>environ 200 000</td>
+</tr>
+<tr class="odd">
+<td><strong>Ensemble</strong></td>
+<td><strong>72 %</strong></td>
+<td><strong>71 %</strong></td>
+<td><strong>69 %</strong></td>
+<td><strong>11 %, soit environ 120 000 passages</strong></td>
+<td><strong>environ 1,1 million</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Un passage est dit « à vide » quand le conteneur est rempli au quart ou moins au moment de la collecte. Près de 100 000 des quelque 120 000 passages « à vide » de 2027 concernent les cartons, les papiers et les plastiques.</li>
+<li>Le taux de remplissage est mesuré par le capteur pour les conteneurs qui en sont équipés (environ 13 500) ; pour les autres, il est déclaré par le chauffeur sur la tablette (vide, un quart, moitié, trois quarts, plein).</li>
+<li>Les conteneurs équipés de capteurs ont le même taux de remplissage moyen que les autres : leurs mesures, conservées sur la plateforme du fabricant des capteurs, ne servent pas à planifier les passages.</li>
+</ul>
+<p><strong>B. Les données disponibles</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Données</th>
+<th>Où elles se trouvent</th>
+<th>Depuis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mesures des capteurs (remplissage, toutes les heures)</td>
+<td>plateforme du fabricant des capteurs ; export possible chaque jour</td>
+<td>2024, au fur et à mesure de l'équipement</td>
+</tr>
+<tr class="even">
+<td>Historique des tournées (trajets, horaires, passages réalisés, remplissage déclaré)</td>
+<td>logiciel d'optimisation des tournées</td>
+<td>2023</td>
+</tr>
+<tr class="odd">
+<td>Pesées</td>
+<td>logiciel métier</td>
+<td>2009</td>
+</tr>
+<tr class="even">
+<td>Contrats (type et volume des conteneurs, fréquence de passage prévue, activité du client)</td>
+<td>logiciel métier et référentiel des points de collecte</td>
+<td>2009</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Note de M. Thierry BALANDRAC</strong></p>
+<p>« J'ai trois demandes.</p>
+<ol type="1">
+<li><strong>Comprendre ce qui s'est passé</strong> : le remplissage baisse depuis 2025 pour les cartons, les papiers et les plastiques. Dans quelles agences, pour quels clients, à quels moments de l'année ? Je pense que la baisse vient des quelque 1 500 contrats signés avec des bureaux depuis 2025, avec deux passages par semaine fixés par les commerciaux, mais personne ne l'a vérifié.</li>
+<li><strong>Repérer des profils de clients</strong> : je veux savoir quels groupes de clients ont des conteneurs trop grands ou des passages trop fréquents pour ce qu'ils produisent réellement, et lesquels débordent.</li>
+<li><strong>Anticiper les remplissages</strong> : je veux savoir la veille quels conteneurs seront pleins le lendemain, pour ne passer que là où il le faut.</li>
+</ol>
+<p>Attention : la plupart de nos contrats sont facturés au passage ; si nous passons moins souvent, il faudra revoir nos offres avec la direction commerciale. »</p>
+<p><strong>D. Les outils d'analyse aujourd'hui</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Outil</th>
+<th>Ce qu'il fait</th>
+<th>Constats</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tableurs à macros</td>
+<td>25 fichiers construits depuis 2018 par M. Julien TRESSAUD, contrôleur de gestion de l'exploitation, seul à les comprendre ; alimentés par des exports du logiciel métier et du logiciel d'optimisation</td>
+<td>quatre jours de travail par mois ; résultats envoyés aux agences trois semaines après la fin du mois ; aucune analyse produite pendant son absence de six semaines en 2027 ; mesures des capteurs non intégrées</td>
+</tr>
+<tr class="even">
+<td>Rapports standards du logiciel d'optimisation des tournées (SaaS)</td>
+<td>15 rapports prédéfinis : kilomètres, durées, passages par tournée et par agence</td>
+<td>jugés rigides : impossible de les modifier ou d'y croiser les pesées, les contrats ou les mesures des capteurs ; à jour chaque matin</td>
+</tr>
+<tr class="odd">
+<td>Outil décisionnel en libre-service (proposition de la DSI)</td>
+<td>connexion aux données du logiciel métier, du logiciel d'optimisation et de la plateforme des capteurs ; tableaux de bord et analyses construits par les utilisateurs</td>
+<td>abonnement d'environ 50 000 € par an pour 60 utilisateurs (direction de l'exploitation, responsables d'agence, contrôle de gestion) ; aucun utilisateur formé ; aucune définition commune des indicateurs (« taux de remplissage », « passage à vide »)</td>
+</tr>
+</tbody>
+</table>
+<p>Aucun calcul statistique, aucun modèle de prévision à construire et aucun nom de produit ne sont attendus.</p>
+<h3 id="annexe-24--que-deviennent-les-données-des-tournées--inventaire-de-la-dsi-avril-2028">ANNEXE 2.4 – Que deviennent les données des tournées ? (inventaire de la DSI, avril 2028)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Données</th>
+<th>Créées par</th>
+<th>Stockées</th>
+<th>Conservation aujourd'hui</th>
+<th>Utilisation constatée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Positions des camions, toutes les 30 secondes, avec le chauffeur de la tournée</td>
+<td>boîtier de géolocalisation de chaque camion</td>
+<td>logiciel d'optimisation des tournées (SaaS)</td>
+<td>sans limite depuis 2023 : plus de 100 millions de positions par an</td>
+<td>suivi en direct par les agences ; réponse aux réclamations des clients sur un passage, déposées dans les trois mois qui suivent ; au-delà, l'exploitation n'utilise que les kilomètres et les durées par tournée</td>
+</tr>
+<tr class="even">
+<td>Photographies des conteneurs</td>
+<td>application embarquée sur les tablettes</td>
+<td>serveurs du logiciel métier</td>
+<td>sans limite : environ 1,1 million par an</td>
+<td>preuve du passage et litiges (conteneur débordant, déchets mal triés), dans les trois mois</td>
+</tr>
+<tr class="odd">
+<td>Images des caméras embarquées</td>
+<td>caméras installées à titre de test sur dix camions depuis janvier 2028</td>
+<td>espace de stockage du fournisseur des caméras</td>
+<td>durée réglée par défaut par le fournisseur ; personne ne l'a choisie</td>
+<td>test en cours, non encore évalué</td>
+</tr>
+<tr class="even">
+<td>Pesées</td>
+<td>ponts-bascules connectés des six centres</td>
+<td>logiciel métier</td>
+<td>sans limite depuis 2009</td>
+<td>facturation au poids, rapports aux clients, reporting environnemental demandé par le fonds</td>
+</tr>
+<tr class="odd">
+<td>Fichiers des clients (contrats, contacts)</td>
+<td>commerciaux et assistantes d'agence</td>
+<td>outil de gestion de la relation client et logiciel métier</td>
+<td>aucune règle : contacts de clients partis depuis des années encore présents</td>
+<td>relation commerciale, facturation</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Constats</strong></p>
+<ul>
+<li>Environ 3 000 fichiers tableur, sur les postes et les dossiers partagés des agences, contiennent des copies de positions, de pesées et de contacts ; personne ne sait lesquels sont encore utiles.</li>
+<li>La direction financière demande que les pesées facturées soient conservées aussi longtemps que les factures auxquelles elles se rapportent ; aucune autre durée n'a été fixée.</li>
+<li>Personne ne sait qui décide de la conservation ou de la suppression de ces données : « le logiciel d'optimisation garde tout, personne ne le lui a demandé » (M. Romain CASTERMONT).</li>
+<li>Les positions des camions et les images des caméras se rapportent aux chauffeurs et aux équipiers ; les images peuvent montrer des passants et des plaques d'immatriculation ; les fichiers des clients contiennent les coordonnées de leurs contacts. Aucune donnée de santé n'est traitée.</li>
+</ul>
+<p>Aucune analyse juridique, aucune analyse des risques des caméras et aucun droit du travail ne sont attendus.</p>
+<h3 id="annexe-25--le-reporting-du-si-au-comité-de-suivi-extrait-présenté-par-m-romain-castermont-au-comité-de-suivi-de-mars-2028-et-remarques-de-mme-clémence-rosterval-associée-opérationnelle-dombrevelle-capital">ANNEXE 2.5 – Le reporting du SI au comité de suivi (extrait présenté par M. Romain CASTERMONT au comité de suivi de mars 2028 et remarques de Mme Clémence ROSTERVAL, associée opérationnelle d'Ombrevelle Capital)</h3>
+<p><strong>A. La page consacrée au système d'information</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Rubrique</th>
+<th>2026</th>
+<th>2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Personnel de la DSI (28 personnes)</td>
+<td>2,4 M€</td>
+<td>2,5 M€</td>
+</tr>
+<tr class="even">
+<td>Maintenance du logiciel métier par l'ESN</td>
+<td>0,9 M€</td>
+<td>0,9 M€</td>
+</tr>
+<tr class="odd">
+<td>Abonnements SaaS et licences</td>
+<td>1,3 M€</td>
+<td>1,5 M€</td>
+</tr>
+<tr class="even">
+<td>Matériel et télécommunications (tablettes, réseau, ponts-bascules)</td>
+<td>1,2 M€</td>
+<td>1,3 M€</td>
+</tr>
+<tr class="odd">
+<td>Autres prestations</td>
+<td>0,8 M€</td>
+<td>0,8 M€</td>
+</tr>
+<tr class="even">
+<td><strong>Dépenses du système d'information</strong></td>
+<td><strong>6,6 M€</strong></td>
+<td><strong>7,0 M€, soit environ 2,9 % du chiffre d'affaires</strong></td>
+</tr>
+<tr class="odd">
+<td>Tickets d'assistance reçus</td>
+<td>9 600</td>
+<td>10 800</td>
+</tr>
+<tr class="even">
+<td>Tickets d'assistance résolus</td>
+<td>9 400</td>
+<td>10 500</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Ce que la page ne dit pas (constats du cabinet)</strong></p>
+<ul>
+<li><strong>La disponibilité des applications critiques</strong> : les responsables d'agence signalent des interruptions du logiciel d'optimisation des tournées et de l'application embarquée au départ des camions, vers 5 h, sans que leur nombre ni leur durée soient connus ; les tournées partent alors sur papier.</li>
+<li><strong>Les risques</strong> : aucun recensement des incidents de sécurité, aucune liste des principaux risques du système d'information ni de leur évolution.</li>
+<li><strong>L'avancement des projets</strong> du plan « QUENTREVAL 2030 » : ni jalons, ni délais, ni dépenses engagées par projet.</li>
+<li><strong>La satisfaction des utilisateurs</strong> : jamais mesurée, ni dans les agences ni au siège.</li>
+</ul>
+<p><strong>C. Remarques de Mme Clémence ROSTERVAL</strong></p>
+<p>« Une page de coûts et de tickets ne me dit ni si le système d'information tient, ni s'il sert le plan. Les tickets augmentent de plus de 10 % : est-ce une bonne ou une mauvaise nouvelle ? Je veux un tableau équilibré — ce que le système d'information rend possible, ce qu'il coûte, les risques qu'il nous fait courir —, lisible en cinq minutes : huit indicateurs au plus, chacun avec sa cible et sa tendance, présentés à chaque comité de suivi trimestriel. »</p>
+<p>Aucune analyse d'écarts et aucun calcul de coûts complets ne sont attendus.</p>
+<h3 id="annexe-26--repères-au-31122026">ANNEXE 2.6 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des contacts des clients, des chauffeurs et équipiers (identité, positions des camions, images des caméras embarquées) et des salariés sont collectées pour des finalités déterminées, limitées à ce qui est nécessaire, exactes, conservées pendant une durée limitée et protégées par des mesures de sécurité adaptées ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="even">
+<td>Gestion des données</td>
+<td>DAMA-DMBOK (<em>Data Management Body of Knowledge</em>), DAMA International, 2e édition (2017), révision lancée en 2024</td>
+<td>référentiel de bonnes pratiques, ni norme ni logiciel : la gouvernance des données y est au centre de onze domaines (dont l'intégration et l'interopérabilité, les données de référence, les métadonnées, la qualité) ; il décrit les rôles de propriétaire et d'intendant des données</td>
+</tr>
+<tr class="odd">
+<td>Qualité des données</td>
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>norme qui décrit les caractéristiques de la qualité des données, dont l'exactitude, la complétude, la cohérence, l'actualité et l'accessibilité</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire-1">Travail à faire</h3>
+<p>Le plan « QUENTREVAL 2030 » veut optimiser les tournées et offrir aux clients une traçabilité complète de leurs déchets. Or les grands clients reçoivent des PDF et des tableurs qu'ils recopient, le référentiel des points de collecte et des conteneurs est mal tenu, les analyses des tournées reposent sur les tableurs d'une seule personne, personne ne décide du sort des données des tournées, et le comité de suivi ne voit du système d'information que ses coûts et ses tickets. M. CASTERMONT vous demande de l'aider à échanger, analyser et gouverner les données et à piloter le système d'information. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.6 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – Les échanges de données avec les grands clients (2 points)</strong></p>
+<p>Après avoir présenté la notion d'interopérabilité ainsi que le rôle des formats ouverts et des API, proposez, à partir de l'annexe 2.1, le mode d'échange adapté à chacune des deux demandes (CORBELLANE et SOLMARDEN Plastiques), en le justifiant, puis indiquez deux conditions, sémantiques ou organisationnelles, sans lesquelles ces échanges ne fonctionneront pas. Aucun détail technique des échanges et aucun schéma de données ne sont attendus.</p>
+<p><strong>2.2 – La qualité du référentiel des points de collecte et des conteneurs (2 points)</strong></p>
+<p>Diagnostiquez, à partir des annexes 2.2 et 2.6, quatre défauts du référentiel des points de collecte et des conteneurs, en rattachant chacun à une dimension de la qualité des données et en indiquant sa conséquence pour l'exploitation. Proposez ensuite le contenu du dictionnaire de données pour deux attributs du référentiel, puis deux règles de maintien de la qualité. Aucune requête et aucun modèle de données ne sont attendus.</p>
+<p><strong>2.3 – Les méthodes d'analyse et les outils décisionnels des tournées (4 points)</strong></p>
+<p>a) Associez, à partir de l'annexe 2.3, chacune des trois demandes de M. BALANDRAC à une méthode d'analyse (descriptive, exploratoire, prédictive), en précisant pour chacune les données mobilisées et une limite, puis montrez en quoi le mode de facturation des contrats (annexe 2.3) doit orienter l'usage de ces analyses. Aucun calcul statistique et aucun modèle de prévision à construire ne sont attendus.</p>
+<p>b) Comparez les tableurs à macros, les rapports standards du logiciel d'optimisation des tournées et un outil décisionnel en libre-service selon quatre critères de votre choix, puis recommandez une solution et ses conditions de réussite. Aucun nom de produit n'est attendu.</p>
+<p><strong>2.4 – Le cycle de vie et la gouvernance des données des tournées (2 points)</strong></p>
+<p>Décrivez, à partir des annexes 2.4 et 2.6, le cycle de vie de deux catégories de données des tournées, de leur création à leur suppression, puis attribuez au sein de QUENTREVAL les rôles de propriétaire et d'intendant des données décrits par le DAMA-DMBOK, ainsi que celui de dépositaire. Aucune analyse juridique n'est attendue.</p>
+<p><strong>2.5 – Le tableau de bord du système d'information pour le comité de suivi (2 points)</strong></p>
+<p>Appréciez, à partir de l'annexe 2.5, le reporting actuel du système d'information, puis proposez la structure d'un tableau de bord du SI destiné au comité de suivi, qui équilibre performance, risques et coûts. Définissez quatre indicateurs, chacun par sa formule, sa source, sa fréquence, sa cible et son axe. Aucune analyse d'écarts n'est attendue.</p>
+<hr />
+<h2 id="dossier-3--auditer-sécuriser-et-rendre-responsable-le-système-dinformation-14-points">DOSSIER 3 – AUDITER, SÉCURISER ET RENDRE RESPONSABLE LE SYSTÈME D'INFORMATION (14 points)</h2>
+<h3 id="annexe-31--pesées-et-factures--des-doutes-note-de-mme-laure-estardin-directrice-financière-et-constats-du-service-de-facturation-avril-2028">ANNEXE 3.1 – Pesées et factures : des doutes (note de Mme Laure ESTARDIN, directrice financière, et constats du service de facturation, avril 2028)</h3>
+<p><strong>A. La chaîne pesée – facturation, telle que la décrit le service de facturation</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Qui</th>
+<th>Outil</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fixation du prix à la tonne de chaque matière dans le contrat</td>
+<td>commercial, puis assistante d'agence qui saisit le contrat</td>
+<td>outil de gestion de la relation client, puis logiciel métier</td>
+</tr>
+<tr class="even">
+<td>Pesée du camion à l'entrée du centre de tri (et à la sortie, pour la tare)</td>
+<td>agent d'accueil du centre</td>
+<td>pont-bascule connecté, qui envoie la pesée (camion, date, heure, poids) au logiciel métier</td>
+</tr>
+<tr class="odd">
+<td>Pesée en cas de panne du pont-bascule</td>
+<td>agent d'accueil, puis assistante d'agence</td>
+<td>bon papier, puis saisie dans le logiciel métier</td>
+</tr>
+<tr class="even">
+<td>Correction d'une pesée jugée erronée</td>
+<td>toute personne des agences et des centres qui a accès au logiciel métier</td>
+<td>logiciel métier</td>
+</tr>
+<tr class="odd">
+<td>Répartition du poids d'un camion entre les clients collectés pendant la tournée, au prorata de la contenance des conteneurs vidés</td>
+<td>quatre personnes du service de facturation, environ dix jours par mois</td>
+<td>tableur alimenté par des exports du logiciel métier (pesées et passages)</td>
+</tr>
+<tr class="even">
+<td>Calcul et envoi des factures mensuelles</td>
+<td>service de facturation</td>
+<td>logiciel métier</td>
+</tr>
+<tr class="odd">
+<td>Avoir en cas de réclamation</td>
+<td>assistante d'agence, validation par le responsable d'agence</td>
+<td>logiciel métier</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Les constats du service de facturation</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>2025</th>
+<th>2026</th>
+<th>2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Réclamations de clients sur les poids facturés</td>
+<td>300</td>
+<td>500</td>
+<td>900</td>
+</tr>
+<tr class="even">
+<td>Avoirs émis à la suite de ces réclamations</td>
+<td>0,8 M€</td>
+<td>1,4 M€</td>
+<td>2,4 M€, soit environ 1 % du chiffre d'affaires</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Environ 5 000 clients sont facturés au poids ; les autres le sont au passage. Les ponts-bascules ont enregistré environ 150 000 pesées en 2027.</li>
+<li>En 2027, les ponts-bascules ont été hors service 45 jours au total, cumulés sur les six centres : environ 4 500 pesées ont été notées sur un bon papier, puis saisies dans le logiciel métier ; les bons ne sont pas conservés.</li>
+<li>Environ 6 000 pesées ont été corrigées en 2027 ; le logiciel métier ne garde que la dernière valeur, sans l'auteur ni le motif de la correction.</li>
+<li>Les responsables et les assistantes d'agence peuvent modifier le prix à la tonne d'un contrat dans le logiciel métier, sans validation : environ 1 200 modifications en 2027, que personne ne revoit.</li>
+<li>Le tableur de répartition change chaque mois : les formules sont recopiées d'un mois sur l'autre et ne sont documentées nulle part ; les camions dont un passage manque dans les exports sont répartis « à l'estime ».</li>
+<li>Aucun rapprochement n'est fait entre les avoirs, les pesées corrigées et les prix modifiés.</li>
+</ul>
+<p><strong>C. La note de Mme ESTARDIN à Mme MALVERTIN</strong></p>
+<p>« Les réclamations et les avoirs ont triplé en deux ans. Je ne sais pas dire si nos clients contestent des erreurs réelles, si certains poids ou certains prix sont arrangés, ou si notre répartition est simplement fausse. Je demande que votre cabinet audite le système d'information de la chaîne pesée – facturation, du pont-bascule à l'avoir. Les travaux pourront commencer le lundi 5 juin 2028 ; les centres tournent au ralenti en août. Je souhaite que les conclusions soient présentées au comité de suivi du jeudi 28 septembre 2028. »</p>
+<p>Aucune écriture, aucune règle comptable, aucun audit légal et aucune norme d'audit ne sont attendus.</p>
+<h3 id="annexe-32--tracer-les-matières-recyclées-proposition-de-virmalde-papetier-client-de-quentreval-et-de-deux-autres-recycleurs-mars-2028">ANNEXE 3.2 – Tracer les matières recyclées (proposition de VIRMALDE, papetier client de QUENTREVAL, et de deux autres recycleurs, mars 2028)</h3>
+<p><strong>A. Le besoin</strong></p>
+<p>VIRMALDE fabrique du carton d'emballage à partir de fibres recyclées ; elle achète chaque année à QUENTREVAL environ 40 000 tonnes de balles de carton et de papier, soit environ 2 000 lots. Ses propres clients, des marques de produits de grande consommation, lui demandent de prouver l'origine et la part de matière recyclée de ses emballages. En 2027, VIRMALDE a contesté 120 lots de QUENTREVAL dont le taux d'impuretés lui paraissait supérieur à celui annoncé.</p>
+<p><strong>B. Le registre proposé</strong></p>
+<ul>
+<li>Un registre distribué à permission, partagé par VIRMALDE, QUENTREVAL et deux autres recycleurs de l'est de la France qui la fournissent ; seuls ces quatre participants, identifiés, peuvent lire et écrire.</li>
+<li>Chaque lot y est inscrit par le centre de tri qui l'a préparé : identifiant du lot, centre, date, matière, tonnage (repris de la pesée du logiciel métier), qualité (taux d'impuretés estimé par un contrôle visuel du chef de quai) et origine (type de producteurs : commerces, industries, bureaux…). VIRMALDE souhaite y ajouter le nom des clients producteurs de chaque lot.</li>
+<li>Chaque participant tient un nœud, qui conserve une copie complète du registre. Les inscriptions d'une heure sont regroupées dans un bloc qui contient l'empreinte du bloc précédent ; un bloc n'est ajouté au registre que si au moins trois des quatre nœuds l'ont validé. Aucun calcul intensif n'est nécessaire.</li>
+<li>Une inscription erronée ne peut pas être effacée : elle ne peut être corrigée que par une nouvelle inscription.</li>
+<li>Selon VIRMALDE, le registre offrirait « une traçabilité infalsifiable, de la benne du client à la bobine de carton ».</li>
+</ul>
+<p>Aucun développement, aucun contrat intelligent, aucun jeton et aucun cryptoactif ne sont attendus ; aucun chiffrage du projet n'est attendu.</p>
+<h3 id="annexe-33--lia-dans-les-camions-et-au-centre-de-tri-note-de-m-hugo-descarvil-responsable-de-linnovation-et-position-de-mme-sophie-larquemin-déléguée-à-la-protection-des-données-avril-2028">ANNEXE 3.3 – L'IA dans les camions et au centre de tri (note de M. Hugo DESCARVIL, responsable de l'innovation, et position de Mme Sophie LARQUEMIN, déléguée à la protection des données, avril 2028)</h3>
+<p><strong>A. La note de M. DESCARVIL</strong></p>
+<p>Depuis janvier 2028, dix camions sont équipés à titre de test de deux caméras reliées à un outil d'apprentissage automatique fourni par un éditeur spécialisé : l'une filme le contenu de chaque conteneur au moment où il est vidé, l'autre filme la route et le chauffeur. Un second outil, de maintenance prédictive, est testé sur la chaîne de tri automatisée.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Usage</th>
+<th>Situation en 2027</th>
+<th>Résultats du test</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Erreurs de tri des clients (plastique dans la benne à carton, déchets en mélange dans la benne à bois…)</td>
+<td>environ 8 % des balles de carton et de plastique déclassées pour impuretés, donc vendues moins cher</td>
+<td>janvier à mars 2028 : environ 30 000 conteneurs vidés, 1 500 signalés mal triés ; sur 500 alertes vérifiées par les chefs d'équipe, 400 étaient justes et 100 fausses (sacs opaques, pluie, levées de nuit) ; on ignore combien de conteneurs mal triés n'ont pas été signalés ; les 40 clients qui ont reçu une photographie de leur conteneur mal trié ont fait deux fois moins d'erreurs le mois suivant</td>
+</tr>
+<tr class="even">
+<td>Conduite à risque (freinage brusque, téléphone en main, distance trop courte)</td>
+<td>environ 70 accidents matériels de camions, dont la moitié en manœuvre ; 2 accidents des dix camions testés au premier trimestre 2027</td>
+<td>240 alertes transmises aux chefs d'équipe, dont environ un tiers jugées injustifiées (freinage pour éviter un piéton, ralentisseurs) ; aucun accident des dix camions au premier trimestre 2028</td>
+</tr>
+<tr class="odd">
+<td>Pannes des camions et de la chaîne de tri</td>
+<td>environ 900 pannes imprévues de camions, chacune immobilisant un camion une journée en moyenne ; 40 arrêts imprévus de la chaîne de tri, environ 300 heures au total</td>
+<td>février à avril 2028, sur la chaîne de tri : 6 des 9 arrêts imprévus annoncés deux à cinq jours à l'avance ; 20 alertes sans suite ; pour les camions, l'outil devrait apprendre sur l'historique des pannes, noté sur papier dans la moitié des agences</td>
+</tr>
+</tbody>
+</table>
+<p>M. DESCARVIL propose d'équiper les 380 camions d'ici fin 2028 et d'étendre la maintenance prédictive aux camions. L'éditeur propose en option d'« analyser le visage du chauffeur pour repérer son stress ou sa colère et prévenir les conflits avec les clients ». « L'IA voit tout, elle ne se trompe pas et ne se fatigue jamais », conclut la note.</p>
+<p><strong>B. La position de Mme LARQUEMIN</strong></p>
+<ul>
+<li>Les images montrent aussi des passants, des plaques d'immatriculation et l'intérieur de cours d'entreprises ; la caméra tournée vers la cabine filme le chauffeur pendant toute sa tournée.</li>
+<li>Les images sont stockées chez l'éditeur pendant douze mois, durée réglée par défaut ; huit personnes des agences peuvent consulter toutes les images, sans trace de leurs consultations ; aucun document ne fixe ce que l'éditeur peut faire des images.</li>
+<li>Les chauffeurs des dix camions ont été prévenus oralement la veille du test ; 150 chauffeurs ont signé une pétition : « Nous ne voulons pas être filmés toute la journée. »</li>
+<li>Le personnel des agences n'a reçu aucune formation à l'outil ; certains chefs d'équipe transmettent les alertes aux clients sans les vérifier.</li>
+<li>Les caméras ne traitent aucune donnée de santé.</li>
+</ul>
+<p>Aucun développement d'apprentissage automatique, aucune analyse juridique et aucun droit du travail ne sont attendus.</p>
+<h3 id="annexe-34--larrêt-de-la-chaîne-de-tri-récit-de-m-didier-gaspelle-responsable-des-centres-de-tri-et-constats-du-cabinet-avril-2028">ANNEXE 3.4 – L'arrêt de la chaîne de tri (récit de M. Didier GASPELLE, responsable des centres de tri, et constats du cabinet, avril 2028)</h3>
+<p><strong>A. Le récit de M. GASPELLE</strong></p>
+<p>« Le principal centre trie environ 500 tonnes par jour ouvré, soit environ un cinquième des tonnages collectés par QUENTREVAL. Dans la nuit du lundi 7 au mardi 8 février 2028, le fabricant de la chaîne a installé à distance une mise à jour du système de pilotage, sans nous prévenir : il dispose depuis 2019 d'un accès permanent, par un compte partagé entre ses techniciens. Le mardi à 6 h, le système ne démarrait plus. Pendant deux jours, environ 1 000 tonnes se sont accumulées ; 60 camions ont été détournés vers deux autres centres, à 40 kilomètres de plus ; deux industriels n'ont pas reçu leurs balles et nous ont appliqué des pénalités. Un technicien du fabricant est venu sur place le mercredi ; la chaîne a redémarré le jeudi 10 février, avec une configuration de 2025, la seule dont le fabricant disposait encore. Coût estimé : environ 250 k€. Cinq personnes ont appelé le fabricant, chacune de son côté ; la présidente a appris l'arrêt par un client. En mars, les ponts-bascules d'un autre centre ont été hors service trois jours après une coupure de courant : nous avons pesé sur des bons papier, comme nous avons pu. »</p>
+<p><strong>B. Les constats du cabinet</strong></p>
+<ul>
+<li>QUENTREVAL n'a aucune politique de sécurité du système d'information écrite ; quelques règles figurent dans des notes de la DSI, que les centres de tri ne connaissent pas.</li>
+<li>M. Mathieu CORLIGNAC, ingénieur réseau de la DSI, est désigné responsable de la sécurité du SI depuis 2026 ; il y consacre environ 20 % de son temps et dépend du responsable des infrastructures de la DSI.</li>
+<li>Le système de pilotage de la chaîne de tri et les ponts-bascules sont gérés par les centres de tri et par leurs fabricants, en dehors de la DSI, qui n'en tient pas la liste.</li>
+<li>Cinq prestataires disposent d'un accès permanent à distance à des systèmes de QUENTREVAL ; aucun accès n'est nominatif, aucun n'est soumis à autorisation ni tracé.</li>
+<li>Aucune liste des systèmes critiques, aucune cellule de crise et aucun exercice n'existent ; les procédures de secours (tournées sur papier, pesées sur bons) ne sont écrites nulle part.</li>
+</ul>
+<p><strong>C. L'arrêt supportable des systèmes, selon les directions métiers</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Système</th>
+<th>Ce qui s'arrête</th>
+<th>Arrêt supportable sans dommage grave</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Système de pilotage de la chaîne de tri automatisée</td>
+<td>le tri automatisé du principal centre ; au-delà, le stockage du centre sature</td>
+<td>une journée</td>
+</tr>
+<tr class="even">
+<td>Ponts-bascules connectés</td>
+<td>la pesée, donc la facturation au poids et le suivi des tonnages</td>
+<td>quelques heures, si les pesées sur bons sont organisées</td>
+</tr>
+<tr class="odd">
+<td>Logiciel d'optimisation des tournées (SaaS) et application embarquée</td>
+<td>le départ des tournées, vers 5 h</td>
+<td>deux heures</td>
+</tr>
+<tr class="even">
+<td>Logiciel métier</td>
+<td>les ordres de collecte, les pesées enregistrées, la facturation</td>
+<td>une journée</td>
+</tr>
+<tr class="odd">
+<td>PGI</td>
+<td>la comptabilité et les achats</td>
+<td>une semaine</td>
+</tr>
+<tr class="even">
+<td>Portail des clients</td>
+<td>la consultation des passages et des factures</td>
+<td>trois jours</td>
+</tr>
+<tr class="odd">
+<td>Outil de gestion de la relation client</td>
+<td>le suivi commercial</td>
+<td>une semaine</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. La demande de Mme Clémence ROSTERVAL, associée opérationnelle d'Ombrevelle Capital</strong></p>
+<p>« Au prochain comité de suivi, je veux savoir quels systèmes peuvent arrêter QUENTREVAL, qui en répond et comment nous réagirions. »</p>
+<p>Aucun test technique de sécurité, aucun paramétrage d'équipement et aucune démarche de reconnaissance formelle d'une norme ne sont attendus ; NIS 2 n'est pas à mobiliser et aucun assujettissement n'est à déterminer.</p>
+<h3 id="annexe-35--le-numérique-dans-le-reporting-esg-questions-de-mme-clémence-rosterval-et-constats-de-la-dsi-avril-2028">ANNEXE 3.5 – Le numérique dans le reporting ESG (questions de Mme Clémence ROSTERVAL et constats de la DSI, avril 2028)</h3>
+<p><strong>A. Les questions du fonds</strong></p>
+<p>« Notre reporting ESG de 2028 comportera une rubrique sur le numérique de chaque participation. Quelle est la politique de QUENTREVAL ? Qui en répond ? Je veux une stratégie de numérique responsable, avec quelques engagements chiffrés, suivis chaque année. Nos propres investisseurs nous interrogent aussi sur l'éthique de l'IA et sur l'inclusion. »</p>
+<p><strong>B. Les constats de la DSI</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Constat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Équipements</td>
+<td>environ 900 équipements (500 ordinateurs et 400 téléphones professionnels), loués et renouvelés tous les deux ans, quel que soit leur état, soit environ 450 par an ; le loueur reprend les anciens, dont personne ne connaît le devenir</td>
+</tr>
+<tr class="even">
+<td>Données</td>
+<td>environ 60 To stockés par QUENTREVAL et ses fournisseurs fin 2025, 120 To fin 2027 ; les positions des camions et les photographies des conteneurs sont conservées sans limite ; selon l'éditeur des caméras, leur généralisation aux 380 camions multiplierait le volume stocké par environ quatre</td>
+</tr>
+<tr class="odd">
+<td>Hébergement</td>
+<td>le logiciel métier et le PGI sont hébergés dans le centre de données d'un hébergeur régional, dont le contrat arrive à échéance fin 2029 ; l'hébergeur ne communique ni sa consommation d'énergie ni l'origine de son électricité ; aucun des six services en mode SaaS ne fournit d'information environnementale, et personne n'en a demandé</td>
+</tr>
+<tr class="even">
+<td>Inclusion</td>
+<td>depuis 2027, les plannings, les demandes de congés et les inscriptions aux formations passent par un portail des salariés, avec un identifiant et un mot de passe ; environ 250 chauffeurs et équipiers ne s'y sont jamais connectés (pas d'adresse électronique professionnelle, identifiant oublié, peu d'aisance avec l'écrit) et passent par leur chef d'équipe</td>
+</tr>
+<tr class="odd">
+<td>Services numériques</td>
+<td>le portail des clients et le portail des salariés n'ont jamais été évalués, ni pour leur accessibilité ni pour leur écoconception ; le portail des clients s'affiche mal sur les téléphones anciens</td>
+</tr>
+<tr class="even">
+<td>Éthique</td>
+<td>le test des caméras embarquées est contesté par une partie des chauffeurs (annexe 3.3) ; aucune règle n'encadre l'usage de l'IA</td>
+</tr>
+<tr class="odd">
+<td>Gouvernance</td>
+<td>personne n'est chargé du numérique responsable ; Mme Hélène VARDOUSSE, responsable qualité-sécurité-environnement, prépare le reporting ESG sans aucune donnée sur le numérique ; aucun critère environnemental ou social n'intervient dans les choix du SI</td>
+</tr>
+</tbody>
+</table>
+<p>Aucun calcul d'émissions, aucun chiffre d'étude nationale et aucun assujettissement à déterminer ne sont attendus.</p>
+<h3 id="annexe-36--repères-au-31122026">ANNEXE 3.6 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom et statut</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des contacts des clients, des chauffeurs et équipiers (identité, positions des camions, images des caméras embarquées), des personnes filmées et des salariés sont collectées pour des finalités déterminées, limitées à ce qui est nécessaire, conservées pendant une durée limitée et protégées par des mesures de sécurité adaptées ; les personnes en sont informées ; la protection des données est prise en compte dès la conception d'un projet ; un prestataire qui traite des données pour le compte d'un organisme est lié à lui par un contrat qui encadre ce traitement ; le délégué à la protection des données conseille l'organisme et contrôle la conformité ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="even">
+<td>Intelligence artificielle</td>
+<td>règlement (UE) 2024/1689 sur l'intelligence artificielle (AI Act), modifié par le règlement (UE) 2026/1744 du 8 juillet 2026, en vigueur, application échelonnée</td>
+<td>approche fondée sur les risques ; depuis le 2 février 2025, certaines pratiques sont interdites (notation sociale, manipulation, reconnaissance des émotions sur le lieu de travail…) et les organisations qui utilisent un système d'IA assurent un niveau suffisant de maîtrise de l'IA de leur personnel ; depuis le 2 août 2026, des obligations de transparence s'appliquent (information des personnes qui interagissent avec un système d'IA, marquage des contenus générés) ; les obligations relatives aux systèmes à haut risque (recrutement, évaluation des salariés, évaluation de la solvabilité des personnes…) s'appliqueront à compter du 2 décembre 2027 ; aucun classement d'un système n'est attendu et aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="odd">
+<td>Sécurité de l'information</td>
+<td>ISO/IEC 27001:2022, en vigueur</td>
+<td>norme internationale volontaire qui fixe les exigences d'un système de management de la sécurité de l'information : engagement de la direction, politique de sécurité, rôles et responsabilités, appréciation et traitement des risques, mesure de l'efficacité, amélioration continue ; ses mesures couvrent notamment l'inventaire des actifs, le contrôle des accès, la journalisation, la cryptographie, la gestion des changements et les relations avec les fournisseurs</td>
+</tr>
+<tr class="even">
+<td>Continuité d'activité</td>
+<td>ISO 22301:2019, en vigueur</td>
+<td>norme internationale volontaire qui fixe les exigences d'un système de management de la continuité d'activité : analyse des effets d'une interruption sur les activités, stratégies et plans de continuité, exercices, amélioration</td>
+</tr>
+<tr class="odd">
+<td>Chaînes de blocs</td>
+<td>ISO 22739:2024, <em>Chaînes de blocs et technologies de registres distribués — Vocabulaire</em> (2e édition), en vigueur</td>
+<td>norme qui fixe le vocabulaire commun des chaînes de blocs et des registres distribués (bloc, nœud, consensus, registre distribué, contrat intelligent…) ; ce n'est pas une norme d'exigences</td>
+</tr>
+<tr class="even">
+<td>Écoconception des services numériques</td>
+<td>référentiel général d'écoconception de services numériques (RGESN), version 2024, publié par l'Arcep et l'Arcom en lien avec l'ADEME</td>
+<td>critères d'écoconception regroupés par thèmes (stratégie, spécifications, architecture, interface, contenus, hébergement, algorithmes et IA…) ; par exemple, un service doit rester utilisable sur des équipements anciens ; une déclaration d'écoconception rend compte de la démarche</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire-2">Travail à faire</h3>
+<p>Les réclamations sur les poids facturés ont triplé, un papetier propose de tracer les matières recyclées dans un registre distribué, l'IA testée dans les camions et au centre de tri promet beaucoup mais inquiète, un arrêt de la chaîne de tri a montré que personne ne savait quels systèmes sont critiques ni comment réagir, et le fonds attend une stratégie de numérique responsable. Mme MALVERTIN et le fonds vous demandent d'auditer, de sécuriser et de rendre responsable le système d'information. Vous mobiliserez pour cela les annexes 1.1 et 3.1 à 3.6 ainsi que vos connaissances professionnelles.</p>
+<p><strong>3.1 – La méthodologie de l'audit de la chaîne pesée – facturation (2,5 points)</strong></p>
+<p>Après avoir précisé ce qu'est un audit du système d'information, proposez, à partir de l'annexe 3.1, la méthodologie de l'audit demandé par Mme ESTARDIN : périmètre et objectifs de la mission ; cartographie du processus, du prix du contrat et de la pesée jusqu'à l'avoir ; évaluation des risques à chaque étape ; trois contrôles clés à tester, en indiquant comment chacun sera testé ; étapes, livrables et calendrier de la mission jusqu'au comité de suivi du 28 septembre 2028.</p>
+<p>Aucune écriture, aucune règle comptable, aucun audit légal et aucune norme d'audit ne sont attendus.</p>
+<p><strong>3.2 – Le registre distribué des matières recyclées (1 point)</strong></p>
+<p>Expliquez au comité de direction, à partir des annexes 3.2 et 3.6, le fonctionnement du registre distribué à permission proposé par VIRMALDE (blocs, empreintes, nœuds, consensus), en le distinguant d'une base de données partagée, puis nuancez la promesse d'une traçabilité « infalsifiable ».</p>
+<p>Aucun développement, aucun contrat intelligent et aucun cryptoactif ne sont attendus.</p>
+<p><strong>3.3 – L'IA pour détecter et prévenir les risques, et son encadrement (3,5 points)</strong></p>
+<p>a) Appréciez, à partir de l'annexe 3.3, les apports de l'intelligence artificielle pour détecter et prévenir trois risques de QUENTREVAL — les erreurs de tri des clients, la conduite à risque, les pannes des camions et de la chaîne de tri —, en vous appuyant sur les résultats des tests, puis présentez trois limites de ces outils. (2 points)</p>
+<p>b) Présentez, à partir des annexes 3.3 et 3.6, les exigences de principe du RGPD, de l'AI Act et d'ISO/IEC 27001:2022 qui encadrent le projet de caméras embarquées, puis proposez deux mesures qui en découlent, à prendre avant toute généralisation. (1,5 point)</p>
+<p>Aucun développement d'apprentissage automatique, aucune analyse juridique et aucun droit du travail ne sont attendus.</p>
+<p><strong>3.4 – Une politique de sécurité qui intègre les systèmes critiques (3,5 points)</strong></p>
+<p>a) Après avoir défini une politique de sécurité du système d'information, identifiez, à partir de l'annexe 3.4, les systèmes critiques de QUENTREVAL en justifiant votre choix, puis proposez les objectifs, le périmètre et les principes d'une politique de sécurité du SI qui les intègre, y compris les systèmes des centres de tri et les accès des prestataires. (2 points)</p>
+<p>b) Proposez le dispositif de pilotage de cette politique et de résilience organisationnelle : instances et rôles, cellule de crise et exercices, ainsi que deux indicateurs, chacun défini par sa formule, sa source, sa fréquence, sa cible et son axe. (1,5 point)</p>
+<p>Aucun test technique de sécurité, aucun paramétrage d'équipement et aucune démarche de reconnaissance formelle d'une norme ne sont attendus ; NIS 2 n'est pas à mobiliser.</p>
+<p><strong>3.5 – Une gouvernance du SI orientée RSE et une stratégie de numérique responsable (3,5 points)</strong></p>
+<p>a) Après avoir précisé ce qu'est une gouvernance du système d'information orientée RSE, proposez-en l'organisation pour QUENTREVAL, à partir de l'annexe 3.5, avec une mesure pour l'inclusion, une pour l'éthique et une pour la sobriété, chacune appliquée au cas. (1,5 point)</p>
+<p>b) Proposez, à partir des annexes 3.5 et 3.6, une stratégie de transition numérique responsable en quatre engagements, dont un sur l'hébergement et un sur les données et l'IA, chacun assorti d'un indicateur défini par sa formule, sa source, sa fréquence, sa cible et son axe. (2 points)</p>
+<p>Aucun calcul d'émissions, aucun chiffre d'étude nationale et aucun assujettissement à déterminer ne sont attendus.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
