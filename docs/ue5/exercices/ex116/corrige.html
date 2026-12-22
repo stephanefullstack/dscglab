@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Modéliser, analyser et gouverner les données et revoir le pilotage : ROVANDIS : modèle conceptuel et modèle logique de la location, architecture orientée données pour unifier les clients, chaîne de traitement du taux d'utilisation du parc et critique d'un graphique, gouvernance stratégique des données télématiques, revue du reporting des agences par la roue de Deming</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Modéliser, analyser et gouverner les données et revoir le pilotage</h1><p class="cas">ROVANDIS : modèle conceptuel et modèle logique de la location, architecture orientée données pour unifier les clients, chaîne de traitement du taux d'utilisation du parc et critique d'un graphique, gouvernance stratégique des données télématiques, revue du reporting des agences par la roue de Deming</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1, vocabulaire ; § 2 à 4, modèle conceptuel, cardinalités, règles de passage ; § 6, entrepôt, lac et référentiel de données maîtres ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité des données ; § 8.4, cycle de vie ; § 8.6, valeur des données et approche critique de la monétisation), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 4, qualité d'un extrait et nettoyage ; § 5, choix et critique d'un graphique, biais, corrélation et causalité), F09 performance du SI (§ 4.2, indicateurs à cinq champs ; § 4.3, revue et amélioration continue), F15 RGPD opérationnel (§ 1, délégué à la protection des données ; § 2, registre des traitements ; § 4, protection des données dès la conception), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Le modèle des données de la location</td>
+<td><code>2.1.b</code> Modélisation des données (modèles conceptuels, logiques et physiques)</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.2 Une architecture orientée données pour les clients et la télématique</td>
+<td><code>2.1.c</code> Architectures orientées données (datawarehouse, datalake, etc.)</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>2.3 La chaîne de traitement et la lecture du taux d'utilisation du parc</td>
+<td><code>2.2.b</code> Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution ; <code>2.2.e</code> Représentation visuelle des résultats et formulation de diagnostics argumentés</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.4 La gouvernance des données télématiques</td>
+<td><code>2.3.a</code> Mettre en place une gouvernance stratégique de la donnée intégrant les enjeux de qualité, de conformité, de sécurité, de valorisation et de cycle de vie des actifs numériques ; <code>2.3.c</code> Gouvernance de l'information : rôles, responsabilités, référentiels (ex. : DAMA-DMBOK)</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>2.5 La revue du reporting mensuel des agences</td>
+<td><code>3.1.e</code> Revue et amélioration continue des dispositifs de pilotage</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 2 – Modéliser, analyser et gouverner les données et revoir le pilotage</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (modèle conceptuel, cardinalités, règles de passage, modèle relationnel ; entrepôt, lac et référentiel de données maîtres ; chaîne de traitement et nettoyage ; biais de lecture d'un graphique, corrélation et causalité ; gouvernance des données, propriétaire et intendant, cycle de vie ; roue de Deming, indicateur à cinq champs) environ 3 points (la moitié des items 2.1-1, 2.1-2, 2.1-4, 2.2-1, 2.3-1, 2.4-1 et 2.5-2, le tiers des items 2.3-3 et 2.3-4) ; analyse des annexes et recommandations environ 9 points, soit 75 %. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<hr />
+<h3 id="21--le-modèle-des-données-de-la-location-25-points">2.1 – Le modèle des données de la location (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.b</code> « Modélisation des données (modèles conceptuels, logiques et physiques) », modèle conceptuel et modèle relationnel faits à la main à partir de six règles de gestion écrites (cinq entités, quatre associations hiérarchiques, une association plusieurs à plusieurs porteuse de cinq données). Limites : aucune requête ; modèle physique seulement nommé ; aucune normalisation au-delà de la troisième forme normale ; ni réseau, ni famille, ni constructeur, ni secteur en entités ; le choix du futur logiciel commun et son cahier des charges ne sont pas en cause (dossier 1).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (trois logiciels qui numérotent chacun agences, clients, matériels et contrats ; règles de gestion RG1 à RG6 ; consignes) ; annexe 1.1 (trois réseaux, 150 000 matériels, 70 000 clients, 290 agences, objectif 1 de « ROVANDIS 2031 » : un service unique quel que soit le réseau).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Cinq entités avec leur identifiant et des attributs élémentaires tirés de RG1 à RG6, sans attribut calculé ; réseau, famille, constructeur et secteur en attributs</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Quatre associations hiérarchiques (appartenir, rattacher, conclure, établir) avec leurs cardinalités lues dans les deux sens, dont les cardinalités minimales nulles et le 1,n de l'agence pour les matériels</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Association porter sur (contrat 1,n, matériel 0,n) porteuse des dates de départ et de retour, des heures relevées et du prix convenu ; place du prix convenu justifiée (il dépend du couple contrat – matériel, le prix de base reste dans le modèle)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Règles de passage énoncées ; modèle relationnel de six tables : clés primaires, clés étrangères (#), table Location à clé composée portant les cinq attributs de l'association</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Le modèle conceptuel</strong> (0,5 pt pour les entités, 0,5 pt pour les associations hiérarchiques, 0,5 pt pour l'association porter sur) représente les objets de gestion (entités), leurs propriétés et leurs liens (associations), avec des cardinalités qui traduisent les règles de gestion, indépendamment de toute technique et de tout logiciel (F07 § 1 et 2). C'est le bon niveau pour faire valider par les trois réseaux un modèle commun, avant tout choix de logiciel. Les identifiants sont soulignés.</p>
+<p>Entités et attributs :</p>
+<ul>
+<li><strong>Agence</strong> (<u>code_agence</u>, nom_agence, reseau, commune) (RG1) ;</li>
+<li><strong>Modèle</strong> (<u>code_modele</u>, designation, famille, constructeur, prix_jour_base) (RG2) ;</li>
+<li><strong>Matériel</strong> (<u>num_parc</u>, num_serie, annee_mise_service, equipe_boitier) (RG3) ;</li>
+<li><strong>Client</strong> (<u>num_client</u>, raison_sociale, siren, adresse_facturation, secteur) (RG4) ;</li>
+<li><strong>Contrat</strong> (<u>num_contrat</u>, date_contrat, adresse_chantier) (RG5).</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Association</th>
+<th>Entités et cardinalités</th>
+<th>Lecture (règle de gestion)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>appartenir</td>
+<td>Matériel <strong>1,1</strong> — Modèle <strong>0,n</strong></td>
+<td>un matériel appartient à un seul modèle ; un modèle peut figurer au catalogue avant l'arrivée de son premier matériel (RG2, RG3)</td>
+</tr>
+<tr class="even">
+<td>rattacher</td>
+<td>Matériel <strong>1,1</strong> — Agence <strong>1,n</strong></td>
+<td>un matériel est rattaché à une seule agence, celle qui en a la charge ; une agence a la charge d'au moins un matériel (RG3)</td>
+</tr>
+<tr class="odd">
+<td>conclure</td>
+<td>Contrat <strong>1,1</strong> — Client <strong>0,n</strong></td>
+<td>un contrat est conclu par un seul client ; un client qui vient d'ouvrir son compte n'en a conclu aucun (RG4, RG5)</td>
+</tr>
+<tr class="even">
+<td>établir</td>
+<td>Contrat <strong>1,1</strong> — Agence <strong>0,n</strong></td>
+<td>un contrat est établi auprès d'une seule agence ; une agence qui vient d'ouvrir peut n'en avoir établi aucun (RG5)</td>
+</tr>
+<tr class="odd">
+<td>porter sur (date_depart, date_retour, heures_depart, heures_retour, prix_jour_convenu)</td>
+<td>Contrat <strong>1,n</strong> — Matériel <strong>0,n</strong></td>
+<td>un contrat porte sur au moins un matériel ; un matériel figure dans plusieurs contrats successifs, ou dans aucun s'il vient d'entrer dans le parc (RG6)</td>
+</tr>
+</tbody>
+</table>
+<p>Trois choix font la qualité du modèle :</p>
+<ul>
+<li><strong>les données de chaque matériel loué sont portées par l'association</strong> porter sur : les dates de départ et de retour et les heures relevées n'existent que pour un couple (contrat, matériel). Placées dans le contrat, elles ne pourraient pas différer d'un matériel à l'autre d'un même contrat ; placées dans le matériel, elles seraient écrasées à chaque nouvelle location ;</li>
+<li><strong>le prix convenu par jour est un attribut de l'association</strong>, car il se négocie pour un matériel dans un contrat (un grand compte comme le groupe TRAVESSOL obtient un prix propre) ; le <strong>prix de base reste un attribut du modèle</strong>, car il vaut pour tous les matériels du modèle (RG2). Le placer dans le matériel le répéterait sur chaque matériel du même modèle ;</li>
+<li><strong>aucune donnée calculée n'est stockée</strong> : la durée d'une location (date de retour moins date de départ), les heures de fonctionnement d'une location (heures au retour moins heures au départ) et les montants facturés se déduisent des données enregistrées (consigne de l'annexe 2.1).</li>
+</ul>
+<p><strong>Le modèle relationnel</strong> (1 pt) s'obtient par les règles de passage (F07 § 4) :</p>
+<ol type="1">
+<li>chaque entité devient une table, dont l'identifiant devient la clé primaire et dont les attributs deviennent des colonnes ;</li>
+<li>pour une association binaire dont une patte a une cardinalité maximale 1, l'identifiant de l'entité de l'autre côté migre comme clé étrangère dans la table de l'entité du côté 1 ; elle est obligatoire si la cardinalité est 1,1 : #code_modele et #code_agence dans Matériel, #num_client et #code_agence dans Contrat ;</li>
+<li>pour une association dont les deux pattes ont une cardinalité maximale n, une table est créée ; sa clé primaire est composée des identifiants des deux entités, qui sont aussi des clés étrangères, et elle porte les attributs de l'association : c'est la table Location, dont la clé interdit d'enregistrer deux fois le même matériel dans le même contrat (RG6).</li>
+</ol>
+<ul>
+<li>Agence (<u>code_agence</u>, nom_agence, reseau, commune)</li>
+<li>Modele (<u>code_modele</u>, designation, famille, constructeur, prix_jour_base)</li>
+<li>Materiel (<u>num_parc</u>, num_serie, annee_mise_service, equipe_boitier, #code_modele, #code_agence)</li>
+<li>Client (<u>num_client</u>, raison_sociale, siren, adresse_facturation, secteur)</li>
+<li>Contrat (<u>num_contrat</u>, date_contrat, adresse_chantier, #num_client, #code_agence)</li>
+<li>Location (<u>#num_contrat, #num_parc</u>, date_depart, date_retour, heures_depart, heures_retour, prix_jour_convenu)</li>
+</ul>
+<p>La table Materiel comporte deux clés étrangères distinctes vers deux tables différentes, et la table Contrat aussi : #code_agence désigne, dans Materiel, l'agence de rattachement, et, dans Contrat, l'agence qui a établi le contrat ; les deux peuvent différer quand un matériel est prêté à une autre agence. Le modèle physique (types des colonnes, index sur les clés étrangères de Location, date de retour vide tant que le matériel n'est pas rendu) se déduirait du modèle relationnel ; il n'est pas demandé.</p>
+<p>Le modèle ne garantit pas à lui seul certaines règles, qui se contrôlent à l'enregistrement (valorisé dans l'item 4 s'il est signalé, sans être exigé) : un même matériel ne peut pas être loué dans deux contrats sur des périodes qui se chevauchent ; la date de retour suit la date de départ ; les heures au retour sont au moins égales aux heures au départ ; l'historique des rattachements n'est pas conservé (RG3), ce qui empêche de savoir quelle agence avait un matériel à une date passée.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Association rattacher notée 0,n du côté de l'agence, si le candidat le justifie (agence qui vient d'ouvrir) ; contraire à RG3 (pénalité légère).</li>
+<li>Entité « Ligne de location » identifiée par un numéro propre, reliée au contrat (1,1 – 1,n) et au matériel (1,1 – 0,n), si ses attributs sont les cinq données de RG6 et si le candidat signale qu'il faut alors une contrainte d'unicité sur le couple (contrat, matériel) ; le modèle compte alors six entités, au-delà des cinq de l'annexe (pénalité légère).</li>
+<li>Agence de rattachement et agence du contrat confondues en une seule association, si le candidat pose l'hypothèse qu'un matériel n'est loué que par son agence ; contraire à la réalité des prêts entre agences (pénalité légère).</li>
+<li>Notation Merise ou « pattes de corbeau », si elle est lisible (<code>JUR-T10</code>).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Modèle conceptuel et modèle relationnel confondus</em> (<code>ET-23</code>) — clés étrangères dans le modèle conceptuel, ou modèle relationnel non dérivé du modèle conceptuel.</li>
+<li><em>Dates, heures ou prix convenu placés dans le contrat ou dans le matériel</em> — ils dépendent du couple contrat – matériel (RG6).</li>
+<li><em>Prix de base placé dans le matériel ou dans la location</em> — il dépend du seul modèle (RG2) ; le répéter crée des incohérences.</li>
+<li><em>Réseau, famille, constructeur ou secteur modélisés en entités</em> — contraire à la consigne de l'annexe 2.1.</li>
+<li><em>Durées, heures de fonctionnement d'une location ou montants stockés</em> — contraire à la consigne ; risque d'incohérence avec les données enregistrées.</li>
+<li><em>Table Location oubliée</em> — l'association plusieurs à plusieurs ne se traduit pas par une clé étrangère.</li>
+<li><em>Requête écrite</em> (<code>JUR-T07</code>) — aucune requête n'est demandée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle conceptuel, cardinalités, règles de passage, modèle relationnel</td>
+<td>définitions et méthode</td>
+<td>F07 § 1 à 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Association porteuse de données ; attributs calculés non stockés</td>
+<td>méthode</td>
+<td>F07 § 2 et 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--une-architecture-orientée-données-pour-les-clients-et-la-télématique-15-point">2.2 – Une architecture orientée données pour les clients et la télématique (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.c</code> « Architectures orientées données (datawarehouse, datalake, etc.) », comparaison de l'entrepôt de données, du lac de données et du référentiel de données maîtres pour unifier les clients de trois réseaux et exploiter des données télématiques volumineuses et continues, puis choix argumenté d'une architecture complémentaire. Limites : aucun nom de produit, aucun dimensionnement technique, aucun détail technique des échanges, aucun chiffrage du projet ; ni logiciel commun de gestion de la location, ni portail, ni contrat avec TRAMELYS (dossier 1).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (groupe TRAVESSOL : trois numéros, trois raisons sociales, deux adresses, 14 contacts dont 5 en double ; 79 000 fiches pour 70 000 clients, 7 000 clients dans au moins deux réseaux ; 18 % de doublons dans l'outil de relation client ; entrepôt alimenté par le seul réseau historique depuis 2015 ; 82 500 boîtiers, environ 12 millions de messages par jour, conservés sur la plateforme ; besoins ; trois idées entendues au comité exécutif) ; annexe 1.1 (SI en trois logiciels, entrepôt de données, plateforme télématique de TRAMELYS, objectifs 1 et 2 de « ROVANDIS 2031 »).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Entrepôt de données, lac de données et référentiel de données maîtres définis et comparés selon trois critères appliqués au cas (finalité, nature et volume des données, traitement des doublons, gouvernance requise, délai de valeur)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Architecture cible complémentaire et ordre de mise en place (référentiel des clients, puis entrepôt étendu aux filiales, lac gouverné pour la télématique) ; avis argumenté sur chacune des trois idées du comité</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Trois architectures</strong> (F07 § 1 et 6.2) :</p>
+<ul>
+<li>l'<strong>entrepôt de données</strong> est une base orientée sujet, intégrée, historisée et non volatile, structurée pour l'analyse (faits et dimensions) : il sert le pilotage par des indicateurs stables ;</li>
+<li>le <strong>lac de données</strong> stocke des données brutes et hétérogènes, dont la structure n'est définie qu'au moment de leur lecture : il sert l'exploration de gros volumes et de flux continus, mais devient un « marécage » sans gouvernance ;</li>
+<li>le <strong>référentiel de données maîtres</strong> (<em>Master Data Management</em>, gestion des données de référence, à ne pas confondre avec la gestion des terminaux mobiles) tient une version unique et contrôlée des données partagées et stables (clients, matériels, modèles, agences), avec des règles de rapprochement et des propriétaires, et la diffuse aux applications.</li>
+</ul>
+<p><strong>Comparaison selon trois critères appliqués au cas</strong> (1 pt avec les définitions), par exemple :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Entrepôt de données</th>
+<th>Lac de données</th>
+<th>Référentiel de données maîtres</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Finalité au regard des besoins</td>
+<td>rapports par client sur les trois réseaux, taux d'utilisation : c'est son rôle, mais il ne reçoit aujourd'hui que le réseau historique</td>
+<td>exploiter les 12 millions de messages quotidiens des boîtiers (positions, alertes) pour la maintenance et l'utilisation</td>
+<td>une seule fiche de référence par client, partagée par les trois logiciels, l'outil de relation client et le portail</td>
+</tr>
+<tr class="even">
+<td>Nature et volume des données</td>
+<td>données structurées, intégrées et nettoyées, au grain choisi</td>
+<td>données brutes, variées, continues et volumineuses, comme celles de la télématique</td>
+<td>données peu volumineuses mais critiques : 79 000 fiches pour 70 000 clients</td>
+</tr>
+<tr class="odd">
+<td>Traitement des doublons</td>
+<td>aucun par lui-même : sans identifiant commun, le groupe TRAVESSOL y resterait trois clients</td>
+<td>aucun : il stocke tout, doublons compris</td>
+<td>c'est sa raison d'être : rapprocher les fiches, désigner la fiche de référence, attribuer un identifiant groupe</td>
+</tr>
+<tr class="even">
+<td>Gouvernance requise</td>
+<td>forte : règles de chargement, dictionnaire</td>
+<td>indispensable : catalogue, finalités, accès, durées</td>
+<td>propriétaire des données clients, règles de rapprochement, intendants</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recommandation</strong> (0,5 pt) : ces architectures se <strong>complètent</strong> plus qu'elles ne s'opposent. Ordre de mise en place :</p>
+<ol type="1">
+<li><strong>d'abord le référentiel des clients</strong> (puis celui des matériels) : rapprocher les 79 000 fiches en 70 000 clients, attribuer un identifiant groupe, désigner le directeur commercial comme propriétaire des données clients ; c'est la condition de la vision unique et du service unique de l'objectif 1 ;</li>
+<li><strong>ensuite l'entrepôt de données étendu aux deux filiales</strong>, alimenté chaque nuit par les trois logiciels et rapproché par les identifiants du référentiel : il produit les rapports par client sur les trois réseaux et le taux d'utilisation (question 2.3) ;</li>
+<li><strong>enfin un lac de données gouverné pour la télématique</strong> : les messages bruts y sont conservés pour l'exploration (maintenance, usages), et seules les données utiles et agrégées (heures par matériel et par jour, alertes) alimentent l'entrepôt ; catalogue, accès et durées de conservation sont fixés par la gouvernance (question 2.4).</li>
+</ol>
+<p>Avis sur les trois idées :</p>
+<ul>
+<li><strong>« Branchons les filiales sur l'entrepôt »</strong> (directeur financier) : nécessaire mais insuffisant ; sans référentiel, l'entrepôt additionnerait les doublons et le groupe TRAVESSOL y figurerait trois fois ;</li>
+<li><strong>« Versons tout dans un lac »</strong> (consultant) : un lac sans finalité ni gouvernance devient un marécage et ne résout pas les doublons ; il ne convient qu'aux données télématiques, avec des usages définis ;</li>
+<li><strong>« D'abord un référentiel unique des clients »</strong> (M. TALBRIER) : juste comme préalable, mais le référentiel ne produit ni historique ni analyse : il doit être suivi de l'extension de l'entrepôt.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Architecture en couches (sources, intégration, référentiel, entrepôt, restitution) présentée sous forme de schéma lisible (<code>JUR-T10</code>).</li>
+<li>Lac et entrepôt réunis dans une architecture hybride (<em>lakehouse</em>), si le référentiel des clients reste le préalable.</li>
+<li>Référentiel des matériels proposé en même temps que celui des clients (matériels prêtés d'un réseau à l'autre), si l'ordre est justifié.</li>
+<li>Autres critères (délai de valeur, compétences, coût relatif), s'ils sont appliqués aux données de l'annexe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Entrepôt de données confondu avec le lac de données</em> (<code>ET-24</code>) ou <em>présentés comme des substituts</em> — ils servent des besoins différents.</li>
+<li><em>Référentiel de données maîtres confondu avec la gestion des terminaux mobiles</em> (<code>ET-13</code>) — le sigle doit être écrit en toutes lettres.</li>
+<li><em>Recommandation d'un outil ou d'un produit</em> au lieu d'une architecture (<code>ET-05</code>, <code>JUR-D02</code>).</li>
+<li><em>Critères génériques</em> sans les chiffres de l'annexe (79 000 fiches, 12 millions de messages) (<code>JUR-T03</code>, <code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Entrepôt de données, lac de données, référentiel de données maîtres</td>
+<td>définitions et critères de choix</td>
+<td>F07 § 1 et 6.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>domaines « données de référence et données maîtres » et « entrepôts de données et informatique décisionnelle »</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2 ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--la-chaîne-de-traitement-et-la-lecture-du-taux-dutilisation-du-parc-4-points">2.3 – La chaîne de traitement et la lecture du taux d'utilisation du parc (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.b</code> « Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution », appliquée au taux d'utilisation d'un parc de 150 000 matériels suivis par trois logiciels de location, un logiciel des ateliers et une plateforme télématique, avec le traitement de défauts de données décrit et non exécuté ; <code>2.2.e</code> « Représentation visuelle des résultats et formulation de diagnostics argumentés », critique d'une jauge et de barres à l'axe tronqué, lecture critique d'une corrélation (effet de structure, biais de sélection, qualité des données) et représentation adaptée. Limites : aucun calcul statistique, aucun développement, aucune manipulation d'outil ; aucun calcul de rentabilité de l'équipement du parc ; la location connectée et la facturation à l'usage (dossier 1), les vols et la détection des vols (dossier 3) ne sont pas en cause.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (taux d'utilisation de 2025 à 2027 par réseau et par famille, de 49 % à 74 % en 2027 ; ensemble 60 %, 61 %, 62 % ; 67 % pour les matériels équipés et 55 % pour les autres, mais de 1 à 3 points d'écart à famille égale ; boîtiers posés d'abord sur les matériels neufs des familles demandées, âge moyen 3 ans contre 7 ans ; 5 000 boîtiers muets ; 7 000 matériels prêtés comptés deux fois ; jours d'atelier comptés comme disponibles dans les filiales ; 2 % de relevés d'heures aberrants ; jauge graduée de 55 % à 65 % et barres dont l'axe commence à 50 % ; déclaration de Mme VARNESSON) ; annexe 2.2 (entrepôt alimenté par le seul réseau historique) ; annexe 1.1 (55 % des matériels équipés, objectif 2 de « ROVANDIS 2031 » : augmenter le taux d'utilisation du parc).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>a) Chaîne de traitement définie (collecte, nettoyage, structuration, analyse, restitution) et appliquée : sources, entrepôt au grain du matériel et du jour, définition commune du taux, rôles et fréquence</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>a) Trois défauts traités, chacun avec son effet sur le taux et son traitement (matériels comptés deux fois, jours d'atelier, boîtiers muets, heures aberrantes)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>b) Trois défauts du graphique (barres à l'axe tronqué, jauge à l'échelle étroite et aux seuils arbitraires, chiffre unique sans évolution ni détail, ni définition, source ou qualité)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>b) Déclaration appréciée : corrélation et causalité, effet de structure (1 à 3 points à famille égale), biais de sélection (matériels récents et demandés équipés d'abord), qualité des données ; vérification proposée et conclusion nuancée</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>b) Représentation adaptée : taux par famille et par année, équipés et non équipés comparés à famille égale, axe depuis zéro, cible, définition, source et avertissement sur la qualité</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>2.3 a) – La chaîne de traitement du taux d'utilisation</em></p>
+<p><strong>La chaîne</strong> (1 pt) : une chaîne de traitement transforme des données dispersées en information utile à la décision, en cinq étapes : collecte, nettoyage, structuration, analyse et restitution (F08 § 1 ; <code>JUR-D01</code>). Appliquée au taux d'utilisation (jours loués / jours disponibles) :</p>
+<ol type="1">
+<li><strong>collecte</strong>, chaque nuit : les contrats des trois logiciels de gestion de la location (dates de départ et de retour de chaque matériel loué : les jours loués) ; les entrées et sorties d'atelier du logiciel de gestion des ateliers ; la liste des matériels et de leur agence de rattachement ; l'état et les relevés des boîtiers transmis par la plateforme de TRAMELYS ;</li>
+<li><strong>nettoyage</strong>, dans une couche d'intégration : règles écrites dans un dictionnaire de données, rapprochement des matériels par un identifiant unique, rejets consignés dans un journal plutôt que supprimés en silence ;</li>
+<li><strong>structuration</strong> dans l'entrepôt de données étendu aux trois réseaux (question 2.2) : une table de faits au grain « un matériel, un jour », qui porte le statut du jour (loué, disponible, à l'atelier) et les heures de fonctionnement, et des dimensions date, matériel (modèle, famille, âge, équipé ou non, boîtier actif ou muet) et agence (réseau) ;</li>
+<li><strong>analyse</strong> : taux par famille, réseau, agence, âge et équipement, évolution sur trois ans (analyse descriptive), puis recherche des causes des écarts (analyse exploratoire) ;</li>
+<li><strong>restitution</strong> : un tableau de bord mensuel pour le comité exécutif et un tableau par agence, qui affichent la définition, la source, la date de mise à jour et les réserves sur la qualité.</li>
+</ol>
+<p>Rôles : le contrôle de gestion fixe la définition commune du taux, la directrice des opérations est propriétaire des données du parc, la DSI construit et exploite la chaîne. Aujourd'hui, le taux est calculé une fois par an par le contrôle de gestion, à partir de sources qui ne suivent pas les mêmes règles.</p>
+<p><strong>Trois défauts traités</strong> (1 pt), parmi :</p>
+<ul>
+<li><strong>les matériels comptés deux fois après un prêt</strong> : leurs jours disponibles sont comptés dans les deux réseaux, mais leurs jours loués une seule fois ; le taux de ces matériels est sous-estimé, et le parc paraît plus grand qu'il n'est. Traitement : un identifiant unique du matériel dans le groupe (le numéro de parc de l'annexe 2.1, rapproché par le numéro de série) ; chaque matériel n'est compté qu'une fois par jour, dans l'agence qui en a la charge ce jour-là ;</li>
+<li><strong>les jours d'atelier comptés comme disponibles</strong> dans les deux filiales, et non dans le réseau historique : le taux des filiales est sous-estimé et les réseaux ne sont pas comparables ; comme les matériels anciens passent plus de temps à l'atelier, et qu'ils sont surtout non équipés, l'écart entre équipés et non équipés en est gonflé. Traitement : une règle commune écrite dans le dictionnaire (les jours d'atelier sont exclus des jours disponibles), alimentée par le logiciel des ateliers, et un indicateur distinct des jours d'immobilisation ;</li>
+<li><strong>les boîtiers muets</strong> : 5 000 matériels, environ 6 % des boîtiers, sont classés « équipés » alors qu'ils ne transmettent rien ; la comparaison entre équipés et non équipés repose donc sur un classement faux, et leurs heures de fonctionnement sont nulles. Traitement : distinguer le matériel équipé du matériel dont le boîtier est actif (au moins une transmission dans les sept derniers jours, seuil plus exigeant que les trente jours de l'annexe 2.3), signaler chaque boîtier muet aux ateliers pour réparation, et suivre leur part ;</li>
+<li><strong>les heures aberrantes</strong> (2 % des relevés : plus de 24 heures en un jour, compteur qui recule) : elles faussent l'usage réel des matériels loués repris dans l'entrepôt. Traitement : règles de validité (entre 0 et 24 heures par jour, compteur croissant), relevés invalides mis à l'écart dans le journal des rejets et vérifiés, recalage du compteur après un remplacement de boîtier ; une valeur aberrante se vérifie avant d'être écartée (F08 § 4).</li>
+</ul>
+<p><em>2.3 b) – Le graphique, la déclaration et une représentation adaptée</em></p>
+<p><strong>Trois défauts du graphique</strong> (0,5 pt) : une représentation doit montrer le message sans le déformer, avec sa référence (cible, évolution) (F08 § 5). Parmi :</p>
+<ul>
+<li>les <strong>barres à l'axe tronqué</strong> : l'axe commence à 50 %, si bien que 67 % et 55 % donnent des barres de 17 et 5 graduations ; un écart de 12 points paraît plus que tripler ;</li>
+<li>la <strong>jauge à l'échelle étroite et aux seuils arbitraires</strong> : graduée de 55 % à 65 %, elle grossit chaque point ; ses couleurs ne renvoient à aucune cible validée, et l'aiguille « à la limite du vert » suggère une réussite sans fondement ;</li>
+<li>un <strong>chiffre unique sans évolution ni détail</strong> : 62 % masque la progression (60 %, 61 %, 62 %) et la dispersion entre familles (de 49 % pour l'outillage à 74 % pour les nacelles) et entre réseaux ;</li>
+<li>ni <strong>définition</strong>, ni <strong>source</strong>, ni <strong>réserve sur la qualité</strong> : le comité exécutif ignore que les filiales comptent les jours d'atelier comme disponibles, que 7 000 matériels sont comptés deux fois et que 5 000 boîtiers sont muets.</li>
+</ul>
+<p><strong>La déclaration de la directrice des opérations</strong> (1 pt) : une corrélation n'est pas une causalité (F08 § 5 ; <code>ET-26</code>). Les matériels équipés sont plus utilisés, mais rien ne montre que le boîtier en soit la cause :</p>
+<ul>
+<li><strong>un effet de structure</strong> : les boîtiers équipent surtout les familles les plus demandées (90 % des engins de terrassement, utilisés à 70 %, et des nacelles, à 74 %), alors que les matériels non équipés sont surtout de l'outillage (équipé à 20 %, utilisé à 49 %) et des bâtiments modulaires. À famille égale, l'écart n'est que de 1 à 3 points : les 12 points viennent surtout de la composition des deux groupes ;</li>
+<li><strong>un biais de sélection</strong> : les boîtiers ont été posés d'abord sur les matériels neufs des familles les plus demandées ; les matériels équipés ont 3 ans en moyenne, les autres 7 ans. Un matériel récent est plus demandé et moins souvent à l'atelier, boîtier ou non : le sens de la relation peut même être inverse (on a équipé ce qui se louait le mieux) ;</li>
+<li><strong>des données fragiles</strong> : les 5 000 boîtiers muets faussent le classement, et les jours d'atelier comptés comme disponibles dans les filiales pénalisent les matériels anciens, donc non équipés ;</li>
+<li><strong>un mécanisme possible, mais à démontrer</strong> : le boîtier peut aider à localiser plus vite un matériel rendu ou à anticiper son entretien, donc à le relouer plus tôt ; c'est une hypothèse à vérifier.</li>
+</ul>
+<p>Vérification, sans calcul statistique : comparer des matériels de même famille et de même âge, équipés et non équipés ; suivre le taux des mêmes matériels avant et après la pose d'un boîtier ; ou équiper, dans quelques agences, une partie des matériels d'une famille et les comparer pendant six mois à des matériels semblables non équipés. Conclusion : la décision d'équiper tout le parc, y compris l'outillage et les bâtiments modulaires, ne peut pas reposer sur ce graphique ; l'équipement se décide famille par famille, selon le service qu'il rend (localisation, entretien, location connectée), après vérification (<code>JUR-D06</code>).</p>
+<p><strong>Une représentation adaptée</strong> (0,5 pt), par exemple :</p>
+<ul>
+<li>des <strong>barres groupées par famille</strong> (équipés et non équipés côte à côte, axe de 0 à 100 %), qui montrent que l'écart est faible à famille égale ;</li>
+<li>des <strong>courbes de 2025 à 2027 par famille ou par réseau</strong>, avec la cible de chaque famille en pointillés, pour l'évolution ;</li>
+<li>au besoin une jauge par famille, graduée de 0 à 100 %, dont les seuils sont des cibles validées ;</li>
+<li>sur chaque page : la définition du taux, la source, la date de mise à jour et un avertissement sur la qualité (part des boîtiers muets, matériels comptés deux fois corrigés ou non).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Chaîne présentée sous forme de schéma (sources, intégration, entrepôt, restitution), si les cinq étapes y figurent (<code>JUR-T10</code>).</li>
+<li>Quatre défauts traités au lieu de trois, ou défaut supplémentaire pertinent (agences n'appliquant pas la même règle de comptage des jours de livraison), s'il est relié à l'annexe.</li>
+<li>Effet de structure présenté comme un effet de composition, s'il est expliqué par les familles. La mention du paradoxe de Simpson n'est pas pénalisée si le candidat précise qu'ici l'écart ne s'inverse pas à famille égale (il passe de 12 points à 1 à 3 points) ; présentée comme une inversion, c'est une erreur.</li>
+<li>Boîte à moustaches ou nuage de points par agence (taux d'utilisation et part du parc équipée), si le candidat en tire la même prudence.</li>
+<li>Recommandation d'équiper certaines familles sans attendre (engins de terrassement et nacelles déjà presque entièrement équipés, groupes électrogènes), si elle ne repose pas sur la seule corrélation.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>), <em>conclusion tirée d'un graphique sans examen critique</em> (<code>JUR-D06</code>).</li>
+<li><em>Écart de 12 points présenté comme un paradoxe de Simpson</em> — l'écart garde le même sens à famille égale : il se réduit sans s'inverser (F08 § 5).</li>
+<li><em>Valeurs aberrantes supprimées d'office</em> — elles se vérifient et se tracent (F08 § 4).</li>
+<li><em>Chaîne réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>), <em>étape oubliée</em> (nettoyage ou structuration) (<code>JUR-D01</code>).</li>
+<li><em>Calcul statistique développé</em> (corrélation, test) — exclu par l'énoncé : la démarche se décrit.</li>
+<li><em>Défauts cités sans leur effet sur le taux</em> (sous-estimation, classement faussé) (<code>JUR-T03</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne décisionnelle : collecte, intégration et nettoyage, entrepôt, restitution</td>
+<td>étapes, grain, dictionnaire, journal des rejets</td>
+<td>F08 § 1 et 4 ; F07 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Choix et critique d'un graphique ; axe tronqué ; biais de sélection ; corrélation et causalité ; effet de structure (voisin du paradoxe de Simpson, sans inversion ici)</td>
+<td>lecture critique</td>
+<td>F08 § 5</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--la-gouvernance-des-données-télématiques-2-points">2.4 – La gouvernance des données télématiques (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.a</code> « Mettre en place une gouvernance stratégique de la donnée intégrant les enjeux de qualité, de conformité, de sécurité, de valorisation et de cycle de vie des actifs numériques », appliquée aux données de 82 500 boîtiers télématiques convoitées par un constructeur, un client et un assureur ; <code>2.3.c</code> « Gouvernance de l'information : rôles, responsabilités, référentiels (ex. : DAMA-DMBOK) », rôles de propriétaire, d'intendant, de délégué à la protection des données et comité des données, d'après le DAMA-DMBOK. Limites : RGPD et Data Act en principe d'après l'annexe 2.6, sans fondement des traitements, sans droits des personnes, sans qualification des parties, sans formalité ni sanction ; aucune analyse juridique ; aucune clause contractuelle (le contrat avec TRAMELYS relève du dossier 1) ; aucune valorisation financière ; aucune architecture de sécurité ni risque éthique de la géolocalisation développé (dossier 3) ; organisation de la DSI non traitée (dossier 1).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (trois demandes : DRAMBERG Machines, constructeur devenu aussi loueur, contre 2 % de remise ; le groupe TRAVESSOL, client ; MURVALIS Assurances contre 10 % de prime ; aucun propriétaire, extractions en tableurs, 57 comptes dont 12 partagés et 6 de salariés partis ; aucune durée de conservation depuis 2022 ; positions qui renseignent sur les conducteurs, badges nominatifs sur les nacelles, registre incomplet ; aucun contrôle de qualité ; aucune règle de partage) ; annexe 2.6 (RGPD, Data Act, DAMA-DMBOK) ; annexe 2.3 (boîtiers muets, heures aberrantes) ; annexe 1.1 (plateforme télématique de TRAMELYS, objectifs 2 et 4 de « ROVANDIS 2031 »).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Gouvernance des données définie (responsabilités, règles et décisions sur les données, au service de la stratégie) ; rôles appliqués au cas : propriétaire, intendant, délégué à la protection des données, DSI et responsable de la sécurité du SI, comité des données</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Qualité, sécurité et cycle de vie : une mesure appliquée pour chacun (contrôles des boîtiers muets et des heures aberrantes ; comptes nominatifs et revue des accès ; durées de conservation par catégorie et purge)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Conformité et valorisation : registre complété, finalités et minimisation des positions, information des conducteurs ; politique de partage et approche critique de la monétisation</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Réponse de principe à chacune des trois demandes : oui sous conditions (constructeur, sans position ni donnée commerciale) ; oui, limité à ses matériels et à ses locations (client) ; non en l'état, alternative agrégée (assureur)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La gouvernance des données et les rôles</strong> (0,5 pt) : la gouvernance des données est l'organisation des <strong>responsabilités, des règles et des décisions</strong> qui font des données un actif maîtrisé au service de la stratégie : qui décide de leur définition, de leur qualité, de leurs usages, de leur partage, de leur protection et de leur durée de vie (F07 § 8 ; le DAMA-DMBOK la place au centre de ses onze domaines, annexe 2.6). Elle est stratégique ici : les données des boîtiers servent l'objectif 2 du plan (utilisation du parc, location connectée) et attirent des tiers, alors qu'« aucun propriétaire n'est désigné ». Rôles à attribuer (illustratifs, F07 § 8.1) :</p>
+<ul>
+<li>un <strong>propriétaire des données télématiques</strong> : la directrice des opérations, Mme VARNESSON, qui fixe leurs définitions, leurs usages autorisés et la qualité attendue ;</li>
+<li>un <strong>intendant des données</strong>, à la DSI (par exemple l'administrateur de la plateforme), qui tient le catalogue et le dictionnaire, les contrôles de qualité et les droits d'accès au quotidien ;</li>
+<li>le <strong>délégué à la protection des données</strong>, qui conseille sur les positions et les badges, et tient le registre avec les métiers (F15 § 1 et 2) ;</li>
+<li>la <strong>DSI et le (la) responsable de la sécurité du SI</strong>, qui mettent en œuvre les accès, la journalisation et les purges ;</li>
+<li>un <strong>comité des données</strong> réuni chaque trimestre (propriétaires, DSI, délégué, direction commerciale), qui adopte la politique de partage et arbitre les demandes comme celles de l'annexe 2.4.</li>
+</ul>
+<p><strong>Une mesure par enjeu</strong> :</p>
+<ul>
+<li><strong>Qualité</strong> (0,5 pt avec la sécurité et le cycle de vie) : des <strong>contrôles automatiques à la réception</strong> des données (boîtier muet depuis plus de sept jours signalé aux ateliers, heures hors de 0 à 24 par jour ou compteur qui recule mis à l'écart), et la part des boîtiers actifs suivie chaque mois comme contrôle de qualité (environ 94 % fin 2027 au seuil de trente jours de l'annexe 2.3 ; le seuil de sept jours la fera baisser au départ) (F07 § 8.3).</li>
+<li><strong>Sécurité</strong> : <strong>comptes nominatifs</strong> pour les 57 accès, suppression des 12 comptes partagés et des 6 comptes de salariés partis, droits limités au besoin de chaque fonction (positions détaillées réservées à quelques personnes), revue des droits chaque trimestre et journalisation des extractions ; les tableurs extraits par chaque direction sont remplacés par des accès contrôlés à l'entrepôt.</li>
+<li><strong>Cycle de vie</strong> : les données suivent un cycle de création, stockage, usage, archivage et suppression (F07 § 8.4). Une <strong>durée par catégorie</strong>, fixée avec le délégué et le propriétaire, par exemple : positions détaillées conservées le temps de la location et du traitement des réclamations, puis agrégées ou supprimées ; heures et alertes historisées pendant la durée de vie du matériel, pour l'entretien ; <strong>purges programmées</strong> et tracées, sur la plateforme comme dans l'entrepôt, au lieu de tout garder depuis 2022.</li>
+<li><strong>Conformité</strong> (0,5 pt avec la valorisation) : les positions d'un matériel en service et les badges nominatifs des nacelles renseignent sur des personnes, les conducteurs : ce sont des données personnelles protégées par le RGPD (annexe 2.6). Mesures : <strong>compléter le registre</strong> (géolocalisation, badges), fixer les <strong>finalités</strong> (entretien, suivi du parc, assistance aux clients), <strong>limiter</strong> les positions à ce qui est nécessaire (fréquence et précision utiles, aucun usage pour surveiller les conducteurs), informer les clients et, par eux, leurs conducteurs, et associer le délégué à tout nouvel usage dès sa conception (F15 § 4). Le Data Act prévoit, en principe, l'accès de l'utilisateur d'un produit connecté aux données de son utilisation (annexe 2.6) : la gouvernance doit l'organiser.</li>
+<li><strong>Valorisation</strong> : un <strong>catalogue</strong> des données télématiques et une <strong>politique de partage</strong> (quelle donnée, à qui, sous quelle forme : brute, agrégée ou anonymisée, pour quelle finalité, avec quelle contrepartie). La valeur des données tient d'abord à leur usage interne (utilisation du parc, entretien) ; leur monétisation s'apprécie de façon critique : les taux d'utilisation sont une information concurrentielle, les données de position concernent des personnes, et la confiance des clients est un actif (F07 § 8.6).</li>
+</ul>
+<p><strong>Les réponses aux trois demandes</strong> (0,5 pt) :</p>
+<ol type="1">
+<li><strong>DRAMBERG Machines</strong> : <strong>oui, sous conditions</strong> : les heures de fonctionnement et les alertes de ses seules machines, sans position ni identité des clients et des chantiers, et sans donnée qui permette de reconstituer l'utilisation par agence ou par client, car DRAMBERG Machines loue aussi ses engins à des entreprises de travaux publics et devient un concurrent ; finalité limitée à l'entretien et à la conception, sans revente ni réutilisation commerciale ; accès réciproque à ses diagnostics, durée limitée et décision du comité. La remise de 2 % n'est pas le seul critère.</li>
+<li><strong>Le groupe TRAVESSOL</strong> : <strong>oui</strong>, pour les seuls matériels qu'il loue et pendant ses seules locations, sans aucune donnée d'un autre client ni d'avant ou d'après la location, dans un format lisible ; c'est l'esprit du Data Act, qui ouvre en principe à l'utilisateur d'un produit connecté l'accès aux données de son utilisation (annexe 2.6), sans analyse juridique. Les positions renseignant sur ses conducteurs, l'accès se limite au suivi de ses chantiers et le client informe ses conducteurs. Cette réponse sert aussi le service unique de l'objectif 1.</li>
+<li><strong>MURVALIS Assurances</strong> : <strong>non en l'état</strong> : l'accès permanent aux positions et aux horaires détaillés de tous les matériels permettrait de suivre les conducteurs des clients, au-delà de ce que demande l'assurance des matériels ; les clients et leurs conducteurs n'en ont pas été informés et n'en tireraient aucun service, et la confiance du groupe est en jeu ; 10 % de prime ne le justifient pas. Alternative : des indicateurs agrégés et anonymisés par famille (heures moyennes, fréquence des alertes, sinistres), ou des données détaillées transmises seulement pour un sinistre déclaré.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Propriétaire des données télématiques confié au directeur des systèmes d'information ou à un responsable des données de l'entreprise (<em>Chief Data Officer</em>), présenté comme illustratif, si les usages restent décidés par les métiers.</li>
+<li>Durées de conservation différentes, si elles sont justifiées par la finalité et non par une règle juridique précise.</li>
+<li>Demande de DRAMBERG Machines refusée, si le candidat la justifie par le risque concurrentiel et propose une alternative.</li>
+<li>Demande de MURVALIS Assurances acceptée sous une forme agrégée et anonymisée dès le départ, si les positions détaillées sont exclues.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gouvernance réduite à la conformité au RGPD</em>, ou <em>à un outil</em> — elle couvre aussi la qualité, la valeur et la durée de vie, et elle repose sur des rôles.</li>
+<li><em>Délégué à la protection des données présenté comme propriétaire des données ou responsable de la sécurité</em> (<code>ET-29</code>).</li>
+<li><em>Vente des données acceptée sans regard critique</em>, ou <em>analyse juridique développée</em> (base légale, droits des personnes, sanctions, clauses) — hors du champ de l'UE 5 et exclue par l'énoncé.</li>
+<li><em>Données télématiques présentées comme purement techniques</em> — les positions et les badges renseignent sur des personnes.</li>
+<li><em>Mesures sans lien avec les chiffres de l'annexe</em> (<code>JUR-T01</code>, <code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>finalités, minimisation, exactitude, conservation limitée, sécurité, registre, délégué à la protection des données, en principe</td>
+<td><code>rgpd</code> ; F15 § 1, 2 et 4 ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2023/2854 (Data Act), applicable depuis le 12/09/2025</td>
+<td>accès de l'utilisateur d'un produit connecté aux données de son utilisation, en principe</td>
+<td><code>data_act</code> ; F07 § 8.5 ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>gouvernance au centre de onze domaines ; propriétaire et intendant</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.1 et 8.2 ; annexe 2.6</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Qualité, cycle de vie ; valeur et monétisation critique</td>
+<td>dimensions de la qualité ; création, stockage, usage, archivage, suppression</td>
+<td>F07 § 8.3, 8.4 et 8.6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="25--la-revue-du-reporting-mensuel-des-agences-2-points">2.5 – La revue du reporting mensuel des agences (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance (budgets, indicateurs, tableaux de bord) : <code>3.1.e</code> « Revue et amélioration continue des dispositifs de pilotage », appliquée à la critique du reporting mensuel envoyé aux 290 agences, à sa revue selon la roue de Deming et à la revue des cibles, avec deux indicateurs à cinq champs. Limites : aucune analyse d'écarts, aucun calcul de coût ; pas de construction d'un tableau de bord complet ; ni tableau de bord du SI, ni données de durabilité (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.5 (extrait de l'agence n° 112 : 8 des 60 indicateurs, cibles de 2022 ; 60 indicateurs sur neuf pages identiques pour 290 agences ; cible de 60 % dépassée chaque mois depuis 2025 par 160 agences ; cible de 10 réclamations pour toutes les agences ; 70 agences des filiales aux colonnes presque vides ; aucun responsable, commentaire, action ni réunion ; 7 responsables sur 10 pilotent avec leur tableur ; envoi le 20 du mois suivant après quatre jours de consolidation ; angles morts ; demande de Mme TARDAVEL) ; annexe 2.6 (roue de Deming) ; annexe 2.3 (taux d'utilisation par famille de 49 % à 74 % en 2027, boîtiers muets) ; annexe 1.1 (290 agences, trois réseaux, objectifs 1 et 2 de « ROVANDIS 2031 »).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Trois faiblesses tirées de l'annexe 2.5 (tableau chargé et uniforme ; cibles de 2022 qui ne discriminent plus ; filiales absentes ; aucune suite ; envoi tardif ; angles morts)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Roue de Deming définie et appliquée, une action par étape (planifier, faire, vérifier, agir)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Revue des cibles : annuelle, par réseau et par famille, fondée sur le réalisé et sur le plan, rapportée à la taille de l'agence, validée et assortie de seuils d'alerte et de responsables</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe), reliés aux constats</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Trois faiblesses</strong> (0,5 pt) parmi :</p>
+<ol type="1">
+<li><strong>Un tableau chargé et uniforme</strong> : 60 indicateurs sur neuf pages, identiques pour les 290 agences des trois réseaux, mêlant l'essentiel et l'anecdotique (ramettes de papier) ; un tableau de bord est un ensemble restreint d'indicateurs choisis pour décider (F08 § 3).</li>
+<li><strong>Des cibles qui ne servent plus</strong> : fixées en 2022, avant les rachats, pour le seul réseau historique ; la cible de 60 % est dépassée chaque mois par les 160 agences les plus équipées depuis 2025 (66 % pour l'agence n° 112) : elle ne distingue plus rien ; la cible de 10 réclamations ignore la taille des agences.</li>
+<li><strong>Des filiales absentes</strong> : les 70 agences de SELMORAC Élévation et de MORLEVANT Modulaire reçoivent des colonnes presque vides, faute de données dans l'entrepôt, alors que le plan veut un service unique quel que soit le réseau.</li>
+<li><strong>Un reporting sans suite</strong> : ni responsable, ni commentaire, ni action, ni réunion ; 7 responsables sur 10 pilotent avec leur propre tableur.</li>
+<li><strong>Un envoi tardif</strong> : le 20 du mois suivant, après quatre jours de consolidation manuelle : trop tard pour agir sur le mois.</li>
+<li><strong>Des angles morts</strong> : rien sur les boîtiers muets, la qualité des données ni la satisfaction des clients.</li>
+</ol>
+<p><strong>Une démarche de revue fondée sur la roue de Deming</strong> (0,5 pt) : la roue de Deming est une boucle d'amélioration continue en quatre étapes : planifier, faire, vérifier, agir (annexe 2.6) ; appliquée à un dispositif de pilotage, elle revoit régulièrement ses indicateurs, ses cibles et son usage (F09 § 4.3). Une action par étape :</p>
+<ul>
+<li><strong>planifier</strong> : avec des responsables d'agence des trois réseaux et la contrôleuse de gestion, partir des objectifs de « ROVANDIS 2031 » et des décisions prises en agence ; retenir une douzaine d'indicateurs au plus, communs aux trois réseaux, complétés de quelques indicateurs propres à chaque réseau, chacun avec sa définition, son responsable et sa cible ;</li>
+<li><strong>faire</strong> : produire le tableau automatiquement à partir de l'entrepôt étendu aux filiales, le publier vers le 5 du mois, l'examiner dans une réunion mensuelle de chaque agence, qui note un commentaire et une action pour chaque indicateur hors cible ;</li>
+<li><strong>vérifier</strong> : chaque trimestre, mesurer l'usage du tableau (indicateurs commentés, actions décidées et menées, consultations) et interroger les responsables d'agence ;</li>
+<li><strong>agir</strong> : supprimer les indicateurs inutiles, en ajouter si un besoin apparaît (boîtiers muets, satisfaction des clients), revoir les définitions et les cibles ; une revue complète chaque année, en janvier, relance la boucle.</li>
+</ul>
+<p><strong>La revue des cibles</strong> (0,5 pt) : une cible se revoit <strong>chaque année</strong>, et non une fois pour toutes ; elle est fixée <strong>par réseau et par famille de matériels</strong>, car les taux vont de 49 % pour l'outillage à 74 % pour les nacelles en 2027 ; elle part du <strong>réalisé de l'année précédente</strong> et de la trajectoire du plan (augmenter le taux d'utilisation) ; elle est <strong>rapportée à l'activité</strong> de l'agence (réclamations pour 100 contrats plutôt qu'un nombre fixe) ; elle est <strong>proposée par le directeur de réseau, consolidée par la contrôleuse de gestion et validée par la direction générale</strong>, avec un seuil d'alerte et un responsable ; une cible atteinte par toutes les agences pendant un an est relevée ou remplacée.</p>
+<p><strong>Deux indicateurs</strong> (0,5 pt), chacun avec ses cinq champs :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>processus</td>
+<td>Taux d'utilisation du parc de l'agence, hors jours d'atelier, par famille de matériels</td>
+<td>jours loués / (jours de présence dans le parc de l'agence − jours à l'atelier) × 100, chaque matériel compté une seule fois par jour</td>
+<td>entrepôt de données alimenté par les trois logiciels de gestion de la location et le logiciel de gestion des ateliers</td>
+<td>mensuelle, publiée le 5 du mois suivant</td>
+<td>cible annuelle par famille, fixée en janvier à partir du taux de l'année précédente recalculé selon cette définition, par exemple au moins 71 % pour les engins de terrassement du réseau historique en 2028 (70 % en 2027)</td>
+<td>cible de 60 % dépassée par 160 agences ; définitions différentes selon les réseaux</td>
+</tr>
+<tr class="even">
+<td>client</td>
+<td>Réclamations de clients pour 100 contrats</td>
+<td>réclamations de clients reçues dans le mois / contrats ouverts dans le mois × 100</td>
+<td>outil de gestion de la relation client et logiciel de gestion de la location</td>
+<td>mensuelle</td>
+<td>au plus 2 réclamations pour 100 contrats en 2028 (environ 2,6 pour l'agence n° 112 en janvier 2028)</td>
+<td>cible fixe de 10 réclamations, quelle que soit la taille de l'agence ; satisfaction des clients absente</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres indicateurs complets et justifiés par l'annexe : part des boîtiers actifs du parc de l'agence (processus), délai de publication du tableau (processus), part du parc en atelier (processus), chiffre d'affaires de location par matériel (financier).</li>
+<li>Axe « client » pour le taux d'utilisation, si le choix est justifié (disponibilité des matériels pour les clients).</li>
+<li>Revue complète semestrielle au lieu d'annuelle, si elle reste liée à une mesure de l'usage.</li>
+<li>Cycle d'amélioration continue présenté sous son sigle anglais, s'il comporte les quatre étapes appliquées.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Indicateurs génériques</em> (<code>ET-18</code>), <em>sans les cinq champs</em> (<code>JUR-A02</code>).</li>
+<li><em>Cibles conservées ou simplement relevées partout du même nombre de points</em>, sans distinction par réseau ni par famille.</li>
+<li><em>Construction d'un tableau de bord complet</em> au lieu de la revue demandée (<code>JUR-T07</code>).</li>
+<li><em>Analyse d'écarts budgétaires</em> — exclue par l'énoncé.</li>
+<li><em>Faiblesses citées sans les chiffres de l'annexe</em> (<code>JUR-T03</code>, <code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Roue de Deming : planifier, faire, vérifier, agir</td>
+<td>amélioration continue d'un dispositif de pilotage</td>
+<td>F09 § 4.3 ; annexe 2.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Tableau de bord, indicateurs à cinq champs, critique d'un reporting et plan de revue</td>
+<td>structure, revue des cibles</td>
+<td>F08 § 3 ; F09 § 4.2 et 4.3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>

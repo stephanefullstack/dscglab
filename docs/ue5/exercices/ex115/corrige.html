@@ -1,0 +1,1041 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé : Orienter, organiser et faire évoluer le système d'information : ROVANDIS, groupe coté de location de matériel aux professionnels : alignement d'un système d'information juxtaposé après deux rachats et schéma directeur à trois ans, organisation de la fonction SI et place du responsable de la sécurité et d'un responsable des données, impacts de la location connectée sur les métiers des agences, contrat de la plateforme télématique, priorisation MoSCoW des besoins du portail, gouvernance d'une base de connaissances des comptoirs</title>
+<meta name="description" content="Entraînement à l'UE 5 du DSCG, management des systèmes d'information, session 2027 : sujets et corrigés.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Orienter, organiser et faire évoluer le système d'information</h1><p class="cas">ROVANDIS, groupe coté de location de matériel aux professionnels : alignement d'un système d'information juxtaposé après deux rachats et schéma directeur à trois ans, organisation de la fonction SI et place du responsable de la sécurité et d'un responsable des données, impacts de la location connectée sur les métiers des agences, contrat de la plateforme télématique, priorisation MoSCoW des besoins du portail, gouvernance d'une base de connaissances des comptoirs</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 alignement stratégique (§ 1, alignement et SAM ; § 3, schéma directeur et portefeuille ; § 4, organisation de la DSI ; § 8, pièges), F02 gouvernance et référentiels (§ 2, gouvernance et management ; § 3, COBIT 2019 ; § 5, ITIL ; § 6, comitologie), F03 architecture et cloud (§ 0, technologies émergentes et effets métiers ; § 5.1 et § 5.2, mode SaaS et responsabilité partagée ; § 5.3, réversibilité), F04 ESN et contrats (§ 3, niveaux de service ; § 4, clauses critiques ; § 6, risques de la relation ; § 7, pièges), F05 projets et changement (§ 1, acteurs ; § 2.2, priorisation MoSCoW ; § 3, cahier des charges ; § 7, conduite du changement), F06 connaissances (§ 1, modèle SECI ; § 2.2, gouvernance), F07 données (§ 8.1, rôles de la gouvernance des données), F12 sécurité (§ 1, acteurs), F13 intelligence artificielle (§ 1, typologie ; § 5, AI Act), F15 RGPD opérationnel (§ 1, délégué à la protection des données ; § 4, protection dès la conception ; § 5, contrat avec un prestataire), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés les 25 et 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 L'alignement du système d'information et le schéma directeur 2029-2031</td>
+<td><code>1.1.a</code> Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes ; <code>1.1.c</code> Méthodologies de planification stratégique du SI</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>1.2 L'organisation de la fonction système d'information</td>
+<td><code>1.2.b</code> Modèles organisationnels de la DSI (centralisée, décentralisée, bimodale, etc.)</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>1.3 Les impacts de la location connectée sur les métiers des agences</td>
+<td><code>1.3.e</code> Impacts organisationnels, juridiques et comptables des nouvelles architectures sur la transformation des métiers</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>1.4 Le projet de contrat avec TRAMELYS</td>
+<td><code>1.4.c</code> Cadre juridique applicable : responsabilité, confidentialité, SLA, RGPD</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>1.5 Les besoins du futur portail</td>
+<td><code>1.5.c</code> Élaboration d'un cahier des charges fonctionnel et technique</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>1.6 La gouvernance d'une base de connaissances commune aux comptoirs</td>
+<td><code>1.6.c</code> Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs)</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Orienter, organiser et faire évoluer le système d'information</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (alignement stratégique et schéma directeur, modèles d'organisation de la fonction SI, rôles du responsable de la sécurité et du responsable des données, méthode MoSCoW, gouvernance d'un dispositif de connaissances) environ 3 points (items 1.1 a-1, 1.2 a-1, 1.5 a-1 et 1.6 a-1, ainsi que la part de définition des autres items) ; analyse des annexes et recommandations environ 11 points, soit près de 80 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<p>Aucun droit des sociétés ni des marchés financiers n'est attendu : la cotation, la famille fondatrice, le conseil d'administration et les rachats sont des faits donnés par l'énoncé. Aucun droit des contrats au-delà du principe, aucun droit de la location, aucun droit du travail, aucune règle comptable, aucune analyse stratégique générale du secteur, aucun calcul de rentabilité, aucun chiffrage du projet, aucune procédure de choix d'un prestataire, aucune règle de sécurité des machines et aucune gestion des compétences ne sont demandés.</p>
+<hr />
+<h3 id="11--lalignement-du-système-dinformation-et-le-schéma-directeur-2029-2031-35-points">1.1 – L'alignement du système d'information et le schéma directeur 2029-2031 (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.a</code> « Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes » ; <code>1.1.c</code> « Méthodologies de planification stratégique du SI ». Limite : « Ne pas confondre alignement stratégique et simple adéquation technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (trois réseaux, constats, projets, schéma directeur 2021-2024, demande du directeur des systèmes d'information), 1.1 (plan « ROVANDIS 2031 », système d'information, état de durabilité) et 1.8 (alignement et schéma directeur, AI Act).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Alignement stratégique défini (mise en cohérence permanente de la stratégie du SI avec celle de l'organisation ; dynamique, organisationnel autant que technique) et appliqué : un SI construit pour un seul réseau face à un plan qui veut un service unique pour trois</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois risques de désalignement, chacun relié à un objectif du plan et à un constat de l'annexe 1.2 (1 pt pour trois ; 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois orientations du SI, la première intégrant la télématique, la deuxième l'IA, la troisième la dimension ESG, chacune reliée au plan et assortie de sa condition (1 pt pour trois ; 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Axes et jalons d'un schéma directeur 2029-2031 cohérents avec l'adoption en décembre 2028 (0,5) ; distinction entre schéma directeur et plan de projet, appliquée au schéma de 2021 devenu une liste de projets (0,5)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>L'alignement stratégique</em> (0,5 pt)</p>
+<p>L'<strong>alignement stratégique</strong> est la mise en cohérence permanente de la stratégie du système d'information avec la stratégie de l'organisation (annexe 1.8 ; F01 § 1). Il est <strong>dynamique</strong> : il se refait chaque fois que la stratégie change ; il est <strong>organisationnel</strong> autant que technique : processus, organisation et gouvernance comptent autant que les logiciels. Le modèle SAM de Henderson et Venkatraman (1993) le décrit comme l'ajustement entre choix externes et organisation interne, et l'intégration entre domaine métier et domaine des technologies.</p>
+<p>En l'espèce, la stratégie a changé deux fois en deux ans (rachats de 2025 et 2026, plan « ROVANDIS 2031 » en décembre 2027), mais le système d'information est resté celui de trois entreprises distinctes : trois logiciels de gestion de la location, une télématique qui ne sert qu'un réseau, un schéma directeur de 2021 antérieur aux rachats. Il n'est plus aligné.</p>
+<p><em>Trois risques de désalignement</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque</th>
+<th>Objectif de « ROVANDIS 2031 » menacé</th>
+<th>Constat de l'annexe 1.2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Le service unique est impossible</strong> : le client reste celui d'un réseau, pas du groupe</td>
+<td>objectif 1 (intégrer les filiales, service unique quel que soit le réseau)</td>
+<td>trois logiciels qui ne partagent ni clients ni matériels ; un client national a trois comptes, trois tarifs, trois factures ; 40 grands comptes ont demandé en vain une facture unique ; environ 600 transferts de matériels ressaisis chaque mois</td>
+</tr>
+<tr class="even">
+<td><strong>2. La location connectée et l'utilisation du parc restent hors de portée</strong></td>
+<td>objectif 2 (taux d'utilisation, location connectée)</td>
+<td>les données des boîtiers n'alimentent que le logiciel du réseau historique ; SELMORAC Élévation ressaisit les heures, les ateliers et la direction de la durabilité ne reçoivent rien ; un outil de tarification par IA est acheté sans données communes à exploiter</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Le SI est piloté par l'offre et par la demande de chaque direction, sans priorités</strong></td>
+<td>objectifs 3 et 4 (données de durabilité fiables, sécurité), et les ressources de tous les autres</td>
+<td>quatre projets lancés séparément par les directions (maquette d'IA achetée sans la DSI, applications des filiales, outil de durabilité, portail hors DSI), alors que le logiciel commun voulu par la DSI n'est pas lancé, faute de temps ; schéma directeur 2021-2024 jamais révisé, devenu une liste de 45 projets dont 12 réalisés ; 70 % du temps des études et des projets absorbé par la maintenance et l'urgence ; projets hors DSI qui échappent à la sécurité</td>
+</tr>
+</tbody>
+</table>
+<p><em>Trois orientations du système d'information</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Orientation</th>
+<th>Objectif servi</th>
+<th>Contenu</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Télématique : un parc connecté exploité par tout le groupe</strong></td>
+<td>objectifs 2 et 1</td>
+<td>les données des boîtiers (heures, position, consommation, alertes) alimentent, pour les trois réseaux, la gestion de la location, la facturation à l'usage, les ateliers et la mesure de l'empreinte du parc ; la location connectée devient une offre du groupe</td>
+<td>des données de matériels communes aux trois réseaux, donc la convergence des logiciels de location ; un contrat avec le fournisseur de la plateforme qui protège ROVANDIS (question 1.4)</td>
+</tr>
+<tr class="even">
+<td><strong>2. IA : une intelligence artificielle utile et gouvernée</strong></td>
+<td>objectif 2</td>
+<td>l'apprentissage automatique au service du taux d'utilisation : prévision de la demande par agence, tarification dynamique, maintenance anticipée à partir des alertes ; projets d'IA décidés dans le portefeuille du groupe, et non achetés par une direction</td>
+<td>des données fiables et unifiées d'abord (le modèle n'apprend que sur les données qu'on lui donne) ; un essai limité avant toute généralisation ; une décision humaine sur les prix ; la maîtrise de l'IA du personnel concerné (AI Act, depuis le 2 février 2025, en principe) ; l'analyse détaillée des risques de la tarification n'est pas demandée ici</td>
+</tr>
+<tr class="odd">
+<td><strong>3. ESG : un SI qui mesure et réduit l'empreinte du parc</strong></td>
+<td>objectifs 3 et 4</td>
+<td>environnement : une collecte outillée et traçable des données de durabilité, alimentée par la consommation mesurée par les boîtiers, à la place des tableurs, et des matériels mieux utilisés, donc moins nombreux à acheter et moins de trajets à vide ; social : des consignes d'utilisation à jour pour les clients (question 1.6) ; gouvernance : des projets arbitrés et sécurisés pour tout le groupe</td>
+<td>des responsables désignés pour les données de durabilité et les données télématiques (question 1.2) ; des choix numériques eux-mêmes sobres ; aucune exigence de reporting n'est à détailler ici</td>
+</tr>
+</tbody>
+</table>
+<p><em>Les axes et les jalons du schéma directeur 2029-2031</em> (1 pt)</p>
+<p>Le <strong>schéma directeur</strong> est le document de planification qui fixe, pour trois à cinq ans, les orientations du système d'information, sa cible (architecture, organisation), le portefeuille de projets priorisé et les moyens, à partir de la stratégie de l'organisation ; il est piloté et révisé chaque année (F01 § 3.1 ; annexe 1.8).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Contenu pour ROVANDIS</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Applications : converger</strong></td>
+<td>un logiciel commun de gestion de la location pour les trois réseaux, un portail client unique, une application mobile du groupe au lieu d'une par filiale</td>
+</tr>
+<tr class="even">
+<td><strong>2. Données : unifier et gouverner</strong></td>
+<td>des données communes des clients et des matériels, des données télématiques et de durabilité dotées d'un responsable (leur architecture détaillée n'est pas l'objet de la question)</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Organisation et gouvernance : arbitrer ensemble</strong></td>
+<td>une organisation fédérale de la fonction SI (question 1.2), un comité stratégique du SI qui arbitre un portefeuille unique, les projets lancés par les directions repris dans ce portefeuille</td>
+</tr>
+<tr class="even">
+<td><strong>4. Infrastructures et sécurité : un socle commun</strong></td>
+<td>rationalisation des hébergements (serveurs de MORLEVANT Modulaire, hébergement choisi par l'équipe produit), sécurité étendue aux filiales, sobriété des infrastructures</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Jalon</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>avril à juin 2028</strong></td>
+<td>cadrage (commanditaire : Mme TARDAVEL ; comité de pilotage du schéma) ; diagnostic de l'existant : cartographie des applications des trois réseaux, inventaire et revue des quatre projets lancés par les directions, dont certains suspendus jusqu'à l'arbitrage, et de l'étude du logiciel commun</td>
+</tr>
+<tr class="even">
+<td><strong>septembre à novembre 2028</strong></td>
+<td>orientations, cible et scénarios ; portefeuille priorisé selon la contribution à « ROVANDIS 2031 », les risques et les ressources de la DSI</td>
+</tr>
+<tr class="odd">
+<td><strong>décembre 2028</strong></td>
+<td>adoption du schéma directeur 2029-2031 par le comité exécutif</td>
+</tr>
+<tr class="even">
+<td><strong>2029</strong></td>
+<td>fondations : instances de gouvernance et organisation cible en place ; contrat de télématique renouvelé pour les trois réseaux ; première version du portail ; choix du logiciel commun de gestion de la location ; location connectée au second semestre</td>
+</tr>
+<tr class="odd">
+<td><strong>2030</strong></td>
+<td>bascule des filiales sur le logiciel commun ; données télématiques et de durabilité disponibles pour les trois réseaux ; fin des tableurs de durabilité</td>
+</tr>
+<tr class="even">
+<td><strong>2031</strong></td>
+<td>IA de prévision et de tarification généralisée si les essais sont concluants et les données fiables ; bilan et préparation du schéma suivant</td>
+</tr>
+<tr class="odd">
+<td><strong>chaque année, en décembre</strong></td>
+<td>revue du schéma par le comité exécutif : avancement, indicateurs, mise à jour du portefeuille</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ce qui le distingue d'un plan de projet</strong> : le schéma directeur se situe au niveau du <strong>portefeuille</strong> et de la <strong>stratégie</strong> : il dit, pour trois ans, quoi faire, pourquoi, dans quel ordre et ce que l'on ne fait pas ; il est décidé par le comité exécutif et révisé chaque année. Un <strong>plan de projet</strong> organise <strong>un seul projet</strong> déjà décidé (tâches, ressources, délais, coûts, risques) et relève du chef de projet et de son comité de pilotage (F01 § 3 ; ET-07). Le schéma de 2021, devenu une liste de 45 projets sans lien avec la stratégie, illustre précisément la dérive à éviter : c'est à cela que répond la demande de M. GALVERDIN (« ce que nous faisons, dans quel ordre, et ce que nous ne faisons pas »).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Lecture par le modèle SAM : le plan relève d'une perspective d'<strong>exécution de la stratégie</strong> (la stratégie métier commande l'organisation, puis le SI) pour l'intégration des filiales, et d'une perspective de <strong>transformation technologique</strong> ou de <strong>potentiel concurrentiel</strong> pour la location connectée ; valorisée si elle reste appliquée au cas.</li>
+<li>Risques formulés autrement (dépendance à des solutions choisies par chaque direction, SI fantôme, dispersion des ressources de la DSI), s'ils sont reliés à un objectif et à un constat.</li>
+<li>Orientation ESG centrée sur l'environnement seul, si elle est reliée à l'objectif 3 et aux tableurs de durabilité.</li>
+<li>Axes présentés selon d'autres découpages (par objectif du plan, ou selon les jalons usuels d'une fusion : infrastructures, personnel, données, applications) ; jalons différents, s'ils respectent l'adoption en décembre 2028 et la période 2029-2031.</li>
+<li>Mention de COBIT 2019 (domaine « aligner, planifier, organiser ») ou d'un comité de gouvernance en appui.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Alignement réduit à l'adoption d'un logiciel unique</em> (« il suffit d'imposer le logiciel du réseau historique aux filiales ») (ET-06 ; <code>JUR-G02</code>).</li>
+<li><em>Stratégie réduite à une liste d'outils</em>, sans objectifs ni constats (« une IA, une application, un portail ») (F01 § 8 ; <code>JUR-T01</code>).</li>
+<li><em>Schéma directeur confondu avec un plan de projet</em> : planning détaillé de tâches, horizon d'un an (ET-07).</li>
+<li><em>IA présentée comme une solution sans condition</em> ou confondue avec l'IA générative (la tarification dynamique repose sur l'apprentissage automatique) (ET-09 ; ET-19).</li>
+<li><em>Analyse stratégique générale du secteur, calcul de rentabilité des projets, analyse détaillée des risques de la tarification par IA ou exigences de reporting de durabilité</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alignement stratégique ; modèle SAM (Henderson et Venkatraman, 1993)</td>
+<td>cohérence permanente ; perspectives d'alignement, en appui</td>
+<td><code>henderson_venkatraman_1993</code> ; F01 § 1</td>
+<td>publié [V]</td>
+</tr>
+<tr class="even">
+<td>Schéma directeur et portefeuille</td>
+<td>horizon de trois à cinq ans, portefeuille priorisé, révision annuelle ; distinction avec le plan de projet</td>
+<td>F01 § 3 ; ET-07 ; <code>JUR-G08</code></td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Apprentissage automatique et IA générative</td>
+<td>typologie</td>
+<td>F13 § 1 ; ET-09</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>AI Act (règlement (UE) 2024/1689, modifié par le règlement (UE) 2026/1744)</td>
+<td>maîtrise de l'IA depuis le 02/02/2025, en principe</td>
+<td><code>ai_act</code> ; F13 § 5</td>
+<td>en vigueur ; application échelonnée [V]</td>
+</tr>
+<tr class="odd">
+<td>COBIT 2019</td>
+<td>gouvernance et management ; domaine « aligner, planifier, organiser », en appui</td>
+<td><code>cobit_2019</code> ; F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--lorganisation-de-la-fonction-système-dinformation-3-points">1.2 – L'organisation de la fonction système d'information (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.b</code> « Modèles organisationnels de la DSI (centralisée, décentralisée, bimodale, etc.) » ; le guide y rattache le positionnement du DSI, du responsable de la sécurité et du responsable des données, et l'analyse d'un organigramme de DSI.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (organigramme simplifié, constats), 1.1 (DSI de 65 personnes, 18 informaticiens dans les filiales, trois réseaux) et 1.8 (organisation de la fonction SI, COBIT 2019).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Modèles d'organisation rappelés et modèle actuel caractérisé : centralisé pour le réseau historique, décentralisé pour les filiales, avec une informatique parallèle hors DSI ; au total, une juxtaposition sans gouvernance commune</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deux limites tirées de l'annexe 1.3 (incohérence et redondances, sécurité inégale, informatique parallèle, arbitrage au cas par cas, données sans responsable)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Modèle cible recommandé (fédéral) et comparé à une autre option (centralisation complète ou statu quo) selon des critères appliqués au cas (1 pt pour une comparaison argumentée ; 0,5 pour une recommandation sans comparaison)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Positionnement de la responsable de la sécurité du SI : hors de la production, rattachée à la direction générale (ou indépendante au sein de la DSI avec accès au comité exécutif), périmètre étendu aux filiales</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-5</td>
+<td>Positionnement d'un responsable des données : fonction transverse aux trois réseaux, rattachée à la direction générale (ou à la DSI), qui désigne des propriétaires métier et travaille avec la DSI, la sécurité et le délégué à la protection des données</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Le modèle actuel</em> (0,5 pt)</p>
+<p>Une fonction SI <strong>centralisée</strong> confie à une DSI unique la décision et l'exploitation ; une fonction <strong>décentralisée</strong> laisse chaque entité gérer son informatique ; le modèle <strong>fédéral</strong> combine une DSI centrale, qui fixe la gouvernance, l'architecture, la sécurité et le socle commun, et des relais qui servent les besoins locaux ; le modèle <strong>bimodal</strong> sépare un mode stable et un mode exploratoire dans la même DSI (annexe 1.8 ; F01 § 4).</p>
+<p>ROVANDIS juxtapose plusieurs modèles sans les avoir choisis : une DSI <strong>centralisée</strong> de 65 personnes pour le réseau historique ; une informatique <strong>décentralisée</strong> dans les filiales (12 informaticiens chez SELMORAC Élévation, 6 chez MORLEVANT Modulaire, rattachés à leur directeur, qui choisissent seuls logiciels, messagerie et hébergement) ; une <strong>informatique parallèle</strong> créée par la direction commerciale (équipe produit du portail, hors DSI, maquette d'IA). Au total, une organisation <strong>décentralisée de fait</strong>, sans gouvernance commune : aucune instance ne réunit la DSI, les métiers et les filiales.</p>
+<p><em>Deux limites</em> (0,5 pt)</p>
+<ul>
+<li><strong>Incohérence et redondances</strong> : trois logiciels de gestion de la location, deux outils de relation client, des serveurs dans un local de MORLEVANT Modulaire, un hébergement choisi seul par l'équipe produit ; la DSI l'apprend après coup. Le service unique de l'objectif 1 est impossible et les coûts se multiplient.</li>
+<li><strong>Sécurité inégale et non pilotée</strong> : la responsable de la sécurité du SI dépend du responsable de la production, dont elle contrôle les changements ; son périmètre ne couvre ni les filiales ni l'équipe produit ; ses moyens de sensibilisation ont été réaffectés aux serveurs. L'objectif 4 n'a pas de pilote.</li>
+<li>Autres limites admises : arbitrage des demandes au cas par cas par le seul directeur des systèmes d'information (140 en attente) ; données de durabilité et télématiques sans responsable.</li>
+</ul>
+<p><em>Le modèle cible recommandé : une organisation fédérale</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Option recommandée : organisation fédérale</th>
+<th>Autre option : centralisation complète (les 18 informaticiens et l'équipe produit rattachés à la DSI du groupe)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Cohérence et service unique</strong></td>
+<td>la DSI du groupe fixe pour tous l'architecture (logiciel commun, référentiels), les règles, la sécurité et les contrats ; les filiales appliquent</td>
+<td>cohérence maximale et rapide</td>
+</tr>
+<tr class="even">
+<td><strong>Proximité des métiers</strong></td>
+<td>les informaticiens des filiales restent auprès de métiers spécifiques (nacelles, bâtiments modulaires) comme relais de la DSI</td>
+<td>éloignement des métiers des filiales, rachetées récemment : risque de rejet au moment où il faut les intégrer</td>
+</tr>
+<tr class="odd">
+<td><strong>Capacité</strong></td>
+<td>la DSI garde la décision et délègue l'exécution locale</td>
+<td>une DSI déjà saturée (70 % du temps des études et projets absorbé par l'urgence) reçoit en plus les urgences des filiales</td>
+</tr>
+<tr class="even">
+<td><strong>Transition 2029-2031</strong></td>
+<td>adaptée à une convergence progressive des logiciels</td>
+<td>pertinente une fois le logiciel commun déployé</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recommandation</strong> : l'organisation <strong>fédérale</strong> pendant la durée du schéma directeur.</p>
+<ul>
+<li>Les informaticiens des filiales sont rattachés <strong>fonctionnellement</strong> à la DSI du groupe (règles, architecture, sécurité, choix d'outils soumis à la DSI) et restent auprès des directeurs des filiales pour le service de proximité ; un responsable de chaque pôle siège dans les instances de la DSI.</li>
+<li>L'équipe produit du portail devient une équipe mixte : la direction commerciale garde la responsabilité du besoin, la DSI celle de l'architecture, de l'hébergement et de la sécurité.</li>
+<li>Les demandes passent par un <strong>comité d'arbitrage du portefeuille</strong> mensuel (DSI, métiers, filiales), sous un <strong>comité stratégique du SI</strong> issu du comité exécutif, qui adopte et revoit le schéma directeur (F02 § 6).</li>
+</ul>
+<p><em>Le positionnement de la responsable de la sécurité du système d'information</em> (0,5 pt)</p>
+<p>Mme Agnès PELTRAND ne peut pas contrôler la production dont elle dépend : elle est <strong>sortie de la production</strong> et rattachée à la direction générale (la directrice générale déléguée), ou, à défaut, directement au directeur des systèmes d'information avec un accès direct au comité exécutif (F12 § 1 ; ET-15). Son <strong>périmètre</strong> devient le groupe entier, filiales et équipe produit comprises, avec un correspondant sécurité dans chaque filiale ; elle dispose de <strong>moyens propres</strong>, arbitrés dans un comité de sécurité, et rend compte au comité exécutif de l'objectif 4. Elle travaille avec le délégué à la protection des données, fonction distincte (ET-29).</p>
+<p><em>Le positionnement d'un responsable des données</em> (0,5 pt)</p>
+<p>Un <strong>responsable des données</strong> (<em>Chief Data Officer</em>, à ne pas confondre avec le <em>Chief Digital Officer</em>) porte la stratégie et la gouvernance des données du groupe (F07 § 8.1). Parce que les données en jeu sont des données métier (clients, matériels, télématique, durabilité) partagées par les trois réseaux, il est rattaché à la <strong>direction générale</strong>, ou à la DSI avec un mandat du comité exécutif. Il désigne pour chaque domaine un <strong>propriétaire métier</strong> (par exemple la direction de la durabilité pour les données de durabilité, la direction des opérations pour les données télématiques), qui comble l'absence de responsable relevée dans l'annexe 1.3 ; il travaille avec la DSI (outils), la responsable de la sécurité (protection) et le délégué à la protection des données (données personnelles). Le détail de la gouvernance des données télématiques n'est pas attendu.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Recommandation de la centralisation, si elle organise la proximité (pôles de la DSI dans les filiales) et la progressivité ; organisation hybride où les informaticiens des filiales sont rattachés hiérarchiquement à la DSI du groupe tout en restant sur place.</li>
+<li>Responsable de la sécurité rattachée au directeur des systèmes d'information, si elle est indépendante de la production et a accès au comité exécutif.</li>
+<li>Comparaison rédigée plutôt qu'en tableau ; autre option comparée (statu quo décentralisé), si les critères sont appliqués au cas.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Fédéral confondu avec décentralisé</em>, ou <em>bimodal confondu avec « hybride entre interne et externe »</em> (F01 § 8).</li>
+<li><em>Recommandation sans les faits de l'annexe</em> (choix d'outils des filiales, équipe produit hors DSI, responsable de la sécurité dans la production, 140 demandes en attente) (<code>JUR-G05</code> ; <code>JUR-T03</code>).</li>
+<li><em>Responsable de la sécurité présentée comme une technicienne</em> ou laissée sous la production (ET-15) ; <em>délégué à la protection des données confondu avec le responsable de la sécurité</em> (ET-29).</li>
+<li><em>Responsable des données confondu avec un directeur du numérique</em> (F07 § 8.1).</li>
+<li><em>Gestion des compétences, masse salariale ou droit du travail</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèles d'organisation de la DSI</td>
+<td>centralisé, décentralisé, fédéral, bimodal ; forces et limites</td>
+<td>F01 § 4 et § 8</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Comitologie</td>
+<td>comité stratégique du SI, comité d'arbitrage du portefeuille, comité de sécurité</td>
+<td>F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Responsable de la sécurité du SI</td>
+<td>rattachement à la direction, indépendance de la production</td>
+<td>F12 § 1 ; ET-15</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Responsable des données, propriétaires de données</td>
+<td>rôles de la gouvernance des données</td>
+<td>F07 § 8.1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Délégué à la protection des données</td>
+<td>fonction distincte, indépendante</td>
+<td>F15 § 1 ; ET-29</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>COBIT 2019</td>
+<td>distinction gouvernance et management, en appui</td>
+<td><code>cobit_2019</code> ; F02 § 2 et § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--les-impacts-de-la-location-connectée-sur-les-métiers-des-agences-2-points">1.3 – Les impacts de la location connectée sur les métiers des agences (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des systèmes d'information : <code>1.3.e</code> « Impacts organisationnels, juridiques et comptables des nouvelles architectures sur la transformation des métiers ». Limite : « Ne pas réduire l'urbanisation à une vision strictement technique : elle s'inscrit dans une stratégie globale. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (projet, travail actuel, réactions des agences), 1.5 (dépendance à la plateforme de TRAMELYS), 1.1 (boîtiers sur 55 % du parc, plateforme en mode SaaS) et 1.8 (objets connectés et plateforme en mode SaaS, RGPD).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Nouvelle architecture caractérisée (boîtiers connectés, plateforme en mode SaaS, portail en libre-service, logiciel des ateliers reliés) et impacts organisationnels sur les trois métiers, tirés de l'annexe 1.4 (1 pt pour les trois métiers ; 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Impacts juridiques, en principe : la mesure du boîtier fonde la facture (preuve de l'usage, information et contestation du client), responsabilité en cas d'erreur de mesure envers le client et recours limité envers le fournisseur, données personnelles des conducteurs</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Impacts comptables, en principe : un chiffre d'affaires calculé à partir de données mesurées hors de la facturation, d'où une piste d'audit du boîtier à la facture et des contrôles de fiabilité ; revenus plus variables</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Une nouvelle architecture qui transforme les métiers</em> (1 pt)</p>
+<p>La location connectée relie des <strong>objets connectés</strong> (les boîtiers), une <strong>plateforme en mode SaaS</strong> exploitée par TRAMELYS, le <strong>portail</strong> en libre-service, le logiciel de gestion de la location et celui des ateliers : la donnée d'usage, mesurée et transmise sans intervention humaine, déclenche la facture et l'intervention. Le changement est d'abord organisationnel : le travail de saisie et de rapprochement disparaît, celui de contrôle, de conseil et de traitement des exceptions grandit.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Métier</th>
+<th>Aujourd'hui (annexe 1.4)</th>
+<th>Demain</th>
+<th>Points d'attention</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Agents de comptoir</strong></td>
+<td>contrats préparés à la main (une quinzaine de minutes), vérification au départ et au retour, bon de retour papier</td>
+<td>moins de saisie : le client réserve et déclare la restitution sur le portail ; l'agent devient conseiller (choix du matériel, consignes d'utilisation : question 1.6), accompagne les clients vers le libre-service et traite les exceptions (retours non déclarés, zones de retrait)</td>
+<td>inquiétude exprimée (« à quoi servons-nous ? ») : rôle à redéfinir et à expliquer, conduite du changement (F05 § 7)</td>
+</tr>
+<tr class="even">
+<td><strong>Techniciens d'atelier</strong></td>
+<td>intervention sur panne signalée, entretien planifié sur des relevés faits au retour</td>
+<td>maintenance planifiée sur les seuils d'heures et les alertes reçues dans le logiciel des ateliers, avant la panne ; matériels plus disponibles (objectif 2)</td>
+<td>règles de tri et de priorité des alertes, horaires de traitement à définir (« une alerte à trois heures du matin, qui la traite ? ») ; alertes à fiabiliser</td>
+</tr>
+<tr class="odd">
+<td><strong>Service de facturation</strong></td>
+<td>rapprochement des bons papier, des contrats et des relevés ; factures une dizaine de jours après la restitution</td>
+<td>facture calculée automatiquement à partir des heures mesurées ; travail recentré sur le contrôle des anomalies (heures nulles ou incohérentes, boîtier silencieux) et le traitement des contestations</td>
+<td>4 % de factures contestées aujourd'hui : il faut une mesure partagée avec le client et une procédure de contestation</td>
+</tr>
+</tbody>
+</table>
+<p><em>Impacts juridiques, en principe</em> (0,5 pt)</p>
+<ul>
+<li><strong>La mesure devient la base du prix</strong> : le contrat de location proposé au client doit prévoir que la facture repose sur les heures mesurées par le boîtier, comment le client les consulte (sur le portail) et comment il les conteste ; leur analyse juridique n'est pas attendue.</li>
+<li><strong>Preuve</strong> : ROVANDIS doit pouvoir prouver la mesure facturée : données horodatées, conservées, non modifiables et rattachées au contrat ; une mesure consultable par le client réduit les contestations.</li>
+<li><strong>Responsabilité en cas d'erreur de mesure</strong> : envers le client, c'est ROVANDIS qui facture et répond de l'erreur ; son recours contre TRAMELYS dépend du contrat, aujourd'hui plafonné à un mois d'abonnement (annexe 1.5, question 1.4). Le passage par un service en mode SaaS ne transfère pas la responsabilité du client (F03 § 5.2).</li>
+<li><strong>Données personnelles</strong> : la position d'un matériel, dès lors qu'elle peut être rattachée au conducteur identifié par son badge, et l'identité de ce conducteur sont des données personnelles ; elles sont protégées et utilisées seulement pour les finalités annoncées (RGPD, en principe ; annexe 1.8).</li>
+</ul>
+<p><em>Impacts comptables, en principe</em> (0,5 pt)</p>
+<p>Le chiffre d'affaires des matériels équipés sera calculé à partir de <strong>données produites hors du système de facturation</strong>, par des boîtiers et une plateforme extérieure. Il faut donc une <strong>piste d'audit</strong> continue : chaque facture se rattache aux mesures qui la fondent, de la plateforme au logiciel de location puis au PGI ; et des <strong>contrôles</strong> de fiabilité des données de facturation (rapprochement automatique des heures mesurées et facturées, traitement des mesures aberrantes, suivi des avoirs consécutifs aux contestations). Les revenus deviennent plus <strong>variables</strong> (prix à l'heure au lieu du jour), ce qui modifie les prévisions de facturation. Aucune écriture ni aucune règle comptable n'est attendue.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Impacts sur d'autres métiers (commerciaux, qui vendent une nouvelle offre ; clients, qui deviennent acteurs du processus), valorisés dans la limite de l'item.</li>
+<li>Mention de la signature électronique des contrats et des déclarations de restitution comme élément de preuve, en principe.</li>
+<li>Impacts comptables présentés comme un enjeu de fiabilité de l'information financière et de contrôle interne, sans règle comptable.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Impacts réduits à la technique</em> (boîtiers, réseau, plateforme) sans les métiers (<code>JUR-T03</code> ; ET-20).</li>
+<li><em>Mesure du boîtier présentée comme infaillible</em> : sans contrôle ni contestation possible (<code>JUR-D06</code>).</li>
+<li><em>« La plateforme est en mode SaaS, l'erreur est l'affaire de TRAMELYS »</em> (ET-30 ; F03 § 7).</li>
+<li><em>Écritures, règles de reconnaissance du chiffre d'affaires, droit de la location ou analyse des conditions générales</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Objets connectés et effets métiers</td>
+<td>technologies émergentes analysées dans leurs effets sur les métiers</td>
+<td>F03 § 0</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Mode SaaS et responsabilité partagée</td>
+<td>le client reste responsable de ses données et de ses usages</td>
+<td>F03 § 5.1 et § 5.2 ; ET-30</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Conduite du changement</td>
+<td>rôle redéfini, accompagnement</td>
+<td>F05 § 7</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>position des matériels et identité des conducteurs, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--le-projet-de-contrat-avec-tramelys-2-points">1.4 – Le projet de contrat avec TRAMELYS (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.c</code> « Cadre juridique applicable : responsabilité, confidentialité, SLA, RGPD ». Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (extraits du projet de contrat et commentaires de la DSI), 1.4 (facturation à l'usage), 1.1 (plateforme télématique en mode SaaS) et 1.8 (contrat de services numériques, RGPD).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Niveaux de service et pénalités : « meilleurs efforts », ni valeur ni mesure ni pénalité, trois interruptions de plus d'une journée en 2027 ; principe : SLA chiffré, mesure contrôlable, délai de rétablissement, pénalités appliquées</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Responsabilité : plafond d'un mois d'abonnement, toutes causes confondues, face à des erreurs qui toucheraient des milliers de factures ; principe : plafond proportionné au risque, dommages graves hors plafond</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Confidentialité et sous-traitance des données personnelles : aucun article sur la position et l'identité des conducteurs, sous-traitants inconnus, usage libre des données agrégées ; principe : contrat qui encadre le traitement, sous-traitants autorisés et listés, données agrégées anonymisées et à usage limité</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Localisation et réversibilité : « dans le monde entier », restitution « dans le format du fournisseur » en trente jours ; principe : localisation déclarée, plan de réversibilité (format ouvert et documenté, assistance, essai)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>Avec un service en mode SaaS, ROVANDIS ne détient pas la plateforme : ses garanties tiennent au contrat, et elle reste responsable de ses données et de la facture envoyée à ses clients (F03 § 5.2 ; F04 § 7). La location connectée accroît la dépendance : demain, la facturation des matériels équipés repose sur les données de TRAMELYS. Quatre points sont à sécuriser.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Point du projet à sécuriser (annexe 1.5)</th>
+<th>Principe de la clause à obtenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Niveaux de service et pénalités</strong> (0,5 pt)</td>
+<td>article 5 : TRAMELYS « met en œuvre ses meilleurs efforts », sans valeur de disponibilité, sans mesure et sans pénalité ; trois interruptions de plus d'une journée en 2027, sans compensation</td>
+<td>une convention de niveaux de service (SLA) : disponibilité chiffrée par mois, délai de transmission des données et délai de rétablissement garantis, renforcés aux périodes de facturation ; mesure contrôlable par ROVANDIS et rapport mensuel ; pénalités effectivement appliquées en cas de manquement (ITIL, en principe)</td>
+</tr>
+<tr class="even">
+<td><strong>Responsabilité</strong> (0,5 pt)</td>
+<td>article 8 : responsabilité limitée à un mois d'abonnement (environ 90 000 €), « toutes causes confondues », alors qu'une erreur de mesure toucherait des milliers de factures</td>
+<td>un plafond proportionné au risque réel (par exemple fondé sur l'abonnement annuel) ; les dommages les plus graves (manquement à la confidentialité, violation de données, erreur de mesure répétée) exclus du plafond ; un engagement sur l'exactitude et la complétude des données transmises ; une assurance du fournisseur qui couvre ces risques</td>
+</tr>
+<tr class="odd">
+<td><strong>Confidentialité et sous-traitance des données personnelles</strong> (0,5 pt)</td>
+<td>aucun article sur les données personnelles (position des matériels, identité des conducteurs badgés) ; article 10 : sous-traitants jamais listés ; article 12 : usage et commercialisation libres des « données agrégées », non définies</td>
+<td>un contrat qui encadre le traitement que TRAMELYS fait des données pour le compte de ROVANDIS (RGPD, en principe ; annexe 1.8) : instructions, sécurité, confidentialité imposée à toute la chaîne, sous-traitants listés et soumis à l'accord préalable de ROVANDIS, aide et information sans délai en cas de violation, sort des données en fin de contrat ; données agrégées définies, rendues anonymes et réservées à l'amélioration du service, toute autre utilisation soumise à l'accord de ROVANDIS</td>
+</tr>
+<tr class="even">
+<td><strong>Localisation des données et réversibilité</strong> (0,5 pt)</td>
+<td>article 10 : données hébergées « dans le monde entier » ; article 14 : restitution « dans le format du fournisseur », sur demande, dans les trente jours, puis suppression ; aucun format documenté, aucune assistance, aucun essai</td>
+<td>une localisation déclarée des données (par exemple dans l'Union européenne) et la liste des sites ; un plan de réversibilité : restitution de toutes les données et de leur historique dans un format ouvert et documenté, assistance de TRAMELYS, maintien du service pendant la transition, essai de restitution avant la fin du contrat, suppression attestée ensuite</td>
+</tr>
+</tbody>
+</table>
+<p>Ces clauses sont à obtenir avant la signature du contrat 2029-2033, puisque la location connectée est prévue au second semestre 2029.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Usage des données agrégées traité comme un point de confidentialité des données de ROVANDIS plutôt que des données personnelles, si la réponse couvre aussi les données personnelles des conducteurs.</li>
+<li>Mention d'une clause d'audit, d'un comité de suivi du contrat ou d'une valeur cible de disponibilité proposée librement et justifiée par la facturation.</li>
+<li>Engagement de TRAMELYS sur un résultat mesurable (disponibilité, exactitude des données) plutôt que sur ses seuls efforts, présenté en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>SLA sans mesure contrôlable ni conséquence</em> ; SLA confondu avec un accord interne entre équipes (OLA) (ET-22 ; F04 § 7).</li>
+<li><em>Externalisation présentée comme un transfert de responsabilité</em> (« c'est TRAMELYS qui répond des erreurs ») (F04 § 7 ; <code>JUR-A05</code>).</li>
+<li><em>Données présentées comme appartenant au fournisseur</em> ; réversibilité oubliée (F04 § 7 ; <code>JUR-G11</code>).</li>
+<li><em>Analyse juridique des clauses, qualification des parties au regard du RGPD, négociation ou choix d'un autre fournisseur</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Niveaux de service et pénalités</td>
+<td>SLA mesurables, conséquences du non-respect</td>
+<td>F04 § 3 ; ET-22</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Clauses critiques</td>
+<td>responsabilité et plafond, confidentialité, sous-traitance, réversibilité</td>
+<td>F04 § 4 et § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Réversibilité</td>
+<td>reprise des données en fin de contrat, format, essai</td>
+<td>F03 § 5.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ITIL</td>
+<td>gestion des services et des niveaux de service, en principe</td>
+<td><code>itil</code> ; F02 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>contrat avec un prestataire qui traite des données pour le compte d'un organisme, en principe</td>
+<td><code>rgpd</code> ; F15 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--les-besoins-du-futur-portail-15-point">1.5 – Les besoins du futur portail (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de systèmes d'information : <code>1.5.c</code> « Élaboration d'un cahier des charges fonctionnel et technique » ; le guide y rattache l'expression des besoins, la priorisation (MoSCoW) et le rôle des utilisateurs. Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (besoins exprimés, atelier de lancement, date de mise en service), 1.2 (trois logiciels, demande de facture unique), 1.4 (location connectée au second semestre 2029) et 1.8 (cahier des charges et priorisation).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Méthode MoSCoW présentée et huit besoins classés de façon cohérente avec la date de mise en service (début 2029), le plan « ROVANDIS 2031 » et les contraintes du cas</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deux classements justifiés par des faits des annexes (objectif servi, dépendance à des données ou à un logiciel commun, date)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Rôle des utilisateurs dans l'élaboration (expression des besoins, priorisation) et la validation (relecture des exigences et des critères d'acceptation, recette) du cahier des charges, avec les utilisateurs du cas, absents de l'atelier de lancement</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La méthode MoSCoW et le classement</em> (0,5 pt)</p>
+<p>Le cahier des charges exprime le besoin sous forme d'exigences <strong>priorisées</strong> (annexe 1.8 ; F05 § 3). La méthode <strong>MoSCoW</strong> classe chaque exigence en <em>Must have</em> (indispensable : sans elle, la version n'a pas de sens), <em>Should have</em> (importante, mais une solution d'attente existe), <em>Could have</em> (souhaitable si le temps le permet) et <em>Won't have this time</em> (écartée de cette version, pas forcément abandonnée) (F05 § 2.2). Elle s'applique d'autant mieux ici que la date est fixée (début 2029) : c'est le contenu qui s'ajuste. Le candidat classe huit besoins ; le tableau en propose dix.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Besoin</th>
+<th>Classement proposé</th>
+<th>Raison</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>B1 Réserver avec un seul compte dans les trois réseaux</td>
+<td><strong>Must</strong></td>
+<td>cœur de l'objectif 1 (service unique quel que soit le réseau) et raison d'être du portail unique</td>
+</tr>
+<tr class="even">
+<td>B3 Signature électronique des contrats et des restitutions</td>
+<td><strong>Must</strong></td>
+<td>supprime la préparation des contrats à la main ; condition du libre-service prévu au second semestre 2029</td>
+</tr>
+<tr class="odd">
+<td>B8 Télécharger ses factures</td>
+<td><strong>Must</strong> pour le téléchargement ; <strong>Should</strong> pour la facture unique</td>
+<td>chaque logiciel de location émet déjà ses propres factures : les rendre téléchargeables sur le portail ne dépend pas de la convergence ; la facture unique demandée par 40 grands comptes suppose la convergence des trois logiciels de facturation (annexe 1.2), pas acquise début 2029</td>
+</tr>
+<tr class="even">
+<td>B7 Alerte avant la date de restitution</td>
+<td><strong>Should</strong></td>
+<td>réduit les retours en retard et améliore l'utilisation du parc (objectif 2), mais les agences peuvent relancer en attendant</td>
+</tr>
+<tr class="odd">
+<td>B4 Devis instantané</td>
+<td><strong>Should</strong></td>
+<td>attendu par les commerciaux, mais les trois réseaux ont trois tarifs : il faut d'abord les harmoniser</td>
+</tr>
+<tr class="even">
+<td>B2 Heures et position en temps réel</td>
+<td><strong>Should</strong> (ou <strong>Could</strong>)</td>
+<td>sert la location connectée (objectif 2), prévue au second semestre 2029 ; les données des filiales ne sont pas encore reçues ; la position des matériels touche aux données personnelles des conducteurs</td>
+</tr>
+<tr class="odd">
+<td>B9 Tableau de bord carbone par chantier</td>
+<td><strong>Could</strong></td>
+<td>sert l'objectif 3, mais les données de durabilité sont encore dans des tableurs : à prévoir une fois fiabilisées</td>
+</tr>
+<tr class="even">
+<td>B5 Catalogue en trois langues</td>
+<td><strong>Could</strong></td>
+<td>demandé par un seul segment (événementiel) ; clientèle en France</td>
+</tr>
+<tr class="odd">
+<td>B10 Messagerie instantanée</td>
+<td><strong>Won't have this time</strong></td>
+<td>charge nouvelle pour les comptoirs, sans lien direct avec le plan ; téléphone et courriel suffisent pour la première version</td>
+</tr>
+<tr class="even">
+<td>B6 Points de fidélité</td>
+<td><strong>Won't have this time</strong></td>
+<td>ne sert aucun objectif de « ROVANDIS 2031 » ; demandé par la seule direction commerciale</td>
+</tr>
+</tbody>
+</table>
+<p><em>Deux classements justifiés</em> (0,5 pt)</p>
+<p>Exemples attendus : <strong>B1 en Must</strong>, parce que le premier objectif du plan est un service unique quel que soit le réseau et qu'un client national a aujourd'hui trois comptes (annexe 1.2) ; <strong>B9 en Could</strong>, parce qu'un tableau de bord carbone affiché aux clients avec des données issues de tableurs exposerait ROVANDIS à publier des chiffres non fiables : il vient après la fiabilisation des données de durabilité (objectif 3). Toute justification appuyée sur un fait des annexes est acceptée.</p>
+<p><em>Le rôle des utilisateurs</em> (0,5 pt)</p>
+<p>Les utilisateurs étaient <strong>absents</strong> de l'atelier de lancement : ni client, ni agent de comptoir, ni DSI. Or le cahier des charges est rédigé par la maîtrise d'ouvrage <strong>avec les utilisateurs</strong> et validé par le commanditaire (F05 § 1 et § 3).</p>
+<ul>
+<li><strong>Élaboration</strong> : des utilisateurs clés des trois réseaux (agents de comptoir de chaque réseau, clients grands comptes et petites entreprises, service de facturation, techniciens pour les alertes) participent à des ateliers et à l'observation du travail aux comptoirs ; ils expriment leurs besoins, en décrivent les cas d'usage et participent au classement MoSCoW.</li>
+<li><strong>Validation</strong> : ils relisent les exigences et leurs critères d'acceptation, valident les maquettes, puis réalisent la recette fonctionnelle sur des parcours réels avant la mise en service ; la direction commerciale, maîtrise d'ouvrage, valide le cahier des charges, et la DSI, maîtrise d'œuvre, en garantit la faisabilité ; le délégué à la protection des données est associé pour les données de position (F15 § 4).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres classements, s'ils sont justifiés par le cas (par exemple B3 en Should parce que le libre-service n'arrive qu'au second semestre 2029, B2 en Could, B10 en Could).</li>
+<li>B8 classé en un seul bloc (Must ou Should), si la justification traite de la facture unique.</li>
+<li>Mention de comptes rendus validés, d'un panel de clients ou d'utilisateurs clés désignés dans chaque réseau.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Tout classé en Must</em>, ou classement sans lien avec la date et les objectifs (F05 § 3).</li>
+<li><em>Won't have compris comme « jamais »</em> au lieu de « pas dans cette version ».</li>
+<li><em>Utilisateurs consultés seulement à la recette</em> ; maîtrise d'ouvrage et maîtrise d'œuvre inversées (ET-32).</li>
+<li><em>Chiffrage du projet, choix d'une méthode de projet, structure complète du cahier des charges ou plan qualité</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Priorisation MoSCoW</td>
+<td>Must, Should, Could, Won't have this time</td>
+<td>F05 § 2.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Cahier des charges</td>
+<td>exigences priorisées, rédaction avec les utilisateurs, validation</td>
+<td>F05 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Acteurs du projet</td>
+<td>maîtrise d'ouvrage, maîtrise d'œuvre, utilisateurs clés, commanditaire</td>
+<td>F05 § 1 ; ET-32</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Protection des données dès la conception</td>
+<td>données de position, en principe</td>
+<td>F15 § 4 ; <code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="16--la-gouvernance-dune-base-de-connaissances-commune-aux-comptoirs-2-points">1.6 – La gouvernance d'une base de connaissances commune aux comptoirs (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du système d'information : <code>1.6.c</code> « Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs) ». Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le lien avec la gestion des compétences (RH) est complémentaire mais distinct. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.7 (trois bases, témoignages), 1.1 (trois réseaux, 290 agences) et 1.8 (gouvernance d'un dispositif de connaissances, RGPD).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Gouvernance d'un dispositif de connaissances définie (rôles, règles, indicateurs ; démarche qui ne se réduit pas à un outil) et diagnostic tiré de l'annexe 1.7 (2 700 fiches, un tiers non relues depuis plus de trois ans, aucun responsable ni validation, fiches contradictoires, consigne périmée, bases cloisonnées par réseau, aucune statistique)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Rôles et responsabilités attribués à des acteurs du cas : sponsor, responsable de la base, référents par famille de matériels, contributeurs, DSI</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Politique de mise à jour et de validation des consignes de sécurité d'utilisation : propriétaire et date de validation par fiche, double validation, revue périodique et à chaque nouveau modèle, retrait et historique des versions, signalement par les comptoirs</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe), un d'usage et un de qualité, reliés aux constats (0,5 pour deux indicateurs complets ; 0 si un seul)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La gouvernance et le diagnostic</em> (0,5 pt)</p>
+<p><strong>Gouverner</strong> un dispositif de connaissances, c'est fixer qui en répond, qui produit, qui valide et qui anime, selon quelles règles de publication, de mise à jour et de retrait, et le piloter par des indicateurs d'usage et de qualité ; c'est une démarche qui associe outils, processus et culture, et non le choix d'un outil (annexe 1.8 ; F06 § 2.2 ; ET-21).</p>
+<p>Les trois bases de ROVANDIS en sont dépourvues : <strong>2 700 fiches</strong>, dont <strong>900, soit un tiers</strong>, non relues depuis plus de trois ans ; aucune mise à jour depuis les rachats ; <strong>aucun responsable</strong> (l'ancien responsable technique de SELMORAC Élévation est parti en 2026) ; personne ne valide ni ne retire une fiche ; des fiches <strong>contradictoires</strong> sur le choix d'un groupe électrogène ; une <strong>consigne d'utilisation périmée</strong> depuis le changement de modèle de 2025, citée par un client après un incident sans blessé ; des bases <strong>cloisonnées</strong> par réseau alors que les agences louent désormais les matériels des trois réseaux ; <strong>aucune statistique</strong> de consultation ; et des savoirs restés tacites (« je demande au collègue qui sait »).</p>
+<p><em>Rôles et responsabilités</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rôle</th>
+<th>Titulaire proposé</th>
+<th>Responsabilités</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Sponsor</strong></td>
+<td>Mme Isabelle VARNESSON, directrice des opérations du groupe</td>
+<td>répond de la base devant le comité exécutif ; fixe les priorités (consignes de sécurité d'abord) ; arbitre les moyens et le temps des référents</td>
+</tr>
+<tr class="even">
+<td><strong>Responsable de la base</strong> (gestionnaire des connaissances)</td>
+<td>une personne désignée à la direction des opérations du groupe</td>
+<td>conduit la fusion des trois bases, fixe les modèles de fiches, anime les contributeurs, organise les revues, suit les indicateurs</td>
+</tr>
+<tr class="odd">
+<td><strong>Référents par famille de matériels</strong></td>
+<td>un expert technique par famille (terrassement, chariots, outillage, nacelles, groupes électrogènes, bâtiments modulaires), issu des ateliers ou des services techniques des réseaux</td>
+<td>propriétaires des fiches de leur famille ; rédigent ou valident chaque fiche ; tranchent entre fiches contradictoires ; revoient leurs fiches selon le calendrier</td>
+</tr>
+<tr class="even">
+<td><strong>Contributeurs</strong></td>
+<td>agents de comptoir, techniciens, commerciaux des trois réseaux, et les « collègues qui savent »</td>
+<td>proposent des fiches, signalent une fiche fausse ou périmée ; les plus expérimentés mettent par écrit leurs savoirs avec l'aide du responsable (externalisation des savoirs tacites, au sens du modèle SECI)</td>
+</tr>
+<tr class="odd">
+<td><strong>DSI</strong></td>
+<td>direction des systèmes d'information du groupe</td>
+<td>ouvre la base aux comptoirs des trois réseaux, gère les droits (seuls les référents publient), conserve l'historique des versions, produit les statistiques de consultation</td>
+</tr>
+</tbody>
+</table>
+<p><em>La politique de mise à jour et de validation des consignes de sécurité d'utilisation</em> (0,5 pt)</p>
+<ul>
+<li><strong>Une fiche, un propriétaire, une date de validation et une date de prochaine revue</strong>, affichées sur la fiche et sur toute version remise au client ; une fiche sans référent n'est pas publiée.</li>
+<li><strong>Double validation des consignes de sécurité d'utilisation</strong> avant publication : le référent de la famille, puis le responsable technique du réseau concerné ; leur contenu technique reste fondé sur la documentation du constructeur et n'est pas l'objet de la question.</li>
+<li><strong>Revue</strong> : au moins une fois par an pour les consignes de sécurité, et obligatoirement avant la mise en location de tout nouveau modèle ; les 900 fiches non relues sont traitées en priorité, en commençant par les consignes des nacelles et des groupes électrogènes.</li>
+<li><strong>Retrait et historique</strong> : une consigne remplacée est retirée immédiatement de la consultation et archivée avec sa date, pour savoir quelle version était en vigueur à une date donnée ; les agences sont prévenues de chaque changement de consigne.</li>
+<li><strong>Fusion</strong> : une seule fiche par matériel et par situation dans la base commune ; les fiches contradictoires sont arbitrées par le référent.</li>
+<li><strong>Signalement</strong> : depuis le comptoir, tout agent signale une fiche douteuse ; le référent la traite dans un délai fixé, plus court pour une consigne de sécurité.</li>
+</ul>
+<p><em>Deux indicateurs de pilotage</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Usage : part des agents de comptoir actifs sur la base commune</strong></td>
+<td>agents de comptoir ayant consulté la base au moins une fois dans le mois / agents de comptoir des trois réseaux × 100</td>
+<td>journaux de consultation de la base, agrégés par agence et par réseau, rapprochés de la liste des agents de comptoir</td>
+<td>mensuelle</td>
+<td>au moins 80 % dans chacun des trois réseaux fin 2029 (aujourd'hui non mesuré)</td>
+<td>apprentissage</td>
+</tr>
+<tr class="even">
+<td><strong>Qualité : part des consignes de sécurité d'utilisation validées depuis moins de douze mois</strong></td>
+<td>consignes de sécurité d'utilisation validées par leur référent au cours des douze derniers mois / consignes de sécurité d'utilisation publiées × 100</td>
+<td>base commune (date de validation et type de chaque fiche)</td>
+<td>mensuelle</td>
+<td>100 % à l'ouverture de la base commune, puis en permanence</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p>Les journaux de consultation portent sur des salariés : ils sont agrégés et utilisés seulement pour piloter la base (RGPD, en principe).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Sponsor différent (directrice générale déléguée, directeur commercial), si une seule personne en répond et si validation et animation sont distinguées.</li>
+<li>Autres indicateurs complets : part des fiches non relues depuis plus de trois ans (un tiers aujourd'hui ; cible nulle) ; délai moyen de retrait d'une consigne périmée ; nombre de fiches contradictoires restantes ; part des fiches consultées au moins une fois dans le trimestre ; axe client accepté pour un indicateur d'usage relié au conseil donné aux clients.</li>
+<li>Mention de communautés de pratique entre réseaux ou du modèle SECI en appui, si la réponse reste centrée sur la gouvernance.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à l'outil</em> (« une nouvelle base suffit ») ou à la numérisation (ET-21 ; limite du programme).</li>
+<li><em>Rôles sans responsabilités précises</em>, ou un seul « administrateur » qui fait tout (<code>JUR-T01</code>).</li>
+<li><em>Indicateurs incomplets ou génériques</em> (« nombre de fiches »), sans formule, source, fréquence, cible et axe (ET-18 ; <code>JUR-A02</code>).</li>
+<li><em>Contenu des règles de sécurité des machines, gestion des compétences des agents ou choix d'un outil</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance des dispositifs de connaissances</td>
+<td>rôles, règles, indicateurs</td>
+<td>F06 § 2.2 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Modèle SECI (Nonaka et Takeuchi, 1995)</td>
+<td>externalisation des savoirs tacites, en appui</td>
+<td><code>nonaka_takeuchi_seci</code> ; F06 § 1</td>
+<td>publié [V]</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>journaux de consultation des salariés, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs.</p>
+</footer>
+</body>
+</html>
