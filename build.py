@@ -23,6 +23,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -37,9 +38,15 @@ FONTS = ("https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght
 ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
         "%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' "
         "stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E")
+BASE_URL = "https://stephanefullstack.github.io/dscglab/"
+# Mesure d'audience Umami, sans cookie ; data-domains : les essais en local ne comptent pas.
+UMAMI = ('<script defer src="https://analytics.digitslane.com/script.js" '
+         'data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" '
+         'data-do-not-track="true"></script>')
 FOOTER = ("Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs "
           "de l'examen. Réglementation applicable au {date}. Les corrigés ont été contrôlés par un outil "
-          "de vérification automatique ; ils peuvent néanmoins comporter des erreurs.")
+          "de vérification automatique ; ils peuvent néanmoins comporter des erreurs. "
+          "La fréquentation du site est mesurée sans cookie.")
 IGNORE_RE = re.compile(r"\s*<!-- (?:ue4check|dscgcheck):ignorer -->")
 # Fichiers du dossier de travail cités entre accents graves (`regles/x.yaml`, `fiches/F01.md`…).
 INTERNE_RE = re.compile(r"`[^`\n]*\.(?:yaml|md|py)`|`(?:ue\d/)?(?:fiches|regles|gabarits|outils)/[^`\n]*`")
@@ -190,10 +197,45 @@ def lignes_numerotees(body: str) -> str:
     return PARA_RE.sub(para, body)
 
 
+# --- référencement ----------------------------------------------------------------
+
+def abrege(s: str, limite: int) -> str:
+    """Coupe au dernier mot entier avant la limite."""
+    s = re.sub(r"\s+", " ", s).strip()
+    if len(s) <= limite:
+        return s
+    return s[:limite - 1].rsplit(" ", 1)[0].rstrip(" ,;:(«") + "…"
+
+
+def cas_court(cas: str) -> str:
+    """« SAS X : cautionnement, gage » donne « SAS X »."""
+    return re.split(r"\s*:\s|\s*\(|, ", cas, maxsplit=1)[0].strip()
+
+
+def titre_page(titre: str, cas: str) -> str:
+    """Titre court : thème puis cas ; un thème bref laisse la place au détail du cas."""
+    if len(titre) <= 40:
+        return f"{titre}, {abrege(cas, 85)}"
+    return f"{abrege(titre, 85)}, {abrege(cas_court(cas), 45)}"
+
+
+def url_publique(chemin: str) -> str:
+    return BASE_URL + quote(re.sub(r"(^|/)index\.html$", r"\1", chemin))
+
+
+def write_sitemap() -> int:
+    urls = sorted(url_publique(p.relative_to(DOCS).as_posix()) for p in DOCS.rglob("*.html"))
+    (DOCS / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{html.escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+    return len(urls)
+
+
 # --- page skeleton ----------------------------------------------------------------
 
 def page(*, title: str, page_dir: str, margin: str, body: str, kind: str, cfg: UEConfig | None,
-         description: str, date: str) -> str:
+         description: str, date: str, nom: str = "index.html") -> str:
     sigle = (f'<a class="sigle" href="{rel(page_dir, "index.html")}"><span>DSCG</span></a>'
              if cfg is None else
              f'<a class="sigle" href="{rel(page_dir, "index.html")}"><span>DSCG</span></a>'
@@ -206,11 +248,13 @@ def page(*, title: str, page_dir: str, margin: str, body: str, kind: str, cfg: U
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{url_publique(page_dir + "/" + nom if page_dir else nom)}">
 <link rel="icon" href="{ICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="{FONTS}" rel="stylesheet">
 <link rel="stylesheet" href="{rel(page_dir, "style.css")}">
+{UMAMI}
 </head>
 <body class="{kind}">
 <div class="copie">
@@ -241,8 +285,9 @@ def margin_block(items: list[str], links: list[tuple[str, str]], current: str = 
 
 # --- builders -------------------------------------------------------------------
 
-def build_pair(cfg: UEConfig, kind: str, item: dict, head: str, items: list[str], title: str) -> None:
-    """A sujet/corrigé pair: exercise or complete subject."""
+def build_pair(cfg: UEConfig, kind: str, item: dict, head: str, items: list[str], title: str,
+               themes: str) -> None:
+    """A sujet/corrigé pair: exercise or complete subject. ``themes`` feeds the meta descriptions."""
     src = cfg.root / kind / item["source"]
     dst = CONTENT / ue_dir(cfg) / item["id"]
     dst.mkdir(parents=True, exist_ok=True)
@@ -251,17 +296,19 @@ def build_pair(cfg: UEConfig, kind: str, item: dict, head: str, items: list[str]
     page_dir = pair_dir(cfg, kind, item["id"])
     links = [("Sujet", "sujet.html"), ("Corrigé", "corrige.html")]
     date = fr_date(cfg.data["date_reglementaire"])
-    desc = str(cfg.get("site.description_meta", ""))
+    ue = f"DSCG UE {cfg.numero}"
     sujet_md = clean((dst / "sujet.md").read_text(encoding="utf-8"), cfg, page_dir)
     corr_md = clean((dst / "corrige.md").read_text(encoding="utf-8"), cfg, page_dir)
     write(DOCS / page_dir / "sujet.html", page(
-        title=title, page_dir=page_dir, kind="sujet", cfg=cfg, description=desc, date=date,
+        title=f"{ue} : {title}", page_dir=page_dir, kind="sujet", cfg=cfg, date=date, nom="sujet.html",
+        description=abrege(f"Sujet d'entraînement {ue}, session 2027, avec corrigé et barème. {themes}", 300),
         margin=margin_block(items, links, "sujet.html"),
         body=head + lignes_numerotees(pandoc(sujet_md))
         + '<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>'))
     avant = str(cfg.get("site.textes.avant_corrige", "Corrigé indicatif et barème."))
     write(DOCS / page_dir / "corrige.html", page(
-        title=f"Corrigé : {title}", page_dir=page_dir, kind="corrige", cfg=cfg, description=desc, date=date,
+        title=f"Corrigé {ue} : {title}", page_dir=page_dir, kind="corrige", cfg=cfg, date=date, nom="corrige.html",
+        description=abrege(f"Corrigé détaillé et barème, {ue}, session 2027. {themes}", 300),
         margin=margin_block(items, links, "corrige.html"),
         body=head + f'<p class="avant">{esc(avant)}</p>' + lignes_numerotees(pandoc(corr_md))))
 
@@ -273,11 +320,13 @@ def build_exercise(cfg: UEConfig, item: dict) -> None:
         titre = titre_numerote(cfg, item, dossier["titre"])
         items = [f"{v['unite']} n° {numero(cfg, item)}", v["note"].format(pts=fmt_pts(pts))] + ([dur] if dur else [])
         head = f"<h1>{esc(titre)}</h1><p class=\"cas\">{esc(item['cas'])}</p>"
-        build_pair(cfg, "exercices", item, head, items, titre)
+        build_pair(cfg, "exercices", item, head, items, abrege(titre, 110),
+                   f"{titre}. {item['cas']}")
         return
     items = [f"Dossier {item['dossier']}", f"{fmt_pts(pts)} points"] + ([dur] if dur else [])
     head = f"<h1>{esc(dossier['titre'])}</h1><p class=\"cas\">{esc(item['cas'])}</p>"
-    build_pair(cfg, "exercices", item, head, items, f"{dossier['titre']} : {item['cas']}")
+    build_pair(cfg, "exercices", item, head, items, titre_page(dossier["titre"], item["cas"]),
+               f"{dossier['titre']} : {item['cas']}")
 
 
 def build_subject(cfg: UEConfig, item: dict) -> None:
@@ -286,7 +335,12 @@ def build_subject(cfg: UEConfig, item: dict) -> None:
     ep = cfg.data["epreuve"]
     items = ["Sujet complet", f"{ep['duree_heures']} heures", f"{fmt_pts(cfg.bareme.total)} points"]
     head = f"<h1>Sujet d'entraînement n° {item['numero']}</h1><p class=\"cas\">{esc(comp)}.</p>"
-    build_pair(cfg, "sujets", item, head, items, f"Sujet complet n° {item['numero']}")
+    noms = list(dict.fromkeys(cas_court(by_id[p]["cas"]) for p in item["composition"]))
+    themes = " ; ".join(f"{exercise_meta(cfg, by_id[p])[0]['titre']} ({cas_court(by_id[p]['cas'])})"
+                        for p in item["composition"])
+    build_pair(cfg, "sujets", item, head, items,
+               f"sujet complet n° {item['numero']}, {abrege(', '.join(noms), 70)}",
+               f"Sujet complet n° {item['numero']} : {themes}")
 
 
 def build_ue_index(cfg: UEConfig) -> None:
@@ -368,7 +422,7 @@ def build_ue_index(cfg: UEConfig) -> None:
     if t.get("ce_que_vous_lisez"):
         body += f"\n<h2>Ce que vous lisez</h2>\n<p>{esc(str(t['ce_que_vous_lisez']))}</p>\n"
     write(DOCS / page_dir / "index.html", page(
-        title=f"DSCG UE {cfg.numero}, entraînement session 2027", page_dir=page_dir, kind="accueil", cfg=cfg,
+        title=f"DSCG UE {cfg.numero}, {cfg.data['intitule']} : sujets et corrigés, session 2027", page_dir=page_dir, kind="accueil", cfg=cfg,
         description=str(cfg.get("site.description_meta", "")), date=fr_date(cfg.data["date_reglementaire"]),
         margin=margin_block(["Entraînement", "session 2027"], []), body=body))
 
@@ -413,7 +467,7 @@ def build_hub(configs: dict[int, UEConfig]) -> None:
 <p>Les cas sont originaux. Les corrigés citent les textes applicables et signalent par la mention [V] les règles vérifiées sur le texte officiel ; leurs calculs et leurs barèmes ont été contrôlés par un outil de vérification automatique. Aucun document officiel (sujets d'annales, guide pédagogique, rapports du jury) n'est reproduit ici.</p>
 """
     write(DOCS / "index.html", page(
-        title="DSCG, entraînement session 2027", page_dir="", kind="accueil hub", cfg=None,
+        title="DSCG 2027 : sujets d'entraînement et corrigés gratuits, UE 1 à UE 7", page_dir="", kind="accueil hub", cfg=None,
         description="Entraînement au DSCG, session 2027 : sujets et corrigés pour les sept unités d'enseignement.",
         date="31 décembre 2026", margin=margin_block(["Entraînement", "session 2027"], []), body=body))
 
@@ -450,7 +504,7 @@ def main(argv: list[str] | None = None) -> None:
             build_subject(cfg, item)
         build_ue_index(cfg)
     build_hub(configs)
-    n = sum(1 for _ in DOCS.rglob("*.html"))
+    n = write_sitemap()
     print(f"{n} pages écrites dans {DOCS}")
 
 
