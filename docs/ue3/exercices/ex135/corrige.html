@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 3 : Sécuriser les chantiers : approvisionnement avec ruptures admises et situation…, TALBASTRE Construction</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 3, session 2027. Sécuriser les chantiers : approvisionnement avec ruptures admises et situation sociale des équipes de pose : TALBASTRE Construction : modèle d'approvisionnement des panneaux de contreventement avec ruptures admises, indicateurs sociaux des…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue3/exercices/ex135/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 3</span></a>
+<p>Dossier 2</p><p>7 points</p><p>1 h 24</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Sécuriser les chantiers : approvisionnement avec ruptures admises et situation sociale des équipes de pose</h1><p class="cas">TALBASTRE Construction : modèle d'approvisionnement des panneaux de contreventement avec ruptures admises, indicateurs sociaux des équipes de pose, coût des absences et des départs</p><p class="avant">Corrigé indicatif et barème. Les mentions [V] signalent un point vérifié sur la source officielle ; les renvois F01 à F13 et JUR désignent des fiches de travail et les constats des rapports du jury.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F06 pilotage des processus support (§ 1, conventions ; § 2, modèle de Wilson ; § 3, modèle avec pénurie et report des ventes ; § 5, stock de sécurité et point de commande ; § 8, pièges), F09 contrôle de gestion et ressources humaines (§ 7, quelques métriques ciblées ; § 8, GEPP et compétences ; § 10, pièges) (toutes à jour au 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des textes et des données, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur le choix et la justification des outils, la justesse des calculs, la pertinence de l'analyse au regard du cas et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet) ; pour chaque question, la présentation des concepts et outils avant leur mobilisation puis la conclusion sont notées. Une erreur n'est sanctionnée qu'une fois : les calculs et les analyses qui en découlent sont notés en cohérence avec les résultats antérieurs du candidat.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Analyse de la politique actuelle des panneaux ; choix de l'outil ; quantité par commande, pénurie maximale, stock maximal, commandes, périodicité et coût annuel de gestion avec pénurie admise ; comparaison avec la quantité économique sans rupture et avec la politique de 2027</td>
+<td><code>2.3.b</code> Sélectionner des outils de gestion adaptés à l'organisation ; <code>2.3.c</code> Élaborer et mettre en œuvre des outils de gestion adaptés au contexte</td>
+<td style="text-align: right;">1,5</td>
+</tr>
+<tr class="even">
+<td>2.2 Coût des ruptures de 2027 ; coût réel d'un panneau manquant ; outil repris avec ce coût et la capacité de l'abri, seuil de déclenchement des commandes ; proposition du fournisseur ; pertinence des ruptures admises sur un chantier ; politique des connecteurs</td>
+<td><code>2.3.d</code> Mettre en œuvre ces outils ; <code>2.3.e</code> Évaluer les résultats obtenus</td>
+<td style="text-align: right;">1,5</td>
+</tr>
+<tr class="odd">
+<td>2.3 Indicateurs sociaux de 2027 des équipes de pose et des autres salariés ; coût des absences et des départs ; interprétation (évolution, pyramide des âges, propos) et lien avec les retards de chantier</td>
+<td><code>2.6.a</code> Analyser la situation sociale ; <code>2.6.b</code> Sélectionner et mettre en œuvre des outils de gestion sociale adaptés au contexte ; <code>2.6.c</code> Interpréter les résultats obtenus</td>
+<td style="text-align: right;">2,5</td>
+</tr>
+<tr class="even">
+<td>2.4 Note à Mme PEYRANDOU (20 lignes au maximum)</td>
+<td><code>2.6.d</code> Élaborer des préconisations pour améliorer la performance RH ; <code>2.6.e</code> Produire une synthèse écrite rédigée et structurée sur des décisions en matière RH ; <code>2.3.a</code> Analyser la situation de gestion</td>
+<td style="text-align: right;">1,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Sécuriser les chantiers : approvisionnement avec ruptures admises et situation sociale des équipes de pose</strong></td>
+<td></td>
+<td style="text-align: right;"><strong>7</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-2--sécuriser-les-chantiers--approvisionnement-avec-ruptures-admises-et-situation-sociale-des-équipes-de-pose-7-points">DOSSIER 2 – SÉCURISER LES CHANTIERS : APPROVISIONNEMENT AVEC RUPTURES ADMISES ET SITUATION SOCIALE DES ÉQUIPES DE POSE (7 points)</h2>
+<h3 id="21-choisir-et-mettre-en-œuvre-un-modèle-dapprovisionnement-des-panneaux-15-pt">2.1 Choisir et mettre en œuvre un modèle d'approvisionnement des panneaux (1,5 pt)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>2.3.b</code> — Sélectionner des outils de gestion adaptés à l'organisation</li>
+<li><code>2.3.c</code> — Élaborer et mettre en œuvre des outils de gestion adaptés au contexte</li>
+</ul>
+<p><strong>Barème (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1-01</td>
+<td>Analyse de la politique actuelle : commandes déclenchées « quand le stock paraît bas », <strong>sans quantité ni seuil fixés</strong>, un seul fournisseur, délai de huit jours non piloté ; <strong>30 commandes</strong> de 432 panneaux en moyenne, stock moyen 380, <strong>14 ruptures</strong> (6 480 panneaux-jours) : la rupture est subie et non décidée. Outil choisi et justifié : <strong>quantité économique avec pénurie admise et report des besoins</strong> (consommation régulière, coûts de passation, de possession et de pénurie donnés, besoins non servis servis à la livraison suivante), qui répond à la proposition du responsable des achats ; alternative et limite citées</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.1-02</td>
+<td>p = 18 % × 25 = <strong>4,50 €</strong> ; <strong>Q* = 1 200 panneaux</strong> (deux camions complets) ; <strong>pénurie maximale S* = 432</strong> ; <strong>stock maximal 768</strong> ; <strong>10,80 commandes</strong> par an, <strong>une tous les 33,33 jours</strong> ; coût annuel de gestion <strong>3 456 €</strong> (passation 1 728 €, possession 1 105,92 €, pénurie 622,08 €)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.1-03</td>
+<td>Comparaisons : sans rupture, <strong>Q = 960</strong>, 13,50 commandes, une tous les 26,67 jours, <strong>4 320 €</strong> (864 € de plus), et 960 panneaux <strong>ne tiennent pas dans l'abri de 800</strong> alors que le stock maximal de 768 y tient ; politique de 2027 : 4 800 + 1 710 + 144 = <strong>6 654 €</strong> (3 198 € de plus) ; mais la politique avec pénurie met les chantiers en attente <strong>12 jours sur chaque cycle de 33,33 jours</strong> (taux de service 64 %) : conclusion prudente, qui dépend du coût de pénurie retenu</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : le <strong>modèle de Wilson avec pénurie et report des besoins</strong>. Il enrichit le modèle de Wilson, étudié au DCG, lorsque l'organisation accepte une rupture en fin de cycle parce que les besoins non servis le sont à la livraison suivante : c'est la proposition du responsable des achats, et l'annexe 2.1 donne le coût de pénurie par panneau manquant et par an qu'il exige. La consommation est régulière et le prix ne dépend pas de la quantité : ni tarif dégressif ni planning à consommations variables ne sont nécessaires.</li>
+<li>Alternative acceptée : le <strong>modèle de Wilson sans rupture, complété par un stock de sécurité et un point de commande</strong>, si le candidat le justifie par la nature d'un chantier (une rupture immobilise une équipe) ; il doit alors calculer aussi la politique avec pénurie demandée par la question, pour la comparer.</li>
+<li>Non accepté : un outil de diagnostic stratégique ou un tableau d'indicateurs à la place d'un outil de gestion des approvisionnements.</li>
+</ul>
+<p><strong>Conventions rappelées</strong> (annexes 2.1 et 2.5)</p>
+<p>Année de 360 jours ; D = 12 960 panneaux ; L = 160 € ; p = 18 % × 25 € = 4,50 € par panneau et par an ; r = 8 € par panneau manquant et par an ; coût annuel de gestion hors achats (prix constant de 25 €) ; abri de 800 panneaux au plus ; camion complet de 600 panneaux.</p>
+<p><strong>Calculs détaillés</strong></p>
+<p><em>Politique avec pénurie admise</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Grandeur</th>
+<th>Formule</th>
+<th style="text-align: right;">Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Quantité économique sans rupture (rappel)</td>
+<td>√(2 × 12 960 × 160 / 4,50) = √921 600</td>
+<td style="text-align: right;">960</td>
+</tr>
+<tr class="even">
+<td>Quantité par commande Q*</td>
+<td>960 × √((4,50 + 8) / 8) = 960 × √1,5625 = 960 × 1,25</td>
+<td style="text-align: right;"><strong>1 200</strong></td>
+</tr>
+<tr class="odd">
+<td>Pénurie maximale S*</td>
+<td>1 200 × 4,50 / 12,50</td>
+<td style="text-align: right;"><strong>432</strong></td>
+</tr>
+<tr class="even">
+<td>Stock maximal</td>
+<td>1 200 − 432</td>
+<td style="text-align: right;"><strong>768</strong></td>
+</tr>
+<tr class="odd">
+<td>Nombre de commandes</td>
+<td>12 960 / 1 200</td>
+<td style="text-align: right;"><strong>10,80</strong></td>
+</tr>
+<tr class="even">
+<td>Périodicité</td>
+<td>360 / 10,80</td>
+<td style="text-align: right;"><strong>33,33 jours</strong></td>
+</tr>
+<tr class="odd">
+<td>Durée de la rupture à chaque cycle</td>
+<td>432 / (12 960 / 360) = 432 / 36</td>
+<td style="text-align: right;">12 jours, soit 36 % du cycle</td>
+</tr>
+<tr class="even">
+<td>Taux de service (part des besoins servis sans attente)</td>
+<td>768 / 1 200 = r / (p + r)</td>
+<td style="text-align: right;">64 %</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Coût annuel de gestion</th>
+<th>Calcul</th>
+<th style="text-align: right;">Montant (€)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Passation</td>
+<td>10,80 × 160</td>
+<td style="text-align: right;">1 728,00</td>
+</tr>
+<tr class="even">
+<td>Possession</td>
+<td>4,50 × 768² / (2 × 1 200)</td>
+<td style="text-align: right;">1 105,92</td>
+</tr>
+<tr class="odd">
+<td>Pénurie</td>
+<td>8 × 432² / (2 × 1 200)</td>
+<td style="text-align: right;">622,08</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td>contrôle : √(2 × 12 960 × 160 × 4,50) × √(8 / 12,50) = 4 320 × 0,8</td>
+<td style="text-align: right;"><strong>3 456,00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>Comparaisons</em></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">Pénurie admise</th>
+<th style="text-align: right;">Sans rupture</th>
+<th style="text-align: right;">Politique de 2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Quantité par commande</td>
+<td style="text-align: right;">1 200</td>
+<td style="text-align: right;">960</td>
+<td style="text-align: right;">432 en moyenne</td>
+</tr>
+<tr class="even">
+<td>Commandes par an</td>
+<td style="text-align: right;">10,80</td>
+<td style="text-align: right;">13,50</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>Périodicité (jours)</td>
+<td style="text-align: right;">33,33</td>
+<td style="text-align: right;">26,67</td>
+<td style="text-align: right;">12 en moyenne</td>
+</tr>
+<tr class="even">
+<td>Stock maximal (abri de 800)</td>
+<td style="text-align: right;">768</td>
+<td style="text-align: right;">960 (dépasse l'abri)</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="odd">
+<td>Passation (€)</td>
+<td style="text-align: right;">1 728,00</td>
+<td style="text-align: right;">2 160,00</td>
+<td style="text-align: right;">4 800,00</td>
+</tr>
+<tr class="even">
+<td>Possession (€)</td>
+<td style="text-align: right;">1 105,92</td>
+<td style="text-align: right;">2 160,00</td>
+<td style="text-align: right;">380 × 4,50 = 1 710,00</td>
+</tr>
+<tr class="odd">
+<td>Pénurie au coût retenu (€)</td>
+<td style="text-align: right;">622,08</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6 480 / 360 × 8 = 144,00</td>
+</tr>
+<tr class="even">
+<td><strong>Coût annuel de gestion (€)</strong></td>
+<td style="text-align: right;"><strong>3 456,00</strong></td>
+<td style="text-align: right;"><strong>4 320,00</strong></td>
+<td style="text-align: right;"><strong>6 654,00</strong></td>
+</tr>
+<tr class="odd">
+<td>Écart avec la pénurie admise (€)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">+ 864,00</td>
+<td style="text-align: right;">+ 3 198,00</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Concepts.</em> Le <strong>modèle de Wilson</strong> détermine la quantité par commande qui minimise la somme des coûts de passation et de possession, pour une consommation régulière et un prix constant. Sa variante <strong>avec pénurie et report des besoins</strong> admet une rupture en fin de cycle : les besoins non servis le sont à la livraison suivante, et chaque unité manquante coûte r par an, proportionnellement à la durée de l'attente. Le modèle arbitre alors entre le coût de détenir du stock et le coût de faire attendre.</p>
+<p><em>Politique actuelle.</em> Le processus n'est pas piloté : la commande part « quand le stock paraît bas », sans quantité ni seuil fixés, alors que le fournisseur livre huit jours plus tard. Le résultat est double : des commandes trop fréquentes (30 par an, de 432 panneaux en moyenne, souvent en camion partiel) qui coûtent 4 800 € de passation, et 14 ruptures qui n'ont été décidées par personne. Le recours à un seul fournisseur, sans engagement de délai, aggrave le risque.</p>
+<p><em>Choix et application.</em> La proposition du responsable des achats revient à appliquer le modèle avec pénurie : la consommation est régulière, les coûts sont donnés, les besoins non servis sont servis à la livraison suivante. Avec un coût de pénurie de 8 € par panneau et par an, TALBASTRE Construction commanderait 1 200 panneaux, deux camions complets, tous les 33 jours environ ; à l'arrivée de chaque commande, 432 panneaux seraient attendus par des murs en cours de fabrication, et le stock maximal de 768 panneaux tiendrait dans l'abri. Le coût de gestion serait de 3 456 €, contre 4 320 € sans rupture et 6 654 € pour la politique de 2027.</p>
+<p><em>Limites.</em> La quantité économique sans rupture (960 panneaux) ne tient pas dans l'abri : elle devrait être ramenée à 800 au plus. Surtout, l'économie de 864 € suppose que l'atelier accepte d'attendre ses panneaux 12 jours sur chaque cycle de 33 jours : plus d'un tiers du temps, des murs seraient bloqués, alors qu'en 2027, 14 ruptures ont déjà fait perdre 54 journées d'équipe. Le résultat dépend entièrement du coût de pénurie de 8 €, simple estimation, qui n'a pas été confrontée aux ruptures réelles.</p>
+<p><strong>Conclusion</strong> : sur le papier, admettre des ruptures est la politique la moins coûteuse (3 456 € contre 4 320 € et 6 654 €) et la seule quantité économique compatible avec l'abri ; mais elle organise des attentes sur les chantiers plus d'un tiers du temps, et sa pertinence dépend du coût de pénurie retenu, à vérifier sur les ruptures réelles (question 2.2).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Politique de 2027 évaluée sans le coût de pénurie (6 510 €), si le candidat dit qu'il le néglige.</li>
+<li>Coût de possession présenté comme p × stock moyen, avec stock moyen = (Q − S)² / (2Q) = 245,76 panneaux.</li>
+<li>Stock maximal du modèle sans rupture comparé à l'abri plus loin (question 2.2), s'il est relevé.</li>
+<li>Toute autre mesure de l'attente que la durée de rupture et le taux de service (pénurie maximale rapportée à la quantité commandée, panneaux en attente en moyenne).</li>
+<li>Choix initial du modèle sans rupture avec stock de sécurité, s'il est argumenté comme indiqué plus haut et si la politique avec pénurie est calculée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T07</code> — Appliquer la formule sans justifier le choix du modèle avec pénurie, ni dire à quelles conditions il convient.</li>
+<li><code>JUR-T10</code> — Écrire une quantité avec pénurie inférieure à la quantité sans rupture, ou appliquer le taux de possession au coût de passation.</li>
+<li><code>JUR-T03</code> — Décrire la politique actuelle sans en tirer les causes des ruptures (aucun seuil, aucune quantité, délai non couvert).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3 (arrêté du 4/08/2025), annexe 2, partie 2.3 : outils classiques de gestion des approvisionnements avec prise en compte de la pénurie</td>
+<td>choix de l'outil</td>
+<td>[V]</td>
+<td>F06 § 0</td>
+</tr>
+<tr class="even">
+<td>Guide pédagogique CRCF (juillet 2026), p. 122 : enrichir le modèle de Wilson par la pénurie avec report des ventes</td>
+<td>concept</td>
+<td>[V]</td>
+<td>F06 § 0, § 3</td>
+</tr>
+<tr class="odd">
+<td><code>00_LISEZMOI.md</code>, convention « approvisionnements » : formules du modèle avec pénurie</td>
+<td>calculs</td>
+<td>[V]</td>
+<td>F06 § 1, § 3</td>
+</tr>
+<tr class="even">
+<td>Piège : la quantité avec pénurie est supérieure à celle de Wilson, et son coût inférieur</td>
+<td>contrôle</td>
+<td>[V]</td>
+<td>F06 § 8</td>
+</tr>
+<tr class="odd">
+<td>Modèle de Wilson (attribution usuelle, sans date en copie)</td>
+<td>concept</td>
+<td>[S]</td>
+<td>F13 ; F06 § 2</td>
+</tr>
+</tbody>
+</table>
+<h3 id="22-évaluer-la-politique-dapprovisionnement--coût-réel-des-ruptures-proposition-du-fournisseur-connecteurs-15-pt">2.2 Évaluer la politique d'approvisionnement : coût réel des ruptures, proposition du fournisseur, connecteurs (1,5 pt)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>2.3.d</code> — Mettre en œuvre ces outils</li>
+<li><code>2.3.e</code> — Évaluer les résultats obtenus</li>
+</ul>
+<p><strong>Barème (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.2-01</td>
+<td>Ruptures de 2027 : panneaux 54 × 1 200 + 12 960 = <strong>77 760 €</strong> ; connecteurs 31 × 1 200 + 7 440 = <strong>44 640 €</strong> ; total <strong>122 400 €</strong> (85 journées d'équipe, 0,64 % du chiffre d'affaires) ; coût réel d'un panneau manquant <strong>12 € par jour</strong>, soit <strong>4 320 € par an</strong>, 540 fois le coût retenu</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.2-02</td>
+<td>Outil repris avec r = 4 320 € : <strong>Q* = 960,50</strong>, <strong>S* = 1,00 panneau</strong>, stock maximal 959,50, coût <strong>4 317,75 €</strong> : la rupture admise disparaît, on retrouve la quantité économique sans rupture ; l'abri limite la commande à <strong>800 panneaux</strong> : 16,20 commandes, une tous les 22,22 jours, <strong>4 392 €</strong> (72 € ou 1,67 % de plus) ; commande passée quand le stock atteint 36 × 8 = <strong>288 panneaux</strong></td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.2-03</td>
+<td>Proposition du fournisseur : la redevance de <strong>3 600 €</strong> est payée dès que le stock de sécurité évite <strong>3 journées d'équipe perdues</strong> (4,63 % du coût des ruptures de panneaux de 2027) : politique proposée <strong>7 992 €</strong> par an contre <strong>84 270 €</strong> de coût réel en 2027 ; appréciation : admettre des ruptures n'est pas pertinent sur un chantier (une rupture arrête une équipe de cinq, le temps perdu ne se reporte pas, pénalités, image auprès du client) ; connecteurs : faible valeur, 300 références, une seule manquante arrête le chantier → <strong>stock de sécurité</strong> (doubler le stock coûte 720 € par an contre 44 640 € de ruptures)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : le <strong>même modèle avec pénurie</strong>, alimenté par un coût de pénurie mesuré sur les ruptures réelles de 2027, puis la <strong>quantité économique sous contrainte de capacité</strong> (commandes ramenées à 800 panneaux, coût recalculé à cette quantité) et un <strong>point de commande</strong> qui programme les commandes ; la proposition du fournisseur est évaluée en comparant sa redevance au coût des journées d'équipe qu'elle évite.</li>
+<li>Alternative acceptée : conclure directement, sans recalculer le modèle, que la pénurie maximale tend vers zéro quand r devient très grand devant p (S* = Q* × p / (p + r)), si le candidat le montre par un ordre de grandeur (4,50 / 4 324,50 ≈ 0,1 %).</li>
+<li>Alternative acceptée : commandes d'un camion complet (600 panneaux, coût 4 806 €) ou de 768 panneaux, si le choix est justifié par le transport ou par une marge de sécurité dans l'abri ; le coût est alors recalculé en cohérence.</li>
+</ul>
+<p><strong>Conventions rappelées</strong> (annexes 2.2 et 2.5)</p>
+<p>Journée d'équipe perdue = 5 × 240 € = 1 200 € ; coût des ruptures d'une famille = journées perdues × 1 200 € + pénalités ; coût réel d'un panneau manquant pendant un jour = coût des ruptures de panneaux / panneaux-jours en attente ; × 360 pour un an ; coût de possession des connecteurs = 18 % de la valeur du stock.</p>
+<p><strong>Calculs détaillés</strong></p>
+<p><em>Coût des ruptures de 2027</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Famille</th>
+<th style="text-align: right;">Journées perdues × 1 200 €</th>
+<th style="text-align: right;">Pénalités</th>
+<th style="text-align: right;">Coût des ruptures</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Panneaux</td>
+<td style="text-align: right;">54 × 1 200 = 64 800</td>
+<td style="text-align: right;">12 960</td>
+<td style="text-align: right;"><strong>77 760</strong></td>
+</tr>
+<tr class="even">
+<td>Connecteurs</td>
+<td style="text-align: right;">31 × 1 200 = 37 200</td>
+<td style="text-align: right;">7 440</td>
+<td style="text-align: right;"><strong>44 640</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;">85 journées : 102 000</td>
+<td style="text-align: right;">20 400</td>
+<td style="text-align: right;"><strong>122 400</strong> (0,64 % de 19,2 M€)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Coût réel d'un panneau manquant</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Grandeur</th>
+<th>Calcul</th>
+<th style="text-align: right;">Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Par panneau et par jour</td>
+<td>77 760 / 6 480</td>
+<td style="text-align: right;">12,00 €</td>
+</tr>
+<tr class="even">
+<td>Par panneau et par an</td>
+<td>12 × 360</td>
+<td style="text-align: right;"><strong>4 320,00 €</strong></td>
+</tr>
+<tr class="odd">
+<td>Rapport au coût retenu</td>
+<td>4 320 / 8</td>
+<td style="text-align: right;">540</td>
+</tr>
+<tr class="even">
+<td>Ruptures de la politique de 2.1 au coût réel</td>
+<td>4 320 × 432² / (2 × 1 200) = 4 320 × 77,76</td>
+<td style="text-align: right;"><strong>335 923,20 €</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>Outil repris au coût réel, puis contrainte de l'abri</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Grandeur</th>
+<th>Calcul</th>
+<th style="text-align: right;">Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Q*</td>
+<td>960 × √(4 324,50 / 4 320)</td>
+<td style="text-align: right;"><strong>960,50</strong></td>
+</tr>
+<tr class="even">
+<td>S*</td>
+<td>960,50 × 4,50 / 4 324,50</td>
+<td style="text-align: right;"><strong>1,00</strong></td>
+</tr>
+<tr class="odd">
+<td>Stock maximal</td>
+<td>960,50 − 1,00</td>
+<td style="text-align: right;">959,50 (&gt; 800 : impossible)</td>
+</tr>
+<tr class="even">
+<td>Coût annuel de gestion</td>
+<td>4 320 × √(4 320 / 4 324,50)</td>
+<td style="text-align: right;"><strong>4 317,75 €</strong></td>
+</tr>
+<tr class="odd">
+<td>Taux de service</td>
+<td>4 320 / 4 324,50</td>
+<td style="text-align: right;">99,90 %</td>
+</tr>
+<tr class="even">
+<td>Commandes de 800 panneaux sans rupture</td>
+<td>12 960 / 800 = 16,20 commandes ; 360 / 16,20 = 22,22 jours</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td>Coût annuel de gestion à 800 panneaux</td>
+<td>16,20 × 160 + 800 / 2 × 4,50 = 2 592 + 1 800</td>
+<td style="text-align: right;"><strong>4 392,00 €</strong></td>
+</tr>
+<tr class="even">
+<td>Surcoût par rapport à la quantité économique</td>
+<td>4 392 − 4 320</td>
+<td style="text-align: right;">72 € (1,67 %)</td>
+</tr>
+<tr class="odd">
+<td>Point de commande (délai de huit jours)</td>
+<td>36 × 8</td>
+<td style="text-align: right;">288 panneaux</td>
+</tr>
+</tbody>
+</table>
+<p><em>Proposition du fournisseur et politique d'ensemble des panneaux</em></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">Montant annuel (€)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Commandes de 800 panneaux (passation et possession)</td>
+<td style="text-align: right;">4 392</td>
+</tr>
+<tr class="even">
+<td>Redevance du stock de sécurité tenu par le fournisseur</td>
+<td style="text-align: right;">3 600</td>
+</tr>
+<tr class="odd">
+<td><strong>Politique proposée</strong></td>
+<td style="text-align: right;"><strong>7 992</strong></td>
+</tr>
+<tr class="even">
+<td>Coût réel de 2027 : 4 800 + 1 710 + 77 760</td>
+<td style="text-align: right;">84 270</td>
+</tr>
+<tr class="odd">
+<td>Écart</td>
+<td style="text-align: right;">− 76 278</td>
+</tr>
+</tbody>
+</table>
+<p>La redevance est couverte dès que le stock de sécurité évite 3 600 / 1 200 = <strong>3 journées d'équipe perdues</strong> par an, sur les 54 perdues en 2027 faute de panneaux.</p>
+<p><em>Connecteurs</em> : couverture du stock = 4 000 / (72 000 / 360) = 20 jours ; doubler le stock moyen coûterait 4 000 × 18 % = <strong>720 €</strong> par an, contre 44 640 € de ruptures en 2027.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Concepts.</em> Évaluer une politique d'approvisionnement, c'est comparer son coût annuel et son <strong>taux de service</strong> (part des besoins servis sans attente) aux conséquences des ruptures sur l'activité qu'elle alimente. Le coût de pénurie est une donnée de gestion, non une constante : il doit refléter ce que coûte réellement une unité manquante. Un <strong>stock de sécurité</strong> couvre les aléas de consommation et de délai ; le <strong>point de commande</strong> déclenche la commande quand le stock atteint la consommation prévue pendant le délai de livraison, augmentée du stock de sécurité.</p>
+<p><em>Coût réel des ruptures.</em> En 2027, les ruptures ont fait perdre 85 journées d'équipe et coûté 122 400 €, dont 77 760 € pour les panneaux. Rapporté aux 6 480 panneaux-jours en attente, un panneau manquant a coûté 12 € par jour, soit 4 320 € par an : 540 fois le coût de 8 € retenu par le responsable des achats. Ce coût, estimé sans relevé, ignorait le principal, le temps d'une équipe de cinq salariés immobilisée : les seules pénalités de 2027 représentent déjà 12 960 / 6 480 × 360 = 720 € par panneau et par an. Au coût réel, les ruptures de la politique de la question 2.1 coûteraient près de 336 000 € par an, plus de cent fois l'économie de 3 198 € qu'elle promettait par rapport à 2027.</p>
+<p><em>Outil repris.</em> Avec r = 4 320 €, la pénurie maximale tombe à un panneau : le modèle lui-même conclut qu'il ne faut pas admettre de rupture, et la quantité économique redevient celle du modèle sans rupture (960,50 panneaux, 4 317,75 €). Comme l'abri ne contient que 800 panneaux, TALBASTRE Construction commanderait 800 panneaux tous les 22 jours environ ; la courbe des coûts est plate autour de l'optimum, et cette contrainte ne coûte que 72 € par an. Pour que les commandes ne soient plus passées « au jugé », la commande partirait quand le stock atteint 288 panneaux, la consommation des huit jours de délai.</p>
+<p><em>Proposition du fournisseur.</em> Une commande calée sur le point de commande ne protège pas contre un retard du fournisseur ou une semaine de forte consommation ; il faut un stock de sécurité, que l'abri ne peut pas accueillir. Le fournisseur le tient pour 3 600 € par an : il suffit qu'il évite trois journées d'équipe perdues pour être payé, alors que 54 l'ont été en 2027. La politique d'ensemble (7 992 € par an) coûte dix fois moins que la situation de 2027 (84 270 €) ; ce montant suppose qu'il n'y a plus de rupture : l'essentiel du gain vient du seuil de commande, le stock de sécurité ne couvre que les aléas restants.</p>
+<p><em>Pertinence des ruptures admises sur un chantier.</em> Le modèle avec pénurie suppose que le besoin non servi est simplement reporté et que le coût de l'attente est proportionnel au nombre d'unités manquantes et à la durée. Sur un chantier, c'est faux : un seul mur sans panneaux arrête une équipe entière, le temps perdu ne se rattrape pas, le client applique des pénalités et voit son chantier immobile, et l'enchaînement des chantiers est décalé. Admettre des ruptures convient à des besoins qui peuvent attendre sans immobiliser des ressources rares ; ce n'est pas le cas des équipes de pose, qui sont précisément la ressource que TALBASTRE Construction peine à recruter.</p>
+<p><em>Connecteurs.</em> Les connecteurs représentent peu d'argent (72 000 € d'achats, 4 000 € de stock), mais près de 300 références dont une seule, manquante, arrête un chantier. Un modèle de quantité économique par référence n'a pas de sens ici : il faut un stock de sécurité généreux sur toutes les références utilisées, des kits préparés par chantier à partir des plans du bureau d'études, et un suivi du stock par référence. Doubler le stock coûterait 720 € par an, contre 44 640 € de ruptures.</p>
+<p><strong>Conclusion</strong> : admettre des ruptures n'est pas pertinent pour une activité de chantier ; le coût réel d'une rupture (4 320 € par panneau et par an) annule la pénurie calculée. TALBASTRE Construction a intérêt à commander 800 panneaux dès que le stock atteint 288, à accepter le stock de sécurité du fournisseur pour 3 600 € et à tenir un stock de sécurité de connecteurs.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Coût réel exprimé par panneau et par jour (12 €) sans conversion annuelle, si la conclusion est tirée par l'ordre de grandeur.</li>
+<li>Coût des ruptures de la politique de 2.1 au coût réel (335 923,20 €) : complément de la réponse attendue, non exigé.</li>
+<li>Point de commande augmenté d'une marge (300 ou 360 panneaux), si elle est justifiée.</li>
+<li>Coût réel limité aux pénalités (720 € par panneau et par an), s'il est reconnu comme minorant : la conclusion (pénurie maximale quasi nulle) est la même.</li>
+<li>Proposition du fournisseur refusée, si le candidat propose un autre moyen chiffré de tenir un stock de sécurité (abri agrandi, second fournisseur) et en discute le coût.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-P02</code> — Appliquer mal les formules de l'annexe 2.5 : oublier les pénalités dans le coût des ruptures, ou ne pas convertir le coût par jour en coût annuel.</li>
+<li><code>JUR-T07</code> — Appliquer l'outil sans l'adapter au contexte : conclure sur le seul coût de gestion du modèle, sans juger l'hypothèse de report des besoins sur un chantier.</li>
+<li><code>JUR-T02</code> — Appliquer aux connecteurs le même modèle qu'aux panneaux, sans tenir compte de leur faible valeur et du nombre de références.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Guide pédagogique CRCF (juillet 2026), p. 122 : programmation des approvisionnements</td>
+<td>mise en œuvre</td>
+<td>[V]</td>
+<td>F06 § 0</td>
+</tr>
+<tr class="even">
+<td>Stock de sécurité et point de commande</td>
+<td>concepts</td>
+<td>[S]</td>
+<td>F06 § 5</td>
+</tr>
+<tr class="odd">
+<td>Comparer les politiques par leur coût, leur taux de service et leurs conséquences sur l'activité</td>
+<td>évaluation</td>
+<td>[V]</td>
+<td>F06 § 0, § 8</td>
+</tr>
+</tbody>
+</table>
+<h3 id="23-analyser-la-situation-sociale-des-équipes-de-pose-25-pts">2.3 Analyser la situation sociale des équipes de pose (2,5 pts)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>2.6.a</code> — Analyser la situation sociale</li>
+<li><code>2.6.b</code> — Sélectionner et mettre en œuvre des outils de gestion sociale adaptés au contexte</li>
+<li><code>2.6.c</code> — Interpréter les résultats obtenus</li>
+</ul>
+<p><strong>Barème (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.3-01</td>
+<td>Choix justifié de quelques indicateurs (absentéisme, rotation, fréquence des accidents, fidélisation des entrants, pyramide des âges) au regard des difficultés (retards, recrutement) ; effectifs moyens <strong>45</strong> et <strong>27,5</strong> ; taux d'absentéisme <strong>10 %</strong> (pose) contre <strong>4 %</strong> (autres), dont 36,36 % d'absences pour accident du travail dans les équipes de pose</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.3-02</td>
+<td>Taux de rotation <strong>24,44 %</strong> contre <strong>9,09 %</strong>, en hausse (12,24 % en 2025, 19,15 % en 2026) ; <strong>un entrant sur deux</strong> (5 sur 10) parti dans l'année ; taux de fréquence <strong>100</strong> contre <strong>25</strong>, en hausse (62,50 puis 80)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.3-03</td>
+<td>Pyramide des âges : <strong>7 salariés de 58 ans et plus (15,91 %)</strong> partiront d'ici 2032, dont <strong>4 chefs d'équipe sur 8 (50 %)</strong> ; 27,27 % ont 55 ans ou plus ; aucun apprenti depuis 2023 ; aucune femme dans les équipes de pose ; besoin de recrutement d'environ 11 salariés par an pour maintenir l'effectif</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.3-04</td>
+<td>Coût d'un départ d'un salarié des équipes de pose 3 000 + 1 800 + 40 × 50 % × 240 = <strong>9 600 €</strong> ; absences <strong>277 200 €</strong> (pose) et <strong>43 560 €</strong> ; départs <strong>115 200 €</strong> et <strong>12 000 €</strong> ; total <strong>447 960 €</strong>, dont <strong>392 400 €</strong> pour les équipes de pose (2,04 % du chiffre d'affaires, 8 720 € par salarié), plus de trois fois le coût des ruptures d'approvisionnement</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.3-05</td>
+<td>Interprétation et lien avec les retards : cercle vicieux départs → équipes incomplètes (38 journées perdues) → prise de risque en hauteur → accidents → absences → équipes incomplètes ; ruptures d'approvisionnement qui dégradent le travail ; causes déclarées (déplacements, rémunération, hauteur, reconnaissance) ; perte de savoir-faire au départ des chefs d'équipe ; compétences des équipes de pose = ressource clé de la stratégie de construction intégrée</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : <strong>quelques indicateurs sociaux ciblés</strong>, calculés selon les formules de l'annexe 2.5 et comparés entre les équipes de pose et les autres salariés et dans le temps (2025 à 2027), complétés par la <strong>pyramide des âges</strong> (départs prévisibles, transmission des savoir-faire) et par le <strong>coût des absences et des départs</strong>, qui traduit la situation sociale en euros et permet de la comparer au coût des ruptures d'approvisionnement.</li>
+<li>Alternatives acceptées : un taux de départ (sorties / effectif moyen = 26,67 % pour les équipes de pose) à la place du taux de rotation, s'il est défini ; un taux de gravité (360 jours pour 60 000 heures, soit 6 jours pour 1 000 heures), s'il est défini ; les indicateurs de l'ensemble de TALBASTRE Construction (absentéisme 7,72 %, rotation 18,62 %, taux de fréquence 70), s'ils sont présentés en plus de ceux des équipes de pose, qui seuls font apparaître le problème.</li>
+<li>Non accepté : une liste d'indicateurs sans calcul ni interprétation ; un calcul de masse salariale, que les données ne permettent pas et que la question ne demande pas.</li>
+</ul>
+<p><strong>Conventions rappelées</strong> (annexe 2.5)</p>
+<p>Effectif moyen = (1er janvier + 31 décembre) / 2 ; absentéisme = jours d'absence / (effectif moyen × 220) × 100 ; rotation = [(entrées + sorties) / 2] / effectif moyen × 100 ; taux de fréquence = accidents avec arrêt × 1 000 000 / heures travaillées ; coût des absences = jours × coût d'un jour ; coût des départs = sorties × coût d'un départ ; taux à deux décimales, montants à l'euro.</p>
+<p><strong>Calculs détaillés</strong></p>
+<p><em>Indicateurs de 2027</em></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">Équipes de pose</th>
+<th style="text-align: right;">Autres salariés</th>
+<th style="text-align: right;">Ensemble (accepté)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Effectif au 31 décembre</td>
+<td style="text-align: right;">46 + 10 − 12 = 44</td>
+<td style="text-align: right;">27 + 3 − 2 = 28</td>
+<td style="text-align: right;">72</td>
+</tr>
+<tr class="even">
+<td>Effectif moyen</td>
+<td style="text-align: right;">(46 + 44) / 2 = <strong>45</strong></td>
+<td style="text-align: right;">(27 + 28) / 2 = <strong>27,5</strong></td>
+<td style="text-align: right;">72,5</td>
+</tr>
+<tr class="odd">
+<td>Jours d'absence</td>
+<td style="text-align: right;">540 + 360 + 90 = 990</td>
+<td style="text-align: right;">200 + 20 + 22 = 242</td>
+<td style="text-align: right;">1 232</td>
+</tr>
+<tr class="even">
+<td>Taux d'absentéisme</td>
+<td style="text-align: right;">990 / (45 × 220) = 990 / 9 900 = <strong>10,00 %</strong></td>
+<td style="text-align: right;">242 / 6 050 = <strong>4,00 %</strong></td>
+<td style="text-align: right;">7,72 %</td>
+</tr>
+<tr class="odd">
+<td>Part des accidents du travail dans les absences</td>
+<td style="text-align: right;">360 / 990 = 36,36 %</td>
+<td style="text-align: right;">20 / 242 = 8,26 %</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td>Taux de rotation</td>
+<td style="text-align: right;">[(10 + 12) / 2] / 45 = <strong>24,44 %</strong></td>
+<td style="text-align: right;">[(3 + 2) / 2] / 27,5 = <strong>9,09 %</strong></td>
+<td style="text-align: right;">18,62 %</td>
+</tr>
+<tr class="odd">
+<td>Taux de fréquence des accidents</td>
+<td style="text-align: right;">6 × 1 000 000 / 60 000 = <strong>100</strong></td>
+<td style="text-align: right;">1 × 1 000 000 / 40 000 = <strong>25</strong></td>
+<td style="text-align: right;">70</td>
+</tr>
+<tr class="even">
+<td>Entrants de 2027 encore présents au 31 décembre</td>
+<td style="text-align: right;">(10 − 3 − 2) / 10 = <strong>50 %</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p><em>Évolution dans les équipes de pose</em></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">2025</th>
+<th style="text-align: right;">2026</th>
+<th style="text-align: right;">2027</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Effectif moyen</td>
+<td style="text-align: right;">49</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">45</td>
+</tr>
+<tr class="even">
+<td>Taux de rotation</td>
+<td style="text-align: right;">12,24 %</td>
+<td style="text-align: right;">19,15 %</td>
+<td style="text-align: right;"><strong>24,44 %</strong></td>
+</tr>
+<tr class="odd">
+<td>Taux d'absentéisme</td>
+<td style="text-align: right;">7,14 %</td>
+<td style="text-align: right;">8,51 %</td>
+<td style="text-align: right;"><strong>10,00 %</strong></td>
+</tr>
+<tr class="even">
+<td>Taux de fréquence</td>
+<td style="text-align: right;">62,50</td>
+<td style="text-align: right;">80,00</td>
+<td style="text-align: right;"><strong>100,00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>Pyramide des âges des équipes de pose</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Calcul</th>
+<th style="text-align: right;">Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Salariés de 58 ans et plus (départs d'ici 2032)</td>
+<td>7 / 44</td>
+<td style="text-align: right;"><strong>15,91 %</strong></td>
+</tr>
+<tr class="even">
+<td>Chefs d'équipe de 58 ans et plus</td>
+<td>4 / 8</td>
+<td style="text-align: right;"><strong>50 %</strong></td>
+</tr>
+<tr class="odd">
+<td>Salariés de 55 ans et plus</td>
+<td>12 / 44</td>
+<td style="text-align: right;">27,27 %</td>
+</tr>
+<tr class="even">
+<td>Salariés de moins de 35 ans</td>
+<td>13 / 44</td>
+<td style="text-align: right;">29,55 %</td>
+</tr>
+<tr class="odd">
+<td>Recrutements annuels nécessaires pour maintenir 44 salariés (ordre de grandeur)</td>
+<td>7 démissions + 3 fins de période d'essai + 7 retraites / 5 ans</td>
+<td style="text-align: right;">≈ 11 par an</td>
+</tr>
+</tbody>
+</table>
+<p><em>Coût des absences et des départs de 2027</em></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">Équipes de pose</th>
+<th style="text-align: right;">Autres salariés</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coût d'un jour d'absence</td>
+<td style="text-align: right;">280 €</td>
+<td style="text-align: right;">180 €</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td>Coût des absences</td>
+<td style="text-align: right;">990 × 280 = <strong>277 200 €</strong></td>
+<td style="text-align: right;">242 × 180 = <strong>43 560 €</strong></td>
+<td style="text-align: right;"><strong>320 760 €</strong></td>
+</tr>
+<tr class="odd">
+<td>Coût d'un départ</td>
+<td style="text-align: right;">3 000 + 1 800 + 40 × 0,5 × 240 = <strong>9 600 €</strong></td>
+<td style="text-align: right;">6 000 €</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td>Coût des départs</td>
+<td style="text-align: right;">12 × 9 600 = <strong>115 200 €</strong></td>
+<td style="text-align: right;">2 × 6 000 = <strong>12 000 €</strong></td>
+<td style="text-align: right;"><strong>127 200 €</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Coût total</strong></td>
+<td style="text-align: right;"><strong>392 400 €</strong></td>
+<td style="text-align: right;"><strong>55 560 €</strong></td>
+<td style="text-align: right;"><strong>447 960 €</strong></td>
+</tr>
+<tr class="even">
+<td>Rapport au chiffre d'affaires (19,2 M€)</td>
+<td style="text-align: right;">2,04 %</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">2,33 %</td>
+</tr>
+<tr class="odd">
+<td>Par salarié (effectif moyen)</td>
+<td style="text-align: right;">8 720 €</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>À titre de comparaison, les 38 journées d'équipe perdues faute d'équipe complète représentent 38 × 1 200 = 45 600 € de temps d'équipe (ce montant recoupe en partie le coût des absences et ne s'y ajoute pas).</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Concepts.</em> Analyser la situation sociale, c'est mesurer par quelques indicateurs ciblés l'engagement, la stabilité, la santé et la sécurité des salariés, puis relier ces mesures aux compétences dont la stratégie a besoin. Le <strong>taux d'absentéisme</strong> mesure la part du temps de travail prévu perdue en absences ; le <strong>taux de rotation</strong> la vitesse de renouvellement du personnel ; le <strong>taux de fréquence</strong> le nombre d'accidents avec arrêt rapporté au temps d'exposition. La <strong>pyramide des âges</strong> permet d'anticiper les départs et la transmission des savoir-faire, dans une démarche de gestion des emplois et des parcours professionnels (GEPP). Le <strong>coût des absences et des départs</strong> traduit ces dysfonctionnements en euros.</p>
+<p><em>Résultats.</em> Les difficultés sont concentrées dans les équipes de pose. Leur absentéisme (10 %) est deux fois et demie celui des autres salariés (4 %), et plus d'un tiers des jours d'absence vient des accidents du travail. Leur rotation (24,44 %) est près de trois fois celle des autres salariés et a doublé depuis 2025 ; un entrant sur deux de 2027 est déjà parti, dont trois pendant leur période d'essai. Le taux de fréquence des accidents est quatre fois plus élevé que dans le reste de l'entreprise et augmente chaque année (62,50, 80, puis 100), alors que les heures travaillées baissent. Ces dysfonctionnements ont coûté 392 400 € en 2027, 8 720 € par salarié des équipes de pose : plus de trois fois le coût des ruptures d'approvisionnement (122 400 €).</p>
+<p><em>Pyramide des âges et compétences.</em> Sept salariés partiront en retraite d'ici 2032, dont quatre des huit chefs d'équipe : la moitié de l'encadrement des chantiers, qui détient le savoir-faire du levage, de la lecture des plans et de la sécurité en hauteur. En face, les recrues sont des débutants qui partent vite, aucun apprenti n'a été formé depuis 2023 et le tutorat se fait « sur le tas, entre deux levages ». Pour maintenir l'effectif, il faudrait recruter environ onze poseurs par an, sur un marché où les candidats expérimentés manquent. Les équipes de pose sont entièrement masculines, et rien n'est fait pour élargir le recrutement (aucune candidature féminine, pas de vestiaire séparé sur les chantiers) : c'est un vivier ignoré, et un point d'égalité professionnelle à suivre.</p>
+<p><em>Causes et lien avec les retards.</em> Les motifs de démission (déplacements longs, rémunération inférieure à celle des artisans, travail en hauteur) et les propos recueillis (matériel de levage vieilli, attente des murs sur le chantier, absence de reconnaissance) montrent un cercle vicieux. Les départs et les absences laissent des équipes à quatre au lieu de cinq, ce qui retarde les chantiers (38 journées perdues) et pousse à prendre des risques en hauteur ; les accidents augmentent les absences et dégradent encore les équipes. Les ruptures d'approvisionnement ajoutent des journées d'attente vécues comme du mépris du travail des poseurs, et les retards valent aux équipes des reproches de la direction et des clients. Pour une entreprise dont la stratégie repose sur la maîtrise de toute la chaîne, du bois au chantier, la compétence des équipes de pose est une ressource clé : sa fragilité menace directement l'avantage du groupe.</p>
+<p><strong>Conclusion</strong> : la situation sociale des équipes de pose se dégrade depuis 2025 (rotation, absences, accidents) et coûte près de 400 000 € par an, trois fois le coût des ruptures d'approvisionnement ; avec le départ prévisible de la moitié des chefs d'équipe, elle est la première menace sur les délais des chantiers et sur la stratégie de construction intégrée.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Taux de départ, taux de gravité ou indicateurs de l'ensemble de TALBASTRE Construction, définis, en plus ou à la place d'un indicateur de l'annexe 2.5 (voir les alternatives).</li>
+<li>Besoin de recrutement estimé autrement (10 par an hors retraites, 12 avec les entrants qui partent), si l'hypothèse est dite.</li>
+<li>Coût des départs calculé sans les départs en retraite (10 × 9 600 = 96 000 € pour les équipes de pose), si le candidat dit que ces départs étaient prévisibles ; l'énoncé indique que chaque départ est remplacé, le calcul attendu les comprend.</li>
+<li>Valorisation des 38 journées d'équipe incomplètes, si le candidat signale qu'elle recoupe le coût des absences.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T03</code> — Recopier les données de l'annexe 2.3 sans indicateur ni comparaison entre les équipes de pose et les autres salariés, ou dans le temps.</li>
+<li><code>JUR-R04</code> — Analyser les indicateurs sans les relier aux compétences, à la pyramide des âges et à la transmission des savoir-faire.</li>
+<li><code>JUR-T05</code> — Traiter la situation sociale à part, sans la relier aux retards de chantier et à la stratégie du groupe.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Guide pédagogique CRCF (juillet 2026), p. 124 : « quelques métriques ciblées bien choisies, avec leur mode de calcul et leur interprétation » ; outil non prescrit</td>
+<td>choix des indicateurs</td>
+<td>[V]</td>
+<td>F09 § 7</td>
+</tr>
+<tr class="even">
+<td>Taux d'absentéisme, de rotation et de fréquence des accidents (formules retenues pour le cas)</td>
+<td>calculs</td>
+<td>[S]</td>
+<td>F09 § 7</td>
+</tr>
+<tr class="odd">
+<td>Programme UE 3, partie 2.6 : gestion des compétences, GEPP, égalité professionnelle</td>
+<td>analyse</td>
+<td>[V]</td>
+<td>F09 § 0, § 8</td>
+</tr>
+</tbody>
+</table>
+<h3 id="24-note-à-mme-peyrandou-20-lignes-au-maximum-15-pt">2.4 Note à Mme PEYRANDOU (20 lignes au maximum) (1,5 pt)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>2.6.d</code> — Élaborer des préconisations pour améliorer la performance RH</li>
+<li><code>2.6.e</code> — Produire une synthèse écrite rédigée et structurée sur des décisions en matière RH</li>
+<li><code>2.3.a</code> — Analyser la situation de gestion</li>
+</ul>
+<p><strong>Barème (1,5 pt)</strong> — grille de notation d'une réponse rédigée (six critères : concept défini et attribué ; mobilisation pertinente ; faits du cas ; analyse et non description ; préconisation faisable ; forme et longueur).</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Note</th>
+<th>Descripteur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td>Absence de réponse, hors sujet ou cours récité sans aucun fait du cas</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">0,5</td>
+<td>Note qui ne traite que l'approvisionnement ou que la situation sociale, ou qui répète les calculs sans préconiser, ou qui dépasse nettement les 20 lignes</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td>Approvisionnement et situation sociale présents, mais causes des retards non reliées, ou mesures sociales générales sans lien avec les causes relevées (déplacements, hauteur, transmission), ou indicateurs de suivi absents</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1,5</td>
+<td>Six critères satisfaits : deux causes des retards reliées et chiffrées ; politique des panneaux et des connecteurs ; mesures sociales ciblées (recrutement, apprentissage et tutorat, prévention des accidents, fidélisation), à la mesure d'une PME ; quelques indicateurs de suivi avec cible ; 20 lignes au maximum</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : une note de <strong>synthèse et de préconisation</strong> qui part du diagnostic (deux causes, un même effet sur les chantiers), propose une politique d'approvisionnement et un plan d'action social, puis quelques indicateurs de suivi avec leur cible et leur sens. L'approvisionnement des chantiers est un processus support pour TALBASTRE Construction, mais il conditionne l'emploi de sa ressource la plus rare, les équipes de pose : les deux sujets se pilotent ensemble.</li>
+<li>Alternatives acceptées : d'autres mesures de fidélisation (prime d'assiduité ou de chantier tenu, chantiers plus proches regroupés par secteur, véhicules mieux équipés), d'autres indicateurs (taux de chantiers livrés à la date prévue, journées d'équipe perdues, heures de tutorat par entrant), s'ils sont reliés aux causes relevées et chiffrés de façon réaliste pour une PME.</li>
+</ul>
+<p><strong>Réponse attendue</strong> (modèle de note, 20 lignes au maximum)</p>
+<blockquote>
+<p><strong>À Mme Nadia PEYRANDOU — Objet : sécuriser les chantiers, approvisionnement et équipes de pose</strong></p>
+<p><strong>1. Deux causes, un même effet.</strong> En 2027, 123 journées d'équipe ont été perdues : 85 faute de panneaux ou de connecteurs (122 400 € avec les pénalités), 38 faute d'équipe complète. Les absences et les départs des équipes de pose ont coûté 392 400 € : absentéisme de 10 %, rotation de 24,44 %, taux de fréquence des accidents de 100, un entrant sur deux parti dans l'année. Les deux causes s'entretiennent : l'attente des murs décourage les poseurs, les équipes incomplètes retardent les chantiers et prennent des risques en hauteur.</p>
+<p><strong>2. Approvisionnement.</strong> Je déconseille d'admettre des ruptures : une rupture arrête une équipe de cinq et coûte 4 320 € par panneau et par an, non 8 €. Je propose des commandes de 800 panneaux, passées dès que le stock atteint 288, et le stock de sécurité du fournisseur (3 600 € par an, payé dès trois journées d'équipe sauvées) : 7 992 € par an contre 84 270 € en 2027. Pour les connecteurs, un stock de sécurité sur toutes les références (720 € par an pour doubler le stock) et des kits préparés par chantier.</p>
+<p><strong>3. Équipes de pose.</strong> Recruter et former : deux apprentis par an, confiés aux chefs d'équipe proches de la retraite pour transmettre leur savoir-faire avant 2032 ; ouvrir la pose aux candidates (vestiaires). Prévenir : matériel de levage renouvelé, aucune pose en hauteur à moins de cinq. Fidéliser : chantiers regroupés par secteur, rémunération revue au regard des artisans, tutorat des entrants, poseurs associés à l'organisation des chantiers.</p>
+<p><strong>4. Suivi mensuel.</strong> Journées d'équipe perdues (cible : moins de 20 par an, à la baisse) ; taux de rotation des équipes de pose (cible : 12 %, à la baisse) ; part des entrants encore présents après un an (cible : 80 %, à la hausse) ; taux de fréquence des accidents (cible : 50, à la baisse).</p>
+</blockquote>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre ordre (situation sociale d'abord), si les deux causes sont reliées.</li>
+<li>Autres cibles, si elles sont réalistes et fixées en tenant compte du niveau de 2025 (rotation de 12,24 %, taux de fréquence de 62,50).</li>
+<li>Autres mesures de fidélisation ou de prévention, si elles répondent aux causes relevées et restent à la mesure d'une PME de 72 salariés.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T06</code> — Dépasser les 20 lignes ; note sans structure ni recommandation.</li>
+<li><code>JUR-R04</code> — Mesures sociales générales (« améliorer le climat social ») sans lien avec la pyramide des âges, la transmission des savoir-faire et les causes des départs.</li>
+<li><code>JUR-T05</code> — Traiter l'approvisionnement et la situation sociale comme deux sujets séparés, sans relier leurs effets sur les chantiers.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Guide pédagogique CRCF (juillet 2026), p. 124 : préconisations et synthèse en matière RH ; métriques ciblées</td>
+<td>préconisations</td>
+<td>[V]</td>
+<td>F09 § 0, § 7</td>
+</tr>
+<tr class="even">
+<td>Programme UE 3, partie 2.3 : analyser la situation de gestion d'un processus support</td>
+<td>lien approvisionnement-chantiers</td>
+<td>[V]</td>
+<td>F06 § 0</td>
+</tr>
+<tr class="odd">
+<td>Grille à six critères des réponses rédigées</td>
+<td>notation</td>
+<td>[V]</td>
+<td>grille de notation du gabarit de corrigé</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
