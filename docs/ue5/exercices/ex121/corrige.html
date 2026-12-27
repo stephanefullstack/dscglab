@@ -1,0 +1,1099 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Planifier, gouverner et faire évoluer le système d'information, Festival de Lirandel</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Planifier, gouverner et faire évoluer le système d'information : Festival de Lirandel, association organisatrice d'un festival lyrique et symphonique : planification du SI et priorisation de six projets d'une association saisonnière, critique…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex121/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Planifier, gouverner et faire évoluer le système d'information</h1><p class="cas">Festival de Lirandel, association organisatrice d'un festival lyrique et symphonique : planification du SI et priorisation de six projets d'une association saisonnière, critique d'une auto-évaluation de maturité et grille à niveaux, processus d'engagement des artistes et surtitrage automatique, négociation d'un contrat de support et d'infogérance à capacité saisonnière, méthode de projet d'une application à date intangible, outils de connaissances pour les reprises de productions et les bénévoles</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 alignement stratégique (§ 3, schéma directeur et portefeuille ; § 5, maturité numérique ; § 8, pièges), F02 gouvernance et référentiels (§ 1, norme, référentiel et solution ; § 3, COBIT 2019 ; § 5, ITIL et CMMI ; § 6, comitologie), F03 architecture (§ 1, urbanisation ; § 2, cartographies ; § 3, intégration), F04 ESN et contrats (§ 1, typologie, infogérance ; § 3, niveaux de service et pénalités ; § 5, gouvernance de la relation ; § 6, risques de la relation), F05 projets et changement (§ 1, acteurs ; § 2, cycle en V, agile, hybride ; § 9, pièges), F06 connaissances (§ 1, tacite et explicite ; § 2.1, architecture fonctionnelle ; § 2.2, gouvernance ; § 3, GED et plan de classement ; § 6, pièges), F13 intelligence artificielle (§ 1, typologie ; § 3, risques ; § 5, AI Act), F15 RGPD opérationnel (principes), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés les 25 et 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 La planification du système d'information et la priorisation des six projets</td>
+<td><code>1.1.c</code> Méthodologies de planification stratégique du SI</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>1.2 Le diagnostic de la maturité numérique</td>
+<td><code>1.2.d</code> Méthodologies d'évaluation de la maturité numérique (CMMI, COBIT, etc.)</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>1.3 Le processus d'engagement d'un artiste et le surtitrage automatique</td>
+<td><code>1.3.f</code> Analyse des processus métiers et rôle des architectures SI dans leur rationalisation ; <code>1.3.d</code> Fonctionnement et usages des technologies émergentes : blockchain, registres distribués, IA, …</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>1.4 La négociation du renouvellement du contrat avec VELDRASSE Services</td>
+<td><code>1.4.d</code> Méthodologie de négociation contractuelle et analyse des risques</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>1.5 La méthode du projet « Lirandel en poche »</td>
+<td><code>1.5.b</code> Méthodologies de gestion de projet (cycle en V, agile, hybride)</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>1.6 Les outils de gestion des connaissances au service des reprises et des bénévoles</td>
+<td><code>1.6.d</code> Intégration des outils de KM dans l'environnement SI : GED, intranet, wiki, forums</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Planifier, gouverner et faire évoluer le système d'information</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (démarche de planification, apport d'un référentiel de maturité, architecture et saisie unique, fonctionnement de l'apprentissage automatique, préparation d'une négociation, trois méthodes de projet, outils de gestion des connaissances) environ 4 points (items 1.1 a-1, 1.2 a-2, la part de définition de 1.3 a-2 et b-1, 1.4 a-1, 1.5 a-1 et la part de définition de 1.6) ; analyse des annexes et recommandations environ 10 points, soit 71 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<p>Aucun droit des associations n'est attendu : le conseil d'administration, sa présidente bénévole et le vote annuel du budget sont des faits donnés par l'énoncé. Aucun chiffrage de projet, aucun calcul de rentabilité, aucune analyse stratégique générale du secteur, aucune gestion des compétences, aucun droit du travail ni règle de paie, aucun droit des contrats au-delà du principe, aucune procédure de choix d'un prestataire, aucun droit de la propriété intellectuelle et aucune règle de sécurité des lieux ne sont demandés.</p>
+<hr />
+<h3 id="11--la-planification-du-système-dinformation-et-la-priorisation-des-six-projets-35-points">1.1 – La planification du système d'information et la priorisation des six projets (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.c</code> « Méthodologies de planification stratégique du SI ». Limite : « Ne pas confondre alignement stratégique et simple adéquation technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (note du directeur général, six demandes, contraintes), 1.1 (« Lirandel 2032 », système d'information, ouverture des ventes), 1.3 (constats), 1.7 (date de l'application) et 1.9 (planification stratégique du SI).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Démarche de planification présentée par ses étapes et ses productions (cadrage, diagnostic, orientations et cible, portefeuille et feuille de route, pilotage et révision) ; schéma directeur distingué d'un plan de projet</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Démarche adaptée au Festival : acteurs nommés avec leur rôle (conseil d'administration, directeur général, comité de pilotage, responsable des SI, responsables des services), horizon 2029-2032 calé sur « Lirandel 2032 », calendrier qui évite la période de mai à août, révision annuelle articulée au vote du budget en décembre (1 pt si les acteurs, l'horizon et les deux adaptations sont présents ; 0,5 si l'une des deux adaptations manque)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Grille à quatre critères définis et justifiés par l'annexe 1.2 (contribution à « Lirandel 2032 », urgence ou échéance, faisabilité pour le pôle SI, effet sur les autres projets), avec une échelle de notation</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Grille appliquée aux six projets, chaque note justifiée par un fait des annexes (1 pt pour six projets notés et justifiés ; 0,5 pour quatre ou cinq, ou sans justification)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-5</td>
+<td>Ordre de réalisation proposé et compatible avec les contraintes : deux projets importants à la fois, mises en service entre septembre et avril, billetterie hors décembre-février, application en service avant mai 2030, billetterie remplacée avant la fin du contrat</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La démarche de planification</em> (0,5 + 1 pt)</p>
+<p>La <strong>planification stratégique du SI</strong> traduit la stratégie de l'organisation en orientations pour le système d'information, en une cible et en un <strong>portefeuille de projets priorisé</strong>, sur un horizon de trois à cinq ans ; son document de référence est le <strong>schéma directeur</strong> du SI, qui ne se confond pas avec un plan de projet : il dit quoi faire, pourquoi et dans quel ordre, pas comment conduire chaque projet (annexe 1.9 ; F01 § 3 ; ET-07). Le Festival n'en a jamais établi : ses projets naissent de courriels adressés au directeur général (annexe 1.2).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Contenu pour le Festival</th>
+<th>Production</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Cadrage</strong> (mars 2029)</td>
+<td>mandat du conseil d'administration, sponsor, comité de pilotage, périmètre (tout le SI, y compris les tableurs), calendrier</td>
+<td>note de cadrage</td>
+</tr>
+<tr class="even">
+<td><strong>2. Diagnostic</strong> (mars-avril 2029, puis analyse pendant l'été par le pôle SI et la direction administrative et financière)</td>
+<td>entretiens avec les services avant la préparation du festival ; inventaire des applications et des échanges ; diagnostic de maturité (question 1.2) ; contrats en cours (ESN jusqu'en septembre 2029, billetterie jusqu'à fin 2030) ; dépenses du SI (environ 1,4 M€)</td>
+<td>rapport de diagnostic</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Orientations et cible</strong> (septembre 2029)</td>
+<td>traduction des quatre objectifs de « Lirandel 2032 » en orientations du SI : connaître les publics (objectifs 1 et 2), fiabiliser la gestion et l'exploitation, notamment les soirs de festival (objectif 3), sobriété numérique (objectif 4) ; cible : référentiel unique des publics, billetterie, outil des engagements, échanges automatiques</td>
+<td>orientations et cible du SI</td>
+</tr>
+<tr class="even">
+<td><strong>4. Portefeuille et feuille de route</strong> (octobre-novembre 2029)</td>
+<td>grille de priorisation, ordre de réalisation, découpage en tranches annuelles qui tiennent dans les périodes de mise en service</td>
+<td>portefeuille priorisé et feuille de route 2030-2032, présentés au conseil avec le budget 2030</td>
+</tr>
+<tr class="odd">
+<td><strong>5. Pilotage et révision</strong> (chaque année)</td>
+<td>suivi trimestriel ; bilan après chaque festival, en septembre ; révision de la feuille de route en octobre-novembre, avant le vote du budget</td>
+<td>tableau de suivi, feuille de route révisée</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Acteurs</strong> : le <strong>conseil d'administration</strong> (Mme AUDRESSAC) mandate la démarche, valide les orientations et vote chaque tranche annuelle ; le <strong>directeur général</strong>, sponsor, arbitre entre les services ; un <strong>comité de pilotage</strong> (directeur général, direction administrative et financière, responsable des SI, directrice artistique, directeur technique, administratrice de production, responsables de la billetterie et des publics, du mécénat et de la communication) priorise ; la <strong>direction administrative et financière</strong>, à laquelle le pôle SI est rattaché, conduit la démarche avec <strong>M. TERNAVAUX</strong> ; les services expriment leurs besoins et valident la cible.</p>
+<p><strong>Horizon</strong> : 2029-2032, celui de « Lirandel 2032 », avec une révision chaque année.</p>
+<p><strong>Adaptations au Festival</strong> :</p>
+<ul>
+<li><strong>saisonnalité</strong> : les ateliers avec les services se tiennent entre septembre et avril, jamais pendant la préparation et l'exploitation du festival ; la feuille de route est découpée en lots qui se mettent en service entre septembre et avril, et jamais autour de l'ouverture des ventes pour la billetterie ;</li>
+<li><strong>budget annuel</strong> : la feuille de route pluriannuelle donne la trajectoire, mais chaque année le conseil vote la tranche suivante en décembre ; la révision d'automne, nourrie par le bilan du festival, précède ce vote ;</li>
+<li><strong>projets déjà engagés</strong> : l'application, dont la date est fixée par son mécène, s'impose comme une contrainte du schéma directeur et non comme une décision à rouvrir.</li>
+</ul>
+<p><em>La grille de priorisation</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Ce qu'il mesure</th>
+<th>Échelle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>C1 – Contribution à « Lirandel 2032 »</strong></td>
+<td>nombre et importance des objectifs servis</td>
+<td>1 : un objectif, indirectement ; 2 : un objectif, directement ; 3 : plusieurs objectifs, directement</td>
+</tr>
+<tr class="even">
+<td><strong>C2 – Urgence et échéance</strong></td>
+<td>date imposée, fin de contrat, dysfonctionnement coûteux</td>
+<td>1 : ni échéance ni dysfonctionnement coûteux constaté ; 2 : dysfonctionnement qui produit déjà des erreurs ou des pertes, sans échéance ; 3 : échéance imposée (date du mécène, fin de contrat)</td>
+</tr>
+<tr class="odd">
+<td><strong>C3 – Faisabilité pour le pôle SI</strong></td>
+<td>charge estimée par M. TERNAVAUX, maturité, dépendance à un tiers</td>
+<td>1 : charge forte ; 2 : charge moyenne ; 3 : charge faible</td>
+</tr>
+<tr class="even">
+<td><strong>C4 – Effet sur les autres projets</strong></td>
+<td>le projet est-il un prérequis ?</td>
+<td>1 : aucun projet n'en dépend ; 2 : d'autres projets devront s'y raccorder, sans l'attendre ; 3 : prérequis de plusieurs projets, qui ne peuvent aboutir sans lui</td>
+</tr>
+</tbody>
+</table>
+<p><em>Application aux six projets</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Projet</th>
+<th>C1</th>
+<th>C2</th>
+<th>C3</th>
+<th>C4</th>
+<th>Total</th>
+<th>Justification tirée des annexes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>P3 – Référentiel unique des publics</strong></td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+<td><strong>9</strong></td>
+<td>publics, jeunes et dons (objectifs 1 et 2) ; environ 300 doublons sur 1 000 fiches, aucun indicateur sur les publics ; charge forte ; prérequis de l'application et du site</td>
+</tr>
+<tr class="even">
+<td><strong>P1 – Application « Lirandel en poche »</strong></td>
+<td>3</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td><strong>8</strong></td>
+<td>jeunes et publics, mécénat (objectifs 1 et 2) ; date intangible fixée par le mécène ; charge forte avec l'agence ; dépend de P3 et de la billetterie</td>
+</tr>
+<tr class="odd">
+<td><strong>P6 – Remplacement de la billetterie</strong></td>
+<td>2</td>
+<td>3</td>
+<td>1</td>
+<td>2</td>
+<td><strong>8</strong></td>
+<td>sécurise l'exploitation et la première ressource, 45 % des produits (objectif 3) ; contrat terminé le 31 décembre 2030 ; charge forte ; l'application et le site devront se raccorder à la nouvelle billetterie, mais fonctionnent avec l'actuelle</td>
+</tr>
+<tr class="even">
+<td><strong>P5 – Outil des engagements d'artistes</strong></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td><strong>7</strong></td>
+<td>professionnaliser la gestion (objectif 3) ; 40 contrats aux dates fausses, 25 artistes payés avec plus d'un mois de retard ; charge moyenne</td>
+</tr>
+<tr class="odd">
+<td><strong>P2 – Refonte du site et de sa boutique</strong></td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td><strong>6</strong></td>
+<td>publics (65 % des visites sur téléphone) ; aucune échéance ; charge moyenne ; dépend de P3 et de P6</td>
+</tr>
+<tr class="even">
+<td><strong>P4 – Surtitrage automatique</strong></td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td>1</td>
+<td><strong>6</strong></td>
+<td>apport indirect aux publics ; aucune urgence ; essai peu chargé ; technologie non mûre pour l'opéra (question 1.3)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Ordre de réalisation proposé</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Période</th>
+<th>Projets importants (deux au plus)</th>
+<th>Autres actions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2029 (février à août)</td>
+<td>— (cadrage, diagnostic)</td>
+<td>lancement du projet d'application avec l'agence (spécifications du billet à valider en octobre 2029, question 1.5) ; renégociation du contrat de l'ESN (question 1.4)</td>
+</tr>
+<tr class="even">
+<td>Septembre 2029 – avril 2030</td>
+<td><strong>P3</strong> (préparation à l'automne 2029 avec les moyens courants du pôle SI : règles de saisie, dédoublonnage de la billetterie ; réalisation du premier lot, billetterie et outil des donateurs, après le vote du budget 2030 en décembre 2029, mise en service en mars-avril 2030, hors gel de la billetterie) et <strong>P1</strong> (mise en service avant le 30 avril 2030)</td>
+<td>choix de la future billetterie, avec l'exigence de lire les mêmes billets que l'application et les lecteurs</td>
+</tr>
+<tr class="odd">
+<td>Septembre 2030 – avril 2031</td>
+<td><strong>P6</strong> (préparé dès mai 2030, une fois l'application et le premier lot du référentiel en service ; mise en service entre septembre et fin novembre 2030, avant la fin du contrat et avant l'ouverture des ventes de janvier 2031) et <strong>P5</strong> (avant les engagements du festival 2031)</td>
+<td>essai limité de surtitrage (P4) à l'auditorium</td>
+</tr>
+<tr class="even">
+<td>Septembre 2031 – avril 2032</td>
+<td><strong>P2</strong>, relié au référentiel des publics et à la nouvelle billetterie</td>
+<td>décision sur le surtitrage selon l'essai</td>
+</tr>
+</tbody>
+</table>
+<p>Le référentiel des publics passe en tête parce qu'il conditionne l'application, le site et la connaissance des publics que demande « Lirandel 2032 » ; l'application suit, parce que sa date est imposée ; P1 est financé par son mécène, ce qui permet de l'engager dès 2029, avant le vote du budget 2030 ; la billetterie se décide dès 2029-2030 mais se remplace à l'automne 2030, seule fenêtre possible avant la fin du contrat.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres critères pertinents (risque de ne rien faire, conformité, sobriété numérique, adhésion des utilisateurs) et autres notes, si chacune est justifiée par l'annexe 1.2 ; pondération simple des critères acceptée.</li>
+<li>Outil des engagements avancé en 2029-2030 avant le référentiel des publics, si la réponse justifie ce choix par la gravité des erreurs et respecte la limite de deux projets importants.</li>
+<li>Schéma directeur présenté sous la forme d'une feuille de route pluriannuelle révisée chaque année, si les étapes et les productions sont présentes.</li>
+<li>Mention d'un comité stratégique du SI permanent, qui prolonge le comité de pilotage de la démarche.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Schéma directeur confondu avec un plan de projet</em> ou réduit à la liste des six projets (ET-07 ; F01 § 8).</li>
+<li><em>Stratégie du SI réduite à une liste d'outils</em>, sans lien avec les objectifs de « Lirandel 2032 » (ET-06 ; <code>JUR-G02</code>).</li>
+<li><em>Démarche récitée sans adaptation</em> à la saisonnalité ni au vote annuel du budget (<code>JUR-T01</code>).</li>
+<li><em>Ordre incompatible avec les contraintes</em> : mise en service en juin, billetterie changée en janvier, trois projets importants menés de front (<code>JUR-T08</code>).</li>
+<li><em>Chiffrage des projets, calcul de rentabilité ou analyse stratégique du secteur du spectacle</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Schéma directeur et portefeuille de projets</td>
+<td>démarche, horizon, arbitrage valeur / risque / charge</td>
+<td>F01 § 3 ; ET-07</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Comitologie du SI</td>
+<td>comité de pilotage, comité stratégique</td>
+<td>F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--le-diagnostic-de-la-maturité-numérique-3-points">1.2 – Le diagnostic de la maturité numérique (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.d</code> « Méthodologies d'évaluation de la maturité numérique (CMMI, COBIT, etc.) ».</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (auto-évaluation, constats du responsable des SI, demande de la présidente) et 1.9 (maturité numérique, CMMI, COBIT 2019, MAGNum 2026).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Trois limites de l'auto-évaluation, chacune appuyée sur un fait de l'annexe 1.3 (1 pt pour trois ; 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Apport d'un référentiel de maturité (niveaux décrits, preuves, comparabilité, cible) et choix de CMMI ou de COBIT 2019 justifié par la situation du Festival ; référentiel distingué d'une norme</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Grille à quatre niveaux différenciés pour les deux domaines : descripteurs concrets et propres à chaque domaine, progression lisible d'un niveau à l'autre (1 pt si les huit cases sont différenciées ; 0,5 si les descripteurs sont génériques ou communs aux deux domaines)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Festival situé sur la grille pour chaque domaine, niveau justifié par les constats de l'annexe 1.3 et écart avec le « niveau 4 » déclaré</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Trois limites de l'auto-évaluation</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Limite</th>
+<th>Faits de l'annexe 1.3</th>
+<th>Conséquence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Une évaluation déclarative, sans preuve</strong></td>
+<td>notes données « en une heure », sans pièce ; les constats les contredisent : quatre fichiers de spectateurs non reliés et environ 300 doublons sur 1 000 fiches pour une note de 4 ; plannings techniques dans des tableurs personnels et trois conflits découverts le jour même pour une autre note de 4</td>
+<td>le conseil prendrait ses décisions sur une impression, ce que refuse la présidente (« un vrai diagnostic »)</td>
+</tr>
+<tr class="even">
+<td><strong>2. Des évaluateurs juges et parties</strong></td>
+<td>chaque chef de service note son propre domaine ; aucun regard extérieur ni croisé</td>
+<td>biais favorable : aucune note sous 3</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Une échelle sans définition des niveaux ni référentiel</strong></td>
+<td>seuls « débutant » et « excellent » sont définis ; aucun référentiel cité ; un « niveau 4 » global sans règle de calcul</td>
+<td>les notes ne sont ni comparables entre domaines ni d'une année à l'autre ; aucune cible ne peut en être tirée</td>
+</tr>
+<tr class="even">
+<td>Autre limite admise : <strong>la possession d'outils confondue avec la maturité</strong></td>
+<td>« une billetterie en ligne, un site, une plateforme vidéo… : nous sommes très numériques » ; « toutes les répétitions sont saisies »</td>
+<td>la maturité porte sur des processus maîtrisés et mesurés, pas sur le nombre d'outils</td>
+</tr>
+</tbody>
+</table>
+<p><em>Ce qu'apporte un référentiel de maturité</em> (0,5 pt)</p>
+<p>Évaluer la <strong>maturité</strong>, c'est situer chaque domaine, preuves à l'appui, sur une échelle de <strong>niveaux décrits</strong>, pour fixer une <strong>cible</strong> et des priorités (annexe 1.9 ; F01 § 5). Un <strong>référentiel</strong> apporte une échelle commune et définie, des critères observables pour chaque niveau, une règle de preuve, une comparaison possible dans le temps et avec d'autres organisations, et la crédibilité que demande le conseil. Ce n'est pas une norme : CMMI et COBIT 2019 sont des référentiels publiés par l'ISACA et sa filiale, que l'on adapte (F02 § 1 ; ET-01).</p>
+<p><strong>Choix recommandé : CMMI</strong>, dont les cinq niveaux de maturité (initial, géré, défini, géré quantitativement, en optimisation) décrivent la façon dont les processus sont définis, partagés puis mesurés : c'est exactement ce qui manque au Festival, dont les outils existent mais dont les pratiques dépendent des personnes. Il s'adapte à une petite structure et à quelques domaines. <strong>COBIT 2019</strong>, qui évalue la capacité de processus de gouvernance et de management de 0 à 5 sur un ensemble de 40 objectifs, est plus complet mais lourd pour un pôle SI de cinq personnes ; il se justifierait si le conseil voulait d'abord évaluer la gouvernance du SI.</p>
+<p><em>La grille de maturité</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Niveau</th>
+<th>Relation avec les publics</th>
+<th>Exploitation des productions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1 – Dispersé</strong></td>
+<td>chaque fichier vit seul ; aucune vue d'ensemble d'un spectateur ; doublons inconnus ; les actions vers les publics se décident sans données</td>
+<td>chacun planifie dans ses propres outils ; chaque production se prépare selon les habitudes de son régisseur ; les conflits de salle ou d'équipe se découvrent le jour même</td>
+</tr>
+<tr class="even">
+<td><strong>2 – Outillé par service</strong></td>
+<td>chaque canal (billetterie, boutique, dons, vidéo) a son outil et ses règles ; les fichiers sont rapprochés à la main, ponctuellement, pour une action</td>
+<td>un outil commun pour une partie de l'activité (les répétitions) ; les plannings techniques, même tenus à part, sont rapprochés avant chaque production, si bien que les conflits de salle ou d'équipe sont repérés à l'avance ; pratiques répétées mais non écrites</td>
+</tr>
+<tr class="odd">
+<td><strong>3 – Défini et partagé</strong></td>
+<td>un référentiel unique des publics : chaque spectateur une seule fois, règles de saisie communes, un responsable des données ; les canaux l'alimentent automatiquement</td>
+<td>toutes les ressources sont planifiées dans l'outil commun ; une procédure écrite et commune de préparation d'une production ; rôles fixés</td>
+</tr>
+<tr class="even">
+<td><strong>4 – Piloté par la mesure</strong></td>
+<td>la qualité des fichiers, le renouvellement, la fidélité et la part des jeunes sont mesurés et servent à décider des actions et à suivre « Lirandel 2032 »</td>
+<td>le respect des plannings et les conflits sont mesurés ; un retour d'expérience après chaque festival améliore la procédure</td>
+</tr>
+</tbody>
+</table>
+<p>Un niveau n'est atteint que si toutes ses exigences sont satisfaites, comme dans les modèles de maturité.</p>
+<p><em>Le Festival sur la grille</em> (0,5 pt)</p>
+<ul>
+<li><strong>Relation avec les publics : niveau 2.</strong> Chaque canal est outillé et la lettre d'information est préparée par une fusion manuelle de tableurs deux fois par an ; le niveau 3 n'est pas atteint : aucun référentiel, environ 30 % de doublons dans l'échantillon, aucun indicateur.</li>
+<li><strong>Exploitation des productions : niveau 1</strong>, avec un acquis du niveau 2 : les répétitions sont dans le logiciel de planification, mais les plannings techniques restent dans des tableurs personnels jamais rapprochés (trois conflits découverts le jour même en 2028) et les productions se préparent sans procédure.</li>
+</ul>
+<p>L'écart avec le « niveau 4 » déclaré est de deux niveaux pour les publics et de trois pour les productions. Le diagnostic confirme la priorité du référentiel des publics (question 1.1) et montre une action rapide sans nouveau projet : saisir tous les plannings techniques dans le logiciel de planification existant et écrire la procédure de préparation d'une production.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>COBIT 2019 retenu, s'il est justifié (par exemple par la demande de la présidente, qui porte sur la gouvernance) et si sa lourdeur est reconnue ; MAGNum 2026 mentionné en complément, comme modèle de maturité de la gouvernance du numérique.</li>
+<li>Intitulés de niveaux repris de CMMI (initial, géré, défini, géré quantitativement), si les descripteurs sont propres à chaque domaine.</li>
+<li>Relation avec les publics située au niveau 1, si la réponse s'appuie sur l'absence de toute vue d'ensemble et sur les doublons ; exploitation située « entre 1 et 2 », si la règle de positionnement est expliquée ; exploitation située au niveau 2, si le candidat a construit un niveau 2 que le Festival atteint.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Grille sans niveaux différenciés</em> (descriptif plat) ou identique pour les deux domaines (F01 § 5 et § 8).</li>
+<li><em>CMMI présenté comme une certification</em> ou référentiel confondu avec une norme (ET-01 ; <code>JUR-S06</code>).</li>
+<li><em>Confusion entre maturité et équipement</em> : « le Festival a beaucoup d'outils, il est donc mature » (<code>JUR-T03</code>).</li>
+<li><em>Positionnement sans preuve</em> tirée des constats (<code>JUR-T08</code>).</li>
+<li><em>Gestion des compétences des équipes ou démarche de certification</em> (<code>JUR-T07</code>) — non demandées.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CMMI</td>
+<td>cinq niveaux de maturité, en principe</td>
+<td><code>cmmi_v3</code> ; F01 § 5 ; F02 § 5</td>
+<td>en vigueur [S pour la version]</td>
+</tr>
+<tr class="even">
+<td>COBIT 2019</td>
+<td>capacité des processus de 0 à 5, 40 objectifs, en principe</td>
+<td><code>cobit_2019</code> ; F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>MAGNum 2026</td>
+<td>modèle de maturité de la gouvernance du numérique, 13 vecteurs, en appui</td>
+<td><code>magnum_2026</code> ; F01 § 5</td>
+<td>en vigueur [S]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--le-processus-dengagement-dun-artiste-et-le-surtitrage-automatique-2-points">1.3 – Le processus d'engagement d'un artiste et le surtitrage automatique (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des systèmes d'information : <code>1.3.f</code> « Analyse des processus métiers et rôle des architectures SI dans leur rationalisation » ; <code>1.3.d</code> « Fonctionnement et usages des technologies émergentes : blockchain, registres distribués, IA, … ». Limite : « Ne pas réduire l'urbanisation à une vision strictement technique : elle s'inscrit dans une stratégie globale. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (étapes, faits de 2028), 1.5 (surtitres actuels, proposition de LYRÉVIA, essais, réserves), 1.1 (système d'information) et 1.9 (processus et architecture, intelligence artificielle, RGPD).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Trois dysfonctionnements du processus d'engagement, chacun avec sa cause et sa conséquence chiffrée par l'annexe 1.4 (0,5 pour trois ; 0 pour moins)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Rôle de l'architecture : saisie unique d'un dossier d'engagement de référence, outil qui le porte, échanges automatiques vers la planification, la paie et le PGI, suivi de l'avancement</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-1</td>
+<td>Fonctionnement expliqué : chaîne captation – reconnaissance de la parole – traduction – affichage ; modèles d'apprentissage automatique entraînés sur des exemples ; résultat probable, non garanti exact</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-2</td>
+<td>Deux limites pour un opéra, appuyées sur les essais et les réserves de l'annexe 1.5 (0,5 pour deux limites justifiées ; 0 pour une seule, le barème n'admettant pas le quart de point)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Trois dysfonctionnements du processus d'engagement</em> (0,5 pt)</p>
+<p>Un <strong>processus</strong> est un enchaînement d'activités déclenché par un événement (ici, la proposition artistique) et qui produit un résultat (un artiste présent, logé et payé) (annexe 1.9 ; F03 § 2).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dysfonctionnement</th>
+<th>Cause</th>
+<th>Conséquences (annexe 1.4)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Des ressaisies à chaque étape</strong></td>
+<td>aucune donnée de référence : dates, cachet et identité sont recopiés environ cinq fois (contrat, planning, réservation, tableur, paie)</td>
+<td>40 contrats aux dates différentes du planning ; un hôtel réservé pour la mauvaise semaine</td>
+</tr>
+<tr class="even">
+<td><strong>2. Une fin de chaîne manuelle et tardive</strong></td>
+<td>paie alimentée en fin de mois par ressaisie du contrat et du tableur ; notes de frais sur papier remises après le départ</td>
+<td>25 artistes payés plus d'un mois après leur dernière représentation ; environ 600 notes de frais saisies à la main dans le PGI</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Aucun suivi partagé</strong></td>
+<td>l'information est dans des messageries et des tableurs individuels (confirmations d'hôtel dans la messagerie de l'assistante)</td>
+<td>personne ne sait où en est un engagement (« interroger trois personnes ») ; dépendance aux personnes ; données personnelles des artistes copiées dans plusieurs messageries et tableurs, plus difficiles à protéger et à tenir à jour (RGPD, en principe)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Le rôle de l'architecture du SI</em> (0,5 pt)</p>
+<p>L'architecture du SI organise les applications et leurs échanges : une donnée de référence a <strong>un seul propriétaire</strong>, elle est <strong>saisie une fois</strong> et circule par des <strong>échanges automatiques</strong> (annexe 1.9 ; F03 § 1 et § 3). Pour l'engagement d'un artiste :</p>
+<ul>
+<li>un <strong>dossier d'engagement de référence</strong> (artiste, dates, cachet, hébergement, défraiements), saisi une seule fois par l'administratrice de production dès l'accord, porté par l'outil des engagements (projet P5) ;</li>
+<li>des <strong>échanges automatiques</strong> : les dates vers le logiciel de planification, le cachet et les défraiements vers le logiciel de paie, les frais vers le PGI ; plus aucune ressaisie ;</li>
+<li>un <strong>circuit de validation et des états suivis</strong> (proposé, accepté, contrat signé, hébergement réservé, payé), visibles par la direction artistique, la production, la paie et la comptabilité ;</li>
+<li>la <strong>dématérialisation</strong> des réservations et des justificatifs de frais, rattachés au dossier.</li>
+</ul>
+<p>La rationalisation porte sur le processus autant que sur l'outil : supprimer les étapes de recopie avant d'informatiser. Aucun détail technique des échanges n'est attendu.</p>
+<p><em>Le fonctionnement du surtitrage automatique</em> (0,5 pt)</p>
+<p>Le dispositif de LYRÉVIA enchaîne trois traitements : (1) la <strong>captation</strong> du chant ; (2) la <strong>reconnaissance de la parole</strong> : un modèle d'<strong>apprentissage automatique</strong>, entraîné par l'éditeur sur des enregistrements de voix, associe au son la suite de mots la plus probable ; (3) la <strong>traduction automatique</strong> : un second modèle, entraîné sur de grands volumes de textes et de leurs traductions, produit la traduction la plus probable en anglais, en allemand et en espagnol ; puis l'<strong>affichage</strong>, environ trois secondes après le chant, sur l'écran et, en option, sur les téléphones (annexe 1.5 ; F13 § 1). Ces modèles ne suivent pas des règles écrites : leur résultat est <strong>probable, non garanti exact</strong>, et d'autant plus fiable que la situation ressemble aux exemples d'entraînement (annexe 1.9).</p>
+<p><em>Deux limites pour un opéra</em> (0,5 pt)</p>
+<ul>
+<li><strong>Une fiabilité insuffisante sur la voix chantée</strong> : environ 95 % de phrases correctes sur un texte parlé, mais environ 55 % sur les airs rapides et les ensembles, et la moitié sur un italien ancien ; la voix lyrique (voyelles tenues, orchestre, plusieurs chanteurs, langue ancienne) s'éloigne des voix parlées sur lesquelles les modèles ont été entraînés ; en direct, aucune relecture humaine n'est possible, et un contresens s'affiche devant 2 000 spectateurs.</li>
+<li><strong>Un dispositif qui ignore ce que l'on sait déjà</strong> : le livret est connu à l'avance, mais LYRÉVIA ne le demande pas ; deviner le texte ajoute des erreurs là où la surtitreuse travaille sur un texte sûr.</li>
+<li>Autres limites admises : le <strong>décalage d'environ trois secondes</strong>, gênant dans les passages rapides ou comiques ; la traduction d'un texte poétique et dramatique, qui demande des choix d'interprète ; la dépendance à un jeune éditeur.</li>
+</ul>
+<p>Recommandation : pas de surtitrage automatique en direct pour l'opéra ; un essai limité aux concerts-lectures de l'auditorium, ou une machine utilisée pour préparer un premier jet de traduction du livret, validé par la surtitreuse. Les personnes qui utilisent le dispositif doivent en connaître les limites (maîtrise de l'IA, AI Act, en principe).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Dysfonctionnements regroupés autrement (absence de propriétaire du processus, dépendance à l'assistante de production), s'ils s'appuient sur l'annexe 1.4.</li>
+<li>Cartographie du processus en couloirs (format libre, BPMN admis) en appui de l'analyse, non exigée.</li>
+<li>Traduction automatique rapprochée des modèles qui produisent du texte, si la réponse ne présente pas le dispositif comme infaillible et distingue reconnaissance et traduction.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Dysfonctionnements décrits sans cause ni conséquence</em> (<code>JUR-T03</code>).</li>
+<li><em>Architecture réduite à l'achat d'un logiciel</em>, sans saisie unique ni échanges (ET-20).</li>
+<li><em>IA présentée comme infaillible</em> ou opportunités sans limites (ET-19) ; <em>apprentissage automatique confondu avec l'IA générative</em> ou avec un système à règles (ET-09).</li>
+<li><em>Règles du droit du travail ou de la paie des artistes, droits sur les livrets ou les traductions</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Processus, cartographies, urbanisation</td>
+<td>saisie unique, propriétaire de la donnée, échanges</td>
+<td>F03 § 1 à § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>BPMN</td>
+<td>notation des processus, en appui</td>
+<td><code>bpmn_2_0_2</code> ; F03 § 2</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>Apprentissage automatique</td>
+<td>modèle entraîné, résultat probable</td>
+<td>F13 § 1 et § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>AI Act</td>
+<td>maîtrise de l'IA, en principe</td>
+<td><code>ai_act</code>, <code>omnibus_numerique_ia</code> ; F13 § 5</td>
+<td>en vigueur, application échelonnée [V]</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données des artistes, en principe</td>
+<td><code>rgpd</code> ; F15</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--la-négociation-du-renouvellement-du-contrat-avec-veldrasse-services-2-points">1.4 – La négociation du renouvellement du contrat avec VELDRASSE Services (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.d</code> « Méthodologie de négociation contractuelle et analyse des risques ». Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (extraits du contrat, notes du responsable des SI, incidents de 2028, offre « premium »), 1.1 (calendrier du festival et des ventes) et 1.9 (contrats avec une ESN et négociation, ITIL).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Trois objectifs du Festival, hiérarchisés et appuyés sur l'annexe 1.6, chacun avec sa marge de négociation (position idéale, position acceptable, point de rupture) (1 pt pour trois objectifs avec leur marge ; 0,5 pour trois objectifs sans marge ou deux avec marge)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deux risques de la négociation, propres au cas (dépendance et faible poids du Festival, calendrier, engagement sans mesure), avec la parade</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Solution de repli réaliste en cas d'échec, préparée avant la négociation</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>Le contrat est un contrat d'<strong>infogérance</strong> : VELDRASSE Services prend en charge durablement le support et l'exploitation des serveurs et du réseau ; sa valeur tient aux <strong>niveaux de service</strong> qu'il garantit (F04 § 1 et § 3). Or ces niveaux s'arrêtent à 18 h et le vendredi, alors que presque toutes les représentations ont lieu le soir ou le week-end : les deux incidents graves de juillet 2028 n'ont été traités que le lundi. Préparer la négociation, c'est fixer des <strong>objectifs hiérarchisés</strong>, la <strong>marge</strong> de chacun, les <strong>contreparties</strong> possibles, les <strong>risques</strong> et la <strong>solution de repli</strong> (annexe 1.9).</p>
+<p><em>Trois objectifs et leur marge</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Priorité</th>
+<th>Objectif</th>
+<th>Position idéale</th>
+<th>Position acceptable</th>
+<th>Point de rupture</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>Un service renforcé pendant les périodes critiques seulement</strong> (les cinq semaines du festival et une semaine autour de l'ouverture des ventes) : astreinte les soirs et les week-ends sur les applications critiques (contrôle des billets, guichets, réseau des lieux)</td>
+<td>prise en charge d'un incident bloquant en 15 minutes et contournement avant l'ouverture des portes</td>
+<td>prise en charge en 30 minutes, de 18 h à minuit et le week-end, pendant le festival seulement</td>
+<td>aucun engagement les soirs de festival : c'est la situation de 2028</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>Un coût maîtrisé</strong> : un renfort saisonnier ajouté au forfait plutôt que le « premium » toute l'année</td>
+<td>renfort compris dans un forfait d'environ 180 000 € par an, en échange d'une durée de trois ans</td>
+<td>jusqu'à 200 000 € par an, plafond fixé par M. BROSSELIN</td>
+<td>« premium » à 300 000 € par an, ou tout montant au-delà de 200 000 €</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Une prestation pilotée</strong> : indicateurs mesurés, comité de suivi, bilan après chaque festival, pénalités sur le délai de prise en charge pendant les périodes critiques, documentation et réversibilité</td>
+<td>indicateurs mensuels, comité trimestriel, bilan en septembre, pénalités appliquées</td>
+<td>indicateurs et bilan après le festival, pénalités différées à la deuxième année</td>
+<td>aucun engagement mesurable : un nouvel « au mieux »</td>
+</tr>
+</tbody>
+</table>
+<p>L'argument central est l'intérêt commun : VELDRASSE Services est peu sollicitée par ses autres clients en juillet et en août, le renfort utilise donc des capacités disponibles ; le Festival peut offrir en contrepartie une durée de trois ans et un calendrier des périodes renforcées connu un an à l'avance.</p>
+<p>Indicateurs de suivi proposés pour l'objectif 3 :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Taux de prise en charge dans le délai des incidents bloquants des périodes renforcées</strong></td>
+<td>incidents bloquants pris en charge en 30 minutes au plus / incidents bloquants des périodes renforcées × 100</td>
+<td>outil de suivi des demandes de l'ESN, contre-vérifié par le journal des incidents du pôle SI</td>
+<td>hebdomadaire pendant le festival et autour de l'ouverture des ventes ; bilan en septembre</td>
+<td>au moins 95 %</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td><strong>Nombre de représentations perturbées par un incident du SI</strong></td>
+<td>nombre de représentations retardées ou dont l'accueil a été perturbé par un incident du SI</td>
+<td>rapports de soirée de la régie et journal des incidents du pôle SI</td>
+<td>après chaque représentation ; bilan en septembre</td>
+<td>0, contre 2 soirées perturbées en juillet 2028</td>
+<td>client</td>
+</tr>
+</tbody>
+</table>
+<p><em>Deux risques de la négociation</em> (0,5 pt)</p>
+<ul>
+<li><strong>Un rapport de force défavorable</strong> : peu d'alternatives (deux ESN sans expérience du spectacle, six mois pour changer) et un Festival qui pèse environ 3 % du chiffre d'affaires de l'ESN ; VELDRASSE Services peut refuser la modulation et maintenir son « premium ». Parade : montrer l'intérêt de l'ESN (capacités libres l'été), offrir des contreparties (durée, visibilité) et préparer une solution de repli crédible avant d'ouvrir la négociation.</li>
+<li><strong>Un calendrier serré</strong> : le renouvellement s'examine au plus tard fin juin 2029, en pleine préparation du festival, et le festival 2029 se déroule encore sous l'ancien contrat ; une négociation tardive obligerait à accepter n'importe quelle offre. Parade : ouvrir la négociation dès mars 2029 et demander un avenant couvrant déjà l'été 2029.</li>
+<li>Autre risque admis : <strong>obtenir un engagement sans substance</strong> (un horaire élargi sans délai mesuré ni pénalité), ou négocier le seul prix ; les incidents de 2028 se reproduiraient.</li>
+</ul>
+<p><em>La solution de repli</em> (0,5 pt)</p>
+<p>Si la négociation échoue, le Festival <strong>reconduit pour un an le contrat de base</strong>, qui suffit le reste de l'année, et <strong>organise lui-même la couverture des soirées critiques</strong> : astreinte du pôle SI pendant les cinq semaines du festival, procédures de contournement préparées (vérification manuelle des billets, guichet de secours), contacts directs avec l'éditeur de la billetterie ; il prépare en parallèle, pour 2030, l'arrivée d'un autre prestataire, sans procédure de choix à détailler. Si l'ESN refuse même cette reconduction, le Festival achète un renfort ponctuel pour le festival 2030 à un autre prestataire et prépare le changement, sans procédure de choix à détailler : la solution reste entre ses mains. Cette solution doit être prête avant de négocier : c'est elle qui rend crédible le point de rupture. Le « premium » à 300 000 € n'est pas une solution de repli : il dépasse le plafond fixé par le directeur général.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres objectifs pertinents (réversibilité et documentation, avenant pour l'été 2029, surveillance des serveurs pendant les captations du soir), si chacun porte une marge.</li>
+<li>Marges exprimées autrement (délais, horaires, montants), si la position idéale, la position acceptable et le point de rupture sont distingués.</li>
+<li>Solution de repli fondée sur un renfort ponctuel acheté pour le seul festival à un autre prestataire, sans procédure de choix détaillée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Négociation réduite au prix</em> ou acceptation du « premium » toute l'année, contraire au plafond du directeur général (F04 § 6).</li>
+<li><em>Objectifs sans marge</em> ou sans point de rupture (<code>JUR-T03</code>).</li>
+<li><em>SLA sans mesure ni conséquence</em>, ou confondu avec un accord interne entre équipes (ET-22 ; F04 § 7).</li>
+<li><em>Régie, forfait et infogérance confondus</em> (ET-31).</li>
+<li><em>Analyse juridique des clauses, procédure de choix d'un nouveau prestataire, plan de continuité complet</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Infogérance ; typologie des contrats</td>
+<td>prise en charge durable, niveaux de service</td>
+<td>F04 § 1 ; ET-31</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Niveaux de service, pénalités, gouvernance de la relation</td>
+<td>SLA mesurables, comités, indicateurs</td>
+<td>F04 § 3 et § 5 ; ET-22</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Risques de la relation</td>
+<td>dépendance, dérive de qualité</td>
+<td>F04 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ITIL</td>
+<td>gestion des services et des niveaux de service, en principe</td>
+<td><code>itil</code> ; F02 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--la-méthode-du-projet--lirandel-en-poche--2-points">1.5 – La méthode du projet « Lirandel en poche » (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de systèmes d'information : <code>1.5.b</code> « Méthodologies de gestion de projet (cycle en V, agile, hybride) ». Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.7 (fiche de lancement), 1.2 (contraintes de mise en service, dépendances), 1.1 (académie au printemps) et 1.9 (méthodes de projet, Scrum).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Les trois approches comparées au regard du cas : besoins flous côté publics, exigences fixes côté contrôle des billets, date intangible, agence qui livre toutes les deux semaines, demandeur peu disponible</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Approche recommandée et justifiée (hybride attendue), avec la date effective de mise en service avant le 1er mai 2030</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux rôles du projet, attribués aux acteurs du cas avec leur responsabilité</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Deux jalons datés, chacun avec la décision qu'il porte</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Comparaison des trois approches</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Approche</th>
+<th>Principe (annexe 1.9 ; F05 § 2)</th>
+<th>Atouts pour « Lirandel en poche »</th>
+<th>Limites pour « Lirandel en poche »</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Cycle en V</strong></td>
+<td>phases successives (besoin, spécifications, conception, réalisation), tests en miroir, recette finale</td>
+<td>convient aux exigences fixes du contrôle des billets (format imposé, lecture sans réseau, aucune erreur), qui se spécifient et se recettent formellement</td>
+<td>les besoins des publics sont flous : spécifier tout dès 2029 figerait de mauvais choix ; recette tardive, sans temps pour corriger avant la date intangible (effet tunnel)</td>
+</tr>
+<tr class="even">
+<td><strong>Méthode agile</strong> (Scrum)</td>
+<td>livraisons courtes et fréquentes, priorités revues avec le métier, périmètre ajusté</td>
+<td>l'agence livre déjà toutes les deux semaines ; les jeunes de l'académie et les bénévoles peuvent tester chaque version ; à date fixe, on livre ce qui a le plus de valeur</td>
+<td>exige un Product Owner disponible, alors que la responsable de la billetterie est très prise de la mi-janvier à fin août, en pleine période de réalisation ; le billet ne peut pas être « découvert » au fil des itérations</td>
+</tr>
+<tr class="odd">
+<td><strong>Approche hybride</strong></td>
+<td>parties stables en V, parties évolutives en itérations</td>
+<td>sécurise le billet et le contrôle, laisse évoluer programme, plan et alertes</td>
+<td>demande de coordonner deux rythmes et de fixer tôt la frontière entre les deux</td>
+</tr>
+</tbody>
+</table>
+<p><em>Recommandation : l'approche hybride</em> (0,5 pt)</p>
+<ul>
+<li><strong>Socle « billet et contrôle » en V</strong> : spécifié avec l'éditeur de la billetterie et le contrôle des billets, recetté sur les lecteurs réels, sans réseau ; ce socle doit être reconduit sans changement quand la billetterie sera remplacée fin 2030 (question 1.1).</li>
+<li><strong>Fonctions destinées aux publics en itérations de deux semaines</strong> : programme, plan des lieux, alertes, puis surtitres en option si l'essai de la question 1.3 le justifie ; les priorités sont revues à chaque livraison, les jeunes de l'académie et les bénévoles testent.</li>
+<li><strong>Date fixe, périmètre ajustable</strong> : aucune mise en service n'étant possible de mai à août (annexe 1.2), l'application doit être en service <strong>avant le 1er mai 2030</strong> ; ce qui n'est pas prêt est reporté à une version de l'automne 2030, sauf le socle billet, qui n'est pas négociable.</li>
+</ul>
+<p><em>Deux rôles</em> (0,5 pt)</p>
+<ul>
+<li><strong>Sponsor : M. Antoine BROSSELIN</strong>, directeur général : arbitre le périmètre, porte l'engagement envers le mécène, décide de la mise en service.</li>
+<li><strong>Product Owner (maîtrise d'ouvrage) : la responsable de la billetterie et des publics</strong>, qui fixe et ordonne les fonctions attendues, avec un suppléant désigné (par exemple à la communication) pour sa période chargée de la mi-janvier à fin août.</li>
+<li>Autres rôles admis : <strong>chef de projet côté Festival : M. Julien TERNAVAUX</strong> (coordination avec la billetterie, le contrôle des billets et le référentiel des publics) ; <strong>maîtrise d'œuvre : l'agence</strong>, avec ses développeurs et son Scrum Master ; <strong>utilisateurs testeurs</strong> : jeunes de l'académie et bénévoles.</li>
+</ul>
+<p><em>Deux jalons</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Jalon</th>
+<th>Date</th>
+<th>Décision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>J1 – Spécifications du billet et du contrôle validées</strong></td>
+<td>octobre 2029</td>
+<td>format du code et lecture sans réseau arrêtés avec l'éditeur de la billetterie ; l'agence peut réaliser le socle</td>
+</tr>
+<tr class="even">
+<td><strong>J2 – Recette du billet sur les lecteurs du contrôle</strong></td>
+<td>début mars 2030, après le gel de la billetterie (1er décembre – 28 février)</td>
+<td>essai réel lors d'un concert à l'auditorium, réseau coupé ; le socle est accepté ou corrigé</td>
+</tr>
+<tr class="odd">
+<td><strong>J3 – Tests par les jeunes de l'académie et décision de mise en service</strong></td>
+<td>début avril 2030</td>
+<td>périmètre de la première version arrêté ; mise en service décidée ou fonctions reportées</td>
+</tr>
+<tr class="even">
+<td><strong>J4 – Mise en service</strong></td>
+<td>au plus tard le 30 avril 2030</td>
+<td>application disponible pour le festival de juillet 2030</td>
+</tr>
+<tr class="odd">
+<td><strong>J5 – Bilan</strong></td>
+<td>septembre 2030</td>
+<td>retours des spectateurs et des bénévoles, contenu de la version d'automne</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Méthode agile recommandée, si la réponse traite le socle du billet par des critères d'acceptation stricts et un Product Owner suppléé pendant sa période chargée.</li>
+<li>Rôles nommés maîtrise d'ouvrage et maîtrise d'œuvre plutôt que Product Owner et équipe de développement.</li>
+<li>Autres jalons pertinents (choix du contrat avec l'agence, mise en service d'une version d'essai pour les bénévoles), s'ils sont datés et portent une décision.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Récitation des phases du cycle en V</em> sans lien avec le cas (<code>JUR-T01</code> ; F05 § 9).</li>
+<li><em>Agile présentée comme l'absence de méthode ou de spécification</em> (ET-32).</li>
+<li><em>Rôles Scrum faux</em> (Scrum Master présenté comme chef hiérarchique) (F05 § 9).</li>
+<li><em>Mise en service prévue en juillet 2030</em>, au mépris de l'interdiction de mise en service de mai à août (<code>JUR-T08</code>).</li>
+<li><em>Diagramme de Gantt, chiffrage ou liste des risques du projet</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cycle en V, agile, hybride ; critères de choix</td>
+<td>stabilité du besoin, criticité, disponibilité des métiers</td>
+<td>F05 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>The Scrum Guide</td>
+<td>Product Owner, Scrum Master, Developers, sprints</td>
+<td><code>scrum_guide_2020</code> ; F05 § 2.2</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>Acteurs du projet</td>
+<td>sponsor, maîtrise d'ouvrage, maîtrise d'œuvre</td>
+<td>F05 § 1 ; ET-32</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>identité, billets et position des spectateurs, en principe</td>
+<td><code>rgpd</code> ; F15</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="16--les-outils-de-gestion-des-connaissances-au-service-des-reprises-et-des-bénévoles-15-point">1.6 – Les outils de gestion des connaissances au service des reprises et des bénévoles (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du système d'information : <code>1.6.d</code> « Intégration des outils de KM dans l'environnement SI : GED, intranet, wiki, forums ». Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le lien avec la gestion des compétences (RH) est complémentaire mais distinct. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.8 (témoignages, intranet et espace de stockage), 1.1 (système d'information, bénévoles) et 1.9 (outils de gestion des connaissances, RGPD).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Premier outil (GED des dossiers de production attendue) : savoirs conservés, utilisateurs, raccordement aux applications existantes, tirés de l'annexe 1.8</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deuxième outil (wiki de l'accueil et des bénévoles attendu) : savoirs, utilisateurs, raccordement</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Troisième outil (forum ou intranet refondu) : savoirs, utilisateurs, raccordement ; règles de mise à jour qui montrent que la gestion des connaissances ne se réduit pas à un outil</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p>La <strong>gestion des connaissances</strong> organise la conservation et le partage des savoirs de l'organisation ; elle combine des <strong>outils</strong>, des <strong>processus</strong> (qui verse, qui valide, quand) et une <strong>culture du partage</strong>, et ne se réduit pas à un outil documentaire (annexe 1.9 ; F06 § 2 ; ET-21). Au Festival, deux savoirs se perdent : les <strong>dossiers des productions</strong>, explicites mais dispersés (clés USB, messageries, groupes personnels), et les <strong>savoir-faire de l'accueil</strong>, tacites et transmis oralement à des bénévoles renouvelés à 60 % chaque été.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Outil</th>
+<th>Savoirs conservés</th>
+<th>Utilisateurs</th>
+<th>Raccordement aux applications existantes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. GED des dossiers de production</strong></td>
+<td>plans de lumière, conduites, notes de mise en scène, plans d'implantation et photos de plateau de chaque production, avec leurs versions ; plan de classement par production, année et lieu, métadonnées (œuvre, metteur en scène, date de création, reprises)</td>
+<td>directeur technique, régisseurs, régie de production ; metteurs en scène invités en lecture ; droits d'accès par profil</td>
+<td>organisée dans l'espace de stockage de la suite bureautique en ligne, aujourd'hui inorganisé ; chaque production du logiciel de planification renvoie à son dossier ; les photos sont versées depuis les téléphones dans le dossier de la production, et non plus dans un groupe de messagerie personnel ; le versement du dossier complet devient une étape obligatoire de la clôture d'une production, contrôlée par le directeur technique. Les deux reprises annuelles ne demandent plus trois semaines de reconstitution</td>
+</tr>
+<tr class="even">
+<td><strong>2. Wiki de l'accueil et des bénévoles</strong></td>
+<td>consignes d'accueil et de placement par lieu, conduite à tenir quand un billet ne passe pas, astuces des anciens mises par écrit (passage du tacite à l'explicite)</td>
+<td>350 bénévoles, dont environ 60 % nouveaux chaque été, chargée des bénévoles, bénévoles référents qui rédigent et mettent à jour</td>
+<td>consultable sur téléphone pendant le festival, avec un compte bénévole créé chaque printemps dans la suite bureautique en ligne (à prévoir) ; lien depuis l'intranet ; la page « billet illisible » reprend la procédure du contrôle des billets ; relecture des pages chaque printemps par la chargée des bénévoles et les référents</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Forum de questions et réponses</strong></td>
+<td>questions posées pendant le festival et réponses des anciens et de la chargée des bénévoles ; questions des techniciens sur les reprises</td>
+<td>bénévoles, chargée des bénévoles, techniciens</td>
+<td>accessible depuis l'intranet et le téléphone ; les réponses les plus fréquentes sont versées dans le wiki après chaque festival ; il remplace les appels répétés à la chargée des bénévoles et le groupe de messagerie personnel des techniciens</td>
+</tr>
+</tbody>
+</table>
+<p>Autre troisième outil admis : <strong>l'intranet refondu en portail unique</strong>, avec un responsable et une règle de mise à jour, qui donne accès à la GED, au wiki et aux informations du festival, et dont les 120 pages non tenues depuis 2023 sont triées (supprimées ou reprises dans le wiki).</p>
+<p>Les photos et les documents où figurent des artistes, des techniciens ou des bénévoles sont des données personnelles : les droits d'accès les réservent aux équipes concernées (RGPD, en principe).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Choix de trois outils différents (par exemple GED, wiki et intranet, ou GED, forum et intranet), si chacun traite un savoir de l'annexe 1.8 avec ses utilisateurs et son raccordement.</li>
+<li>Mention du modèle SECI (externalisation des astuces des anciens, combinaison dans la GED et le wiki), en appui.</li>
+<li>Mention d'un responsable de chaque outil et d'indicateurs d'usage, si la réponse reste centrée sur l'intégration au SI.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à un outil documentaire</em>, sans règle de versement ni de mise à jour (ET-21 ; limite du programme).</li>
+<li><em>Outils sans raccordement</em> au logiciel de planification, à la suite bureautique ou à l'intranet (<code>JUR-T08</code>).</li>
+<li><em>Produit du marché nommé</em> au lieu d'une catégorie d'outil (ET-01).</li>
+<li><em>Gestion des compétences des bénévoles ou règles de sécurité des lieux</em> (<code>JUR-T07</code>) — non demandées.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Outils de gestion des connaissances</td>
+<td>GED, wiki, forum, intranet ; architecture fonctionnelle</td>
+<td>F06 § 2.1 et § 3 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Gouvernance du dispositif</td>
+<td>rôles, règles de mise à jour</td>
+<td>F06 § 2.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Modèle SECI (Nonaka et Takeuchi)</td>
+<td>savoirs tacites et explicites, en appui</td>
+<td><code>nonaka_takeuchi_seci</code> ; F06 § 1</td>
+<td>publié [V pour les quatre modes]</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>photos et documents montrant des personnes, en principe</td>
+<td><code>rgpd</code> ; F15</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

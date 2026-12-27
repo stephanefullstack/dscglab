@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Organiser, analyser et héberger les données et maîtriser les coûts du SI, Festival de Lirandel</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Organiser, analyser et héberger les données et maîtriser les coûts du SI : Festival de Lirandel : projet de lac de données et architecture proportionnée, chaîne de valeur des données pour évaluer un tarif jeunes et critique d'un graphique…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex122/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, analyser et héberger les données et maîtriser les coûts du SI</h1><p class="cas">Festival de Lirandel : projet de lac de données et architecture proportionnée, chaîne de valeur des données pour évaluer un tarif jeunes et critique d'un graphique, captations vidéo, nuage et souveraineté, coût total de possession de deux options de billetterie</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F03 architecture, urbanisation et informatique en nuage (§ 1, règles d'urbanisme et référentiels uniques ; § 5.1, modèles de service et de déploiement ; § 5.2, responsabilité partagée ; § 5.3, réversibilité, portabilité et souveraineté), F07 données et gouvernance (§ 1, vocabulaire : données de référence, entrepôt, lac ; § 6.2, choisir entre entrepôt, lac et référentiel de données maîtres ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité ; § 8.5, souveraineté et portabilité), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 2, méthodes d'analyse ; § 3, indicateurs ; § 4, qualité d'un extrait ; § 5, choix des graphiques et biais de lecture), F09 performance du SI (§ 2, coûts directs, indirects et cachés ; § 3, TCO, ROI et délai de récupération), F15 RGPD opérationnel (§ 7, transferts hors de l'Union, en principe), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Le projet de lac de données et l'architecture des données des publics</td>
+<td><code>2.1.c</code> Architectures orientées données (datawarehouse, datalake, etc.)</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.2 La chaîne de valeur des données au service de la question du conseil</td>
+<td><code>2.2.a</code> Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>2.3 Les captations, l'informatique en nuage et la souveraineté</td>
+<td><code>2.3.d</code> Enjeux du Big Data, cloud computing, datacenters et souveraineté numérique</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.4 Le coût total de possession des deux options de billetterie</td>
+<td><code>3.1.c</code> Analyse des coûts directs et indirects : TCO, coûts cachés, ROI des projets SI</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Organiser, analyser et héberger les données et maîtriser les coûts du SI</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="21--le-projet-de-lac-de-données-et-larchitecture-des-données-des-publics-4-points">2.1 – Le projet de lac de données et l'architecture des données des publics (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.c</code> « Architectures orientées données (datawarehouse, datalake, etc.) », appliquée au choix d'une architecture des données des publics proportionnée aux besoins et aux moyens d'une association. Limites : aucun modèle de données, aucune requête, aucun dimensionnement technique, aucun choix d'éditeur.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (note du responsable de la communication : lac « pour tout garder », sans tri ni limite de durée, captations comprises, analyses « ensuite » ; inventaire de sept sources sans identifiant commun ; acheteur seul enregistré, date de naissance renseignée par un acheteur sur trois ; quatre besoins des services ; pôle SI de cinq personnes sans spécialiste des données) ; annexe 2.5 (RGPD, DAMA-DMBOK) ; annexe 1.1 (objectifs 1 et 2 de « Lirandel 2032 », SI et pôle SI).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Entrepôt de données, lac de données et référentiel de données maîtres définis et distingués (finalité, état des données, moment où leur structure est fixée), présentés comme complémentaires</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Projet de lac apprécié au regard de trois besoins de l'annexe 2.1 : pour chacun, ce dont il a besoin et ce que le lac n'apporte pas</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Projet apprécié au regard des moyens et des principes : pôle SI sans spécialiste, risque de « marécage », outil qui ne « trouve » rien seul, « tout garder » contraire à la minimisation et à la conservation limitée</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Architecture proportionnée : référentiel unique des publics, alimentation et nettoyage, entrepôt (ou magasin de données) des publics, restitution, avec le rôle de chaque composant et une gouvernance (propriétaire, dictionnaire)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Deux données à ne pas verser, justifiées (journaux de connexion bruts, montants nominatifs des dons, captations vidéo, commentaires libres nominatifs)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les architectures orientées données</strong> (item 1) organisent le stockage des données selon l'usage qu'on veut en faire (F07 § 1 et § 6.2) :</p>
+<ul>
+<li>l'<strong>entrepôt de données</strong> est une base orientée sujet, intégrée, historisée et non volatile : les données y arrivent nettoyées et rapprochées, selon une structure fixée à l'avance (des faits mesurés, comme les billets vendus, analysés selon des axes, comme la date, le tarif, la représentation, la personne). Il sert le pilotage : des indicateurs stables, calculés toujours de la même façon ;</li>
+<li>le <strong>lac de données</strong> stocke des données brutes et variées (tables, textes, journaux, images, vidéos), sans structure imposée à l'entrée : la structure est définie au moment de la lecture. Il sert l'exploration de grands volumes hétérogènes ; sans gouvernance (catalogue, propriétaires, règles), il devient un « marécage » de données inexploitables ;</li>
+<li>le <strong>référentiel de données maîtres</strong> (<em>Master Data Management</em>, à ne pas confondre avec la gestion des terminaux mobiles) gère dans un lieu unique les données de référence partagées par plusieurs applications, ici la <strong>personne</strong> (spectateur, acheteur, client de la boutique, abonné, donateur) : un identifiant unique, des règles de rapprochement des fiches, un propriétaire, une diffusion aux autres outils.</li>
+</ul>
+<p>Ces architectures ne sont pas des substituts : le référentiel fournit l'identifiant commun que l'entrepôt utilise ; un lac peut alimenter un entrepôt. Le DAMA-DMBOK, référentiel de bonnes pratiques et non norme, en fait des domaines distincts de la gestion des données : architecture, données de référence et données maîtres, entrepôts et informatique décisionnelle, métadonnées, qualité (annexe 2.5).</p>
+<p><strong>Le projet de lac au regard de trois besoins</strong> (item 2), parmi :</p>
+<ul>
+<li><strong>compter les personnes différentes, leur âge et leur fidélité</strong> (billetterie et publics) : le problème n'est pas de stocker, mais de <strong>rapprocher</strong> des fiches sans identifiant commun et de <strong>collecter</strong> une donnée absente (l'âge des spectateurs, la billetterie n'enregistrant que l'acheteur et une date de naissance sur trois). Un lac copierait les doublons tels quels, chaque nuit ; il ne crée ni l'identifiant ni la donnée manquante. Le besoin relève d'un référentiel de données maîtres ;</li>
+<li><strong>repérer les spectateurs fidèles qui ne sont pas donateurs</strong> (mécénat) : c'est un croisement entre la billetterie et l'outil des donateurs, qui suppose de savoir qu'une fiche d'acheteur et une fiche de donateur désignent la même personne : de nouveau le référentiel. Verser les montants nominatifs des dons dans un lac ouvert à tous lèverait l'accès réservé au service du mécénat ;</li>
+<li><strong>présenter chaque mois les mêmes indicateurs, calculés de la même façon</strong> (directeur général) : c'est exactement la fonction d'un <strong>entrepôt</strong>, où les définitions sont fixées une fois (dictionnaire) et l'historique conservé ; dans un lac, chaque analyse redéfinit ses calculs, et les chiffres changent d'une présentation à l'autre, ce qu'on cherche à éviter ;</li>
+<li><strong>segmenter la lettre d'information</strong> (communication) : les centres d'intérêt se déduisent de l'historique d'achats et d'abonnements rattaché à une personne unique, avec son accord pour recevoir la lettre : référentiel et entrepôt, pas un stockage brut.</li>
+</ul>
+<p>Ces besoins portent sur des données <strong>structurées et peu volumineuses</strong> (quelques dizaines de milliers de fiches) qu'il faut rapprocher et fiabiliser ; les seuls gros volumes (journaux du site, vidéos) ne répondent à aucun des besoins exprimés.</p>
+<p><strong>Le projet au regard des moyens et des principes</strong> (item 3) :</p>
+<ul>
+<li>le pôle SI compte cinq personnes, sans spécialiste des données, et son temps va au fonctionnement courant ; M. TERNAVAUX dit lui-même que personne ne saurait exploiter un lac de données brutes : sans catalogue, sans propriétaire ni règles, le lac deviendrait un marécage coûteux ;</li>
+<li>« un outil d'analyse trouvera seul ce qui fait venir les jeunes » : un outil ne remplace ni les questions, ni la qualité des données, ni les compétences ; l'informatique décisionnelle est une démarche, pas un outil (ET-05) ;</li>
+<li>« tout garder, sans limite de durée » se heurte aux principes du RGPD rappelés à l'annexe 2.5 (finalités déterminées, données limitées au nécessaire, conservation limitée) et multiplie les copies de données personnelles, donc les risques ; les données de la plateforme vidéo ne sont d'ailleurs pas exportables au-delà de la liste des abonnés ;</li>
+<li>y verser les captations ferait croître le stockage de plusieurs dizaines de téraoctets par an pour des données qui ne servent pas à connaître les publics.</li>
+</ul>
+<p><strong>Une architecture proportionnée</strong> (item 4), décrite par composant et par rôle :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Composant</th>
+<th>Rôle pour le Festival</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Référentiel unique des publics</strong> (données maîtres)</td>
+<td>une fiche par personne et un identifiant unique, rapprochant les fiches de la billetterie, de la boutique, de la liste des abonnés de la plateforme, de l'outil des donateurs et de la lettre d'information ; règles de rapprochement (nom, adresse postale, adresses de messagerie) avec validation des cas douteux ; renvoi de l'identifiant aux outils</td>
+</tr>
+<tr class="even">
+<td><strong>Alimentation et nettoyage</strong></td>
+<td>extractions planifiées depuis les outils existants (chaque nuit ou chaque semaine), contrôles et dédoublonnage, journal des rejets ; collecte nouvelle de l'année de naissance du bénéficiaire du tarif jeune</td>
+</tr>
+<tr class="odd">
+<td><strong>Entrepôt (ou magasin de données) des publics</strong></td>
+<td>historique des billets, tarifs, représentations, achats de la boutique, abonnements et dons sous forme agrégée, rattachés à l'identifiant ; indicateurs définis une fois dans un dictionnaire (part des jeunes, renouvellement, primo-acheteurs, dons)</td>
+</tr>
+<tr class="even">
+<td><strong>Restitution</strong></td>
+<td>tableau de bord mensuel du conseil d'administration, analyses ponctuelles (tarif jeunes), listes ciblées pour la lettre et le mécénat, dans le respect des accords donnés</td>
+</tr>
+<tr class="odd">
+<td><strong>Gouvernance</strong></td>
+<td>propriétaire des données des publics : la responsable de la billetterie et des publics ; un intendant des données (au pôle SI ou au service des publics) qui tient le dictionnaire et suit la qualité (taux de doublons) ; domaines prioritaires du DAMA-DMBOK : données de référence, qualité, entrepôts et informatique décisionnelle, métadonnées</td>
+</tr>
+</tbody>
+</table>
+<p>Le lac est écarté à ce stade ; une zone de stockage de données brutes pourra se discuter plus tard si un besoin d'exploration apparaît (par exemple les commentaires des questionnaires), avec un catalogue et des durées de conservation.</p>
+<p><strong>Deux données à ne pas verser</strong> (item 5), parmi :</p>
+<ul>
+<li>les <strong>journaux de connexion bruts du site</strong> : aucun besoin exprimé, des identifiants techniques rattachables à des personnes, 20 Go par an conservés depuis 2019 sans usage ; il faut plutôt en fixer la durée de conservation et les purger (minimisation, conservation limitée) ;</li>
+<li>les <strong>montants nominatifs des dons</strong> : ils restent dans l'outil des donateurs, à l'accès réservé ; l'entrepôt ne reçoit qu'une indication (donateur ou non) ou des totaux ;</li>
+<li>les <strong>captations vidéo</strong> : ce ne sont pas des données sur les publics ; leur conservation relève de l'archivage (question 2.3) ;</li>
+<li>les <strong>commentaires libres nominatifs des questionnaires</strong> : seules les notes, ou des commentaires dont les noms ont été retirés, sont utiles à l'analyse.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Architecture qui combine un petit lac (zone brute) et l'entrepôt, si le lac est gouverné, limité à des sources utiles et ne reçoit pas les données écartées ; mention d'une architecture qui réunit lac et entrepôt (<em>lakehouse</em>), si elle est jugée disproportionnée pour le Festival.</li>
+<li>Entrepôt fourni en service par un prestataire plutôt qu'hébergé par l'ESN, sans nommer de produit.</li>
+<li>Toute autre donnée écartée, si le refus est justifié par l'absence de besoin, la minimisation ou la confidentialité.</li>
+<li>Schéma de l'architecture à la place du tableau, s'il est légendé et commenté.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Entrepôt et lac confondus, ou lac présenté comme un « entrepôt moderne » qui le remplace</em> (ET-24).</li>
+<li><em>Sigle MDM non développé, ou confondu avec la gestion des terminaux mobiles</em> (ET-13).</li>
+<li><em>Informatique décisionnelle réduite à un outil qui « trouverait seul »</em> (ET-05 ; <code>JUR-D02</code>).</li>
+<li><em>Définitions récitées sans application aux besoins et aux moyens du Festival</em> (<code>JUR-T01</code>) ; modèle de données ou requêtes — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Entrepôt, lac, référentiel de données maîtres</td>
+<td>définitions, comparaison, complémentarité</td>
+<td>F07 § 1 et § 6.2 ; F03 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision 2024</td>
+<td>référentiel, onze domaines dont architecture, données maîtres, entrepôts, métadonnées, qualité</td>
+<td><code>dama_dmbok2</code> / F07 § 8.2</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>finalités, minimisation, conservation limitée, en principe</td>
+<td><code>rgpd</code> / F15</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--la-chaîne-de-valeur-des-données-au-service-de-la-question-du-conseil-4-points">2.2 – La chaîne de valeur des données au service de la question du conseil (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.a</code> « Maîtriser l'ensemble de la chaîne de valeur des données pour produire des analyses pertinentes et éclairer la décision stratégique à l'aide d'outils de data visualisation ». Limites : « le développement d'algorithmes de machine learning n'est pas attendu » ; l'usage des outils ne dispense pas d'une lecture critique des corrélations et des biais ; l'interprétation est reliée à la stratégie. Aucun calcul statistique.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (tarif élèves et étudiants jusqu'en 2026, tarif « moins de 28 ans » depuis 2027 ; âge déclaré et contrôlé mais non enregistré, acheteur seul enregistré ; conventions scolaires ; concerts de musiques de films en 2028 ; tableau 2026-2028 : parts des billets jeunes, des achats en groupe, des achats par des adultes, des primo-acheteurs, taux de retour ; graphique décrit ; décision de juin 2029) ; annexe 2.1 (fiches en double, date de naissance renseignée par un acheteur sur trois) ; annexe 1.1 (objectif 1 de « Lirandel 2032 »).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Chaîne de valeur des données définie (de la question à la décision) ; trois questions précises qui traduisent celle du conseil (personnes et non billets, renouvellement, part du tarif dans la hausse)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Données à mobiliser, dont celles qui manquent (âge du bénéficiaire, âge des spectateurs par une enquête annuelle), et nettoyage : doublons d'acheteurs, rupture de définition de 2026, groupes séparés des individuels, billets achetés par des adultes, dates de naissance manquantes</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Analyses descriptives et exploratoires appliquées au tableau ; corrélation distinguée de la causalité (conventions scolaires, concerts de musiques de films, deux années seulement) ; conclusion prudente</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Trois défauts du graphique, chacun expliqué (axe tronqué, billets présentés comme des spectateurs, rupture de définition, titre causal, contexte absent)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Deux visualisations adaptées et justifiées ; restitution au conseil (message, limites, proposition avant juin 2029)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Indicateur principal complet : formule, source, fréquence, cible, axe</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La chaîne de valeur des données</strong> (item 1) mène de la question posée à la décision : formuler les questions, collecter les données, les nettoyer et les préparer, les stocker, les analyser, les restituer (visualisations, note), puis décider et suivre (F08 § 1). Chaque maillon ajoute de la valeur ou en perd : des données mal préparées donnent une réponse fausse, même avec un bel outil. La question du conseil se traduit en trois questions précises :</p>
+<ul>
+<li>la <strong>part des moins de 28 ans parmi les spectateurs</strong>, comptés en personnes et non en billets, a-t-elle augmenté depuis la création du tarif en 2027 ?</li>
+<li>les jeunes venus grâce au tarif sont-ils <strong>nouveaux</strong>, et <strong>reviennent-ils</strong> l'année suivante ? (« rajeunir » suppose un renouvellement durable) ;</li>
+<li>quelle part de la hausse revient au <strong>tarif</strong>, et quelle part à d'autres causes : achats en groupe des établissements scolaires et des conservatoires, concerts de musiques de films de 2028 ?</li>
+</ul>
+<p><strong>Les données et le nettoyage</strong> (item 2) :</p>
+<ul>
+<li><strong>données</strong> : billets par tarif, représentation, type de spectacle et canal (groupe ou individuel) ; acheteurs et leur historique (premier achat, retour) ; liste des conventions scolaires ; programme ; et une donnée <strong>à créer</strong> : l'année de naissance du bénéficiaire du tarif jeune, déjà déclarée et contrôlée à l'entrée mais non enregistrée (minimisation : l'année ou la tranche d'âge suffit). Pour compter les spectateurs, et non les acheteurs, une <strong>enquête annuelle</strong> auprès d'un échantillon de spectateurs, à l'entrée de représentations de chaque type (opéra, concert symphonique, auditorium), donne la part des moins de 28 ans dans le public ; sa représentativité (choix des représentations, taux de réponse) est à discuter ;</li>
+<li><strong>dédoublonner les acheteurs</strong> : une personne qui achète sous plusieurs adresses compte pour plusieurs acheteurs, ce qui gonfle la part des primo-acheteurs et réduit le taux de retour (annexes 2.1 et 2.2) ;</li>
+<li><strong>traiter la rupture de définition</strong> : 2026 mesure un tarif réservé aux élèves et aux étudiants de moins de 26 ans, 2027 et 2028 un tarif ouvert à tous les moins de 28 ans ; on compare 2027 et 2028 entre eux, ou l'on reconstitue une mesure comparable ;</li>
+<li><strong>séparer les groupes</strong> (30 % à 40 % des billets jeunes) des achats individuels, car ils relèvent des conventions et non du tarif ;</li>
+<li><strong>traiter les billets achetés par des adultes</strong> (25 % puis 30 %) : le bénéficiaire est jeune, mais l'acheteur enregistré ne l'est pas ; cette part repose elle-même sur l'âge déclaré par l'acheteur et sur des fiches en double, elle est donc incertaine ; et les <strong>dates de naissance manquantes</strong> (un acheteur sur trois seulement) : un âge moyen calculé sur ce tiers ne représente pas le public.</li>
+</ul>
+<p><strong>Les analyses</strong> (item 3) sont descriptives et exploratoires, sans calcul statistique (F08 § 2) :</p>
+<ul>
+<li>la part des billets jeunes passe de 10 % à 12 % entre 2027 et 2028, mais la part des achats en groupe passe de 35 % à 40 % : la part des billets jeunes achetés individuellement progresse beaucoup moins (de l'ordre de 6 à 7 % des billets) ; une partie de la hausse vient des conventions et des deux concerts de musiques de films, à isoler par type de spectacle ;</li>
+<li>le tarif <strong>attire</strong> des nouveaux venus (55 % à 60 % de primo-acheteurs, contre 25 % pour l'ensemble des acheteurs) mais <strong>retient peu</strong> : 20 % des acheteurs individuels de billets jeunes de 2027 sont revenus en 2028, contre 45 % de l'ensemble ;</li>
+<li><strong>corrélation n'est pas causalité</strong> : le tarif, les conventions et la programmation de 2028 sont arrivés en même temps ; deux années ne suffisent pas à établir une tendance ; on ne peut attribuer la hausse au tarif qu'en comparant des représentations et des publics comparables, et en suivant les mêmes personnes d'une année à l'autre ;</li>
+<li><strong>conclusion prudente</strong> : le nombre de billets vendus à des jeunes a augmenté ; le rajeunissement du public, compté en personnes, n'est pas démontré, faute de connaître l'âge des spectateurs ; la fidélisation des jeunes reste faible.</li>
+</ul>
+<p><strong>Trois défauts du graphique</strong> (item 4), parmi :</p>
+<ul>
+<li><strong>axe vertical tronqué</strong> à 5 % : la part double (6 % à 12 %), mais la barre de 2028 paraît sept fois plus haute que celle de 2026 ; l'axe doit partir de zéro pour des barres ;</li>
+<li><strong>billets présentés comme des spectateurs</strong> : la légende parle de « jeunes spectateurs », alors que la billetterie compte des billets, achetés par un acheteur qui n'est pas toujours le spectateur ; une même personne peut acheter plusieurs billets ;</li>
+<li><strong>rupture de définition masquée</strong> : la barre de 2026 mesure un autre tarif, réservé aux élèves et aux étudiants de moins de 26 ans ; la comparaison avec 2027 et 2028 n'est pas homogène ;</li>
+<li><strong>titre causal</strong> : « le tarif jeunes a doublé » attribue toute la hausse au tarif, sans tenir compte des groupes scolaires et des concerts de musiques de films ;</li>
+<li><strong>contexte absent</strong> : ni le nombre total de billets, ni la part des groupes, ni les billets achetés par des adultes ne figurent.</li>
+</ul>
+<p><strong>Deux visualisations adaptées</strong> (item 5), parmi :</p>
+<ul>
+<li>des <strong>barres empilées</strong> pour 2026, 2027 et 2028, axe partant de zéro, décomposant la part des billets jeunes en achats en groupe et achats individuels, avec une note marquant le changement de tarif entre 2026 et 2027 : elles montrent d'où vient la hausse ;</li>
+<li>des <strong>barres groupées</strong> comparant, pour les jeunes et pour l'ensemble des acheteurs, la part des primo-acheteurs et le taux de retour l'année suivante : elles montrent que le tarif recrute mais fidélise peu ;</li>
+<li>à partir de 2029, une <strong>courbe</strong> de la part des moins de 28 ans parmi les spectateurs, mesurée par l'enquête annuelle, avec la cible, pour suivre l'indicateur dans le temps.</li>
+</ul>
+<p><strong>La restitution</strong> au conseil d'administration : une note courte, construite autour d'un message (« le tarif a fait venir de nouveaux jeunes, mais ils reviennent peu ; l'effet sur l'âge du public n'est pas encore mesurable »), avec les deux visualisations, les limites des données dites clairement, et une proposition pour la décision de juin 2029 : maintenir le tarif pour le festival 2029 en enregistrant l'âge du bénéficiaire et en suivant les mêmes personnes, puis décider sur des données fiables ; agir aussi sur la fidélisation des jeunes (objectif 1 de « Lirandel 2032 »).</p>
+<p><strong>L'indicateur principal</strong> (item 6) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Champ</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nom</td>
+<td>part des moins de 28 ans parmi les spectateurs</td>
+</tr>
+<tr class="even">
+<td>Formule</td>
+<td>spectateurs de moins de 28 ans / ensemble des spectateurs interrogés × 100, hors groupes scolaires et conservatoires (suivis à part)</td>
+</tr>
+<tr class="odd">
+<td>Source</td>
+<td>enquête annuelle auprès d'un échantillon de spectateurs, à l'entrée de représentations de chaque type (opéra, concert symphonique, auditorium), complétée par les billets individuels au tarif « moins de 28 ans » de la billetterie</td>
+</tr>
+<tr class="even">
+<td>Fréquence</td>
+<td>annuelle pour le conseil, après le festival ; suivi mensuel des ventes pendant la saison</td>
+</tr>
+<tr class="odd">
+<td>Cible</td>
+<td>fixée par le conseil après la première mesure de 2029, par exemple un point de plus chaque année jusqu'en 2032, avec au moins 30 % de ces jeunes revenus l'année suivante</td>
+</tr>
+<tr class="even">
+<td>Axe</td>
+<td>client (BSC)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Indicateur principal fondé sur le taux de retour des jeunes l'année suivante, s'il porte ses cinq champs et s'il est relié à « rajeunir » le public.</li>
+<li>Autres visualisations pertinentes (courbe, barres séparées par type de spectacle), si le choix est justifié par le message à porter.</li>
+<li>Lecture de tête des billets jeunes individuels (environ 4 %, 6,5 % et 7 % des billets), ou simple constat qualitatif que les groupes expliquent une part croissante de la hausse.</li>
+<li>Indicateur en personnes distinctes, si le candidat prévoit expressément une donnée à créer (billet nominatif avec l'année de naissance de chaque spectateur, rapproché par le référentiel des publics) et en discute la charge aux guichets et la minimisation.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Conclure que le tarif a rajeuni le public parce que la part des billets jeunes a doublé</em> : corrélation prise pour une causalité (ET-26).</li>
+<li><em>Chaîne réduite à l'outil de visualisation, sans nettoyage ni restitution</em> (ET-05 ; <code>JUR-D01</code>).</li>
+<li><em>Comparer 2026 à 2028 sans signaler le changement de tarif, ou extrapoler deux années</em> (<code>JUR-D06</code>).</li>
+<li><em>Indicateur sans formule, source, fréquence, cible ou axe</em> (ET-18) ; calcul statistique — non demandé.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne décisionnelle</td>
+<td>collecte, nettoyage, stockage, analyse, restitution, décision</td>
+<td>F08 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Méthodes d'analyse</td>
+<td>descriptive, exploratoire</td>
+<td>F08 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Qualité d'un extrait</td>
+<td>doublons, valeurs manquantes, ruptures de définition</td>
+<td>F08 § 4 ; F07 § 8.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Visualisation et biais</td>
+<td>axe tronqué, choix du graphique, corrélation et causalité</td>
+<td>F08 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Indicateur à cinq champs</td>
+<td>formule, source, fréquence, cible, axe</td>
+<td>F08 § 3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--les-captations-linformatique-en-nuage-et-la-souveraineté-25-points">2.3 – Les captations, l'informatique en nuage et la souveraineté (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.d</code> « Enjeux du Big Data, cloud computing, datacenters et souveraineté numérique ». Limites : « L'expertise technique des infrastructures (serveurs, réseaux) n'est pas attendue. » Aucune analyse juridique ; l'impact environnemental des captations n'est pas traité dans ce dossier.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (vingt spectacles filmés par an, environ 4 To chacun, 80 To par an ; 150 To sur des disques sans copie, deux disques illisibles ; 400 To chez un hébergeur établi en France ; plateforme fournie par une société établie hors de l'Union, centres de données inconnus, 3 000 personnes simultanées, 9 000 abonnés dans une quarantaine de pays, conditions modifiables, commission portée de 15 % à 20 %, données de visionnage réutilisables, export limité à la liste des abonnés ; offre d'une société européenne) ; annexe 2.5 (RGPD, SecNumCloud, Data Act) ; annexe 1.1 (diffusion numérique, objectif 2 de « Lirandel 2032 », pôle SI).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Enjeux de volume (Big Data) appliqués : 550 To en 2028, environ 80 To de plus par an, vidéos non structurées, direct, valeur patrimoniale et économique, archives sans copie</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Informatique en nuage et centres de données : trois modes de stockage et de service distingués (disques sur place, stockage loué, plateforme fournie en service), apports et limites, responsabilité partagée</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Souveraineté numérique définie et appliquée : fournisseur établi hors de l'Union, centres de données inconnus, conditions modifiables, données des abonnés, export limité ; repères de l'annexe 2.5 en principe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Trois critères de décision précis, justifiés par le cas (réversibilité, localisation et droit applicable, capacité du direct, conservation des archives, stabilité des conditions)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les enjeux de volume</strong> (item 1) : le Big Data se caractérise par le volume, la vitesse, la variété, auxquels on ajoute la véracité et la valeur (F07 § 0). Les captations en présentent plusieurs traits :</p>
+<ul>
+<li><strong>volume</strong> : environ 550 To à la fin de 2028 (150 To sur disques et 400 To chez l'hébergeur), et environ 80 To de plus chaque année (vingt spectacles de 4 To) : de l'ordre de 950 To en 2033 si rien ne change ;</li>
+<li><strong>variété</strong> : vidéos (données non structurées), données des abonnés, historiques de visionnage, paiements ;</li>
+<li><strong>vitesse</strong> : le direct, jusqu'à 3 000 personnes en même temps ;</li>
+<li><strong>valeur</strong> : un patrimoine artistique (rediffusions, expositions) et une ressource (diffusion numérique, objectif 2 de « Lirandel 2032 ») ;</li>
+<li><strong>véracité et intégrité</strong> : deux disques de 2016 déjà illisibles, aucune copie de sauvegarde des archives de 2015 à 2023 : une partie du patrimoine peut être perdue à tout moment.</li>
+</ul>
+<p>Le volume impose une politique de conservation : ce qu'on garde (versions montées, sélection de prises brutes), combien de copies, où, combien de temps.</p>
+<p><strong>L'informatique en nuage et les centres de données</strong> (item 2) : trois modes coexistent (F03 § 5.1) :</p>
+<ul>
+<li>des <strong>disques sur place</strong> (dans la réserve de l'auditorium) : aucune infrastructure louée, mais aucune copie, aucun contrôle, un risque de perte totale ;</li>
+<li>un <strong>stockage loué</strong> chez un hébergeur, dans son centre de données en France : capacité extensible, mais coût qui croît avec le volume, contrat annuel ;</li>
+<li>une <strong>plateforme fournie en service</strong> (SaaS) : le fournisseur exploite tout (diffusion, abonnés, paiements), ce qui convient à un pôle SI de cinq personnes et absorbe les pics du direct ; mais le Festival dépend d'un seul fournisseur et ignore où sont ses données.</li>
+</ul>
+<p>Même en service, la <strong>responsabilité est partagée</strong> : le Festival reste responsable de ses vidéos, des données de ses abonnés et de l'usage qui en est fait, y compris quand il les confie à un prestataire (F03 § 5.2 ; RGPD, annexe 2.5, en principe).</p>
+<p><strong>La souveraineté numérique</strong> (item 3) est la capacité à garder la maîtrise de ses données : savoir où elles sont, quel droit s'applique à ceux qui les hébergent, qui peut y accéder et les utiliser, et pouvoir les récupérer ou changer de prestataire (F07 § 8.5). Elle ne se réduit pas à la localisation (ET-37). Pour le Festival :</p>
+<ul>
+<li>le fournisseur de la plateforme est établi hors de l'Union et les centres de données sont inconnus : le droit qui s'applique au fournisseur peut ne pas être celui de l'Union ; les données des 9 000 abonnés, dont beaucoup résident hors de France, sont des données personnelles dont le transfert hors de l'Union est encadré (annexe 2.5, en principe) ;</li>
+<li>le fournisseur fixe seul les règles : commission portée de 15 % à 20 %, réutilisation annoncée des données de visionnage ;</li>
+<li>l'export se limite à la liste des abonnés : sans abonnements ni historiques, changer de plateforme reviendrait à perdre la relation avec les abonnés (dépendance) ;</li>
+<li>repères (annexe 2.5) : une offre <strong>qualifiée SecNumCloud</strong> par l'ANSSI est protégée contre l'application de lois extra-européennes ; ce niveau n'est pas indispensable pour des captations et des abonnés, mais ses critères éclairent le choix ; le <strong>Data Act</strong> facilite le changement de fournisseur de services en nuage et la récupération des données par le client (en principe, sans analyse juridique).</li>
+</ul>
+<p><strong>Trois critères de décision</strong> (item 4), parmi :</p>
+<ul>
+<li><strong>réversibilité et portabilité</strong> : pouvoir récupérer à tout moment, sans frais et dans des formats ouverts, les vidéos, les abonnés, leurs abonnements et leurs historiques ; c'est le critère qui manque aujourd'hui et qui conditionne tout changement futur ;</li>
+<li><strong>localisation et droit applicable</strong> : centres de données connus et situés dans l'Union, prestataire soumis au droit de l'Union, engagement de ne pas réutiliser les données des abonnés pour ses propres besoins ;</li>
+<li><strong>capacité et continuité de la diffusion</strong> : tenir un direct à 3 000 personnes simultanées, avec un engagement de disponibilité pendant le festival ; la société européenne n'a jamais dépassé 2 000 personnes : un essai sur des diffusions en différé, puis sur un direct de l'auditorium, s'impose avant de lui confier le festival ;</li>
+<li><strong>conservation des archives</strong> : au moins deux copies dans des lieux distincts, contrôle régulier de leur lisibilité, contrat de stockage pluriannuel ; mettre d'abord à l'abri les 150 To sans copie, quelle que soit la décision sur la plateforme ;</li>
+<li><strong>stabilité des conditions et du coût</strong> : conditions négociées et non modifiables unilatéralement, commission et prix du stockage encadrés sur plusieurs années.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Proposition de séparer les décisions : archives confiées à l'hébergeur établi en France (avec une seconde copie), plateforme gardée sous conditions ou changée après essai.</li>
+<li>Critère de coût total (commission, stockage), s'il est relié à la dépendance et à la croissance des volumes.</li>
+<li>Mention des modèles IaaS, PaaS et SaaS au-delà du cas, si le stockage loué est correctement situé.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Souveraineté réduite à la localisation des serveurs</em> (ET-37).</li>
+<li><em>« En SaaS, la responsabilité est celle du fournisseur »</em> (ET-30 ; <code>JUR-G11</code>).</li>
+<li><em>SecNumCloud présenté comme une norme, un produit ou une obligation du Festival</em> (ET-01 ; <code>JUR-S06</code>).</li>
+<li><em>Analyse juridique du transfert, des droits des artistes filmés ou de l'impact environnemental</em> — non demandée (<code>JUR-T07</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Big Data</td>
+<td>volume, vitesse, variété, véracité, valeur</td>
+<td>F07 § 0</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Informatique en nuage</td>
+<td>modèles de service, responsabilité partagée, réversibilité</td>
+<td>F03 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Souveraineté et portabilité</td>
+<td>localisation, droit applicable, dépendance, récupération des données</td>
+<td>F07 § 8.5 ; F03 § 5.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>responsabilité envers les prestataires, transferts hors de l'Union encadrés, en principe</td>
+<td><code>rgpd</code> / F15 § 7</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>SecNumCloud 3.2</td>
+<td>qualification d'une offre, protection contre les lois extra-européennes</td>
+<td><code>secnumcloud_3_2</code> / F03 § 5.3</td>
+<td>en vigueur [S]</td>
+</tr>
+<tr class="even">
+<td>Data Act</td>
+<td>changement de fournisseur de services en nuage, en principe</td>
+<td><code>data_act</code> / F07 § 8.5</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--le-coût-total-de-possession-des-deux-options-de-billetterie-25-points">2.4 – Le coût total de possession des deux options de billetterie (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.c</code> « Analyse des coûts directs et indirects : TCO, coûts cachés, ROI des projets SI », appliquée à la comparaison de deux options de billetterie : coûts sur cinq ans additionnés de tête, coûts directs, indirects et cachés distingués, retour annoncé apprécié. Limites : aucun calcul actualisé, aucune analyse d'écarts, aucune règle comptable ; ce n'est pas le coût complet d'un produit au sens du contrôle de gestion.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (option A : commission de 1 € par billet, frais de paiement, modules ; option B : licence, mise en place, maintenance, hébergement par l'ESN, formation ; argumentaire de KALVIRE Logiciels ; remarques de la comptable : frais de paiement, temps du pôle SI, évolutions hors contrat, reprise des données, double fonctionnement, renfort de l'ouverture des ventes, sensibilité au nombre de billets ; position du directeur général) ; annexe 1.1 (120 000 billets, dépenses du SI d'environ 1,4 M€, pôle SI de cinq personnes).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>TCO défini (tous les coûts sur la durée, y compris ceux que personne ne facture, sans actualisation) et opposé au prix des offres (750 et 580 k€)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Coûts directs, indirects et cachés distingués pour les deux options, avec les montants : A 825 k€ (750, 50, 25) ; B 950 k€ (680, 150, 120)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>ROI et délai de récupération définis ; retour « en moins de deux ans » apprécié : coûts récurrents de l'option B oubliés, frais de paiement omis, coûts de départ réels de 300 k€ pour 35 k€ d'économies par an</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Option recommandée et justifiée, avec ses conditions (négociation de la commission, sensibilité au nombre de billets, au-delà de cinq ans, risque de la bascule)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Le coût total de possession (TCO)</strong> (item 1) est la somme de tous les coûts d'un logiciel ou d'un service sur sa durée d'utilisation : acquisition ou abonnement, mise en place, exploitation, maintenance, support, formation, évolutions, reprise des données et sortie, y compris les coûts que personne ne facture, comme le temps des équipes internes (F09 § 3.1). Il ne s'actualise pas ; il se compare entre options sur un même horizon, ici cinq ans. Les offres ne donnent que leur prix (750 k€ pour SCÉNALYS, 580 k€ pour KALVIRE Logiciels) : ce n'est pas ce que chaque option coûtera au Festival.</p>
+<p><strong>Les trois catégories de coûts</strong> (item 2), sur cinq ans, en milliers d'euros :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Catégorie</th>
+<th>Option A : renouveler SCÉNALYS</th>
+<th>Option B : licence de KALVIRE Logiciels</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Coûts directs</strong>, facturés pour la seule billetterie</td>
+<td>commission 1 € × 120 000 × 5 = 600, frais de paiement 20 × 5 = 100, modules 10 × 5 = 50 : <strong>750</strong></td>
+<td>licence 150, mise en place 60, maintenance 30 × 5 = 150, hébergement et exploitation par l'ESN 40 × 5 = 200, formation 20, frais de paiement 20 × 5 = 100 : <strong>680</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Coûts indirects</strong>, ressources partagées dont une part revient à la billetterie</td>
+<td>temps du pôle SI 10 × 5 : <strong>50</strong></td>
+<td>temps du pôle SI 30 × 5 : <strong>150</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Coûts cachés</strong>, absents des offres</td>
+<td>évolutions hors contrat 5 × 5 : <strong>25</strong></td>
+<td>reprise des données 40, double fonctionnement 30, renfort de l'ouverture des ventes 10 × 5 = 50 : <strong>120</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Coût total sur cinq ans</strong></td>
+<td><strong>825</strong>, soit 165 par an</td>
+<td><strong>950</strong>, soit 190 par an</td>
+</tr>
+</tbody>
+</table>
+<p>Lecture : l'offre de KALVIRE Logiciels affiche 170 k€ de moins, mais l'option B coûte <strong>125 k€ de plus</strong> sur cinq ans. Elle omet les frais de paiement, qui restent dus (100), et reporte sur le Festival du temps du pôle SI (150, déjà très pris) et des coûts de bascule et de pointe (120). L'option A coûte environ 165 k€ par an, soit environ 12 % des dépenses du SI de 2028 (1,4 M€) : la décision relève du directeur général et du conseil.</p>
+<p><strong>Le retour sur investissement</strong> (item 3) rapporte le gain net au coût : ROI = (gains − coûts) / coûts ; le délai de récupération est le temps nécessaire pour que les économies cumulées couvrent les coûts de départ (F09 § 3.3). L'argumentaire de KALVIRE Logiciels ne résiste pas à l'examen :</p>
+<ul>
+<li><strong>il compte toute la commission comme une économie</strong> (120 k€ par an), alors que l'option B crée ses propres coûts récurrents : maintenance 30, hébergement 40, frais de paiement 20, temps du pôle SI 30, renfort 10, soit 130 k€ par an, contre 165 k€ par an pour l'option A : l'économie réelle est de <strong>35 k€ par an</strong> ;</li>
+<li><strong>il sous-estime les coûts de départ</strong> : 210 k€ annoncés, mais 300 k€ avec la formation (20), la reprise des données (40) et le double fonctionnement (30) ;</li>
+<li>en cinq ans, les économies (35 × 5 = 175 k€) ne couvrent pas les coûts de départ (300 k€) : le délai de récupération dépasse l'horizon de comparaison (plus de huit ans), au lieu de « moins de deux ans » ;</li>
+<li><strong>les risques ne sont pas chiffrés</strong> : une bascule de billetterie à préparer en dehors de la période d'ouverture des ventes, la tenue de la charge de la mi-janvier par les serveurs de l'ESN, que SCÉNALYS absorbe aujourd'hui sur son infrastructure.</li>
+</ul>
+<p><strong>La recommandation</strong> (item 4) : <strong>l'option A</strong>, renouveler SCÉNALYS, sur l'horizon de cinq ans, parce qu'elle coûte 125 k€ de moins, sans coût de départ ni bascule, et qu'elle laisse la charge de l'ouverture des ventes à l'éditeur. Conditions :</p>
+<ul>
+<li><strong>négocier la commission</strong>, que le conseil juge élevée, en s'appuyant sur l'offre de KALVIRE Logiciels : un tarif dégressif au-delà de 120 000 billets, des modules inclus ;</li>
+<li><strong>suivre le nombre de billets</strong> : chaque tranche de 10 000 billets de plus par an coûte 10 k€ de commission par an dans l'option A ; l'écart de 125 k€ (25 k€ par an) disparaîtrait avec environ 25 000 billets de plus par an en moyenne, si « Lirandel 2032 » fait fortement croître les ventes ;</li>
+<li><strong>préparer la réversibilité</strong> : export complet des acheteurs, de leur historique et des abonnements, pour garder la possibilité de changer en 2035 ; au-delà de cinq ans, l'option B, dont la licence est payée, économiserait environ 35 k€ par an.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre classement justifié : hébergement par l'ESN parmi les coûts indirects (ESN partagée), frais de paiement de l'option B parmi les coûts cachés (omis par l'offre), renfort de l'ouverture des ventes parmi les coûts indirects ; l'essentiel est le total de chaque option et la distinction argumentée.</li>
+<li>Recommandation de l'option B, si elle s'appuie sur une hypothèse explicite de forte croissance des billets ou sur un horizon plus long, et sur des conditions qui réduisent ses coûts cachés.</li>
+<li>Délai de récupération exprimé de façon approchée (« au-delà de cinq ans »), sans calcul exact.</li>
+<li>Mention qu'un ratio simple ne tient pas compte du moment où les coûts et les économies surviennent.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>TCO confondu avec le prix des offres</em> (ET-33) ; coûts cachés ou temps interne oubliés.</li>
+<li><em>Retour annoncé par le vendeur accepté sans critique, ou commission comptée comme une économie nette</em> (<code>JUR-T03</code> ; F09 § 3.3).</li>
+<li><em>Choix fondé sur le seul total, sans sensibilité au nombre de billets, sans horizon ni risque de bascule</em> (<code>JUR-A03</code>).</li>
+<li><em>Calcul actualisé, analyse d'écarts ou traitement comptable de la licence</em> — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TCO, coûts directs, indirects et cachés</td>
+<td>définition, postes, horizon</td>
+<td>F09 § 2 et § 3.1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ROI et délai de récupération</td>
+<td>définitions, calcul de tête, limites</td>
+<td>F09 § 3.3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
