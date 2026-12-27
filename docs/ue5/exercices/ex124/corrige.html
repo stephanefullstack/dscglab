@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Orienter, gouverner et faire converger le système d'information, Groupe SOLMÉRAN</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Orienter, gouverner et faire converger le système d'information : Groupe SOLMÉRAN, fabricant familial de menuiseries extérieures sur mesure qui intègre sa filiale de volets et de portes de garage : impact de trois évolutions technologiques sur…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex124/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Orienter, gouverner et faire converger le système d'information</h1><p class="cas">Groupe SOLMÉRAN, fabricant familial de menuiseries extérieures sur mesure qui intègre sa filiale de volets et de portes de garage : impact de trois évolutions technologiques sur le modèle économique d'un fabricant qui vend par des artisans, gouvernance du SI du groupe après un rachat avec parties prenantes, indicateurs et critères de durabilité, urbanisation de deux SI et relation client partagée avec le réseau, type de contrat pour un configurateur, diagramme de Gantt de la bascule de la filiale, savoirs tacites et modèle SECI</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 alignement stratégique (§ 0, veille active et prospective, effets sur le modèle économique ; § 2, automatiser, informer, transformer), F02 gouvernance et référentiels (§ 1, norme, référentiel, solution ; § 2, gouvernance et management ; § 3, COBIT 2019 ; § 4, ISO/IEC 38500 ; § 6, comitologie), F03 architecture et urbanisation (§ 1, zones, quartiers, îlots et règles d'urbanisme ; § 2, cartographies ; § 3, cohérence inter-organisationnelle), F04 ESN et contrats (§ 1, typologie des contrats ; § 3, niveaux de service ; § 4, réversibilité ; § 6, dépendance), F05 projets (§ 4, Gantt à partir d'un texte ; § 6, mise en production), F06 connaissances (§ 1, savoirs tacites et explicites, modèle SECI ; § 2.3, appropriation), F13 intelligence artificielle (§ 1, typologie ; § 3, risques ; § 5, AI Act), F09 performance du SI (indicateurs à cinq champs), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés le 25 et le 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 L'impact des technologies sur le modèle économique du groupe</td>
+<td><code>1.1.d</code> Outils et méthodes de veille technologique et analyse de l'impact des nouvelles technologies sur les modèles économiques</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>1.2 La gouvernance du système d'information du groupe</td>
+<td><code>1.2.a</code> Mettre en œuvre une gouvernance des systèmes d'information intégrant les parties prenantes clés, des indicateurs de performance et des critères de durabilité</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td>1.3 L'urbanisation et la convergence des deux systèmes d'information</td>
+<td><code>1.3.c</code> Urbanisation des SI, interopérabilité et cohérence inter-organisationnelle</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>1.4 Le contrat du configurateur unique</td>
+<td><code>1.4.b</code> Typologie des contrats de prestation informatique (régie, forfait, infogérance, etc.) : méthodes d'intégration dans la stratégie SI et la gouvernance contractuelle</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>1.5 Le planning de la bascule de PELTRIER</td>
+<td><code>1.5.d</code> Planification des ressources, délais, coûts et qualité</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>1.6 Les savoirs des régleurs et du technicien expert</td>
+<td><code>1.6.b</code> Architecture fonctionnelle des systèmes de knowledge management</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Orienter, gouverner et faire converger le système d'information</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (analyse prospective, gouvernance, urbanisation, types de contrats, savoirs tacites et explicites) environ 3 points (items 1.1-1, 1.2 a-1, 1.3 a-1, 1.4 a-1, 1.6 a-1, et la part de définition des items 1.3 a-2 et 1.6 a-3) ; analyse des annexes et recommandations environ 10 points, soit 77 %. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, soit 58 min.</p>
+<p>Aucun droit des sociétés n'est attendu : le directoire, le conseil de surveillance et la détention de PELTRIER à 100 % sont des faits donnés par l'énoncé, qui ne s'analysent pas juridiquement. Aucun droit de la distribution ni des relations avec les artisans, aucune analyse juridique des contrats, aucune procédure de choix d'un prestataire, aucun chiffrage des projets, aucune analyse stratégique générale du secteur et aucune gestion des compétences ne sont demandés.</p>
+<hr />
+<h3 id="11--limpact-des-technologies-sur-le-modèle-économique-du-groupe-35-points">1.1 – L'impact des technologies sur le modèle économique du groupe (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.d</code> « Outils et méthodes de veille technologique et analyse de l'impact des nouvelles technologies sur les modèles économiques ». Limite : « Ne pas se limiter à une veille passive : intégrer l'analyse prospective dans l'évaluation des opportunités SI. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (écho de la presse professionnelle, note de Mme FLAVIGNOT, témoignage de M. GALBRUNET), 1.1 (canaux de vente, configurateur des particuliers, volets connectés, plan « SOLMÉRAN 2031 ») et 1.8 (veille et analyse prospective, IA générative et AI Act, RGPD).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Analyse prospective définie (au-delà d'une veille passive : situations possibles à quelques années, effets sur chaque composante du modèle économique, décisions à préparer) et son apport pour le groupe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Devis instantanés produits par une IA générative : impact sur les quatre composantes (contournement des artisans, prix imposé, commission), en relevant les limites de l'IA (un devis sur trois refait)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Produits connectés : impact sur les quatre composantes (lien direct avec le particulier, service après-vente, services nouveaux, intérêt d'acteurs tiers pour les données)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Configurateurs en réalité augmentée : impact sur les quatre composantes (attente des particuliers, retard du configurateur actuel, outil d'aide à la vente pour l'artisan)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Synthèse hiérarchisée : menace principale (canaux et relation avec les artisans, 8 % puis 15 % des projets), opportunités, horizon</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Première orientation du SI, reliée à un impact et à un objectif de « SOLMÉRAN 2031 »</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Deuxième orientation du SI, reliée à un impact et à un objectif de « SOLMÉRAN 2031 »</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>L'apport d'une analyse prospective</em> (0,5 pt)</p>
+<p>L'<strong>analyse prospective de l'impact des technologies</strong> consiste à repérer les technologies qui peuvent changer la façon de créer, de vendre et de capter la valeur, puis à imaginer les situations possibles à quelques années (de deux à cinq ans, jusqu'à l'horizon de « SOLMÉRAN 2031 ») et à évaluer leurs effets sur chaque composante du modèle économique, pour préparer les décisions avant de les subir (annexe 1.8 ; F01 § 0). Elle prolonge une <strong>veille active</strong>, qui ne se contente pas d'attendre l'information (veille passive). Pour SOLMÉRAN, elle permet de passer d'une inquiétude (« les artisans passeront-ils encore par nous ? ») à une évaluation : quelles composantes sont menacées, à quelle vitesse, quelles opportunités le groupe peut saisir et ce que le système d'information doit préparer, au service du deuxième objectif de « SOLMÉRAN 2031 » (renforcer le réseau d'artisans face aux plateformes).</p>
+<p><em>L'impact des trois évolutions technologiques sur le modèle économique du groupe</em> (1,5 pt, 0,5 par évolution)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Composante</th>
+<th>Devis instantanés par IA générative (plateformes DEVISTRAL et CHANTIVO) (0,5 pt)</th>
+<th>Produits connectés (volets pilotés par l'application) (0,5 pt)</th>
+<th>Configurateurs en réalité augmentée (0,5 pt)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Proposition de valeur</strong> (ce que le groupe promet au particulier et à l'artisan)</td>
+<td>le particulier attend désormais un prix en quelques minutes, quand un devis d'artisan demande deux à trois semaines : la qualité du sur-mesure et de la pose ne suffit plus si elle arrive trop tard</td>
+<td>la menuiserie devient un équipement qui rend un service (ouvrir, fermer, programmer) ; la promesse peut s'étendre à la tranquillité (panne signalée, intervention rapide)</td>
+<td>le particulier veut voir sa future fenêtre sur sa façade avant d'acheter ; le configurateur actuel, sur images de catalogue, paraît en retard sur deux concurrents</td>
+</tr>
+<tr class="even">
+<td><strong>Canaux</strong></td>
+<td>un canal nouveau s'interpose entre le particulier et l'artisan : 8 % des projets de particuliers passaient par une plateforme en 2026, 15 % en 2028, presque le double en deux ans ; deux fabricants y vendent déjà en direct</td>
+<td>l'application crée un canal permanent et direct entre le fabricant et le particulier, après la pose, que ni l'artisan ni le service après-vente n'exploitent aujourd'hui</td>
+<td>le site et son configurateur peuvent redevenir une porte d'entrée attractive, à condition de transmettre les projets aux artisans avec un suivi (aujourd'hui un courriel sans suite connue)</td>
+</tr>
+<tr class="odd">
+<td><strong>Relation avec les artisans</strong></td>
+<td>risque de désintermédiation : l'artisan devient un « poseur payé à la tâche » qui exécute le choix de la plateforme (M. GALBRUNET) ; mais l'IA générative produit des contenus plausibles et non garantis exacts : un devis instantané sur trois a dû être refait après la prise de mesures ; la visite et le métré de l'artisan gardent une valeur que le groupe peut défendre</td>
+<td>l'alerte de panne peut être partagée avec l'artisan qui a posé le volet, ce qui le renforce (intervention, renouvellement) ; si le fabricant l'exploite seul, il court-circuite l'artisan</td>
+<td>la réalité augmentée peut devenir un outil de vente de l'artisan, en visite chez le particulier, plutôt qu'un outil qui le contourne</td>
+</tr>
+<tr class="even">
+<td><strong>Sources de revenus</strong></td>
+<td>pression sur les prix (prix affiché d'avance, commission de la plateforme prélevée sur la marge de l'artisan) et risque de perte de volume si les poseurs des plateformes posent les produits des concurrents</td>
+<td>des services pourraient compléter la vente de produits (maintenance, garantie étendue) ; les données d'usage intéressent des fournisseurs d'énergie, piste à instruire sans la traiter ici, dans le respect du RGPD (données des utilisateurs des volets protégées)</td>
+<td>effet indirect : davantage de projets transformés en commandes, sans revenu nouveau</td>
+</tr>
+</tbody>
+</table>
+<p><em>Synthèse hiérarchisée</em> (0,5 pt). La menace principale porte sur les <strong>canaux</strong> et sur la <strong>relation avec les artisans</strong> : les devis instantanés gagnent vite (8 % puis 15 % des projets) et peuvent faire du groupe un fournisseur parmi d'autres, derrière la plateforme qui choisit le produit et le poseur. Les deux autres évolutions sont d'abord des <strong>opportunités</strong>, si le groupe les met au service des artisans plutôt que de les contourner : le volet connecté rapproche le groupe du particulier après la pose et peut nourrir le service après-vente et des services nouveaux ; la réalité augmentée peut rendre le configurateur du groupe aussi attractif que celui des concurrents. L'horizon est celui de « SOLMÉRAN 2031 », soit deux à cinq ans : les effets les plus rapides (plateformes) se jouent dans les deux ou trois prochaines années. L'IA générative n'est pas infaillible : sa rapidité est un avantage, son inexactitude laisse une place au métré de l'artisan.</p>
+<p><em>Deux orientations pour le système d'information</em> (1 pt, 0,5 par orientation)</p>
+<ol type="1">
+<li><strong>Outiller le réseau pour qu'il gagne la course au devis</strong> (0,5 pt) — deuxième et troisième objectifs. Le configurateur unique (annexe 1.5) permet à l'artisan de produire un devis en une visite, pour les fenêtres et les volets ensemble ; il est complété par une aide au devis à partir de photographies, produite par une IA générative mais <strong>validée par l'artisan</strong> après la prise de mesures (contrôle humain, information du particulier, maîtrise de l'IA par les utilisateurs selon l'AI Act, en principe) ; le configurateur des particuliers adopte la réalité augmentée et transmet chaque projet à un artisan du réseau, avec un suivi de la réponse (gestion de la relation client partagée, question 1.3). Indicateur de suivi possible : délai entre la demande d'un particulier et le devis de l'artisan.</li>
+<li><strong>Faire des produits connectés un service partagé avec les artisans</strong> (0,5 pt) — premier et deuxième objectifs. Relier l'application des volets à l'outil de service après-vente et à l'artisan qui a posé le volet (alerte de panne, demande d'intervention), et préparer des services nouveaux (maintenance, garantie étendue) vendus avec ou par l'artisan ; les données d'usage restent gouvernées : finalités définies, information et protection des utilisateurs (RGPD, en principe), décision de valorisation éventuelle prise par la gouvernance du SI (question 1.2).</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres orientations du SI si elles répondent à un impact relevé : portail unique des artisans, partenariat négocié avec une plateforme en gardant le choix d'un artisan du réseau, gouvernance des usages de l'IA générative.</li>
+<li>Analyse présentée par composante plutôt que par technologie, ou en texte, si les trois évolutions et les quatre composantes sont couvertes.</li>
+<li>Horizon de la prospective de deux à cinq ans, s'il est justifié ; scénarios contrastés (les plateformes deviennent le canal principal, ou restent marginales) admis s'ils restent appliqués au cas.</li>
+<li>Les sources de revenus peuvent être jugées peu touchées par la réalité augmentée, si c'est argumenté.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>IA générative confondue avec l'apprentissage automatique</em> (« l'IA prédit le prix ») ou présentée comme infaillible ; juste : l'IA générative produit des contenus plausibles mais non garantis exacts, comme le montre un devis sur trois refait (ET-09 ; ET-19).</li>
+<li><em>Opportunités sans menaces, ou l'inverse</em> ; juste : mettre en regard, pour chaque technologie, ce qu'elle menace et ce qu'elle permet (ET-19).</li>
+<li><em>Analyse stratégique générale du secteur, forces concurrentielles ou parts de marché calculées</em> : non demandées (<code>JUR-T07</code>).</li>
+<li><em>Orientations réduites à une liste d'outils</em> (« acheter une application de réalité augmentée ») sans lien avec le modèle économique ni avec les artisans (<code>JUR-G02</code>).</li>
+<li><em>Définition récitée sans lien avec le cas</em> (<code>JUR-T01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Veille et analyse prospective</td>
+<td>veille active, effets des technologies sur le modèle économique</td>
+<td>F01 § 0 et § 2 ; glossaire</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>IA générative ; AI Act</td>
+<td>contenus plausibles non garantis ; maîtrise de l'IA depuis le 02/02/2025 ; transparence depuis le 02/08/2026</td>
+<td><code>ai_act</code>, <code>omnibus_numerique_ia</code> ; F13 § 1, § 3 et § 5</td>
+<td>en vigueur ; application échelonnée [V]</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données des particuliers et des utilisateurs des volets protégées, en principe</td>
+<td><code>rgpd</code> ; F15</td>
+<td>en vigueur depuis le 25/05/2018 [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--la-gouvernance-du-système-dinformation-du-groupe-25-points">1.2 – La gouvernance du système d'information du groupe (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.a</code> « Mettre en œuvre une gouvernance des systèmes d'information intégrant les parties prenantes clés, des indicateurs de performance et des critères de durabilité ». Limite : « Le pilotage ESG est à comprendre dans une logique d'indicateurs intégrés, non isolés. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (compte rendu du directoire, constats du DSI), 1.1 (directoire, conseil de surveillance, filiale, ESN, « SOLMÉRAN 2031 ») et 1.8 (gouvernance du système d'information, COBIT 2019, ISO/IEC 38500:2024).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Gouvernance du SI définie (la direction évalue, oriente et surveille ; distincte du management courant de la DSI) et appliquée aux constats : DSI seul à Ardoncelle, PELTRIER à part, comité de 2019 abandonné, artisans non consultés, ESN non suivie, aucun indicateur</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Instances : composition, rôle et fréquence, qui associent le directoire, PELTRIER, les métiers, les artisans, l'ESN et le compte rendu au conseil de surveillance (1 pt si ces parties prenantes ont un rôle et une fréquence ; 0,5 si les artisans ou PELTRIER manquent)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux indicateurs de performance complets (formule, source, fréquence, cible, axe), reliés aux constats de l'annexe 1.3</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Deux critères de durabilité appliqués aux décisions, intégrés au processus de décision (et non en liste isolée)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La gouvernance du système d'information et la situation du groupe</em> (0,5 pt)</p>
+<p>La <strong>gouvernance du système d'information</strong> est l'ensemble des instances, des rôles, des règles de décision et des indicateurs par lesquels la direction <strong>évalue</strong> les besoins et les options, <strong>oriente</strong> l'usage du système d'information par ses décisions et <strong>surveille</strong> ses résultats, au service de la stratégie ; le <strong>management</strong> (la DSI, les chefs de projet, l'ESN) planifie et exécute dans ce cadre. COBIT 2019, référentiel de l'ISACA, distingue gouvernance et management ; ISO/IEC 38500:2024, norme de lignes directrices, en donne les principes pour la direction, qui évalue, oriente et surveille (annexe 1.8 ; F02 § 2 à § 4).</p>
+<p>Dans le groupe, il n'y a pas de gouvernance mais deux gestions séparées : à Ardoncelle, le DSI « décide seul des priorités » à partir des courriels ; à PELTRIER, la direction choisit ses outils et renouvelle ses contrats sans informer la DSI du groupe (hébergement de l'application renouvelé pour trois ans, module de service après-vente acheté en 2028). Le comité informatique créé en 2019 ne se réunit plus depuis 2020. Les artisans, premiers utilisateurs du configurateur-chiffreur, ne sont jamais consultés ; l'ESN n'est suivie par aucun indicateur, malgré deux journées d'indisponibilité en avril 2028 ; aucun critère environnemental n'entre dans les décisions ; le conseil de surveillance ne reçoit aucun indicateur et veut « savoir ce que le SI rapporte et ce qu'il coûte à la planète ». Aucune instance n'a reçu du directoire le mandat de décider pour le groupe : la direction n'évalue, n'oriente ni ne surveille le système d'information.</p>
+<p><em>Les instances</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance</th>
+<th>Composition</th>
+<th>Rôle</th>
+<th>Fréquence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Comité stratégique du SI du groupe</strong></td>
+<td>le directoire, présidé par Mme DUVERGNAC ; M. DAUMERIN, directeur général de PELTRIER ; le DSI ; vous (responsable de la transformation numérique), qui préparez les dossiers</td>
+<td>arrête les orientations du SI au service de « SOLMÉRAN 2031 » (dont la convergence, le configurateur unique et la bascule de PELTRIER) ; arbitre le portefeuille de projets des deux sociétés ; fixe les règles communes (toute acquisition ou tout renouvellement de contrat informatique, y compris à PELTRIER, passe par la gouvernance du groupe) ; adopte les critères de durabilité ; suit les indicateurs</td>
+<td>trimestrielle, hors des pics si possible</td>
+</tr>
+<tr class="even">
+<td><strong>Compte rendu au conseil de surveillance</strong></td>
+<td>la présidente du directoire, avec le DSI</td>
+<td>présente chaque année un rapport sur ce que le SI apporte (indicateurs de performance, avancement des projets) et sur son empreinte (application des critères de durabilité) ; le conseil surveille, il ne gère pas</td>
+<td>annuelle</td>
+</tr>
+<tr class="odd">
+<td><strong>Comité des demandes et des projets</strong></td>
+<td>le DSI (animation) ; vous ; un représentant de chaque métier des deux sociétés (commercial, industriel, service après-vente, administration et finances), dont un de PELTRIER ; le (la) responsable du réseau « Partenaires SOLMÉRAN » ou Mme FLAVIGNOT</td>
+<td>reçoit toutes les demandes des deux sociétés, les classe selon des critères publiés (contribution à « SOLMÉRAN 2031 », urgence, faisabilité, critères de durabilité), décide dans la limite fixée par le comité stratégique, suit l'avancement</td>
+<td>mensuelle</td>
+</tr>
+<tr class="even">
+<td><strong>Panel des artisans utilisateurs</strong></td>
+<td>une douzaine d'artisans, adhérents du réseau ou non, clients de SOLMÉRAN et de PELTRIER ; la directrice commerciale ; le chef de produit du configurateur</td>
+<td>donne son avis sur les évolutions du configurateur et des portails avant leur mise en service, les essaie, fait remonter les difficultés ; ses avis sont présentés au comité des demandes</td>
+<td>trimestrielle et avant chaque mise en service</td>
+</tr>
+<tr class="odd">
+<td><strong>Comité de pilotage de l'ESN infogérante</strong></td>
+<td>le DSI ; le responsable du contrat à la DSI ; le directeur de compte de l'ESN</td>
+<td>examine les niveaux de service (disponibilité pendant les pics), les incidents et le plan d'amélioration ; prépare les pics</td>
+<td>trimestrielle, et avant chaque pic</td>
+</tr>
+</tbody>
+</table>
+<p>Cette organisation rend à la direction ses trois rôles : <strong>évaluer</strong> (dossiers préparés pour le comité stratégique), <strong>orienter</strong> (règles communes, y compris pour les achats de PELTRIER) et <strong>surveiller</strong> (indicateurs, compte rendu au conseil de surveillance) ; chaque décision a une instance, et les artisans sont entendus. Elle répond à M. DAUMERIN en donnant à PELTRIER une place dans chaque instance plutôt qu'une autonomie sans règle. Le comité de 2019 n'est pas recréé à l'identique : il avait une composition sans métiers ni artisans et aucun rôle défini.</p>
+<p><em>Deux indicateurs de performance</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Taux de disponibilité du configurateur-chiffreur et de l'extranet pendant les pics</strong></td>
+<td>heures de disponibilité constatées pendant les heures d'ouverture des mois de pic / heures d'ouverture des mois de pic × 100</td>
+<td>rapports mensuels de l'ESN infogérante, rapprochés des mesures de la DSI et des appels d'artisans signalant une indisponibilité</td>
+<td>mensuelle ; examinée chaque trimestre par le comité de pilotage de l'ESN et présentée au comité stratégique du SI</td>
+<td>≥ 99,5 % de mars à juin et en septembre et octobre</td>
+<td>processus</td>
+<td>deux journées d'indisponibilité en avril 2028, rapports de l'ESN jamais examinés ; « ce que le SI rapporte » passe d'abord par des commandes possibles quand les artisans en ont besoin</td>
+</tr>
+<tr class="even">
+<td><strong>Taux de satisfaction des artisans à l'égard des outils de commande du groupe</strong></td>
+<td>nombre d'artisans répondants satisfaits ou très satisfaits / nombre d'artisans répondants × 100</td>
+<td>enquête auprès des artisans clients de SOLMÉRAN et de PELTRIER, administrée avec le réseau « Partenaires SOLMÉRAN »</td>
+<td>semestrielle, après chaque pic ; présentée au comité stratégique et, une fois par an, au conseil de surveillance</td>
+<td>≥ 80 % à fin 2030 ; la première enquête, en juillet 2029, fixe le point de départ</td>
+<td>client</td>
+<td>artisans jamais consultés, changements découverts le jour de la mise en service ; ils sont au cœur du deuxième objectif de « SOLMÉRAN 2031 »</td>
+</tr>
+</tbody>
+</table>
+<p><em>Deux critères de durabilité appliqués aux décisions</em> (0,5 pt)</p>
+<p>Chaque dossier soumis au comité des demandes et au comité stratégique comporte une rubrique « durabilité » ; les deux critères pèsent dans le classement des projets et dans le choix entre options :</p>
+<ol type="1">
+<li><strong>La durée d'usage des équipements</strong> : tout achat ou renouvellement d'équipement (postes de travail, serveurs, terminaux des usines) est décidé selon l'état et le besoin, avec réemploi ou reconditionnement privilégiés, et non par un remplacement systématique ; appliqué au cas : fin du remplacement des postes tous les quatre ans « qu'ils fonctionnent ou non ».</li>
+<li><strong>La sobriété des services et des données</strong> : toute nouvelle application, tout hébergement ou tout renouvellement de contrat précise la durée de conservation des données, le dimensionnement nécessaire et la consommation d'énergie de l'option retenue, comparée aux autres ; appliqué au cas : l'hébergement de l'application des volets, renouvelé sans examen de ces points, sera réexaminé à son échéance ; le configurateur unique (annexe 1.5) est choisi aussi selon ce critère.</li>
+</ol>
+<p>L'application de ces critères est rapportée chaque année au conseil de surveillance (« ce qu'il coûte à la planète »), avec les indicateurs de performance : la durabilité est intégrée à la gouvernance, non isolée.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres instances pertinentes (comité d'architecture, comité commun avec le réseau « Partenaires SOLMÉRAN », comité de pilotage de chaque grand projet) si les parties prenantes clés y ont un rôle et une fréquence.</li>
+<li>Autres indicateurs complets et reliés à l'annexe 1.3 : part des demandes des deux sociétés décidées en comité, part des contrats informatiques de PELTRIER passés par la gouvernance du groupe, taux de respect des niveaux de service de l'ESN ; un indicateur environnemental (durée moyenne d'usage des postes retirés) est accepté comme l'un des deux s'il est complet et si les deux critères de durabilité sont aussi présents.</li>
+<li>Autres critères de durabilité appliqués aux décisions (effet sur l'empreinte du projet sur son cycle de vie, hébergement choisi selon son efficacité énergétique), s'ils sont précis et applicables.</li>
+<li>Comité stratégique semestriel plutôt que trimestriel.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gouvernance confondue avec la gestion courante de la DSI</em> (planning des équipes, support) ; juste : la direction évalue, oriente et surveille, la DSI exécute (F02 § 8 ; <code>JUR-G06</code>).</li>
+<li><em>Norme, référentiel et solution confondus</em> : « certifier le groupe COBIT », « installer ISO/IEC 38500 » ; juste : COBIT 2019 est un référentiel de l'ISACA, ISO/IEC 38500 une norme de lignes directrices non certifiable (ET-01 ; <code>JUR-S06</code>).</li>
+<li><em>Indicateurs génériques ou incomplets</em> (« satisfaction des utilisateurs » sans formule ni cible) ; <em>critères de durabilité en liste isolée</em>, sans effet sur les décisions (ET-18 ; <code>JUR-A02</code>).</li>
+<li><em>Gouvernance limitée à SOLMÉRAN</em>, PELTRIER ou les artisans oubliés ; <em>droit des sociétés</em> (pouvoirs du directoire et du conseil de surveillance) : non demandé.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>COBIT 2019 (ISACA)</td>
+<td>gouvernance distincte du management, en principe</td>
+<td><code>cobit_2019</code> ; F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="even">
+<td>ISO/IEC 38500:2024</td>
+<td>évaluer, diriger, surveiller ; principes de gouvernance</td>
+<td><code>iso_38500_2024</code> ; F02 § 4</td>
+<td>en vigueur [S]</td>
+</tr>
+<tr class="odd">
+<td>Comitologie du SI ; indicateurs à cinq champs</td>
+<td>instances, composition, fréquence ; formule, source, fréquence, cible, axe</td>
+<td>F02 § 6 ; F09</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--lurbanisation-et-la-convergence-des-deux-systèmes-dinformation-25-points">1.3 – L'urbanisation et la convergence des deux systèmes d'information (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des SI : <code>1.3.c</code> « Urbanisation des SI, interopérabilité et cohérence inter-organisationnelle ». Limite : « Ne pas réduire l'urbanisation à une vision strictement technique : elle s'inscrit dans une stratégie globale. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (inventaire et constats), 1.1 (SI des deux sociétés, réseau d'artisans), 1.5 (configurateur unique), 1.6 (bascule de PELTRIER) et 1.8 (urbanisation).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Urbanisation définie (zones, quartiers, îlots faiblement couplés, échanges maîtrisés, donnée de référence à un seul propriétaire ; démarche stratégique et non technique)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Cartographie urbanisée en zones et quartiers, où sont placées les applications des deux sociétés, avec les doublons et les ruptures relevés (ressaisies, absence de zone d'échange)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Îlots détaillés pour deux quartiers, cohérents avec les besoins du cas</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Trajectoire de convergence en deux étapes, ordonnée et datée, cohérente avec les annexes 1.5 et 1.6</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Rôle d'une gestion de la relation client partagée avec le réseau d'artisans (vision unique de l'artisan, projets des particuliers suivis, accès des artisans, règles communes avec des entreprises indépendantes)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>L'urbanisation</em> (0,5 pt)</p>
+<p>L'<strong>urbanisation</strong> est la démarche qui organise le système d'information, par analogie avec l'urbanisme d'une ville, en <strong>zones</strong> (grands domaines), <strong>quartiers</strong> (sous-domaines) et <strong>îlots</strong> (ensembles cohérents de fonctions, plus petite unité qu'on peut remplacer), faiblement couplés et reliés par des échanges maîtrisés, pour qu'il évolue avec la stratégie sans tout reconstruire (annexe 1.8 ; F03 § 1). Ses règles : une fonction n'est implantée qu'une fois ; une donnée de référence a un seul propriétaire ; les échanges passent par une zone d'échange plutôt que par des ressaisies ou des liens au cas par cas. C'est une démarche stratégique : elle sert ici l'intégration de PELTRIER, le réseau d'artisans et la baisse des erreurs de commande (« SOLMÉRAN 2031 »).</p>
+<p><em>La cartographie urbanisée du système d'information actuel du groupe</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Zone</th>
+<th>Quartier</th>
+<th>Applications actuelles (annexe 1.4)</th>
+<th>Constat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Relation avec les clients et les artisans</strong></td>
+<td>Particuliers</td>
+<td>site et configurateur des particuliers (SOLMÉRAN) ; application des volets connectés (PELTRIER)</td>
+<td>deux portes d'entrée vers le particulier, sans lien entre elles ni avec les artisans</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Artisans</td>
+<td>configurateur-chiffreur (SOLMÉRAN) ; extranet de commande (PELTRIER) ; outil de gestion de la relation client (SOLMÉRAN, sans accès des artisans)</td>
+<td>deux portails, deux identifiants ; aucun suivi en ligne des commandes ni du service après-vente</td>
+</tr>
+<tr class="odd">
+<td><strong>Opérations</strong></td>
+<td>Commandes et facturation</td>
+<td>progiciel de SOLMÉRAN ; progiciel de PELTRIER</td>
+<td>fonction implantée deux fois ; commandes mixtes ressaisies à la main</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Production</td>
+<td>logiciel de pilotage des ateliers (trois usines) ; planification dans le progiciel de PELTRIER</td>
+<td>fonction implantée deux fois</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Service après-vente</td>
+<td>outil de service après-vente (PELTRIER) ; courriels à Ardoncelle pour les produits de SOLMÉRAN</td>
+<td>aucune vue commune des demandes ; aucun lien avec l'application des volets</td>
+</tr>
+<tr class="even">
+<td><strong>Support</strong></td>
+<td>Achats et stocks ; comptabilité ; paie</td>
+<td>progiciel de SOLMÉRAN ; progiciel de PELTRIER</td>
+<td>fonctions en double</td>
+</tr>
+<tr class="odd">
+<td><strong>Référentiels</strong></td>
+<td>Tiers (artisans) ; articles et règles de configuration</td>
+<td>fichiers d'artisans des deux progiciels (900 artisans communs, codés différemment) ; fichiers d'articles des deux sociétés</td>
+<td>deux propriétaires pour la même donnée de référence</td>
+</tr>
+<tr class="even">
+<td><strong>Pilotage</strong></td>
+<td>Indicateurs</td>
+<td>nombreux tableurs</td>
+<td>hors du périmètre de l'inventaire</td>
+</tr>
+<tr class="odd">
+<td><strong>Échanges</strong></td>
+<td>—</td>
+<td>aucune : impression, ressaisie, courriels</td>
+<td>c'est la principale rupture du système d'information</td>
+</tr>
+</tbody>
+</table>
+<p><em>Les îlots de deux quartiers (cible)</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Quartier cible</th>
+<th>Îlots</th>
+<th>Ce que chaque îlot apporte</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Commandes des artisans</strong></td>
+<td>configuration et chiffrage (fenêtres et volets ensemble) ; devis ; prise de commande unique ; suivi de commande visible par l'artisan ; livraison coordonnée des menuiseries et des volets</td>
+<td>une seule saisie d'un projet complet, plus de ressaisie, plus de volet aux dimensions ou au coloris erronés ; l'artisan suit en ligne ce qu'il appelle aujourd'hui pour savoir</td>
+</tr>
+<tr class="even">
+<td><strong>Service après-vente</strong></td>
+<td>réception des demandes pour tous les produits du groupe ; diagnostic, y compris à distance (avec la base de connaissances issue de la question 1.6) ; pièces, garanties et interventions ; suivi de la demande visible par l'artisan ; réception des alertes de panne des volets connectés</td>
+<td>une vue commune des demandes de l'artisan ; l'alerte du volet déclenche une demande et prévient l'artisan</td>
+</tr>
+</tbody>
+</table>
+<p>D'autres quartiers sont acceptés pour les îlots (référentiel des artisans : identification unique, conditions commerciales et adhésion au réseau, contacts et accès ; relation avec les particuliers).</p>
+<p><em>Une trajectoire de convergence en deux étapes</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Période</th>
+<th>Contenu</th>
+<th>Raison de l'ordre</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Mettre en commun les référentiels et les échanges</strong></td>
+<td>2029, avant la bascule</td>
+<td>référentiel unique des artisans du groupe (un seul code et un seul propriétaire, en rapprochant les 900 artisans communs, travail préparé par la reprise des données de l'annexe 1.6) ; identifiant unique et portail d'accès commun aux deux sociétés, avec le suivi des commandes et des demandes de service après-vente ; zone d'échange qui transmet automatiquement au progiciel de PELTRIER les volets des commandes mixtes, à la place de la ressaisie (solution transitoire, à limiter au strict nécessaire, puisque ce progiciel est retiré en février 2030)</td>
+<td>effets rapides pour les artisans et les erreurs de commande, sans attendre la bascule ; sans référentiel commun, aucune convergence ultérieure n'est fiable</td>
+</tr>
+<tr class="even">
+<td><strong>2. Ne garder qu'une application par fonction</strong></td>
+<td>2030</td>
+<td>bascule de PELTRIER sur le progiciel du groupe (février 2030, question 1.5) et déploiement du pilotage des ateliers à son usine ; configurateur unique des fenêtres et des volets à la place du configurateur-chiffreur et de l'extranet (annexe 1.5) ; outil de service après-vente commun relié à l'application des volets ; gestion de la relation client du groupe ouverte aux artisans ; retrait du progiciel et de l'extranet de PELTRIER</td>
+<td>elle dépend de la bascule et du configurateur unique ; les îlots communs remplacent les doublons</td>
+</tr>
+</tbody>
+</table>
+<p><em>Le rôle d'une gestion de la relation client partagée avec le réseau d'artisans</em> (0,5 pt)</p>
+<p>La <strong>gestion de la relation client partagée</strong> donne au groupe et à chaque artisan une <strong>vision unique</strong> de la relation : pour le groupe, chaque artisan des deux sociétés avec ses commandes, ses demandes de service après-vente, son adhésion au réseau et les projets de particuliers qui lui ont été confiés ; pour l'artisan, un accès en ligne à ses projets, à ses commandes et à ses demandes. Elle sert le deuxième objectif de « SOLMÉRAN 2031 » : les projets transmis par le configurateur des particuliers ne sont plus un courriel sans suite, mais une demande attribuée à un artisan du réseau, suivie (rappel du particulier, devis, commande), ce que les plateformes font aujourd'hui à leur profit. C'est une question de <strong>cohérence inter-organisationnelle</strong> : les artisans sont des entreprises indépendantes ; il faut des règles communes (qui saisit et met à jour quoi, délai de rappel d'un particulier, accès limité à ses propres données), une adhésion des artisans (panel de la question 1.2) et la protection des données personnelles des particuliers transmises aux artisans (RGPD, en principe).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre découpage en zones (par exemple une zone « production » séparée des opérations commerciales) ou cartographie dessinée en blocs, si elle est lisible, légendée et place toutes les applications de l'inventaire.</li>
+<li>Étape 1 sans zone d'échange vers le progiciel de PELTRIER (ressaisie maintenue, mais contrôlée, jusqu'à la bascule de février 2030), si le choix est justifié par la courte durée de vie de ce progiciel.</li>
+<li>Trajectoire où le configurateur unique précède la bascule, si l'interdépendance est discutée (les règles des volets de PELTRIER restent à fixer après la bascule, annexe 1.5).</li>
+<li>Gestion de la relation client présentée comme un îlot ou un quartier de la cible, si son rôle auprès des artisans est expliqué.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Urbanisation réduite à une vision technique</em> (serveurs, réseau, hébergement) ; juste : découpage fonctionnel au service des processus et de la stratégie (ET-20 ; <code>JUR-G07</code>).</li>
+<li><em>Interopérabilité seulement technique</em> ; juste : un référentiel des artisans commun (sémantique) et des règles partagées avec les artisans (organisationnel) (ET-36).</li>
+<li><em>Convergence réduite au choix d'un progiciel</em>, sans référentiel commun ni trajectoire ; <em>décision sur la gestion de la relation client sans accompagnement des artisans</em> (<code>JUR-G09</code>).</li>
+<li><em>Modèle de données ou format d'échange détaillé</em> : non demandé ; <em>cartographie illisible ou sans légende</em> (<code>JUR-T10</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Urbanisation du système d'information</td>
+<td>zones, quartiers, îlots ; règles d'urbanisme ; démarche</td>
+<td>F03 § 1 et § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Interopérabilité et cohérence inter-organisationnelle</td>
+<td>référentiels partagés, convergence après un regroupement</td>
+<td>F03 § 3 ; ET-36</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données des particuliers transmises aux artisans protégées, en principe</td>
+<td><code>rgpd</code> ; F15</td>
+<td>en vigueur depuis le 25/05/2018 [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--le-contrat-du-configurateur-unique-15-point">1.4 – Le contrat du configurateur unique (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.b</code> « Typologie des contrats de prestation informatique (régie, forfait, infogérance, etc.) : méthodes d'intégration dans la stratégie SI et la gouvernance contractuelle ». Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (besoin, équipe, trois formules), 1.4 (configurateur-chiffreur développé par la DSI, extranet de PELTRIER) et 1.8 (contrats de prestation informatique).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Types de contrats présentés et rattachés aux formules : régie (formule 1), forfait puis tierce maintenance applicative (formule 2), logiciel en ligne loué (formule 3), avec ce que chacun engage et qui porte le risque</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>b-1</td>
+<td>Formule recommandée pour la construction, justifiée par deux critères tirés du cas</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>b-2</td>
+<td>Formule recommandée pour la vie du configurateur après sa mise en service, justifiée par deux critères tirés du cas</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les types de contrats en jeu</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Formule</th>
+<th>Type de contrat</th>
+<th>Ce que le prestataire engage</th>
+<th>Qui porte le risque</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 – développeurs de l'ESN payés au temps passé, dirigés par la DSI</td>
+<td><strong>régie</strong> (assistance technique)</td>
+<td>des compétences et du temps, sans engagement sur le résultat</td>
+<td>le groupe : délai et résultat dépendent de son pilotage</td>
+</tr>
+<tr class="even">
+<td>2 – construction à prix ferme et date fixée, puis maintenance par un prestataire</td>
+<td><strong>forfait</strong> pour la construction, puis <strong>tierce maintenance applicative</strong> (maintenance corrective des anomalies et évolutive des fonctions)</td>
+<td>un livrable conforme au cahier des charges, à prix et délai fixés ; puis des délais de correction et un volume d'évolutions</td>
+<td>le prestataire pour la construction, à condition que le besoin soit stable ; tout changement donne lieu à un avenant</td>
+</tr>
+<tr class="odd">
+<td>3 – logiciel de CONFILANE hébergé et mis à jour par l'éditeur, paramétré par la DSI</td>
+<td><strong>logiciel en ligne loué</strong> (SaaS), complété de développements spécifiques demandés à l'éditeur</td>
+<td>un service standard, ses mises à jour et des niveaux de service souvent peu négociables</td>
+<td>partagé ; le groupe reste responsable de ses règles et de ses données, et dépend de l'éditeur (réversibilité)</td>
+</tr>
+</tbody>
+</table>
+<p><em>La construction : une régie pilotée par la DSI (formule 1)</em> (0,5 pt)</p>
+<p>La construction en <strong>régie</strong>, avec les six développeurs de la DSI et des développeurs de l'ESN, dirigés par la DSI selon une démarche itérative, est la plus adaptée, pour deux critères tirés du cas :</p>
+<ol type="1">
+<li><strong>Des besoins qui bougent</strong> : les règles de configuration et de prix changent chaque saison et personne ne sait encore quelles règles de PELTRIER seront conservées après la bascule ; un forfait exige un cahier des charges stable, sinon il multiplie les avenants et les retards.</li>
+<li><strong>La maîtrise d'un outil stratégique et des savoirs internes</strong> : le configurateur est l'outil avec lequel les artisans font leurs devis, au cœur de la réponse aux plateformes (question 1.1) ; les développeurs de la DSI connaissent les règles de SOLMÉRAN et ont déjà développé le configurateur-chiffreur ; la régie garde le groupe propriétaire de l'outil et de ses règles, alors que le logiciel de CONFILANE ferait dépendre de l'éditeur les règles qu'il ne sait pas traiter.</li>
+</ol>
+<p>Condition : la régie fait porter le risque au groupe ; elle exige un pilotage fort (responsable produit venu du commercial, panel d'artisans, comité de pilotage) et un renfort de l'ESN, puisque quatre des six développeurs restent occupés par le configurateur actuel jusqu'à son remplacement.</p>
+<p><em>La vie du configurateur : l'équipe interne pour les évolutions, une tierce maintenance applicative pour la correction et la disponibilité</em> (0,5 pt)</p>
+<p>Après la mise en service, les évolutions de chaque saison (nouveaux modèles, coloris, compatibilités, tarifs) sont confiées à l'<strong>équipe interne</strong>, libérée par le retrait du configurateur-chiffreur et de l'extranet ; la maintenance corrective est confiée à une <strong>tierce maintenance applicative</strong> assortie de niveaux de service (délais de correction selon la gravité), renforcés pendant les pics, et articulée avec le contrat d'infogérance qui porte la disponibilité. Deux critères tirés du cas :</p>
+<ol type="1">
+<li><strong>La fréquence des évolutions</strong> : des règles nouvelles chaque saison relèvent d'une maintenance évolutive continue, mieux tenue par ceux qui connaissent les règles qu'au fil d'avenants.</li>
+<li><strong>L'exigence de disponibilité pendant les pics</strong> : l'essentiel des commandes arrive au printemps et à l'automne, et le configurateur-chiffreur a été indisponible deux journées en avril 2028 ; une maintenance avec des engagements mesurés, suivis par le comité de pilotage de la question 1.2, réduit ce risque.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Logiciel de CONFILANE (formule 3) recommandé, pour la construction et pour la vie, s'il est justifié par deux critères du cas (disponibilité et mises à jour assurées par l'éditeur, paramétrage des règles de saison par les métiers sans développement, équipe interne occupée) et si ses limites sont discutées (règles non traitées confiées à l'éditeur, dépendance, réversibilité des règles et des données).</li>
+<li>Forfait pour un socle stable (moteur de configuration, devis) et régie pour les règles, si la distinction est justifiée.</li>
+<li>Pour la vie du configurateur, tierce maintenance applicative confiée à un prestataire pour la correction et les évolutions (seconde partie de la formule 2), ou régie prolongée avec l'ESN (formule 1), si le choix est justifié par deux critères du cas (évolutions de chaque saison, disponibilité pendant les pics) et si la maîtrise des règles de configuration par le groupe est discutée.</li>
+<li>Vie du configurateur entièrement confiée à l'équipe interne, si la disponibilité pendant les pics est garantie par un autre moyen (astreinte, contrat d'infogérance).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Régie, forfait et infogérance confondus</em> ; « la régie transfère le risque à l'ESN » : faux, la régie engage des moyens et laisse le risque au client (ET-31).</li>
+<li><em>Logiciel en ligne présenté comme dégageant le groupe de toute responsabilité</em> sur ses données et ses règles (ET-30).</li>
+<li><em>Recommandation sans critère tiré du cas</em>, ou critères génériques (« moins cher », « plus moderne ») (<code>JUR-T01</code>).</li>
+<li><em>Analyse juridique des contrats, procédure de choix d'un prestataire ou chiffrage du projet</em> : non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Typologie des contrats de prestation informatique</td>
+<td>régie, forfait, infogérance, tierce maintenance applicative, logiciel en ligne</td>
+<td>F04 § 1 ; ET-31</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Niveaux de service, dépendance et réversibilité</td>
+<td>engagements mesurés, dépendance à l'éditeur, restitution des données</td>
+<td>F04 § 3, § 4 et § 6 ; F03 § 5.3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--le-planning-de-la-bascule-de-peltrier-15-point">1.5 – Le planning de la bascule de PELTRIER (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de SI : <code>1.5.d</code> « Planification des ressources, délais, coûts et qualité ». Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (tâches, durées, antériorités, ressources, conventions), 1.1 (pics d'activité, exercice civil) et 1.8 (diagramme de Gantt).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Diagramme de Gantt lisible : huit tâches placées en semaines entières, antériorités respectées, équipe progiciel conduisant une seule tâche à la fois (B et D l'une après l'autre), C en parallèle</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deux jalons placés et justifiés (par exemple fin des tests et décision de bascule le 16 novembre 2029 ; bascule le 4 février 2030 ; fin de l'analyse des différences le 27 juillet 2029)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Date de bascule : au plus tôt le lundi 3 décembre 2029, interdite (clôture annuelle) ; bascule le lundi 4 février 2030, formation du 21 janvier au 1er février 2030, accompagnement achevé le vendredi 1er mars 2030, à l'entrée du pic de printemps</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Le diagramme de Gantt</em> (0,5 pt)</p>
+<p>Le projet commence le lundi 2 juillet 2029 (le 1er juillet 2029 est un dimanche). L'équipe progiciel conduit les tâches A, B, D, E, G et H, une seule à la fois : B et D, qui n'attendent toutes deux que A, se succèdent ; la reprise des données C, conduite par les utilisateurs clés de PELTRIER et l'analyste de données, se déroule en parallèle de B.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Tâche</th>
+<th>Ressource</th>
+<th>Semaines</th>
+<th>Du lundi …</th>
+<th>… au vendredi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A – Analyse des différences de fonctionnement</td>
+<td>équipe progiciel, utilisateurs clés</td>
+<td>1 à 4</td>
+<td>2 juillet 2029</td>
+<td>27 juillet 2029</td>
+</tr>
+<tr class="even">
+<td>B – Paramétrage</td>
+<td>équipe progiciel</td>
+<td>5 à 12</td>
+<td>30 juillet 2029</td>
+<td>21 septembre 2029</td>
+</tr>
+<tr class="odd">
+<td>C – Reprise des données des articles et des artisans</td>
+<td>utilisateurs clés, analyste de données</td>
+<td>5 à 10</td>
+<td>30 juillet 2029</td>
+<td>7 septembre 2029</td>
+</tr>
+<tr class="even">
+<td>D – Interfaces avec le pilotage des ateliers</td>
+<td>équipe progiciel</td>
+<td>13 à 16</td>
+<td>24 septembre 2029</td>
+<td>19 octobre 2029</td>
+</tr>
+<tr class="odd">
+<td>E – Tests</td>
+<td>équipe progiciel, utilisateurs clés</td>
+<td>17 à 20</td>
+<td>22 octobre 2029</td>
+<td>16 novembre 2029</td>
+</tr>
+<tr class="even">
+<td>F – Formation</td>
+<td>utilisateurs clés</td>
+<td>30 et 31</td>
+<td>21 janvier 2030</td>
+<td>1er février 2030</td>
+</tr>
+<tr class="odd">
+<td>G – Bascule</td>
+<td>équipe progiciel, utilisateurs clés, ESN</td>
+<td>32</td>
+<td>4 février 2030</td>
+<td>8 février 2030</td>
+</tr>
+<tr class="even">
+<td>H – Accompagnement après la bascule</td>
+<td>équipe progiciel</td>
+<td>33 à 35</td>
+<td>11 février 2030</td>
+<td>1er mars 2030</td>
+</tr>
+</tbody>
+</table>
+<pre><code>Semaine   1         10        20        30   35
+Mois      JJJJJAAAASSSSOOOOONNNNDDDDDJJJJFFFF
+A         ████·······························
+B         ····████████·······················
+C         ····██████·························
+D         ············████···················
+E         ················████···············
+F         ·····························██····
+G         ·······························█···
+H         ································███
+Jalons    J1 fin des tests le 16/11/2029 (fin de la semaine 20) ; J2 bascule le 04/02/2030 (semaine 32)</code></pre>
+<p>L'ordre D puis B (D en semaines 5 à 8, B en semaines 9 à 16) est également juste : les tests commencent de même le 22 octobre 2029.</p>
+<p><em>Deux jalons</em> (0,5 pt)</p>
+<ul>
+<li><strong>J1 – Fin des tests et décision de bascule</strong> (vendredi 16 novembre 2029) : le comité de pilotage vérifie que les tests sont concluants et que la reprise des données est fiable avant d'engager la suite.</li>
+<li><strong>J2 – Bascule</strong> (lundi 4 février 2030) : PELTRIER travaille sur le progiciel du groupe ; son ancien progiciel n'est plus alimenté. Autres jalons acceptés : fin de l'analyse des différences (27 juillet 2029), fin de l'accompagnement (1er mars 2030).</li>
+</ul>
+<p><em>La date de bascule</em> (0,5 pt)</p>
+<p>Avec une équipe progiciel qui ne conduit qu'une tâche à la fois, A, B, D, E et F occupent 4 + 8 + 4 + 4 + 2 = 22 semaines : la bascule serait au plus tôt en semaine 23, le <strong>lundi 3 décembre 2029</strong>, en pleine clôture annuelle (décembre et janvier), donc interdite. Février 2030 est la première période autorisée, avant le pic de printemps : la bascule a lieu le <strong>lundi 4 février 2030</strong> ; la formation, qui doit la précéder immédiatement, se tient du <strong>21 janvier au 1er février 2030</strong> ; l'accompagnement s'achève le vendredi <strong>1er mars 2030</strong>, à l'entrée du pic de printemps, qui ne limite que la date de bascule. Entre la fin des tests (16 novembre 2029) et la formation, l'équipe progiciel est disponible pour l'autre projet ; une répétition de la reprise des données peut être prévue en janvier.</p>
+<p>Si l'équipe progiciel pouvait conduire B et D en même temps (renfort de l'ESN pour les interfaces, par exemple), 4 + 8 + 4 + 2 = 18 semaines suffiraient : la bascule aurait lieu le lundi 5 novembre 2029, période autorisée, et l'accompagnement serait achevé le 30 novembre 2029. Le partage de l'équipe retarde donc la bascule de trois mois.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Diagramme dessiné par mois ou par quinzaine, s'il reste lisible et si les antériorités et la contrainte de l'équipe sont respectées (<code>JUR-T10</code>).</li>
+<li>Formation placée du 19 au 30 novembre 2029, juste après les tests, si le candidat signale qu'elle ne précède plus immédiatement la bascule et propose un rappel en janvier.</li>
+<li>Recommandation de renforcer l'équipe progiciel pour basculer le 5 novembre 2029, si la date de référence (4 février 2030) est donnée avec les contraintes de l'annexe 1.6.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Contrainte de l'équipe progiciel ignorée</em> (B et D en parallèle) et bascule annoncée le 5 novembre 2029 sans discussion.</li>
+<li><em>Période interdite non vérifiée</em> : bascule le 3 décembre 2029, en pleine clôture ; ou bascule en mars 2030, pendant le pic de printemps.</li>
+<li><em>Formation placée en novembre et laissée à deux mois de la bascule</em>, contraire à la convention de l'annexe 1.6.</li>
+<li><em>Commentaires non demandés, calcul de marges ou chiffrage du projet</em> (<code>JUR-P01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Diagramme de Gantt à partir d'un texte</td>
+<td>tâches, antériorités, ressources, jalons</td>
+<td>F05 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Mise en production</td>
+<td>bascule, reprise des données, formation, accompagnement</td>
+<td>F05 § 6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="16--les-savoirs-des-régleurs-et-du-technicien-expert-15-point">1.6 – Les savoirs des régleurs et du technicien expert (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du SI : <code>1.6.b</code> « Architecture fonctionnelle des systèmes de knowledge management ». Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le lien avec la gestion des compétences (RH) est complémentaire mais distinct. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.7 (témoignages de M. TRÉBOUVAL et de Mme QUÉRANDEL) et 1.8 (gestion des connaissances, modèle SECI).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Savoirs tacites et explicites distingués et illustrés par l'annexe 1.7 (réglage « à l'oreille », questions du diagnostic à distance / carnets, fiches techniques)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois savoirs critiques identifiés, avec leur détenteur et le risque de perte (départs de septembre 2029, mars 2030 et juin 2030)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Une action pour chacun des quatre modes du modèle SECI (socialisation, externalisation, combinaison, internalisation), appliquée aux savoirs critiques</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Savoirs tacites et savoirs explicites</em> (0,5 pt)</p>
+<p>Un <strong>savoir tacite</strong> est incorporé à la personne, appris par l'expérience et difficile à formuler ; un <strong>savoir explicite</strong> est formalisé et transmissible par un document, une procédure ou une base (annexe 1.8 ; F06 § 1). À PELTRIER, les savoirs les plus précieux sont tacites : M. BRISSONEL et M. LEMOUVIER « savent à l'oreille » si un moteur est mal réglé ; M. CHAPTENOIS trouve la panne en « trois ou quatre questions » et un essai au téléphone. Une partie est explicite mais mal tenue : les réglages notés dans des carnets personnels (explicites mais privés), les fiches techniques des produits, dispersées entre le réseau de l'usine, le papier et une messagerie, incomplètes pour les modèles d'avant 2015.</p>
+<p><em>Trois savoirs critiques</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Savoir critique</th>
+<th>Détenteur</th>
+<th>Nature</th>
+<th>Risque</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Le réglage et le contrôle des moteurs sur la ligne de motorisation</strong> (fins de course, défauts repérés à l'oreille, astuces des anciens modèles)</td>
+<td>M. BRISSONEL (retraite en septembre 2029), M. LEMOUVIER (juin 2030)</td>
+<td>tacite, en partie noté dans les carnets</td>
+<td>perte dans six mois pour le premier ; volets mal réglés, retours en service après-vente</td>
+</tr>
+<tr class="even">
+<td><strong>Le diagnostic à distance des pannes avec les artisans</strong> (questions à poser, essais à faire faire, lien entre symptôme et cause)</td>
+<td>M. CHAPTENOIS (mars 2030)</td>
+<td>tacite</td>
+<td>plus de déplacements et de rappels, artisans mal servis</td>
+</tr>
+<tr class="odd">
+<td><strong>La connaissance technique des produits, y compris des anciens modèles</strong> (fiches techniques, références, pannes connues)</td>
+<td>dispersée : fiches sur le réseau, sur papier, dans la messagerie de M. CHAPTENOIS ; carnets</td>
+<td>explicite, mais dispersée et incomplète avant 2015</td>
+<td>temps perdu par les jeunes techniciens, erreurs sur les anciens modèles</td>
+</tr>
+</tbody>
+</table>
+<p><em>Une action par mode du modèle SECI</em> (0,5 pt)</p>
+<p>Selon le <strong>modèle SECI</strong> de Nonaka et Takeuchi (1995), la connaissance se crée et se transmet par quatre conversions entre savoirs tacites et explicites (F06 § 1) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Mode</th>
+<th>Conversion</th>
+<th>Action proposée à PELTRIER</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Socialisation</strong></td>
+<td>tacite → tacite</td>
+<td>binômes formés dès maintenant : chacun des trois jeunes techniciens arrivés en 2028 travaille sur la ligne aux côtés de M. BRISSONEL puis de M. LEMOUVIER, avec du temps réservé dans le planning de la ligne ; un jeune technicien du service après-vente écoute les appels de M. CHAPTENOIS en double écoute</td>
+</tr>
+<tr class="even">
+<td><strong>Externalisation</strong></td>
+<td>tacite → explicite</td>
+<td>entretiens d'explicitation avec les trois partants, menés par le directeur industriel et la responsable du service après-vente : réglages filmés, sons d'un moteur bien et mal réglé enregistrés, questions de M. CHAPTENOIS écrites sous forme d'arbres de diagnostic par symptôme ; contenu des carnets repris dans des fiches de réglage</td>
+</tr>
+<tr class="odd">
+<td><strong>Combinaison</strong></td>
+<td>explicite → explicite</td>
+<td>base de connaissances du service après-vente et de la ligne, par modèle de produit : fiches techniques rassemblées et complétées pour les modèles d'avant 2015, fiches de réglage, arbres de diagnostic, vidéos ; mise à jour confiée à un référent, accessible depuis l'outil de service après-vente</td>
+</tr>
+<tr class="even">
+<td><strong>Internalisation</strong></td>
+<td>explicite → tacite</td>
+<td>apprentissage par la pratique : les jeunes techniciens règlent et diagnostiquent avec les fiches et les arbres sur des cas réels, sous le regard des anciens tant qu'ils sont là, puis en autonomie avec un retour d'expérience mensuel qui enrichit la base</td>
+</tr>
+</tbody>
+</table>
+<p>L'ordre compte : la socialisation et l'externalisation sont urgentes, avant le départ de M. BRISSONEL en septembre 2029 ; la combinaison et l'internalisation prolongent le dispositif après les départs. La base de connaissances n'en est qu'un outil : sans temps dédié, référent et usage quotidien, elle resterait vide.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres savoirs critiques pertinents (savoirs des anciens modèles traités à part, relation avec les artisans au téléphone), s'ils sont tirés de l'annexe 1.7.</li>
+<li>Autres actions par mode, si elles respectent le sens de la conversion (compagnonnage, retours d'expérience, communauté de pratique, formation par simulation).</li>
+<li>Action de combinaison reliée au portail des artisans (premiers diagnostics guidés), si le contrôle par le service après-vente est prévu.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à un outil documentaire</em> (« numériser les carnets ») ; juste : dispositif qui combine personnes, pratiques et outils (ET-21).</li>
+<li><em>Modes du modèle SECI inversés</em> (l'externalisation présentée comme le passage de l'explicite au tacite) ou attribués à un autre auteur.</li>
+<li><em>Gestion des compétences traitée</em> (recrutement, plan de formation, entretiens) : non demandée ; limite du programme.</li>
+<li><em>Savoirs cités sans lien avec les témoignages</em> (<code>JUR-T01</code> ; <code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle SECI (Nonaka et Takeuchi, 1995)</td>
+<td>savoirs tacites et explicites ; socialisation, externalisation, combinaison, internalisation</td>
+<td><code>nonaka_takeuchi_seci</code> ; F06 § 1</td>
+<td>modèle théorique, publié [S] ; traduction de 1997 [V]</td>
+</tr>
+<tr class="even">
+<td>Dispositif de gestion des connaissances</td>
+<td>outils, rôles, appropriation</td>
+<td>F06 § 2 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

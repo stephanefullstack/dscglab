@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCG UE 5 : Organiser, analyser et valoriser les données et répartir les coûts du SI, Groupe SOLMÉRAN</title>
+<meta name="description" content="Sujet d'entraînement DSCG UE 5, session 2027, avec corrigé et barème. Organiser, analyser et valoriser les données et répartir les coûts du SI : Groupe SOLMÉRAN : organisation et interopérabilité des données de configuration des produits, outil décisionnel sans démarche et tableau de bord du…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex125/sujet.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, analyser et valoriser les données et répartir les coûts du SI</h1><p class="cas">Groupe SOLMÉRAN : organisation et interopérabilité des données de configuration des produits, outil décisionnel sans démarche et tableau de bord du réseau d'artisans conçu sur papier, conservation et valorisation des données des particuliers et des volets connectés, centres de coûts et refacturation du SI</p><p><strong>DOSSIER 2 – ORGANISER, ANALYSER ET VALORISER LES DONNÉES ET RÉPARTIR LES COÛTS DU SI (13 points)</strong></p>
+<p>Durée conseillée : 58 min (13 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 42, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en mars 2029. SOLMÉRAN est une société anonyme familiale non cotée, à directoire et conseil de surveillance, fondée en 1974, dont le siège est à Ardoncelle, une ville moyenne de l'ouest de la France. Elle fabrique sur mesure des fenêtres, des portes d'entrée et des baies coulissantes en PVC, en aluminium et en bois dans trois usines, et les vend à 92 % par un réseau de 1 600 artisans poseurs indépendants, dont 240 adhèrent au réseau « Partenaires SOLMÉRAN », et à 8 % par des négoces de matériaux ; elle ne vend pas directement aux particuliers, mais son site leur propose un configurateur qui transmet leurs projets aux artisans. En janvier 2027, elle a racheté PELTRIER Fermetures, fabricant de volets roulants motorisés et de portes de garage, devenu sa filiale à 100 % ; depuis 2025, une partie des volets de PELTRIER peut être pilotée par une application. En 2028, le groupe a fabriqué 380 000 menuiseries et 90 000 volets et portes de garage, et réalisé un chiffre d'affaires de 260 M€, dont 55 M€ pour PELTRIER. Il emploie 1 350 salariés, dont 1 000 dans ses quatre usines. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « SOLMÉRAN 2031 », adopté par le conseil de surveillance en 2028, fixe quatre objectifs : réussir l'intégration de PELTRIER ; renforcer le réseau d'artisans face aux plateformes de mise en relation avec les particuliers ; réduire les délais et les erreurs de commande ; réduire l'empreinte environnementale du groupe, y compris celle de son numérique. Le système d'information de SOLMÉRAN comprend un progiciel de gestion intégré pour la production, les achats, la comptabilité et la paie, un configurateur-chiffreur en ligne utilisé par les artisans pour établir leurs devis et passer leurs commandes, un outil de gestion de la relation client, le site et son configurateur pour les particuliers, un logiciel de pilotage des ateliers et de nombreux tableurs ; PELTRIER conserve son propre progiciel, son extranet de commande, son outil de service après-vente et l'application des volets connectés, hébergée chez un fournisseur d'informatique en nuage. Une entreprise de services du numérique assure l'infogérance des serveurs et du réseau du groupe. La direction des systèmes d'information du groupe compte 28 personnes ; les dépenses du système d'information se sont élevées à environ 5,2 M€ en 2028.</p>
+<p>Vous êtes le (la) responsable de la transformation numérique du groupe, recruté(e) en septembre 2028 et rattaché(e) à la présidente du directoire, Mme Hélène DUVERGNAC ; vous travaillez avec le directeur des systèmes d'information du groupe, M. Loïc VANDRESSE. La présidente du directoire vous confie trois travaux : orienter, gouverner et faire converger le système d'information du groupe (dossier 1) ; organiser, analyser et valoriser les données et répartir les coûts du SI (dossier 2) ; auditer, sécuriser et rendre responsable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-du-groupe-solméran-et-chiffres-clés">ANNEXE 1.1 – Présentation du groupe SOLMÉRAN et chiffres clés</h3>
+<p>SOLMÉRAN est une société anonyme familiale non cotée, à directoire et conseil de surveillance, fondée en 1974. Son siège et son usine principale sont à Ardoncelle, ville moyenne de l'ouest de la France. Son capital est détenu à 85 % par la famille fondatrice et à 15 % par des cadres dirigeants. La présidente du directoire est Mme Hélène DUVERGNAC, petite-fille du fondateur ; le directeur des systèmes d'information du groupe est M. Loïc VANDRESSE. Depuis janvier 2027, SOLMÉRAN détient 100 % de PELTRIER Fermetures, société par actions simplifiée. L'exercice correspond à l'année civile : l'exercice 2028 est le dernier exercice clos. L'activité connaît deux pics, au printemps et à l'automne.</p>
+<p><strong>Les produits, les usines et les volumes de 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Société</th>
+<th>Produits</th>
+<th>Usines</th>
+<th>Volumes 2028</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SOLMÉRAN</td>
+<td>fenêtres, portes d'entrée et baies coulissantes sur mesure, en PVC, en aluminium et en bois</td>
+<td>trois usines, dont l'usine principale d'Ardoncelle</td>
+<td>380 000 menuiseries</td>
+</tr>
+<tr class="even">
+<td>PELTRIER Fermetures</td>
+<td>volets roulants motorisés et portes de garage ; depuis 2025, une partie des volets peut être pilotée par une application</td>
+<td>une usine</td>
+<td>90 000 volets et portes de garage</td>
+</tr>
+<tr class="odd">
+<td>Groupe</td>
+<td></td>
+<td>quatre usines</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les canaux de vente</strong></p>
+<ul>
+<li>SOLMÉRAN vend 92 % de ses produits par un réseau de 1 600 artisans poseurs indépendants, dont 240 adhèrent au réseau « Partenaires SOLMÉRAN », et 8 % par des négoces de matériaux.</li>
+<li>Le groupe ne vend pas directement aux particuliers ; le site de SOLMÉRAN leur propose un configurateur qui transmet leurs projets aux artisans.</li>
+</ul>
+<p><strong>Les chiffres clés de 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>SOLMÉRAN</th>
+<th>PELTRIER Fermetures</th>
+<th>Groupe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chiffre d'affaires</td>
+<td>205 M€</td>
+<td>55 M€</td>
+<td>260 M€</td>
+</tr>
+<tr class="even">
+<td>Salariés</td>
+<td></td>
+<td></td>
+<td>1 350, dont 1 000 dans les quatre usines</td>
+</tr>
+<tr class="odd">
+<td>Direction des systèmes d'information</td>
+<td></td>
+<td></td>
+<td>28 personnes</td>
+</tr>
+<tr class="even">
+<td>Dépenses du système d'information</td>
+<td></td>
+<td></td>
+<td>environ 5,2 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>SOLMÉRAN : un progiciel de gestion intégré pour la production, les achats, la comptabilité et la paie ; un configurateur-chiffreur en ligne, avec lequel les artisans établissent leurs devis et passent leurs commandes ; un outil de gestion de la relation client ; le site et son configurateur pour les particuliers ; un logiciel de pilotage des ateliers ; de nombreux tableurs.</li>
+<li>PELTRIER Fermetures : son propre progiciel ; son extranet de commande ; son outil de service après-vente ; l'application des volets connectés, hébergée chez un fournisseur d'informatique en nuage.</li>
+<li>Une entreprise de services du numérique (ESN) assure l'infogérance des serveurs et du réseau du groupe.</li>
+</ul>
+<p><strong>Le plan « SOLMÉRAN 2031 » (adopté par le conseil de surveillance en 2028)</strong></p>
+<ol type="1">
+<li>Réussir l'intégration de PELTRIER.</li>
+<li>Renforcer le réseau d'artisans face aux plateformes de mise en relation avec les particuliers.</li>
+<li>Réduire les délais et les erreurs de commande.</li>
+<li>Réduire l'empreinte environnementale du groupe, y compris celle de son numérique.</li>
+</ol>
+<h3 id="annexe-21--une-fenêtre-trois-descriptions-note-de-mme-solène-marqueval-responsable-de-ladministration-des-ventes-de-solméran-et-exemple-dune-commande-mars-2029">ANNEXE 2.1 – Une fenêtre, trois descriptions (note de Mme Solène MARQUEVAL, responsable de l'administration des ventes de SOLMÉRAN, et exemple d'une commande, mars 2029)</h3>
+<p><strong>A. Une même commande décrite quatre fois (commande d'un artisan de février 2029)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Application</th>
+<th>La fenêtre</th>
+<th>Le volet commandé avec elle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Configurateur-chiffreur (saisie de l'artisan)</td>
+<td>« Fenêtre PVC 2 vantaux oscillo-battant 1200 x 1350, vitrage renforcé » ; dans les zones de texte libre : « extérieur gris foncé mat », « poignée à clé »</td>
+<td>choisi dans la liste des volets de PELTRIER proposée depuis 2027 : « volet roulant motorisé radio » ; coloris dans une zone de texte libre : « même coloris que la fenêtre »</td>
+</tr>
+<tr class="even">
+<td>Progiciel de gestion intégré de SOLMÉRAN</td>
+<td>code article de douze caractères « FPV2OB120135 » ; options codées sur trois caractères (« G07 » pour le coloris, « PCL » pour la poignée), choisies par le service clients d'après le texte libre de l'artisan</td>
+<td>absent</td>
+</tr>
+<tr class="odd">
+<td>Logiciel de pilotage des ateliers</td>
+<td>ordre de fabrication « FEN-PVC-2V », largeur 120 cm, hauteur 135 cm ; options recopiées du progiciel</td>
+<td>absent</td>
+</tr>
+<tr class="even">
+<td>Progiciel de PELTRIER</td>
+<td>absent</td>
+<td>code « VRM-RAD-1250 », largeur du coffre 1 250 mm, coloris « anthracite 2 »</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. La note de Mme MARQUEVAL</strong></p>
+<ul>
+<li><strong>Les options</strong> : les coloris, les poignées et les vitrages spéciaux sont saisis par les artisans en texte libre, soit environ quatre options sur dix. Le service clients les traduit en codes du progiciel ; « gris foncé mat » peut correspondre à deux coloris différents du catalogue.</li>
+<li><strong>Les règles de configuration</strong> : les dimensions maximales de chaque modèle et les compatibilités entre ouvrants, vitrages et coloris sont codées dans le configurateur-chiffreur par la DSI. Les ateliers les recopient à la main dans leurs fiches de contrôle ; à chaque nouvelle saison, il faut deux à trois semaines pour que les fiches soient à jour. En septembre 2028, une dimension maximale réduite dans le configurateur-chiffreur n'avait pas été reportée dans l'une des usines.</li>
+<li><strong>Les codes des deux sociétés</strong> : SOLMÉRAN code ses 38 coloris sur trois caractères ; PELTRIER désigne ses 24 coloris par un nom suivi d'un chiffre ; aucune table ne fait correspondre les deux. La fenêtre est décrite par sa largeur hors tout, le volet par la largeur de son coffre. Chaque service crée lui-même les articles dont il a besoin : un même produit porte parfois deux ou trois codes, et personne n'est chargé de les créer ni de les supprimer.</li>
+<li><strong>Les artisans et les négoces</strong> : environ 500 artisans et la plupart des négoces établissent leurs devis avec leur propre logiciel de devis. Ils reçoivent deux fois par an, en janvier et en juillet, le catalogue sous la forme d'un fichier de tableur (références, libellés, prix), sans les règles de configuration ; leurs commandes arrivent par courriel ou en fichier joint et sont ressaisies par le service clients. Entre deux envois, des références sont supprimées ou modifiées sans qu'ils le sachent.</li>
+<li><strong>Les erreurs de commande</strong> : en 2028, le groupe a reçu 100 000 commandes (80 000 pour SOLMÉRAN, 20 000 pour PELTRIER) ; 3 % d'entre elles, soit 3 000, comportaient une erreur constatée à la livraison ou à la pose. Le groupe refabrique alors à ses frais ; le coût des refabrications et des déplacements est estimé à 1,2 M€ pour 2028, et le chantier du particulier est retardé de trois semaines environ.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Cause des erreurs de commande de 2028</th>
+<th>Part</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Option saisie en texte libre mal interprétée</td>
+<td>35 %</td>
+</tr>
+<tr class="even">
+<td>Règle de configuration périmée dans les fiches de contrôle d'un atelier</td>
+<td>25 %</td>
+</tr>
+<tr class="odd">
+<td>Volet ne correspondant pas à la fenêtre (dimensions, coloris)</td>
+<td>25 %</td>
+</tr>
+<tr class="even">
+<td>Référence d'un catalogue périmé (logiciels de devis des artisans et des négoces)</td>
+<td>15 %</td>
+</tr>
+<tr class="odd">
+<td><strong>Ensemble</strong></td>
+<td><strong>100 %</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Mme MARQUEVAL</strong> : « Chacun corrige dans son outil ; personne ne corrige à la source. »</li>
+</ul>
+<h3 id="annexe-22--le-tableau-de-bord-que-personne-nouvre-note-de-m-bastien-cordelain-contrôleur-de-gestion-du-groupe-liste-des-tableaux-et-demande-de-la-directrice-commerciale-mars-2029">ANNEXE 2.2 – Le tableau de bord que personne n'ouvre (note de M. Bastien CORDELAIN, contrôleur de gestion du groupe, liste des tableaux et demande de la directrice commerciale, mars 2029)</h3>
+<p><strong>A. La note de M. CORDELAIN</strong></p>
+<ul>
+<li><strong>L'achat</strong> : en mars 2027, la DSI a souscrit un abonnement de 60 licences à l'outil décisionnel PANORELLE, choisi après une démonstration de l'éditeur, sans que les directions commerciale, industrielle ou financière aient été consultées.</li>
+<li><strong>Les tableaux</strong> : un stagiaire de la DSI a construit pendant l'été 2027 quarante tableaux, à partir des seules données du progiciel de SOLMÉRAN, rechargées chaque dimanche ; ni le configurateur-chiffreur, ni l'outil de gestion de la relation client, ni les applications de PELTRIER ne sont reliés à l'outil. Le stagiaire est parti en septembre 2027 sans laisser de description de ses calculs ; personne n'est chargé de faire évoluer les tableaux, et les demandes de modification restent sans réponse.</li>
+<li><strong>Les chiffres</strong> : aucun indicateur n'a de définition écrite. Dans PANORELLE, le chiffre d'affaires est celui des factures de SOLMÉRAN ; dans les tableurs des commerciaux, c'est celui des commandes des deux sociétés, saisies par chaque commercial. Pour 2028, le chiffre d'affaires réalisé avec les adhérents du réseau « Partenaires SOLMÉRAN » est de 112 M€ selon PANORELLE et de 124 M€ selon le tableur de la direction commerciale. Au comité de direction de janvier 2029, les deux chiffres ont été présentés : la discussion a porté sur le bon chiffre, et aucune décision n'a été prise.</li>
+<li><strong>Les utilisateurs</strong> : trois personnes ouvrent régulièrement PANORELLE (moi-même, le directeur industriel et une assistante des achats). Les douze commerciaux n'ont jamais été formés ; ils tiennent chacun leur tableur, qu'ils envoient chaque lundi par courriel à la direction commerciale.</li>
+</ul>
+<p><strong>B. Les quarante tableaux de PANORELLE</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Nombre de tableaux</th>
+<th>Ouvertures au 4e trimestre 2028</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ventes de SOLMÉRAN</td>
+<td>14</td>
+<td>25</td>
+<td>progiciel de SOLMÉRAN (factures)</td>
+</tr>
+<tr class="even">
+<td>Production et ateliers</td>
+<td>9</td>
+<td>140</td>
+<td>progiciel de SOLMÉRAN</td>
+</tr>
+<tr class="odd">
+<td>Achats et stocks</td>
+<td>7</td>
+<td>10</td>
+<td>progiciel de SOLMÉRAN</td>
+</tr>
+<tr class="even">
+<td>Finances</td>
+<td>6</td>
+<td>75</td>
+<td>progiciel de SOLMÉRAN</td>
+</tr>
+<tr class="odd">
+<td>Ressources humaines</td>
+<td>4</td>
+<td>0</td>
+<td>progiciel de SOLMÉRAN (paie)</td>
+</tr>
+<tr class="even">
+<td>PELTRIER</td>
+<td>0</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td><strong>Ensemble</strong></td>
+<td><strong>40</strong></td>
+<td><strong>250</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. La demande de Mme Nadège FLAVIGNOT, directrice commerciale du groupe</strong></p>
+<p>« Je veux suivre notre réseau d'artisans. Pour chaque artisan et pour l'ensemble du réseau "Partenaires SOLMÉRAN", je veux voir son activité (devis établis dans le configurateur-chiffreur, commandes, chiffre d'affaires avec les deux sociétés), ses erreurs de commande, nos délais de livraison, ses demandes de service après-vente et leur délai de traitement, et sa situation au regard du réseau (adhérent ou non, ancienneté, formations suivies). En 2028, 35 % des devis établis dans le configurateur-chiffreur sont devenus des commandes ; au printemps, nos délais de livraison ont été de sept semaines en moyenne, pour cinq semaines promises ; vingt adhérents ont quitté le réseau et vingt-cinq l'ont rejoint. Mes douze commerciaux préparent leurs visites avec leurs tableurs : je veux qu'ils arrivent chez l'artisan avec les mêmes chiffres que moi. »</p>
+<p><strong>D. Où sont les données utiles</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Application qui la produit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Devis et commandes de menuiseries</td>
+<td>configurateur-chiffreur</td>
+</tr>
+<tr class="even">
+<td>Commandes de volets et de portes de garage</td>
+<td>extranet de commande de PELTRIER</td>
+</tr>
+<tr class="odd">
+<td>Factures et dates de livraison</td>
+<td>progiciel de SOLMÉRAN ; progiciel de PELTRIER</td>
+</tr>
+<tr class="even">
+<td>Visites des commerciaux, adhésion au réseau, formations suivies</td>
+<td>outil de gestion de la relation client</td>
+</tr>
+<tr class="odd">
+<td>Demandes de service après-vente</td>
+<td>outil de service après-vente de PELTRIER ; messagerie du service clients d'Ardoncelle pour les produits de SOLMÉRAN</td>
+</tr>
+<tr class="even">
+<td>Erreurs de commande et refabrications</td>
+<td>tableur de l'administration des ventes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="annexe-23--vendre-nos-données--courrier-de-calordis-constats-du-directeur-des-systèmes-dinformation-demandes-reçues-et-positions-février-et-mars-2029">ANNEXE 2.3 – Vendre nos données ? (courrier de CALORDIS, constats du directeur des systèmes d'information, demandes reçues et positions, février et mars 2029)</h3>
+<p><strong>A. Le courrier de CALORDIS, plateforme de rénovation énergétique (extraits, février 2029)</strong></p>
+<p>« CALORDIS met en relation les particuliers qui veulent rénover leur logement avec les artisans de sa liste et les aide à monter leurs dossiers de travaux. Nous vous proposons d'acheter, pour 150 k€ par an pendant trois ans :</p>
+<ul>
+<li>les projets enregistrés par les particuliers dans votre configurateur depuis 2015, puis ceux des années à venir : nom, adresse, type et année de construction du logement, nombre et dimensions des fenêtres à remplacer, photos des fenêtres ;</li>
+<li>les données d'usage des volets connectés : heures d'ouverture et de fermeture de chaque volet, programmations, périodes d'activation du mode "absence", avec l'adresse du logement. Nous les utiliserons pour proposer aux particuliers des travaux d'isolation et de remplacement de leurs menuiseries, réalisés par les artisans de notre liste, ainsi que des conseils d'économies de chauffage. »</li>
+</ul>
+<p><strong>B. Les constats de M. Loïc VANDRESSE</strong></p>
+<ul>
+<li><strong>Les projets des particuliers</strong> : le configurateur du site conserve 210 000 projets depuis son ouverture en 2015, dont 35 000 enregistrés en 2028. Le particulier y lit que son projet sera « transmis à un artisan de son secteur pour l'établissement d'un devis ». Personne ne sait quels projets ont abouti.</li>
+<li><strong>Les volets connectés</strong> : environ 40 000 volets connectés sont en service dans 15 000 logements. Chaque ouverture et chaque fermeture est enregistrée avec son heure ; le fournisseur d'informatique en nuage conserve toutes ces données depuis 2025, sans durée fixée.</li>
+<li><strong>Les commandes et les garanties</strong> : SOLMÉRAN garantit ses menuiseries dix ans ; PELTRIER garantit ses volets et ses portes de garage cinq ans. Un dossier de garantie réunit la commande, l'ordre de fabrication, les options, les photos du chantier et les échanges avec l'artisan ; pour les produits de SOLMÉRAN, il est dispersé entre le progiciel et la messagerie du service clients, et l'on ne retrouve pas toujours le dossier d'une fenêtre posée en 2020.</li>
+<li><strong>Le tri</strong> : depuis 2015, aucune donnée n'a été triée ni supprimée, ni dans le configurateur du site, ni dans les progiciels, ni dans l'application des volets.</li>
+</ul>
+<p><strong>C. Les demandes reçues</strong></p>
+<ul>
+<li>En janvier 2029, deux utilisateurs de volets connectés ont écrit au service après-vente de PELTRIER pour obtenir les données de leurs volets (horaires, programmations) et les confier à un autre service de gestion de leur logement. L'application ne permet pas d'exporter ces données ; aucune réponse ne leur a été donnée.</li>
+</ul>
+<p><strong>D. Les positions</strong></p>
+<ul>
+<li><strong>M. Fabrice DAUMERIN, directeur général de PELTRIER Fermetures</strong> : « 150 k€ par an pour des données que nous avons déjà : prenons-les. »</li>
+<li><strong>Mme Nadège FLAVIGNOT, directrice commerciale du groupe</strong> : « CALORDIS confie les chantiers aux poseurs de sa liste. Lui vendre nos projets, c'est lui donner les clients de nos artisans. »</li>
+</ul>
+<h3 id="annexe-24--qui-paie-le-si--note-de-m-bastien-cordelain-contrôleur-de-gestion-du-groupe-mars-2029">ANNEXE 2.4 – Qui paie le SI ? (note de M. Bastien CORDELAIN, contrôleur de gestion du groupe, mars 2029)</h3>
+<p><strong>A. Les dépenses du système d'information de 2028 (en milliers d'euros)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Nature</th>
+<th>Montant</th>
+<th>Payé par</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Personnel de la DSI (28 personnes)</td>
+<td>2 000</td>
+<td>SOLMÉRAN</td>
+</tr>
+<tr class="even">
+<td>Infogérance des serveurs et du réseau (ESN)</td>
+<td>900</td>
+<td>SOLMÉRAN</td>
+</tr>
+<tr class="odd">
+<td>Licences, maintenance et abonnements</td>
+<td>1 000</td>
+<td>SOLMÉRAN</td>
+</tr>
+<tr class="even">
+<td>Postes de travail et matériel</td>
+<td>500</td>
+<td>SOLMÉRAN</td>
+</tr>
+<tr class="odd">
+<td>Prestations de développement</td>
+<td>400</td>
+<td>SOLMÉRAN</td>
+</tr>
+<tr class="even">
+<td>Télécommunications</td>
+<td>300</td>
+<td>SOLMÉRAN</td>
+</tr>
+<tr class="odd">
+<td>Hébergement en nuage de l'application des volets connectés et module de l'outil de service après-vente (achats décidés par PELTRIER)</td>
+<td>100</td>
+<td>PELTRIER</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>5 200</strong></td>
+<td>SOLMÉRAN : 5 100 ; PELTRIER : 100</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. La situation</strong></p>
+<ul>
+<li>Depuis le rachat, la DSI du groupe assure aussi les postes de travail, l'assistance aux utilisateurs, le réseau et la maintenance des applications de PELTRIER (progiciel, extranet, outil de service après-vente). Ces dépenses sont payées par SOLMÉRAN, qui ne les facture pas à sa filiale : PELTRIER ne paie que ce qu'elle achète elle-même, l'hébergement en nuage de l'application des volets et, en 2028, un module de son outil de service après-vente.</li>
+<li>Personne ne sait ce que chaque société consomme ; le budget de la DSI augmente chaque année, et chaque direction demande de nouveaux services sans en connaître le coût.</li>
+</ul>
+<p><strong>C. Le projet : trois centres de coûts du SI et leurs inducteurs</strong></p>
+<p>Les 5 100 k€ payés par SOLMÉRAN seraient regroupés dans trois centres de coûts, puis répartis entre SOLMÉRAN et PELTRIER selon un inducteur par centre. Les achats payés directement par PELTRIER restent en dehors de la répartition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Centre de coûts</th>
+<th>Dépenses 2028 (k€)</th>
+<th>Inducteur proposé</th>
+<th>Volume 2028 SOLMÉRAN</th>
+<th>Volume 2028 PELTRIER</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Infrastructure et postes de travail (réseau, serveurs, postes, assistance)</td>
+<td>2 000</td>
+<td>nombre de postes de travail</td>
+<td>800</td>
+<td>200</td>
+</tr>
+<tr class="even">
+<td>Applications de gestion (progiciels, gestion de la relation client, pilotage des ateliers, service après-vente, outil décisionnel)</td>
+<td>1 800</td>
+<td>nombre d'utilisateurs</td>
+<td>450</td>
+<td>150</td>
+</tr>
+<tr class="odd">
+<td>Portails et configurateurs (configurateur-chiffreur, extranet de commande, site et configurateur des particuliers)</td>
+<td>1 300</td>
+<td>nombre de commandes reçues</td>
+<td>80 000</td>
+<td>20 000</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>5 100</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Conventions : la répartition se fait au prorata des volumes de l'inducteur ; les montants sont des sommes rondes et ne demandent que des multiplications simples. La refacturation se ferait chaque trimestre, à partir des montants prévus en début d'année. Aucune règle comptable, aucune fiscalité et aucune analyse d'écarts ne sont à traiter.</p>
+<p><strong>D. Les ratios des dépenses du SI au chiffre d'affaires (déjà calculés)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Périmètre</th>
+<th>Dépenses du SI / chiffre d'affaires</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Groupe, 2028 (5,2 M€ pour 260 M€)</td>
+<td>2 %</td>
+</tr>
+<tr class="even">
+<td>PELTRIER avant le rachat, 2026 (0,5 M€ pour 50 M€)</td>
+<td>1 %</td>
+</tr>
+<tr class="odd">
+<td>Repère de la profession : industriels de taille comparable (valeur fictive, à usage pédagogique)</td>
+<td>de 1,5 % à 2,5 %</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E. Les positions</strong></p>
+<ul>
+<li><strong>M. Fabrice DAUMERIN, directeur général de PELTRIER Fermetures</strong> : « Nous n'avons rien demandé. Avant le rachat, notre informatique nous coûtait 1 % de notre chiffre d'affaires. »</li>
+<li><strong>M. Loïc VANDRESSE, directeur des systèmes d'information du groupe</strong> : « Mon budget est vu comme une charge de SOLMÉRAN ; personne ne sait à quoi il sert ni à qui. »</li>
+</ul>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom et statut</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données de référence</td>
+<td>notion de cours</td>
+<td>données partagées et stables (produits, options, tiers) gérées dans un référentiel unique, avec un propriétaire, et diffusées aux applications qui les utilisent</td>
+</tr>
+<tr class="even">
+<td>Qualité des données</td>
+<td>notion de cours ; ISO/IEC 25012, norme qui décrit un modèle de qualité des données</td>
+<td>dimensions usuelles : exactitude, complétude, unicité, cohérence, actualité, accessibilité</td>
+</tr>
+<tr class="odd">
+<td>Gestion des données</td>
+<td>DAMA-DMBOK (DAMA International), 2e édition (2017), révisée en 2024 : référentiel de bonnes pratiques</td>
+<td>il organise la gestion des données en onze domaines de connaissance autour de la gouvernance des données, dont la qualité, les données de référence, l'intégration et l'interopérabilité, l'entrepôt et l'informatique décisionnelle</td>
+</tr>
+<tr class="even">
+<td>Interopérabilité</td>
+<td>notion de cours</td>
+<td>capacité de systèmes différents à échanger des données et à les utiliser sans intervention manuelle ; elle est technique (formats, interfaces) et organisationnelle (responsabilités, règles communes, mises à jour)</td>
+</tr>
+<tr class="odd">
+<td>Informatique décisionnelle</td>
+<td>notion de cours</td>
+<td>démarche qui collecte, nettoie, intègre, stocke et restitue les données pour aider à la décision ; un tableau de bord réunit un petit nombre d'indicateurs choisis pour piloter un objectif</td>
+</tr>
+<tr class="even">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des particuliers, des utilisateurs des volets connectés, des artisans et des salariés sont protégées ; elles sont collectées pour des finalités déterminées et ne sont pas traitées ensuite d'une manière incompatible avec ces finalités ; elles sont limitées à ce qui est nécessaire et conservées le temps nécessaire à la finalité ; le responsable du traitement tient un registre de ses traitements</td>
+</tr>
+<tr class="odd">
+<td>Données des produits connectés</td>
+<td>règlement (UE) 2023/2854 du 13 décembre 2023 (Data Act), applicable depuis le 12 septembre 2025</td>
+<td>l'utilisateur d'un produit connecté peut accéder aux données générées par son utilisation et en demander la transmission à un tiers de son choix ; les produits connectés mis sur le marché après le 12 septembre 2026 doivent être conçus pour que ces données soient, par défaut, accessibles à l'utilisateur</td>
+</tr>
+<tr class="even">
+<td>Monétisation des données</td>
+<td>autorité de contrôle française, « Monétisation des données personnelles : combien valent nos données ? », 17 novembre 2025</td>
+<td>céder un droit de propriété sur ses données personnelles n'est pas possible dans le cadre légal actuel, et l'on ne renonce pas à ses droits sur ses données ; selon un sondage qu'elle présente, environ un tiers des personnes refusent de vendre leurs données, quel qu'en soit le prix</td>
+</tr>
+<tr class="odd">
+<td>Cycle de vie et conservation</td>
+<td>notion de cours</td>
+<td>une donnée passe par la création, le stockage, l'usage, l'archivage et la suppression ; elle est conservée tant que sa finalité le justifie, puis archivée ou supprimée</td>
+</tr>
+<tr class="even">
+<td>Contrôle de gestion du SI</td>
+<td>notion de cours</td>
+<td>les dépenses du SI sont regroupées en centres de coûts ; la refacturation interne les impute aux entités qui consomment les services, selon des inducteurs (postes, utilisateurs, commandes)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Les données des produits sont décrites différemment dans chaque application et les erreurs de commande coûtent cher ; l'outil décisionnel acheté en 2027 n'est presque pas utilisé, alors que la direction commerciale veut suivre son réseau d'artisans ; une plateforme propose d'acheter les données des particuliers et des volets connectés ; SOLMÉRAN paie seule le système d'information du groupe. Mme DUVERGNAC vous demande d'organiser, d'analyser et de valoriser les données et de répartir les coûts du SI. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – Les données de configuration des produits (4 points)</strong></p>
+<p>Relevez, à partir de l'annexe 2.1, trois défauts de structuration des données de configuration des produits et rattachez chacun à une dimension de la qualité des données. Après avoir défini les données de référence, proposez une organisation de ces données : un référentiel des produits, des options et des règles de configuration, un identifiant commun aux deux sociétés, l'application maîtresse et les responsables des données, et la circulation de ces données vers les progiciels et le logiciel de pilotage des ateliers. Présentez enfin deux conditions d'interopérabilité avec les logiciels de devis des artisans et des négoces, l'une technique, l'autre organisationnelle. Aucun modèle de données, aucune requête, aucun détail technique des échanges et aucun produit du marché ne sont attendus.</p>
+<p><strong>2.2 – L'outil décisionnel et le tableau de bord du réseau d'artisans (4 points)</strong></p>
+<p>a) Expliquez, à partir de l'annexe 2.2, pourquoi PANORELLE n'est presque pas utilisé, en montrant que l'informatique décisionnelle est une démarche organisationnelle et non un simple outil : identifiez trois conditions qui ont manqué. Précisez ensuite deux limites des outils décisionnels.</p>
+<p>b) Concevez sur papier le tableau de bord du réseau d'artisans demandé par Mme FLAVIGNOT : ses deux pages (contenu et destinataires), ses filtres, et trois indicateurs, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe.</p>
+<p>Aucun calcul statistique, aucune requête et aucun produit du marché ne sont attendus.</p>
+<p><strong>2.3 – L'offre de CALORDIS (2,5 points)</strong></p>
+<p>Présentez, à partir des annexes 2.3 et 2.5, les exigences qui encadrent la conservation et la valorisation des projets des particuliers, des données des volets connectés, des commandes et des dossiers de garantie. Appréciez ensuite l'offre de CALORDIS selon trois critères (les risques, les conditions à poser, la valeur pour le groupe et pour le réseau d'artisans), puis formulez votre recommandation, en y incluant la réponse aux deux utilisateurs des volets. Aucune analyse juridique, aucune base légale à qualifier et aucune qualification des parties ne sont attendues ; la sécurité des données des volets n'est pas à traiter.</p>
+<p><strong>2.4 – La répartition des coûts du SI (2,5 points)</strong></p>
+<p>Après avoir présenté les centres de coûts du système d'information et le principe de la refacturation interne, répartissez, à partir de l'annexe 2.4, les dépenses des trois centres de coûts entre SOLMÉRAN et PELTRIER selon les inducteurs proposés. Interprétez ensuite les ratios des dépenses du SI au chiffre d'affaires, puis présentez deux effets attendus de la refacturation. Aucune règle comptable, aucune fiscalité et aucune analyse d'écarts ne sont attendues.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

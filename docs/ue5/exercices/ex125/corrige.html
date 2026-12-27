@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Organiser, analyser et valoriser les données et répartir les coûts du SI, Groupe SOLMÉRAN</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Organiser, analyser et valoriser les données et répartir les coûts du SI : Groupe SOLMÉRAN : organisation et interopérabilité des données de configuration des produits, outil décisionnel sans démarche et tableau de bord du réseau d'artisans…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex125/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, analyser et valoriser les données et répartir les coûts du SI</h1><p class="cas">Groupe SOLMÉRAN : organisation et interopérabilité des données de configuration des produits, outil décisionnel sans démarche et tableau de bord du réseau d'artisans conçu sur papier, conservation et valorisation des données des particuliers et des volets connectés, centres de coûts et refacturation du SI</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1, vocabulaire : données de référence et métadonnées ; § 7, interopérabilité ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité ; § 8.4, cycle de vie et archivage ; § 8.5, Data Act ; § 8.6, monétisation et valeur des données ; § 10, pièges), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 3, tableau de bord et indicateurs ; § 5, biais ; § 6, outils décisionnels), F09 performance du SI (§ 2, contrôle de gestion appliqué aux SI ; § 4, indicateurs à cinq champs), F15 RGPD opérationnel (§ 2, registre des traitements), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25 et le 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les données de configuration des produits</td>
+<td><code>2.1.a</code> Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.2 L'outil décisionnel et le tableau de bord du réseau d'artisans</td>
+<td><code>2.2.d</code> Outils décisionnels : Excel avancé, Power BI, Tableau, etc.</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>2.3 L'offre de CALORDIS</td>
+<td><code>2.3.e</code> Aspects réglementaires (RGPD, archivage légal) et monétisation des données</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.4 La répartition des coûts du SI</td>
+<td><code>3.1.b</code> Fondamentaux du contrôle de gestion appliqué aux SI</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Organiser, analyser et valoriser les données et répartir les coûts du SI</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (dimensions de la qualité des données, données de référence et référentiel, interopérabilité technique et organisationnelle, informatique décisionnelle comme démarche, limites des outils, tableau de bord et indicateurs à cinq champs, principes du RGPD, Data Act, monétisation, cycle de vie et conservation, centres de coûts, refacturation interne, inducteurs, ratio des dépenses du SI au chiffre d'affaires) environ 3,5 points (la moitié des items 2.1-2, 2.1-4, 2.2-1, 2.2-3, 2.3-1, 2.4-1 et de l'item 2.2-5, et le quart des items 2.1-1, 2.2-2 et 2.4-3) ; analyse des annexes et recommandations environ 9,5 points, soit 73 %. Durée conseillée : 13 points × 4,5 minutes = 58 minutes.</p>
+<hr />
+<h3 id="21--les-données-de-configuration-des-produits-4-points">2.1 – Les données de configuration des produits (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.a</code> « Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes », diagnostic des données de configuration des produits rattaché aux dimensions de la qualité, organisation en référentiel de données de référence avec identifiant commun, application maîtresse, responsables et circulation vers les applications, interopérabilité technique et organisationnelle avec des logiciels tiers. Limites : aucun modèle de données (ni modèle conceptuel, ni modèle relationnel), aucune requête, aucun détail technique des échanges, aucun produit du marché ; ni cartographie du système d'information, ni convergence des applications des deux sociétés, ni audit de la chaîne de commande.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (une même commande décrite dans le configurateur-chiffreur, le progiciel de SOLMÉRAN, le logiciel de pilotage des ateliers et le progiciel de PELTRIER ; options en texte libre, quatre sur dix ; règles codées dans le configurateur-chiffreur et recopiées à la main dans les fiches de contrôle des ateliers ; 38 et 24 coloris codés différemment, largeur hors tout et largeur du coffre ; articles créés par chaque service ; 500 artisans et les négoces avec leur propre logiciel de devis, catalogue en fichier de tableur deux fois par an ; 100 000 commandes, 3 % avec une erreur, quatre causes, 1,2 M€ de refabrications) ; annexe 2.5 (données de référence, qualité des données, ISO/IEC 25012, DAMA-DMBOK, interopérabilité) ; annexe 1.1 (applications des deux sociétés, plan « SOLMÉRAN 2031 » : réduire les délais et les erreurs de commande).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Trois défauts de structuration relevés dans l'annexe 2.1, chacun appuyé sur un fait de l'annexe et rattaché à une dimension de la qualité (0,5 par défaut)</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Données de référence définies ; référentiel unique des produits, des options et des règles de configuration ; identifiant commun aux deux sociétés avec correspondance des anciens codes ; application maîtresse ; propriétaires et gestionnaire des données</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Circulation des données depuis le référentiel vers le configurateur-chiffreur, les deux progiciels et le logiciel de pilotage des ateliers, sans ressaisie, avec des versions datées des règles</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Deux conditions d'interopérabilité avec les logiciels de devis des artisans et des négoces, l'une technique, l'autre organisationnelle, appliquées au cas (0,5 chacune)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Trois défauts de structuration</strong> (1,5 pt) parmi (F07 § 8.3 ; annexe 2.5). La <strong>qualité des données</strong> est leur aptitude à servir l'usage qu'on en fait ; elle se mesure selon des dimensions (exactitude, complétude, unicité, cohérence, actualité, accessibilité : ISO/IEC 25012, en principe).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Défaut relevé dans l'annexe 2.1</th>
+<th>Dimension de la qualité atteinte</th>
+<th>Conséquence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Options saisies en texte libre</strong> (coloris, poignées, vitrages spéciaux, environ quatre options sur dix), traduites ensuite en codes par le service clients ; « gris foncé mat » peut désigner deux coloris</td>
+<td><strong>exactitude</strong> (la valeur enregistrée ne correspond pas sûrement au produit voulu) ; à défaut, cohérence</td>
+<td>première cause des erreurs : 35 % des 3 000 commandes erronées</td>
+</tr>
+<tr class="even">
+<td><strong>Règles de configuration codées dans le configurateur-chiffreur et recopiées à la main</strong> dans les fiches de contrôle des ateliers, deux à trois semaines de retard à chaque saison ; dimension maximale non reportée en septembre 2028</td>
+<td><strong>actualité</strong> (la règle utilisée n'est plus la règle en vigueur) et <strong>cohérence</strong> (deux versions de la même règle)</td>
+<td>25 % des erreurs</td>
+</tr>
+<tr class="odd">
+<td><strong>Deux codifications sans correspondance</strong> entre SOLMÉRAN et PELTRIER (38 coloris codés sur trois caractères, 24 coloris nommés ; fenêtre décrite par sa largeur hors tout, volet par la largeur de son coffre)</td>
+<td><strong>cohérence</strong> entre applications, et cohérence sémantique : un même mot ne désigne pas la même chose</td>
+<td>25 % des erreurs : volets qui ne correspondent pas aux fenêtres</td>
+</tr>
+<tr class="even">
+<td><strong>Articles créés par chaque service, sans responsable</strong> : un même produit porte deux ou trois codes</td>
+<td><strong>unicité</strong></td>
+<td>double saisie, risque de commander un article périmé ou un doublon</td>
+</tr>
+<tr class="odd">
+<td><strong>Catalogue envoyé en fichier de tableur deux fois par an</strong>, sans les règles de configuration ; références supprimées entre deux envois</td>
+<td><strong>actualité</strong> et <strong>accessibilité</strong> (les règles ne sont pas disponibles pour ceux qui établissent les devis)</td>
+<td>15 % des erreurs ; commandes ressaisies</td>
+</tr>
+</tbody>
+</table>
+<p>Le constat commun est celui de Mme MARQUEVAL : « personne ne corrige à la source » ; chaque application tient sa propre description du produit, et la qualité dépend de ressaisies manuelles.</p>
+<p><strong>L'organisation proposée</strong> (1 pt) (F07 § 1 et 8.1 ; annexe 2.5) :</p>
+<ul>
+<li><strong>définition</strong> : les <strong>données de référence</strong> sont des données partagées et stables (ici, les produits, les options, les coloris, les dimensions admises et les règles de configuration) dont dépendent de nombreuses transactions ; elles sont gérées dans un <strong>référentiel unique</strong>, avec un propriétaire, puis diffusées aux applications qui les utilisent ; c'est l'objet de la gestion des données de référence (<em>Master Data Management</em>), l'un des domaines du DAMA-DMBOK ;</li>
+<li><strong>un référentiel des produits, des options et des règles de configuration</strong> : chaque modèle, chaque option et chaque coloris y existe une seule fois, avec sa définition, ses valeurs admises (listes fermées : plus de texte libre) et ses dates d'effet ; les <strong>règles de configuration</strong> (dimensions maximales, compatibilités entre ouvrants, vitrages, coloris et volets) y sont enregistrées comme des données, et non plus dans le programme du configurateur-chiffreur ; la correspondance fenêtre-volet (largeur hors tout de la fenêtre, largeur du coffre du volet) y devient une règle explicite ;</li>
+<li><strong>un identifiant commun aux deux sociétés</strong> : un identifiant unique de produit, d'option et de coloris pour le groupe, avec une <strong>table de correspondance</strong> des anciens codes de SOLMÉRAN et de PELTRIER, tenue tant que les deux progiciels coexistent ; les doublons d'articles sont rapprochés puis supprimés ;</li>
+<li><strong>l'application maîtresse</strong> : le référentiel est la seule application où l'on crée et modifie un produit, une option ou une règle ; les autres applications le consultent ou en reçoivent une copie, sans pouvoir le modifier ;</li>
+<li><strong>les responsables</strong> : un <strong>propriétaire</strong> des données des produits et des règles, côté métier (par exemple la direction industrielle, qui définit ce que les usines savent fabriquer, avec la direction commerciale pour l'offre et le catalogue) ; un <strong>gestionnaire</strong> (intendant) des données, par exemple à l'administration des ventes, qui contrôle la qualité, crée les articles selon une procédure et suit les erreurs ; la DSI administre l'outil.</li>
+</ul>
+<p><strong>La circulation des données</strong> (0,5 pt) :</p>
+<ul>
+<li>à chaque création ou modification validée, le référentiel <strong>diffuse automatiquement</strong> les données au configurateur-chiffreur, au progiciel de SOLMÉRAN, au progiciel de PELTRIER (par la table de correspondance) et au logiciel de pilotage des ateliers, dont les fiches de contrôle sont produites à partir des mêmes règles : plus de recopie à la main ;</li>
+<li>les règles sont <strong>versionnées et datées</strong> : une nouvelle règle de saison s'applique le même jour dans toutes les applications ;</li>
+<li>la commande saisie dans le configurateur-chiffreur part avec les <strong>identifiants</strong> du référentiel (et non des libellés), y compris pour le volet commandé avec la fenêtre : le service clients ne traduit plus de texte libre.</li>
+</ul>
+<p><strong>Deux conditions d'interopérabilité</strong> (1 pt) (F07 § 7 ; annexe 2.5). L'<strong>interopérabilité</strong> est la capacité de systèmes différents à échanger des données et à les utiliser sans intervention manuelle ; elle est technique et organisationnelle :</p>
+<ol type="1">
+<li><strong>Condition technique</strong> : publier le catalogue <strong>et</strong> les règles de configuration dans un <strong>format ouvert, structuré et lisible par machine</strong>, à partir du référentiel, et mettre à disposition une <strong>interface de programmation</strong> (API) que les logiciels de devis des artisans et des négoces interrogent pour obtenir les données à jour ; recevoir en retour des commandes structurées, avec les identifiants du référentiel, plutôt que des courriels ressaisis. Cela supprime le décalage des envois semestriels (15 % des erreurs) et la ressaisie.</li>
+<li><strong>Condition organisationnelle</strong> : convenir avec les éditeurs des logiciels de devis et avec les négoces de <strong>règles communes</strong> : une codification partagée, le calendrier des mises à jour et la date d'effet des changements de saison, un préavis avant toute suppression de référence, un interlocuteur désigné de part et d'autre, le traitement des anomalies ; accompagner les 500 artisans concernés (information, assistance au raccordement).</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Défaut non listé dans le tableau, s'il est tiré de l'annexe 2.1 et rattaché à une dimension de la qualité.</li>
+<li>Dimension nommée autrement (fraîcheur pour actualité, conformité pour exactitude), si elle est expliquée.</li>
+<li>Configurateur-chiffreur désigné comme application maîtresse des règles de configuration, si les autres applications en reçoivent les règles sans recopie et si un propriétaire métier est désigné.</li>
+<li>Niveaux d'interopérabilité (technique, syntaxique, sémantique, organisationnelle) présentés en plus des deux conditions.</li>
+<li>Portail de commande en ligne proposé aux négoces à la place de l'interface de programmation, s'il est relié au référentiel.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Interopérabilité réduite à sa dimension technique</em> (<code>ET-36</code>) — oublier les règles communes avec les éditeurs et les négoces.</li>
+<li><em>Gestion des données de référence désignée par son sigle seul</em> (<code>ET-13</code>) — le sigle désigne aussi la gestion des terminaux mobiles.</li>
+<li><em>Modèle de données ou schéma d'échange construit</em> (<code>JUR-T07</code>) — non demandé.</li>
+<li><em>Solution réduite à l'achat d'un outil</em> — le référentiel suppose des responsables et des règles.</li>
+<li><em>Défauts non rattachés à une dimension de la qualité ou sans lien avec les causes des erreurs</em> (<code>JUR-T01</code>) — morceau de cours.</li>
+<li><em>Hors sujet vers la cartographie du SI, la convergence des applications ou l'audit de la chaîne de commande</em> — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ISO/IEC 25012, modèle de qualité des données</td>
+<td>dimensions de la qualité, en principe</td>
+<td><code>iso_iec_25012</code> ; F07 § 8.3 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révisée en 2024</td>
+<td>domaines des données de référence, de la qualité, de l'intégration et de l'interopérabilité</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Données de référence, référentiel, interopérabilité, propriétaire et gestionnaire des données</td>
+<td>définitions et organisation</td>
+<td>F07 § 1, 7 et 8.1</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--loutil-décisionnel-et-le-tableau-de-bord-du-réseau-dartisans-4-points">2.2 – L'outil décisionnel et le tableau de bord du réseau d'artisans (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.d</code> « Outils décisionnels : Excel avancé, Power BI, Tableau, etc. », rôle et limites des outils décisionnels, informatique décisionnelle comme démarche organisationnelle (besoins, gouvernance des données, compétences et culture de la donnée), structure d'un tableau de bord conçue sur papier (pages, indicateurs, filtres). Limites : aucun calcul statistique, aucune requête, aucune manipulation d'outil, aucun produit du marché ; ni comparaison d'outils, ni tableau de bord du SI.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (PANORELLE souscrit par la DSI en mars 2027 sans les directions, 60 licences ; quarante tableaux d'un stagiaire, à partir du seul progiciel de SOLMÉRAN rechargé chaque dimanche, sans documentation ; aucune définition d'indicateur, 112 M€ contre 124 M€ ; trois utilisateurs réguliers, commerciaux non formés ; liste des tableaux : 14 tableaux de ventes ouverts 25 fois au 4e trimestre, aucun sur PELTRIER ; demande de Mme FLAVIGNOT : 35 % de devis transformés, sept semaines de délai pour cinq promises, vingt départs et vingt-cinq arrivées ; sources des données) ; annexe 2.1 (3 % de commandes erronées) ; annexe 2.5 (informatique décisionnelle, RGPD) ; annexe 1.1 (1 600 artisans, 240 adhérents, objectifs de « SOLMÉRAN 2031 »).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>a) Informatique décisionnelle définie comme une démarche (collecte, nettoyage, intégration, stockage, restitution, décision) qui suppose besoins, gouvernance et compétences, et non comme un outil ; application : PANORELLE acheté comme un outil</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>a) Trois conditions manquantes, chacune appuyée sur un fait de l'annexe 2.2 (0,5 par condition)</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>a) Deux limites des outils décisionnels, appliquées au cas</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>b) Deux pages du tableau de bord (contenu, destinataires) et filtres, appliqués à la demande de Mme FLAVIGNOT</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>b) Trois indicateurs complets (formule, source, fréquence, cible, axe), reliés aux attentes de la directrice commerciale et aux objectifs de « SOLMÉRAN 2031 »</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>a) Pourquoi PANORELLE n'est presque pas utilisé</strong></p>
+<p><strong>La démarche décisionnelle</strong> (0,5 pt) (F08 § 1) : l'<strong>informatique décisionnelle</strong> est une démarche qui collecte les données des applications de gestion, les nettoie, les rapproche et les intègre, les stocke de façon historisée, puis les restitue sous forme de tableaux de bord et d'analyses, pour éclairer des décisions précises ; elle suppose des besoins exprimés par les métiers, des données gouvernées (définitions, propriétaires, qualité) et des utilisateurs formés. Un outil décisionnel n'en est que la couche de restitution. À SOLMÉRAN, PANORELLE a été acheté comme un outil, sans démarche : d'où trois utilisateurs réguliers pour 60 licences.</p>
+<p><strong>Trois conditions qui ont manqué</strong> (1,5 pt) parmi :</p>
+<ol type="1">
+<li><strong>Des besoins exprimés par les métiers et un commanditaire</strong> : l'outil a été choisi par la DSI sur une démonstration, sans les directions commerciale, industrielle et financière ; les quarante tableaux ont été construits par un stagiaire à partir des données disponibles, et non à partir des décisions à prendre ; aucun ne répond à la question de la directrice commerciale (le réseau d'artisans), aucun ne couvre PELTRIER ; les quatorze tableaux de ventes n'ont été ouverts que 25 fois au dernier trimestre. Un catalogue de tableaux n'est pas un tableau de bord.</li>
+<li><strong>Des données gouvernées et intégrées</strong> : aucune définition écrite des indicateurs (chiffre d'affaires des factures dans PANORELLE, des commandes dans les tableurs), aucune documentation des calculs, aucun propriétaire ; une seule source, le progiciel de SOLMÉRAN, rechargée chaque dimanche, sans le configurateur-chiffreur, l'outil de gestion de la relation client ni les applications de PELTRIER. Résultat : 112 M€ contre 124 M€ pour le même chiffre d'affaires des adhérents ; le comité de direction débat du bon chiffre au lieu de décider, et la défiance s'installe.</li>
+<li><strong>Des compétences, un accompagnement et une culture de la donnée</strong> : les douze commerciaux n'ont jamais été formés et gardent leurs tableurs envoyés par courriel ; personne n'est chargé de faire évoluer les tableaux depuis le départ du stagiaire ; les demandes de modification restent sans réponse ; aucune habitude de décider à partir de chiffres partagés.</li>
+<li><em>Accepté en remplacement</em> : <strong>une organisation de la chaîne de données</strong> (intégration des sources, fréquence de rafraîchissement adaptée au rythme des décisions, contrôle de la qualité), si elle n'est pas confondue avec la deuxième condition.</li>
+</ol>
+<p><strong>Deux limites des outils décisionnels</strong> (0,5 pt) parmi (F08 § 5 et 6) :</p>
+<ul>
+<li><strong>ils ne valent que ce que valent les données</strong> : un outil restitue fidèlement des données fausses, incomplètes ou mal définies ; ici, il affiche un chiffre d'affaires des adhérents sans les volets de PELTRIER ;</li>
+<li><strong>ils montrent sans expliquer</strong> : un tableau de bord décrit ce qui s'est passé ; il ne dit pas pourquoi (une corrélation n'est pas une causalité) et ne remplace pas l'analyse des commerciaux ni la décision ;</li>
+<li><strong>la multiplication des tableaux et des versions</strong> : sans règles, chacun crée ses tableaux et ses définitions, ce qui reproduit dans l'outil la dispersion des tableurs ;</li>
+<li><strong>un coût sans usage</strong> : licences payées pour des utilisateurs qui ne s'en servent pas (60 licences, trois utilisateurs), dépendance à l'éditeur et compétences rares pour faire évoluer l'outil.</li>
+</ul>
+<p><strong>b) Le tableau de bord du réseau d'artisans</strong></p>
+<p><strong>Les deux pages et les filtres</strong> (0,5 pt) (F08 § 3) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Page</th>
+<th>Contenu</th>
+<th>Destinataires</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Le réseau</strong> (synthèse)</td>
+<td>pour l'ensemble des artisans et pour les adhérents de « Partenaires SOLMÉRAN » : chiffre d'affaires réalisé avec les deux sociétés et son évolution, taux de transformation des devis, taux de commandes avec erreur et ses causes, délai de livraison comparé aux cinq semaines promises, délai de traitement du service après-vente, entrées et sorties d'adhérents ; alertes sur les écarts à la cible et commentaire de la directrice</td>
+<td>directrice commerciale, responsable du réseau, directoire (point mensuel)</td>
+</tr>
+<tr class="even">
+<td><strong>2. La fiche de l'artisan</strong></td>
+<td>pour un artisan : devis, commandes et chiffre d'affaires par société et par famille de produits, erreurs de commande et leurs causes, délais de ses livraisons, demandes de service après-vente en cours, situation au regard du réseau (adhérent ou non, ancienneté, formations suivies), dernières visites</td>
+<td>commerciaux, avant chaque visite ; responsable du réseau</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Filtres</strong> : période (mois, saison de printemps ou d'automne, année) ; société (SOLMÉRAN, PELTRIER, groupe) ; statut de l'artisan (adhérent ou non) ; secteur du commercial ; famille de produits ; artisan. Chaque commercial n'accède qu'aux artisans de son secteur : les données des artisans (identité, chiffre d'affaires réalisé avec le groupe) sont des données personnelles protégées (annexe 2.5). <em>Préalables</em> : une définition écrite de chaque indicateur, validée par la directrice commerciale ; un identifiant unique de l'artisan pour rapprocher les données des deux sociétés ; l'intégration des sources listées dans l'annexe 2.2 D, y compris le service après-vente de SOLMÉRAN, aujourd'hui dans une messagerie ; la fin des tableurs des commerciaux, qui lisent tous les mêmes chiffres.</p>
+<p><strong>Trois indicateurs complets</strong> (1 pt) parmi (F08 § 3 ; F09 § 4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Taux de transformation des devis en commandes</td>
+<td>commandes issues d'un devis du configurateur-chiffreur / devis établis sur la période</td>
+<td>configurateur-chiffreur</td>
+<td>mensuelle</td>
+<td>40 % à la fin de 2030 (35 % en 2028)</td>
+<td>client</td>
+</tr>
+<tr class="even">
+<td>Taux de commandes avec erreur</td>
+<td>commandes ayant donné lieu à une refabrication / commandes livrées sur la période</td>
+<td>tableur de l'administration des ventes, puis progiciels</td>
+<td>mensuelle</td>
+<td>1 % au plus à la fin de 2030 (3 % en 2028)</td>
+<td>processus</td>
+</tr>
+<tr class="odd">
+<td>Délai moyen de livraison</td>
+<td>somme des durées entre la date de commande et la date de livraison / nombre de commandes livrées</td>
+<td>progiciels de SOLMÉRAN et de PELTRIER</td>
+<td>mensuelle, hebdomadaire pendant les pics</td>
+<td>cinq semaines au plus, y compris au printemps (sept semaines en 2028)</td>
+<td>client</td>
+</tr>
+<tr class="even">
+<td>Délai moyen de traitement des demandes de service après-vente</td>
+<td>somme des durées entre l'ouverture et la clôture des demandes / nombre de demandes clôturées</td>
+<td>outil de service après-vente de PELTRIER, étendu aux produits de SOLMÉRAN</td>
+<td>mensuelle</td>
+<td>dix jours ouvrés au plus, à confirmer après une première mesure</td>
+<td>client</td>
+</tr>
+<tr class="odd">
+<td>Solde des adhésions au réseau</td>
+<td>nombre d'adhérents entrés − nombre d'adhérents sortis sur l'année</td>
+<td>outil de gestion de la relation client</td>
+<td>trimestrielle</td>
+<td>au moins + 10 par an (+ 5 en 2028)</td>
+<td>apprentissage</td>
+</tr>
+</tbody>
+</table>
+<p>Chaque indicateur répond à une attente de Mme FLAVIGNOT et à un objectif de « SOLMÉRAN 2031 » : renforcer le réseau (transformation des devis, adhésions), réduire les délais et les erreurs de commande.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Troisième page (par exemple les produits ou les secteurs commerciaux) proposée en plus des deux pages demandées, si elle reste lisible.</li>
+<li>Part du chiffre d'affaires réalisée avec les adhérents, ou nombre de visites par artisan, proposé comme indicateur, s'il porte ses cinq champs.</li>
+<li>Indicateurs classés selon un axe ESG (social pour les formations suivies par les artisans), si l'axe est justifié.</li>
+<li>Cibles différentes de celles proposées, si elles sont chiffrées, datées et reliées aux constats.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Informatique décisionnelle réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>) — proposer « un meilleur outil » ou « plus de tableaux ».</li>
+<li><em>Conditions générales sans lien avec l'annexe</em> (<code>JUR-T01</code>) — ne pas citer les 112 et 124 M€, les trois utilisateurs ou l'achat par la DSI seule.</li>
+<li><em>Indicateurs sans cible ni source, ou liste générique</em> (<code>ET-18</code>) — un tableau de bord est un petit nombre d'indicateurs choisis.</li>
+<li><em>Corrélation présentée comme une causalité</em> (<code>ET-26</code>) — lire une baisse de transformation comme l'effet des plateformes sans analyse.</li>
+<li><em>Comparaison d'outils, requête ou calcul statistique</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Informatique décisionnelle, chaîne de traitement, limites des outils</td>
+<td>démarche et limites</td>
+<td>F08 § 1, 5 et 6 ; annexe 2.5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Tableau de bord et indicateurs à cinq champs</td>
+<td>structure et construction</td>
+<td>F08 § 3 ; F09 § 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--loffre-de-calordis-25-points">2.3 – L'offre de CALORDIS (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.e</code> « Aspects réglementaires (RGPD, archivage légal) et monétisation des données », exigences de conservation et de valorisation (principes du RGPD, Data Act, conservation des commandes et des dossiers de garantie, registre des traitements), monétisation analysée de façon critique (risques, conditions, valeur), recommandation. Limites : RGPD et Data Act en principe d'après l'annexe 2.5, sans analyse juridique, sans base légale à qualifier, sans qualification des parties, sans formalité ni sanction ; sécurité des données des volets non traitée ; aucune valorisation financière des données ; ni analyse prospective des technologies, ni cycle de vie détaillé.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (offre de CALORDIS : 150 k€ par an pendant trois ans pour les projets des particuliers depuis 2015 et les données d'usage des volets avec l'adresse, travaux confiés aux artisans de sa liste ; 210 000 projets, 35 000 en 2028, finalité annoncée au particulier ; 40 000 volets dans 15 000 logements, données conservées depuis 2025 sans durée ; garanties de dix et cinq ans, dossiers de garantie dispersés ; rien n'a été trié depuis 2015 ; deux demandes d'utilisateurs ; positions) ; annexe 2.5 (RGPD, Data Act, monétisation, cycle de vie) ; annexe 1.1 (chiffre d'affaires de 260 M€, réseau d'artisans, plan « SOLMÉRAN 2031 »).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Exigences présentées et appliquées : principes du RGPD (finalité annoncée, réutilisation incompatible, minimisation, conservation limitée, registre) ; Data Act (accès des utilisateurs aux données des volets et transmission à un tiers, conception des produits mis sur le marché après le 12/09/2026) ; conservation des commandes et des dossiers de garantie pendant la garantie, puis archivage ou suppression ; pas de cession de propriété des données personnelles</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Offre appréciée selon les trois critères : risques (données personnelles et habitudes de présence, confiance, réseau d'artisans concurrencé, qualité des données), conditions (anonymisation et agrégation, usage limité, transparence, décision du directoire), valeur (150 k€ par an, moins de 0,1 % du chiffre d'affaires, contre la valeur d'usage des projets pour le réseau)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Recommandation argumentée : refus de la vente des données individuelles, valorisation interne, tri et durées de conservation ; réponse aux deux utilisateurs des volets</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les exigences</strong> (1 pt) (F07 § 8.4 à 8.6 ; F15 § 2 ; annexe 2.5) :</p>
+<ul>
+<li><strong>RGPD (principes)</strong> : les projets (nom, adresse, logement, photos des fenêtres) et les données d'usage des volets rattachées à une adresse sont des <strong>données personnelles</strong>. Les projets ont été collectés pour être « transmis à un artisan de son secteur pour l'établissement d'un devis » : les vendre à une plateforme qui proposera ses propres travaux est une <strong>finalité nouvelle, incompatible</strong> avec celle annoncée. Les heures d'ouverture et le mode « absence » révèlent les <strong>habitudes de vie et les absences</strong> des occupants. La <strong>minimisation</strong> et la <strong>conservation limitée</strong> sont méconnues : 210 000 projets conservés depuis 2015 sans durée, données des volets conservées depuis 2025 sans durée. Le <strong>registre des traitements</strong> doit décrire chaque traitement, sa finalité et sa durée de conservation.</li>
+<li><strong>Monétisation</strong> : on ne cède pas un droit de propriété sur des données personnelles, et environ un tiers des personnes refusent de vendre leurs données (annexe 2.5) : la « vente » des projets et des usages n'est pas une simple cession d'actif.</li>
+<li><strong>Data Act (en principe)</strong> : depuis le 12 septembre 2025, l'utilisateur d'un produit connecté peut accéder aux données générées par son utilisation et en demander la <strong>transmission à un tiers de son choix</strong> : les deux demandes reçues appellent une réponse ; les volets mis sur le marché après le 12 septembre 2026 doivent être conçus pour que ces données soient accessibles <strong>par défaut</strong> : l'application doit évoluer. Ce texte organise un partage décidé par l'utilisateur ; il ne donne pas au fabricant le droit de vendre ces données à sa place.</li>
+<li><strong>Conservation des commandes et des dossiers de garantie</strong> : une commande et son dossier de garantie doivent pouvoir être retrouvés pendant <strong>toute la durée de la garantie</strong> (dix ans pour les menuiseries, cinq ans pour les volets et les portes de garage), en un dossier unique par commande, puis archivés ou supprimés ; aujourd'hui, le dossier d'une fenêtre posée en 2020 n'est pas toujours retrouvé.</li>
+</ul>
+<p><strong>L'appréciation de l'offre</strong> (1 pt) selon les trois critères (F07 § 8.6) :</p>
+<ul>
+<li><strong>Les risques</strong> : transmission de données personnelles pour une finalité incompatible, y compris des habitudes de présence qui intéressent aussi des personnes mal intentionnées ; perte de confiance des particuliers et atteinte à l'image du groupe ; surtout, <strong>menace pour le réseau</strong> : CALORDIS confie les chantiers aux poseurs de sa liste, et recevrait les projets des clients des artisans du groupe, à l'inverse de l'objectif « renforcer le réseau d'artisans face aux plateformes » (Mme FLAVIGNOT) ; données de qualité incertaine (projets anciens, aboutis ou non, jamais triés) ; engagement de trois ans qui fige la décision.</li>
+<li><strong>Les conditions</strong> à poser si une valorisation était envisagée : uniquement des <strong>statistiques agrégées et anonymisées</strong> (par type et année de construction des logements, par exemple), sans nom, sans adresse ni aucune donnée de présence ; usage limité par contrat, interdiction de rapprocher les données d'autres sources, sans exclusivité ; information des particuliers ; mise à jour du registre ; décision du directoire, et non de la filiale seule.</li>
+<li><strong>La valeur</strong> : 150 k€ par an représentent <strong>moins de 0,1 %</strong> du chiffre d'affaires de 260 M€, et huit fois moins que le coût des refabrications de 2028 (1,2 M€, annexe 2.1) ; ce n'est pas une recette « sans rien faire » (M. DAUMERIN) : il faudrait trier, extraire et contrôler les données. La <strong>valeur d'usage</strong> des projets est bien supérieure pour le groupe et pour le réseau : 35 000 projets par an sont autant de demandes de clients à transmettre aux artisans, notamment aux adhérents, avec un suivi ; les données des volets peuvent servir le service après-vente et la conception des produits, dans le respect de leur finalité.</li>
+</ul>
+<p><strong>La recommandation</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>refuser la vente des projets et des données d'usage individuelles</strong> ; tout au plus, étudier la fourniture de statistiques agrégées et anonymisées, sans exclusivité, si CALORDIS s'engage à adresser aux artisans du réseau les projets portant sur les menuiseries du groupe ;</li>
+<li><strong>valoriser en interne</strong> : transmettre chaque projet de particulier à un artisan du réseau, avec un suivi de son aboutissement ;</li>
+<li><strong>trier et fixer des durées</strong> : supprimer les projets anciens non aboutis au terme d'une durée courte fixée par le groupe, limiter la conservation des données d'usage des volets à ce que le service exige, constituer un dossier de garantie unique par commande, conservé jusqu'au terme de la garantie, puis archivé ou supprimé ; inscrire ces durées dans le registre ;</li>
+<li><strong>répondre aux deux utilisateurs</strong> : leur fournir les données de leurs volets dans un format structuré et lisible par machine, ou les transmettre au service de leur choix, et ajouter cette fonction à l'application.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Refus total, y compris des statistiques agrégées, s'il est argumenté par la protection du réseau d'artisans et la confiance des particuliers.</li>
+<li>Report de la décision jusqu'au tri des données et à la mise à jour du registre, s'il est assorti d'une valorisation interne.</li>
+<li>Recours à une personne compétente en protection des données pour instruire la décision, présenté comme un choix d'organisation.</li>
+<li>Durée légale de conservation des pièces justificatives (commandes, factures) citée en principe en plus de la durée de la garantie, sans analyse juridique.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Monétisation présentée sans regard critique</em> — accepter 150 k€ comme une recette sans effort.</li>
+<li><em>« Les données appartiennent au groupe »</em> — faux pour les données personnelles des particuliers et des utilisateurs des volets (F07 § 10).</li>
+<li><em>Analyse juridique</em> — base légale, qualification des parties, droits des personnes, sanctions : non demandés et relevant de l'UE 1.</li>
+<li><em>Data Act confondu avec le RGPD ou présenté comme un droit du fabricant à vendre les données</em> — il organise l'accès de l'utilisateur et la transmission au tiers qu'il choisit.</li>
+<li><em>Durées de conservation affirmées sans fondement</em> — la durée de la garantie suffit au raisonnement.</li>
+<li><em>Hors sujet vers la sécurité des données des volets</em> — exclue par l'énoncé.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>principes : finalités, compatibilité des réutilisations, minimisation, conservation limitée, registre, en principe</td>
+<td><code>rgpd</code> ; F15 § 2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2023/2854 (Data Act), applicable depuis le 12/09/2025</td>
+<td>accès des utilisateurs aux données des produits connectés et transmission à un tiers ; conception des produits mis sur le marché après le 12/09/2026, en principe</td>
+<td><code>data_act</code> ; F07 § 8.5 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Autorité de contrôle française, « Monétisation des données personnelles : combien valent nos données ? » (17/11/2025)</td>
+<td>pas de cession de propriété ; refus d'environ un tiers des personnes de vendre leurs données</td>
+<td><code>cnil_monetisation_2025</code> ; F07 § 8.6 ; annexe 2.5</td>
+<td>publié</td>
+</tr>
+<tr class="even">
+<td>Monétisation directe et indirecte ; cycle de vie et conservation</td>
+<td>définitions et approche critique</td>
+<td>F07 § 8.4 et 8.6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--la-répartition-des-coûts-du-si-25-points">2.4 – La répartition des coûts du SI (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.b</code> « Fondamentaux du contrôle de gestion appliqué aux SI », centres de coûts du SI, refacturation interne (principe), inducteurs, ratio des dépenses du SI au chiffre d'affaires interprété. Limites : multiplications simples sur des sommes rondes ; aucune règle comptable, aucune fiscalité, aucune analyse d'écarts, aucun coût complet au sens du contrôle de gestion ; ni coût total de possession, ni tableau de bord du SI, ni instance de gouvernance.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (dépenses de 2028 par nature : 5 200 k€, dont 5 100 k€ payés par SOLMÉRAN et 100 k€ d'achats propres payés par PELTRIER (hébergement de l'application des volets, module de service après-vente) ; services rendus à PELTRIER sans facturation ; trois centres de coûts de 2 000, 1 800 et 1 300 k€, inducteurs et volumes ; convention de répartition au prorata, refacturation trimestrielle sur les montants prévus ; ratios de 2 % et 1 %, repère de 1,5 % à 2,5 % ; positions) ; annexe 2.2 (60 licences de PANORELLE pour trois utilisateurs réguliers) ; annexe 2.5 (contrôle de gestion du SI) ; annexe 1.1 (chiffres d'affaires de 205 et 55 M€).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Centre de coûts du SI et refacturation interne présentés (regroupement des dépenses, inducteurs, imputation aux entités consommatrices, montants prévus) et appliqués : SOLMÉRAN supporte seule 5 100 k€</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Répartition des trois centres par multiplications simples : 1 600 / 400, 1 350 / 450, 1 040 / 260 k€ ; totaux 3 990 et 1 110 k€ (1 210 k€ avec les achats propres de PELTRIER)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Ratios interprétés : groupe à 2 % dans le repère ; PELTRIER à 1 % avant le rachat, environ 2 % une fois les services refacturés ; un ratio mesure un effort, pas une performance</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Deux effets attendus de la refacturation, appliqués au cas (responsabilisation, coût réel visible, dialogue sur les services, maîtrise de la demande), avec une condition ou un risque</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les centres de coûts et la refacturation interne</strong> (0,5 pt) (F09 § 2 ; annexe 2.5) : un <strong>centre de coûts du SI</strong> regroupe des dépenses homogènes, liées à un même service (ici, l'infrastructure et les postes de travail, les applications de gestion, les portails et configurateurs), pour en connaître le coût. La <strong>refacturation interne</strong> impute ce coût aux entités qui consomment le service, au moyen d'un <strong>inducteur</strong>, grandeur mesurable qui explique la consommation (postes, utilisateurs, commandes) ; la DSI devient alors un centre de services. Elle se fait de préférence sur des <strong>montants prévus</strong> en début d'année, pour que l'entité facturée ne supporte pas les dérives de la DSI. À SOLMÉRAN, la DSI rend des services aux deux sociétés, mais SOLMÉRAN paie 5 100 k€ des 5 200 k€ ; PELTRIER ne paie que ses achats propres (hébergement de l'application des volets, module de service après-vente : 100 k€).</p>
+<p><strong>La répartition</strong> (1 pt) : au prorata des volumes de l'inducteur (annexe 2.4 C) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Centre de coûts</th>
+<th>Dépenses (k€)</th>
+<th>Coût par unité d'inducteur</th>
+<th>SOLMÉRAN (k€)</th>
+<th>PELTRIER (k€)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Infrastructure et postes de travail</td>
+<td>2 000</td>
+<td>2 000 k€ / 1 000 postes = 2 k€ par poste</td>
+<td>800 × 2 = <strong>1 600</strong></td>
+<td>200 × 2 = <strong>400</strong></td>
+</tr>
+<tr class="even">
+<td>Applications de gestion</td>
+<td>1 800</td>
+<td>1 800 k€ / 600 utilisateurs = 3 k€ par utilisateur</td>
+<td>450 × 3 = <strong>1 350</strong></td>
+<td>150 × 3 = <strong>450</strong></td>
+</tr>
+<tr class="odd">
+<td>Portails et configurateurs</td>
+<td>1 300</td>
+<td>1 300 k€ / 100 000 commandes = 13 € par commande</td>
+<td>80 000 × 13 € = <strong>1 040</strong></td>
+<td>20 000 × 13 € = <strong>260</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>5 100</strong></td>
+<td></td>
+<td><strong>3 990</strong></td>
+<td><strong>1 110</strong></td>
+</tr>
+</tbody>
+</table>
+<p>PELTRIER se verrait refacturer 1 110 k€, soit environ un cinquième des dépenses réparties, proche de sa part du chiffre d'affaires du groupe (55 M€ sur 260 M€) ; avec ses achats propres (hébergement de l'application des volets, module de service après-vente : 100 k€), qu'elle paie déjà, ses dépenses du SI atteindraient 1 210 k€.</p>
+<p><strong>Les ratios</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>le groupe</strong> : 2 % du chiffre d'affaires, au milieu du repère de la profession (1,5 % à 2,5 %) : ni sous-investissement ni dérive apparente ;</li>
+<li><strong>PELTRIER</strong> : 1 % avant le rachat, sous le repère : ce niveau traduisait un système d'information réduit, et non une meilleure efficacité ; une fois les services de la DSI refacturés, PELTRIER se situerait <strong>autour de 2 %</strong> (1,1 M€ pour 55 M€, un peu plus avec ses achats propres), comme SOLMÉRAN (environ 4 M€ pour 205 M€). La comparaison de M. DAUMERIN porte sur deux périmètres différents : avant le rachat, sa société ne payait pas les services que la DSI du groupe lui rend aujourd'hui ;</li>
+<li><strong>la portée du ratio</strong> : il mesure un <strong>effort</strong>, pas une performance ; il se complète par la structure des dépenses (fonctionnement et projets), la qualité de service rendue et la valeur créée.</li>
+</ul>
+<p><strong>Deux effets attendus de la refacturation</strong> (0,5 pt) parmi :</p>
+<ul>
+<li><strong>la transparence du coût réel</strong> : chaque société connaît ce que le SI lui coûte ; le résultat de PELTRIER intègre enfin le coût de son informatique ;</li>
+<li><strong>la responsabilisation et la maîtrise de la demande</strong> : une direction qui paie un service en mesure le besoin (postes inutiles, licences inutilisées : 60 licences de PANORELLE pour trois utilisateurs réguliers) ;</li>
+<li><strong>un dialogue sur les services</strong> : la DSI justifie ses coûts et ses niveaux de service auprès des deux sociétés ; ses dépenses cessent d'être vues comme « une charge de SOLMÉRAN » (M. VANDRESSE) ;</li>
+<li><em>condition ou risque à signaler</em> : des inducteurs simples et compris, des montants prévus et connus à l'avance ; sinon contestation (« nous n'avons rien demandé »), coût administratif, ou tentation d'acheter des outils hors de la DSI pour échapper à la refacturation.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Répartition présentée en pourcentages (80 % / 20 %, 75 % / 25 %, 80 % / 20 %) puis appliquée aux montants, si les résultats sont justes.</li>
+<li>Traitement des achats propres de PELTRIER (hébergement de l'application des volets, module de service après-vente) discuté ou maintenu hors répartition, si le choix est expliqué.</li>
+<li>Effet sur l'image de la DSI ou sur la préparation du budget présenté comme l'un des deux effets, s'il est relié au cas.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Calcul faux par confusion des volumes</em> — appliquer le nombre d'utilisateurs aux postes de travail.</li>
+<li><em>Ratio lu comme une performance</em> — « PELTRIER était plus efficace à 1 % ».</li>
+<li><em>Analyse d'écarts budgétaires ou coût complet calculé</em> — hors programme de l'UE 5 (UE 3).</li>
+<li><em>Règles comptables ou fiscales de la facturation entre sociétés d'un groupe</em> — non demandées.</li>
+<li><em>Indicateurs de coûts dans une logique fermée</em> (<code>JUR-A03</code>) — limiter la discussion au montant refacturé.</li>
+<li><em>Hors sujet vers une instance de gouvernance du SI</em> — non demandée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contrôle de gestion appliqué au SI : centre de coûts, centre de services, refacturation interne, inducteurs, ratio des dépenses du SI au chiffre d'affaires</td>
+<td>définitions, méthode et lecture</td>
+<td>F09 § 2 ; annexe 2.5</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

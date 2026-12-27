@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCG UE 5 : Auditer, sécuriser et rendre responsable le système d'information, Groupe SOLMÉRAN</title>
+<meta name="description" content="Sujet d'entraînement DSCG UE 5, session 2027, avec corrigé et barème. Auditer, sécuriser et rendre responsable le système d'information : Groupe SOLMÉRAN : facteurs de succès et points de vigilance d'un audit de la chaîne de commande, traçabilité des bois et certification d'attestations sur un…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex126/sujet.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 3</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Auditer, sécuriser et rendre responsable le système d'information</h1><p class="cas">Groupe SOLMÉRAN : facteurs de succès et points de vigilance d'un audit de la chaîne de commande, traçabilité des bois et certification d'attestations sur un registre distribué, analyse d'impact métier de quatre processus, rôles et responsabilités de sécurité après un rançongiciel, stratégie SI responsable d'un industriel</p><p><strong>DOSSIER 3 – AUDITER, SÉCURISER ET RENDRE RESPONSABLE LE SYSTÈME D'INFORMATION (14 points)</strong></p>
+<p>Durée conseillée : 1 h 03 (14 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 42, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en mars 2029. SOLMÉRAN est une société anonyme familiale non cotée, à directoire et conseil de surveillance, fondée en 1974, dont le siège est à Ardoncelle, une ville moyenne de l'ouest de la France. Elle fabrique sur mesure des fenêtres, des portes d'entrée et des baies coulissantes en PVC, en aluminium et en bois dans trois usines, et les vend à 92 % par un réseau de 1 600 artisans poseurs indépendants, dont 240 adhèrent au réseau « Partenaires SOLMÉRAN », et à 8 % par des négoces de matériaux ; elle ne vend pas directement aux particuliers, mais son site leur propose un configurateur qui transmet leurs projets aux artisans. En janvier 2027, elle a racheté PELTRIER Fermetures, fabricant de volets roulants motorisés et de portes de garage, devenu sa filiale à 100 % ; depuis 2025, une partie des volets de PELTRIER peut être pilotée par une application. En 2028, le groupe a fabriqué 380 000 menuiseries et 90 000 volets et portes de garage, et réalisé un chiffre d'affaires de 260 M€, dont 55 M€ pour PELTRIER. Il emploie 1 350 salariés, dont 1 000 dans ses quatre usines. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « SOLMÉRAN 2031 », adopté par le conseil de surveillance en 2028, fixe quatre objectifs : réussir l'intégration de PELTRIER ; renforcer le réseau d'artisans face aux plateformes de mise en relation avec les particuliers ; réduire les délais et les erreurs de commande ; réduire l'empreinte environnementale du groupe, y compris celle de son numérique. Le système d'information de SOLMÉRAN comprend un progiciel de gestion intégré pour la production, les achats, la comptabilité et la paie, un configurateur-chiffreur en ligne utilisé par les artisans pour établir leurs devis et passer leurs commandes, un outil de gestion de la relation client, le site et son configurateur pour les particuliers, un logiciel de pilotage des ateliers et de nombreux tableurs ; PELTRIER conserve son propre progiciel, son extranet de commande, son outil de service après-vente et l'application des volets connectés, hébergée chez un fournisseur d'informatique en nuage. Une entreprise de services du numérique assure l'infogérance des serveurs et du réseau du groupe. La direction des systèmes d'information du groupe compte 28 personnes ; les dépenses du système d'information se sont élevées à environ 5,2 M€ en 2028.</p>
+<p>Vous êtes le (la) responsable de la transformation numérique du groupe, recruté(e) en septembre 2028 et rattaché(e) à la présidente du directoire, Mme Hélène DUVERGNAC ; vous travaillez avec le directeur des systèmes d'information du groupe, M. Loïc VANDRESSE. La présidente du directoire vous confie trois travaux : orienter, gouverner et faire converger le système d'information du groupe (dossier 1) ; organiser, analyser et valoriser les données et répartir les coûts du SI (dossier 2) ; auditer, sécuriser et rendre responsable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-du-groupe-solméran-et-chiffres-clés">ANNEXE 1.1 – Présentation du groupe SOLMÉRAN et chiffres clés</h3>
+<p>SOLMÉRAN est une société anonyme familiale non cotée, à directoire et conseil de surveillance, fondée en 1974. Son siège et son usine principale sont à Ardoncelle, ville moyenne de l'ouest de la France. Son capital est détenu à 85 % par la famille fondatrice et à 15 % par des cadres dirigeants. La présidente du directoire est Mme Hélène DUVERGNAC, petite-fille du fondateur ; le directeur des systèmes d'information du groupe est M. Loïc VANDRESSE. Depuis janvier 2027, SOLMÉRAN détient 100 % de PELTRIER Fermetures, société par actions simplifiée. L'exercice correspond à l'année civile : l'exercice 2028 est le dernier exercice clos. L'activité connaît deux pics, au printemps et à l'automne.</p>
+<p><strong>Les produits, les usines et les volumes de 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Société</th>
+<th>Produits</th>
+<th>Usines</th>
+<th>Volumes 2028</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SOLMÉRAN</td>
+<td>fenêtres, portes d'entrée et baies coulissantes sur mesure, en PVC, en aluminium et en bois</td>
+<td>trois usines, dont l'usine principale d'Ardoncelle</td>
+<td>380 000 menuiseries</td>
+</tr>
+<tr class="even">
+<td>PELTRIER Fermetures</td>
+<td>volets roulants motorisés et portes de garage ; depuis 2025, une partie des volets peut être pilotée par une application</td>
+<td>une usine</td>
+<td>90 000 volets et portes de garage</td>
+</tr>
+<tr class="odd">
+<td>Groupe</td>
+<td></td>
+<td>quatre usines</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les canaux de vente</strong></p>
+<ul>
+<li>SOLMÉRAN vend 92 % de ses produits par un réseau de 1 600 artisans poseurs indépendants, dont 240 adhèrent au réseau « Partenaires SOLMÉRAN », et 8 % par des négoces de matériaux.</li>
+<li>Le groupe ne vend pas directement aux particuliers ; le site de SOLMÉRAN leur propose un configurateur qui transmet leurs projets aux artisans.</li>
+</ul>
+<p><strong>Les chiffres clés de 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>SOLMÉRAN</th>
+<th>PELTRIER Fermetures</th>
+<th>Groupe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chiffre d'affaires</td>
+<td>205 M€</td>
+<td>55 M€</td>
+<td>260 M€</td>
+</tr>
+<tr class="even">
+<td>Salariés</td>
+<td></td>
+<td></td>
+<td>1 350, dont 1 000 dans les quatre usines</td>
+</tr>
+<tr class="odd">
+<td>Direction des systèmes d'information</td>
+<td></td>
+<td></td>
+<td>28 personnes</td>
+</tr>
+<tr class="even">
+<td>Dépenses du système d'information</td>
+<td></td>
+<td></td>
+<td>environ 5,2 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>SOLMÉRAN : un progiciel de gestion intégré pour la production, les achats, la comptabilité et la paie ; un configurateur-chiffreur en ligne, avec lequel les artisans établissent leurs devis et passent leurs commandes ; un outil de gestion de la relation client ; le site et son configurateur pour les particuliers ; un logiciel de pilotage des ateliers ; de nombreux tableurs.</li>
+<li>PELTRIER Fermetures : son propre progiciel ; son extranet de commande ; son outil de service après-vente ; l'application des volets connectés, hébergée chez un fournisseur d'informatique en nuage.</li>
+<li>Une entreprise de services du numérique (ESN) assure l'infogérance des serveurs et du réseau du groupe.</li>
+</ul>
+<p><strong>Le plan « SOLMÉRAN 2031 » (adopté par le conseil de surveillance en 2028)</strong></p>
+<ol type="1">
+<li>Réussir l'intégration de PELTRIER.</li>
+<li>Renforcer le réseau d'artisans face aux plateformes de mise en relation avec les particuliers.</li>
+<li>Réduire les délais et les erreurs de commande.</li>
+<li>Réduire l'empreinte environnementale du groupe, y compris celle de son numérique.</li>
+</ol>
+<h3 id="annexe-31--un-audit-attendu-au-tournant-extrait-du-procès-verbal-du-conseil-de-surveillance-du-jeudi-15-février-2029-et-note-de-mme-isabelle-morventin-responsable-de-laudit-interne-février-2029">ANNEXE 3.1 – Un audit attendu au tournant (extrait du procès-verbal du conseil de surveillance du jeudi 15 février 2029 et note de Mme Isabelle MORVENTIN, responsable de l'audit interne, février 2029)</h3>
+<p><strong>A. Extrait du procès-verbal du conseil de surveillance</strong></p>
+<p>« Le conseil a pris connaissance d'une lettre commune de douze adhérents du réseau "Partenaires SOLMÉRAN" et du relevé des réclamations écrites des artisans. En 2028, le groupe a reçu 180 réclamations écrites d'artisans, contre 60 en 2027 : 90 portent sur les délais de livraison, 50 sur des commandes modifiées sans que l'artisan en soit prévenu, 40 sur un prix facturé différent de celui du devis établi dans le configurateur-chiffreur. Le troisième objectif de "SOLMÉRAN 2031" est en jeu. Le conseil demande au directoire de faire auditer la chaîne qui va du configurateur-chiffreur à la facture : devis, commande, modifications, ordre de fabrication, livraison, facturation. Le rapport lui sera présenté lors de sa séance du jeudi 21 juin 2029. »</p>
+<p><strong>B. Note de Mme Isabelle MORVENTIN, responsable de l'audit interne, à la présidente du directoire</strong></p>
+<ul>
+<li><strong>Notre équipe</strong> : le service d'audit interne compte deux personnes, une ancienne comptable et moi-même ; il est rattaché au directeur administratif et financier, dont dépend le service de facturation. Aucune de nous deux n'est spécialiste des systèmes d'information. Notre plan d'audit de 2029 comprend déjà deux missions, sur les stocks et sur les achats.</li>
+<li><strong>L'appui proposé</strong> : le cabinet VALTRENNE Conseil propose de nous adjoindre un auditeur des systèmes d'information pour quinze jours de travail, pour 25 k€.</li>
+<li><strong>La chaîne à auditer</strong> : le configurateur-chiffreur, développé et maintenu par la DSI, fonctionne sur les serveurs infogérés par l'ESN ; les commandes passent ensuite dans le progiciel de gestion intégré, où le service clients peut les modifier, puis dans le logiciel de pilotage des ateliers ; les factures sont émises par le progiciel à la livraison.</li>
+<li><strong>Les données</strong> : les journaux du configurateur-chiffreur (connexions, devis, commandes, modifications) ne sont conservés que trente jours ; les réclamations portent pourtant sur des commandes de l'automne 2028. La DSI remplace les grilles de prix à chaque saison, sans conserver les précédentes : on ne sait plus quel prix s'appliquait à la date d'un devis. Dans le progiciel, une modification de commande garde son auteur et sa date, mais pas son motif.</li>
+<li><strong>Les positions</strong> :
+<ul>
+<li>Mme Nadège FLAVIGNOT, directrice commerciale du groupe : « Cet audit est inutile : nous savons tous que le configurateur-chiffreur ne suit pas. Et je ne mobiliserai pas le service clients en plein printemps. »</li>
+<li>M. Loïc VANDRESSE, directeur des systèmes d'information du groupe : « Je veux bien ouvrir le configurateur-chiffreur aux auditeurs, mais je crains qu'ils ne cherchent un coupable. »</li>
+</ul></li>
+<li><strong>Un précédent</strong> : en 2025, notre service a audité la fixation des prix et formulé trois recommandations : conserver l'historique des grilles de prix, faire valider chaque changement de prix par la direction commerciale, contrôler chaque mois un échantillon de factures au regard des devis. Aucune n'a été appliquée ; aucun responsable ni aucune échéance n'avaient été désignés, et personne n'a demandé où elles en étaient.</li>
+</ul>
+<p>Aucune démarche complète de la mission n'est à présenter ; aucune norme d'audit, aucun audit légal, aucune écriture et aucune règle comptable ne sont attendus.</p>
+<h3 id="annexe-32--des-bois-et-des-attestations-sur-un-registre-partagé-proposition-de-sylvantrace-et-constats-du-directeur-des-achats-du-groupe-février-2029">ANNEXE 3.2 – Des bois et des attestations sur un registre partagé (proposition de SYLVANTRACE et constats du directeur des achats du groupe, février 2029)</h3>
+<p><strong>A. Ce qui se passe aujourd'hui</strong></p>
+<ul>
+<li><strong>Les bois certifiés</strong> : en 2028, 38 000 menuiseries en bois, soit 10 % des menuiseries, ont été fabriquées dans l'une des trois usines de SOLMÉRAN, à partir de bois achetés à cinq scieries et acheminés par trois transporteurs. Des négoces et des bailleurs sociaux, clients des artisans, demandent la preuve que le bois provient de forêts gérées durablement. Aujourd'hui, chaque scierie envoie par courriel un certificat au format PDF pour chaque lot, et l'usine ressaisit le numéro du lot dans le progiciel ; les lots ne portent qu'une étiquette papier. Lors de sa visite annuelle de 2028, l'organisme qui contrôle la certification des bois a relevé quinze lots dont le certificat ne pouvait pas être rattaché à une livraison. Deux des cinq scieries, petites entreprises familiales, n'ont qu'un ordinateur au bureau.</li>
+<li><strong>Les attestations de performance thermique</strong> : avec chaque chantier, l'artisan remet au particulier une attestation de performance thermique des menuiseries posées, établie par SOLMÉRAN au format PDF ; 120 000 attestations ont été établies en 2028. Les particuliers la présentent notamment aux organismes qui financent leurs travaux de rénovation. En 2028, 25 attestations falsifiées (performances modifiées) ont été signalées à SOLMÉRAN par ces organismes, qui ne disposent d'aucun moyen de vérifier une attestation.</li>
+</ul>
+<p><strong>B. Extrait de la proposition de SYLVANTRACE, jeune entreprise de registres distribués</strong></p>
+<p>« Nous proposons deux usages d'un même registre distribué :</p>
+<ol type="1">
+<li>la traçabilité des bois certifiés : chaque scierie inscrit chaque lot (certificat, essence, volume) depuis notre application, chaque transporteur inscrit sa prise en charge et sa livraison, et l'usine inscrit la réception ; l'origine de chaque menuiserie en bois peut ainsi être prouvée jusqu'à la forêt ;</li>
+<li>la certification des attestations de performance thermique : l'empreinte numérique de chaque attestation est inscrite dans le registre au moment où SOLMÉRAN l'établit ; un code imprimé sur l'attestation permet à quiconque de vérifier qu'elle n'a pas été modifiée. Aucune donnée personnelle du particulier n'est inscrite dans le registre.</li>
+</ol>
+<p>Le registre serait une blockchain de consortium, dont nous ferions fonctionner les nœuds au début, puis ouverte aux nœuds des scieries et de SOLMÉRAN ; son mécanisme de consensus consomme peu d'énergie. Nos frais : 40 k€ par an pour les deux usages. »</p>
+<p><strong>C. Le constat du directeur des achats du groupe</strong></p>
+<p>« Avant d'aller plus loin, exigeons de SYLVANTRACE un certificat de conformité à la norme ISO 22739. Et pourquoi ne pas simplement ouvrir aux scieries et aux transporteurs une base de données sur nos serveurs ? »</p>
+<p>Aucun développement, aucun contrat intelligent, aucun cryptoactif et aucune fiscalité ne sont à traiter ; aucune règle sur les produits de construction, sur la certification des bois ou sur les aides à la rénovation n'est attendue.</p>
+<h3 id="annexe-33--quand-le-configurateur-sarrête-récit-de-lincident-doctobre-2028-et-note-de-m-loïc-vandresse-directeur-des-systèmes-dinformation-du-groupe-février-2029">ANNEXE 3.3 – Quand le configurateur s'arrête (récit de l'incident d'octobre 2028 et note de M. Loïc VANDRESSE, directeur des systèmes d'information du groupe, février 2029)</h3>
+<p><strong>A. Le récit de l'incident</strong></p>
+<ul>
+<li><strong>Lundi 9 octobre 2028, 9 h</strong> : une mise à jour des grilles de prix de l'automne, installée en pleine journée, rend la base du configurateur-chiffreur inutilisable. La base est restaurée à partir de la sauvegarde de la nuit précédente : le configurateur-chiffreur est rétabli le mercredi 11 octobre à 9 h, après deux jours d'indisponibilité ; une soixantaine de commandes reçues le lundi entre 8 h et 9 h sont perdues et doivent être demandées de nouveau aux artisans.</li>
+<li><strong>Les commandes</strong> : pendant deux jours, les artisans passent leurs commandes par téléphone et par courriel ; le service clients en ressaisit 900 dans le progiciel ; environ 70 comportent une erreur (environ 8 %, contre 3 % d'habitude). Trois adhérents du réseau « Partenaires SOLMÉRAN » disent avoir commandé ces jours-là chez un autre fabricant.</li>
+<li><strong>Les usines</strong> : les usines de SOLMÉRAN disposent d'une journée d'ordres de fabrication d'avance. Le mercredi 11 octobre au matin, troisième jour, deux des trois usines n'ont plus d'ordre de fabrication : 300 opérateurs restent sans travail pendant une demi-journée.</li>
+<li><strong>La facturation</strong> : occupé par les ressaisies jusqu'au vendredi 20 octobre, le service clients n'a pas contrôlé à temps les livraisons à facturer ; la facturation d'une semaine de livraisons a été décalée d'une semaine.</li>
+<li><strong>Le service après-vente</strong> : pour les produits de SOLMÉRAN, les demandes de service après-vente arrivent par courriel au service clients ; 400 demandes se sont accumulées et ont été traitées avec une semaine de retard, dont une quarantaine d'urgences (fenêtre ou porte d'entrée qui ne ferme plus, logement qui ne peut plus être fermé à clé).</li>
+</ul>
+<p><strong>B. La note de M. Loïc VANDRESSE</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Processus</th>
+<th>Applications</th>
+<th>Repères de 2028</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Prise de commande</td>
+<td>configurateur-chiffreur ; progiciel de gestion intégré</td>
+<td>environ 450 commandes par jour ouvré pendant les pics, 250 en dehors ; une commande de SOLMÉRAN vaut en moyenne 2 500 € : environ 1,1 M€ de commandes par jour ouvré pendant les pics, 0,6 M€ en dehors</td>
+</tr>
+<tr class="even">
+<td>Ordonnancement des usines</td>
+<td>progiciel de gestion intégré ; logiciel de pilotage des ateliers</td>
+<td>une journée d'ordres de fabrication d'avance ; production des trois usines de SOLMÉRAN : environ 0,9 M€ par jour ouvré</td>
+</tr>
+<tr class="odd">
+<td>Facturation</td>
+<td>progiciel de gestion intégré</td>
+<td>environ 0,9 M€ facturés par jour ouvré ; l'inventaire des en-cours des usines est établi au 31 décembre à partir du logiciel de pilotage des ateliers</td>
+</tr>
+<tr class="even">
+<td>Service après-vente</td>
+<td>messagerie du service clients (SOLMÉRAN) ; outil de service après-vente (PELTRIER)</td>
+<td>environ 200 demandes par jour ouvré pour le groupe, dont 10 % d'urgences</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Les périodes de l'année</strong> : pics d'activité de mars à juin au printemps, en septembre et en octobre à l'automne ; clôture annuelle des comptes de la fin de décembre à la fin de janvier. L'incident d'octobre est survenu à moins de trois mois de la clôture : s'il s'était produit dans la dernière semaine de décembre, les livraisons de cette semaine n'auraient pas été facturées avant le 31 décembre et l'inventaire des en-cours n'aurait pas pu être établi à partir du logiciel de pilotage des ateliers.</li>
+<li><strong>Ce qui manque</strong> : le groupe n'a jamais conduit d'analyse d'impact sur l'activité ; aucune durée maximale d'interruption admissible n'est fixée pour aucun processus. Le contrat de l'ESN prévoit une disponibilité des serveurs de 99 % par mois, sans délai de rétablissement. Aucune procédure de fonctionnement en mode dégradé n'est écrite. Les mises à jour du configurateur-chiffreur sont installées à toute période de l'année, y compris pendant les pics.</li>
+<li><strong>Ma proposition</strong> : conduire l'analyse d'impact sur l'activité des quatre processus, puis apprécier les risques qui pèsent sur eux avec une démarche reconnue, EBIOS Risk Manager ou ISO/IEC 27005 (annexe 3.6).</li>
+</ul>
+<p><strong>C. Échelle d'impact retenue par le directoire (par jour d'interruption)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Niveau</th>
+<th>Financier (commandes, production ou facturation perdues ou décalées)</th>
+<th>Clients et artisans</th>
+<th>Production</th>
+<th>États financiers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 – faible</td>
+<td>moins de 0,1 M€</td>
+<td>aucun effet visible</td>
+<td>aucun effet</td>
+<td>aucun effet</td>
+</tr>
+<tr class="even">
+<td>2 – moyen</td>
+<td>de 0,1 à 0,5 M€</td>
+<td>retards ponctuels, quelques réclamations</td>
+<td>réorganisation des ateliers</td>
+<td>décalage de facturation ou d'encaissement sans effet sur les comptes annuels</td>
+</tr>
+<tr class="odd">
+<td>3 – fort</td>
+<td>de 0,5 à 1 M€</td>
+<td>réclamations nombreuses, urgences non traitées</td>
+<td>arrêt partiel d'une ou plusieurs usines</td>
+<td>chiffre d'affaires, créances ou en-cours d'un mois incomplets ou inexacts</td>
+</tr>
+<tr class="even">
+<td>4 – critique</td>
+<td>plus de 1 M€</td>
+<td>artisans qui commandent chez un autre fabricant, image du réseau atteinte</td>
+<td>arrêt de plusieurs usines pendant plus d'une demi-journée</td>
+<td>comptes annuels touchés (chiffre d'affaires, créances ou en-cours de l'exercice), clôture retardée</td>
+</tr>
+</tbody>
+</table>
+<p>Aucune écriture, aucune règle comptable et aucun atelier détaillé d'EBIOS Risk Manager ne sont attendus.</p>
+<h3 id="annexe-34--le-rançongiciel-de-novembre-rapport-dincident-et-organisation-actuelle-établis-par-m-loïc-vandresse-décembre-2028">ANNEXE 3.4 – Le rançongiciel de novembre (rapport d'incident et organisation actuelle, établis par M. Loïc VANDRESSE, décembre 2028)</h3>
+<p><strong>A. Le rapport d'incident</strong></p>
+<ul>
+<li><strong>Lundi 13 novembre 2028, 3 h</strong> : un rançongiciel chiffre les serveurs de PELTRIER Fermetures. Selon l'enquête de l'ESN, les attaquants sont entrés par l'identifiant de l'extranet d'une entreprise artisanale, partagé par ses six salariés et dérobé par un courriel piégé, puis sont passés de l'extranet aux serveurs de l'usine.</li>
+<li><strong>6 h</strong> : M. Damien SAULVERON, technicien informatique de PELTRIER, découvre l'attaque et appelle M. Grégory PLASSEVENT, ingénieur réseau de la DSI du groupe. À 7 h, M. PLASSEVENT coupe seul l'extranet et les liaisons entre PELTRIER et le reste du groupe. Le directoire n'est informé qu'à 11 h ; M. Fabrice DAUMERIN, directeur général de PELTRIER Fermetures, l'apprend par son directeur industriel.</li>
+<li><strong>L'usine</strong> : l'usine de PELTRIER est arrêtée du lundi 13 au jeudi 16 novembre inclus, soit quatre jours, environ 1 M€ de production décalée.</li>
+<li><strong>Les sauvegardes</strong> : les copies du progiciel de PELTRIER, conservées sur un disque relié au réseau de l'usine, ont été chiffrées elles aussi. La copie externe tenue par l'ESN datait du vendredi 3 novembre : depuis 2027, elle n'était plus faite que chaque semaine, alors que le contrat prévoit une sauvegarde quotidienne. Les commandes et les ordres de fabrication des dix jours écoulés depuis le 3 novembre ont été reconstitués à partir des courriels et des documents papier.</li>
+<li><strong>L'extranet</strong> : coupé du lundi 13 au lundi 20 novembre ; les 1 100 artisans clients de PELTRIER ont commandé par téléphone. Ils ont été prévenus au fil de leurs appels, par les commerciaux, sans message commun.</li>
+<li><strong>Les données personnelles</strong> : l'extranet contient les coordonnées des artisans et les adresses de chantier des particuliers ; personne n'a su dire qui devait apprécier si ces données avaient été atteintes et quelles suites leur donner.</li>
+</ul>
+<p><strong>B. L'organisation actuelle de la sécurité</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Acteur</th>
+<th>Situation en décembre 2028</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Directoire</td>
+<td>n'a jamais inscrit la sécurité à son ordre du jour ; pour lui, la sécurité est « une affaire de la DSI » ; aucun budget de sécurité n'est identifié</td>
+</tr>
+<tr class="even">
+<td>Responsable de la sécurité des SI</td>
+<td>aucun ; M. Grégory PLASSEVENT, ingénieur réseau de la DSI, « s'en occupe » en plus de son poste, environ une demi-journée par semaine</td>
+</tr>
+<tr class="odd">
+<td>DSI du groupe</td>
+<td>M. Loïc VANDRESSE propose qu'un responsable de la sécurité des SI soit recruté dans son équipe : « Il sera sous mon autorité, comme M. PLASSEVENT aujourd'hui. »</td>
+</tr>
+<tr class="even">
+<td>PELTRIER Fermetures</td>
+<td>M. Damien SAULVERON, technicien informatique, seul sur le site, rattaché au directeur général de PELTRIER ; il appelle la DSI du groupe quand il en a besoin</td>
+</tr>
+<tr class="odd">
+<td>Protection des données personnelles</td>
+<td>aucune personne n'en est chargée dans le groupe</td>
+</tr>
+<tr class="even">
+<td>ESN infogérante</td>
+<td>le contrat prévoit une sauvegarde quotidienne et des mises à jour de sécurité mensuelles ; personne ne vérifie qu'elles sont faites</td>
+</tr>
+<tr class="odd">
+<td>Salariés</td>
+<td>1 350 salariés, dont 1 000 en usine ; aucune sensibilisation à la sécurité n'a jamais été organisée</td>
+</tr>
+<tr class="even">
+<td>Artisans</td>
+<td>sur l'extranet de PELTRIER comme sur le configurateur-chiffreur, la plupart des entreprises artisanales utilisent un seul identifiant, partagé par tous leurs salariés ; aucune règle d'usage ne leur a été communiquée</td>
+</tr>
+</tbody>
+</table>
+<p>Aucun test technique de sécurité, aucun paramétrage d'équipement et aucune démarche de certification ne sont attendus ; aucun type de contrat n'est à discuter, aucune analyse juridique n'est attendue et le droit du travail n'est pas à traiter.</p>
+<h3 id="annexe-35--un-si-responsable-pour--solméran-2031--note-de-mme-hélène-duvergnac-présidente-du-directoire-et-constats-de-m-loïc-vandresse-mars-2029">ANNEXE 3.5 – Un SI responsable pour « SOLMÉRAN 2031 » (note de Mme Hélène DUVERGNAC, présidente du directoire, et constats de M. Loïc VANDRESSE, mars 2029)</h3>
+<p><strong>A. La note de Mme Hélène DUVERGNAC</strong></p>
+<p>« Des négoces et des bailleurs sociaux, clients de nos artisans, leur adressent des questionnaires sur leur responsabilité sociale et environnementale, que nos artisans nous transmettent : en 2028, nous en avons reçu une quarantaine. Ils nous demandent comment nous réduisons l'empreinte de notre numérique, combien de temps nous utilisons nos équipements, si nos services en ligne sont écoconçus. Le service commercial répond au cas par cas, sans données. Le quatrième objectif de "SOLMÉRAN 2031" vise aussi notre numérique : je veux une stratégie, pas une liste de gestes. »</p>
+<p><strong>B. Les constats de M. Loïc VANDRESSE</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Constat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Configurateur-chiffreur</td>
+<td>depuis sa refonte de 2026, il affiche une vue en trois dimensions de chaque menuiserie, recalculée à chaque option choisie ; l'ouverture d'un projet télécharge environ 15 Mo ; des artisans équipés de tablettes de plus de cinq ans disent ne plus pouvoir s'en servir sur les chantiers, où le réseau mobile est souvent faible</td>
+</tr>
+<tr class="even">
+<td>Équipements</td>
+<td>1 000 postes de travail, dont 600 terminaux d'atelier, renouvelés tous les quatre ans, qu'ils fonctionnent ou non ; 250 équipements remplacés en 2028, remis à un récupérateur sans aucun suivi de leur devenir</td>
+</tr>
+<tr class="odd">
+<td>Double fonctionnement</td>
+<td>les deux sociétés gardent chacune leur progiciel, leur portail de commande et leurs serveurs ; un ancien outil de devis, abandonné en 2024, fonctionne encore sur quatre serveurs, « par précaution »</td>
+</tr>
+<tr class="even">
+<td>Copies de données</td>
+<td>la base du progiciel de SOLMÉRAN existe en six exemplaires (production, test, formation et trois copies de travail des développeurs), jamais supprimés ; les sauvegardes sont conservées sans limite de durée</td>
+</tr>
+<tr class="odd">
+<td>Application des volets connectés</td>
+<td>l'hébergement en nuage est dimensionné pour le pic des connexions du soir en hiver ; la capacité réservée toute l'année est utilisée en moyenne à 20 %</td>
+</tr>
+<tr class="even">
+<td>Achats informatiques</td>
+<td>les équipements, l'infogérance et l'hébergement sont choisis sur le prix ; aucun critère environnemental n'est demandé, aucun fournisseur ne communique de données environnementales</td>
+</tr>
+</tbody>
+</table>
+<p>Aucun calcul d'émissions et aucun chiffre d'étude nationale ne sont attendus ; aucun assujettissement à un cadre de durabilité n'est à déterminer.</p>
+<h3 id="annexe-36--repères-au-31122026">ANNEXE 3.6 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+<th>Statut au 31/12/2026</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>Règlement (UE) 2016/679 du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel (RGPD)</td>
+<td>Les données personnelles des particuliers (dont leurs adresses de chantier), des utilisateurs des volets connectés, des artisans et des salariés sont protégées : elles sont traitées pour des finalités déterminées, limitées à ce qui est nécessaire et protégées par des mesures de sécurité appropriées. Aucune analyse juridique n'est attendue.</td>
+<td>Applicable depuis le 25/05/2018</td>
+</tr>
+<tr class="even">
+<td>Vocabulaire des registres distribués</td>
+<td>ISO 22739:2024, <em>Chaînes de blocs et technologies de registres distribués — Vocabulaire</em> (2e édition)</td>
+<td>Norme de terminologie (bloc, nœud, consensus, contrat intelligent, jeton…) ; ce n'est pas une norme d'exigences et elle ne donne lieu à aucune certification.</td>
+<td>En vigueur</td>
+</tr>
+<tr class="odd">
+<td>Sécurité de l'information</td>
+<td>ISO/IEC 27001:2022, <em>Sécurité de l'information, cybersécurité et protection de la vie privée — Systèmes de management de la sécurité de l'information — Exigences</em></td>
+<td>Norme d'exigences d'un système de management de la sécurité de l'information, fondé sur l'appréciation et le traitement des risques ; elle demande que les rôles et les responsabilités en matière de sécurité soient définis et attribués, et que la direction s'implique. Son application est volontaire.</td>
+<td>En vigueur</td>
+</tr>
+<tr class="even">
+<td>Gestion des risques</td>
+<td>ISO/IEC 27005:2022, <em>Recommandations pour la gestion des risques liés à la sécurité de l'information</em> ; EBIOS Risk Manager, version 1.5 (2024), méthode d'appréciation et de traitement des risques numériques publiée par l'agence nationale de la sécurité des systèmes d'information</td>
+<td>ISO/IEC 27005 donne des lignes directrices pour identifier, analyser, évaluer et traiter les risques ; EBIOS Risk Manager est une méthode française compatible avec elle, conduite en cinq ateliers.</td>
+<td>En vigueur</td>
+</tr>
+<tr class="odd">
+<td>Continuité d'activité</td>
+<td>ISO 22301:2019, <em>Sécurité et résilience — Systèmes de management de la continuité d'activité — Exigences</em></td>
+<td>Norme d'exigences d'un système de management de la continuité d'activité : analyse des impacts sur l'activité, stratégies de continuité, plans, exercices et amélioration. Son application est volontaire.</td>
+<td>En vigueur</td>
+</tr>
+<tr class="even">
+<td>Écoconception</td>
+<td>Référentiel général d'écoconception de services numériques (RGESN), version 2 (2024), Arcep, Arcom et ADEME</td>
+<td>Critères d'écoconception des services numériques, regroupés par thèmes (stratégie, contenus, interface, hébergement…), dont la compatibilité des services avec des équipements anciens et des connexions de faible débit.</td>
+<td>En vigueur depuis le 17/05/2024</td>
+</tr>
+</tbody>
+</table>
+<p>La directive (UE) 2022/2555 dite « NIS 2 » n'est pas mobilisée dans ce dossier.</p>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Le conseil de surveillance demande un audit de la chaîne de commande après les plaintes des artisans ; une jeune entreprise propose d'inscrire l'origine des bois et les attestations remises aux particuliers sur un registre distribué ; l'arrêt du configurateur-chiffreur en octobre et le rançongiciel de novembre ont montré que personne ne savait ce qui était critique ni qui devait décider ; enfin, les clients des artisans interrogent le groupe sur son numérique. Mme DUVERGNAC vous demande d'auditer, de sécuriser et de rendre responsable le système d'information. Vous mobiliserez pour cela les annexes 1.1 et 3.1 à 3.6 ainsi que vos connaissances professionnelles.</p>
+<p><strong>3.1 – Les conditions de réussite de l'audit de la chaîne de commande (2,5 points)</strong></p>
+<p>Après avoir défini l'audit du système d'information, présentez, à partir de l'annexe 3.1, quatre facteurs de succès de l'audit demandé par le conseil de surveillance (l'indépendance, l'accès aux données, les compétences pluridisciplinaires, l'adhésion des audités), en appliquant chacun au cas et en proposant une mesure. Relevez ensuite deux points de vigilance propres à cet audit, dont les suites données à ses recommandations. Aucune démarche complète de la mission, aucun constat d'audit, aucune norme d'audit, aucun audit légal, aucune écriture et aucune règle comptable ne sont attendus.</p>
+<p><strong>3.2 – Les deux usages proposés par SYLVANTRACE (1 point)</strong></p>
+<p>Situez, à partir des annexes 3.2 et 3.6, chacun des deux usages proposés par SYLVANTRACE dans la typologie des applications de la blockchain, précisez ce qu'un registre distribué apporterait, pour chacun, par rapport à une base de données partagée avec les partenaires, en répondant au directeur des achats, puis donnez votre recommandation. Aucun développement, aucun cryptoactif et aucune fiscalité ne sont attendus.</p>
+<p><strong>3.3 – L'analyse d'impact sur l'activité (3,5 points)</strong></p>
+<p>Après avoir défini l'analyse d'impact sur l'activité et sa place dans une démarche de gestion des risques, conduisez-la, à partir de l'annexe 3.3, pour les quatre processus (prise de commande, ordonnancement des usines, facturation, service après-vente) : cotez chacun selon les quatre critères de l'échelle du directoire, en justifiant vos cotations, indiquez ses périodes critiques et fixez sa durée maximale d'interruption admissible. Proposez enfin trois mesures tirées de votre analyse. Aucune écriture, aucune règle comptable et aucun atelier détaillé d'EBIOS Risk Manager ne sont attendus.</p>
+<p><strong>3.4 – Les rôles et les responsabilités de sécurité du groupe (3,5 points)</strong></p>
+<p>Proposez, à partir des annexes 3.4 et 3.6, la répartition des rôles et des responsabilités de sécurité du groupe entre le directoire, la direction de PELTRIER, un responsable de la sécurité des SI (dont vous discuterez le rattachement proposé par M. VANDRESSE et l'articulation avec PELTRIER), une personne chargée de la protection des données, la DSI, les salariés, l'ESN et les artisans. Présentez-la ensuite dans une matrice de responsabilités pour trois activités : la gestion des accès des artisans aux portails de commande, la conduite de la réponse à un incident majeur et le suivi des engagements de sécurité de l'ESN. Aucun test technique de sécurité, aucun paramétrage d'équipement, aucune démarche de certification et aucun assujettissement à un texte sur la cybersécurité ne sont attendus.</p>
+<p><strong>3.5 – Une stratégie SI responsable pour le groupe (3,5 points)</strong></p>
+<p>Après avoir distingué la sobriété numérique de la seule économie d'énergie, proposez, à partir de l'annexe 3.5, une stratégie SI responsable pour le groupe, organisée en trois axes (la sobriété, la durabilité des équipements, l'écoconception des services numériques), chacun appliqué au cas. Présentez ensuite son intégration dans le pilotage du groupe et dans les achats informatiques, et la réponse qu'elle permettra d'apporter aux questionnaires des clients des artisans. Proposez enfin trois indicateurs, un par axe, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucun calcul d'émissions n'est attendu et aucune instance de gouvernance générale du SI n'est à créer.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
