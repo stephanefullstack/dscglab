@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCG UE 5 : Organiser, gouverner et restituer les données et le pilotage du SI, Groupe CLAIRVESSE</title>
+<meta name="description" content="Sujet d'entraînement DSCG UE 5, session 2027, avec corrigé et barème. Organiser, gouverner et restituer les données et le pilotage du SI : Groupe CLAIRVESSE : entrepôt, lac ou référentiel de données maîtres des sites, critique des graphiques d'un comité qualité et diagnostic argumenté, gouvernance…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex131/sujet.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>59 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, gouverner et restituer les données et le pilotage du SI</h1><p class="cas">Groupe CLAIRVESSE : entrepôt, lac ou référentiel de données maîtres des sites, critique des graphiques d'un comité qualité et diagnostic argumenté, gouvernance stratégique de la donnée et charte, revue du reporting mensuel de la DSI</p><p><strong>DOSSIER 2 – ORGANISER, GOUVERNER ET RESTITUER LES DONNÉES ET LE PILOTAGE DU SI (13 points)</strong></p>
+<p>Durée conseillée : 59 min (13 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 44, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en mai 2029. Le groupe CLAIRVESSE assure la propreté de bureaux, de commerces, de sites industriels, d'établissements d'enseignement et de gares, ainsi que des services aux occupants de ces bâtiments (accueil, petite maintenance). Sa société de tête, CLAIRVESSE SA, est une société anonyme à conseil d'administration non cotée, fondée en 1974, dont le siège est à Miraubès, une ville moyenne du sud-ouest de la France ; elle est détenue à 62 % par la famille fondatrice et à 38 % par ses salariés au travers d'un fonds commun de placement d'entreprise, et elle est devenue société à mission en 2023. Le groupe compte seize agences réparties entre quatre directions régionales et intervient sur 5 800 sites pour 2 300 clients. En 2028, son chiffre d'affaires a atteint 430 M€, dont 370 M€ pour la propreté et 60 M€ pour les services aux occupants. Il emploie 11 000 salariés, dont 9 900 agents qui travaillent sur les sites des clients, souvent à temps partiel. Depuis l'exercice 2026, il publie volontairement un état de durabilité conforme aux normes européennes d'information en matière de durabilité (ESRS). Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « CLAIRVESSE 2032 », adopté par le conseil d'administration en 2027, fixe quatre objectifs : proposer à tous les grands clients un nettoyage à la demande, ajusté à l'usage réel des locaux ; rendre les métiers des agents plus attractifs ; fiabiliser et sécuriser le système d'information ; tenir les engagements de la mission, notamment réduire l'usage de l'eau et des produits chimiques. Le système d'information du groupe comprend un progiciel de gestion intégré (devis, contrats, facturation, comptabilité), un logiciel de planification des interventions et de paie utilisé en ligne, une application de pointage que les agents installent sur leur téléphone personnel, un portail des clients (bons d'intervention, réclamations, contrôles de qualité), des capteurs de fréquentation installés en 2028 chez quarante clients pilotes, deux outils de planification propres à des directions régionales et de nombreux tableurs. Le service des systèmes d'information du siège compte vingt-deux personnes, et neuf correspondants informatiques travaillent dans les directions régionales ; les dépenses du système d'information se sont élevées à environ 5,6 M€ en 2028.</p>
+<p>Vous êtes le directeur général adjoint (la directrice générale adjointe) chargé(e) des fonctions support, recruté(e) en septembre 2028 et rattaché(e) à la présidente-directrice générale, Mme Nathalie FERVALOUX ; le directeur des systèmes d'information du groupe, M. Olivier QUERVANIL, vous est rattaché depuis janvier 2029. La présidente vous confie trois travaux : orienter, organiser et faire évoluer le système d'information (dossier 1) ; organiser, gouverner et restituer les données et le pilotage du SI (dossier 2) ; auditer, sécuriser et fiabiliser le système d'information et ses données de durabilité (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-du-groupe-clairvesse-et-chiffres-clés">ANNEXE 1.1 – Présentation du groupe CLAIRVESSE et chiffres clés</h3>
+<p>Le groupe CLAIRVESSE assure la propreté de bureaux, de commerces, de sites industriels, d'établissements d'enseignement et de gares, ainsi que des services aux occupants de ces bâtiments (accueil, petite maintenance). Sa société de tête, CLAIRVESSE SA, est une société anonyme à conseil d'administration non cotée, fondée en 1974 ; son siège est à Miraubès, une ville moyenne du sud-ouest de la France. Son capital est détenu à 62 % par la famille fondatrice et à 38 % par les salariés, au travers d'un fonds commun de placement d'entreprise. Elle est devenue société à mission en 2023. Le groupe est dirigé par Mme Nathalie FERVALOUX, présidente-directrice générale ; M. Olivier QUERVANIL est le directeur des systèmes d'information du groupe. L'exercice correspond à l'année civile : l'exercice 2028 est le dernier exercice clos.</p>
+<p><strong>CLAIRVESSE en quelques chiffres (2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Activités</td>
+<td>propreté (bureaux, commerces, sites industriels, établissements d'enseignement, gares) ; services aux occupants (accueil, petite maintenance)</td>
+</tr>
+<tr class="even">
+<td>Agences</td>
+<td>16, réparties entre 4 directions régionales</td>
+</tr>
+<tr class="odd">
+<td>Sites des clients</td>
+<td>5 800, dont aucun établissement de santé</td>
+</tr>
+<tr class="even">
+<td>Clients</td>
+<td>2 300, dont 40 clients pilotes équipés de capteurs de fréquentation depuis 2028</td>
+</tr>
+<tr class="odd">
+<td>Chiffre d'affaires</td>
+<td>430 M€, dont propreté 370 M€ et services aux occupants 60 M€</td>
+</tr>
+<tr class="even">
+<td>Salariés</td>
+<td>11 000, dont 9 900 agents qui travaillent sur les sites des clients, souvent à temps partiel</td>
+</tr>
+<tr class="odd">
+<td>Service des systèmes d'information du siège</td>
+<td>22 personnes</td>
+</tr>
+<tr class="even">
+<td>Correspondants informatiques dans les directions régionales</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td>Dépenses du système d'information</td>
+<td>environ 5,6 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>un progiciel de gestion intégré (PGI) : devis, contrats, facturation, comptabilité ;</li>
+<li>un logiciel de planification des interventions et de paie, utilisé en ligne, fourni par l'éditeur HORVELIA ;</li>
+<li>une application de pointage que les agents installent sur leur téléphone personnel ;</li>
+<li>un portail des clients : bons d'intervention, réclamations, contrôles de qualité ;</li>
+<li>des capteurs de fréquentation installés en 2028 chez quarante clients pilotes ;</li>
+<li>deux outils de planification propres à des directions régionales ;</li>
+<li>de nombreux tableurs.</li>
+</ul>
+<p><strong>Le plan « CLAIRVESSE 2032 » (2027)</strong></p>
+<ol type="1">
+<li>Proposer à tous les grands clients un nettoyage à la demande, ajusté à l'usage réel des locaux.</li>
+<li>Rendre les métiers des agents plus attractifs.</li>
+<li>Fiabiliser et sécuriser le système d'information.</li>
+<li>Tenir les engagements de la mission, notamment réduire l'usage de l'eau et des produits chimiques.</li>
+</ol>
+<p><strong>La durabilité</strong></p>
+<p>Depuis l'exercice 2026, le groupe publie volontairement un état de durabilité conforme aux normes européennes d'information en matière de durabilité (ESRS).</p>
+<h3 id="annexe-21---où-sont-les-données-des-sites---note-de-m-olivier-quervanil-directeur-des-systèmes-dinformation-et-trois-propositions-avril-2029">ANNEXE 2.1 – « Où sont les données des sites ? » (note de M. Olivier QUERVANIL, directeur des systèmes d'information, et trois propositions, avril 2029)</h3>
+<p><strong>A. Un site, quatre descriptions</strong></p>
+<p>Aucune application ne fait foi pour décrire un site : chacune le décrit à sa façon et le numérote selon ses propres règles.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Application</th>
+<th>Ce qu'elle connaît du site</th>
+<th>Qui la met à jour</th>
+<th>Constat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Progiciel de gestion intégré (PGI)</td>
+<td>le client, le contrat, les prestations prévues et leur prix</td>
+<td>l'administration des ventes, à la signature du contrat</td>
+<td>l'adresse enregistrée est souvent celle du siège du client, et non celle du site</td>
+</tr>
+<tr class="even">
+<td>Logiciel de planification des interventions et de paie</td>
+<td>l'adresse d'intervention, les surfaces à nettoyer, les horaires</td>
+<td>les planificateurs des agences</td>
+<td>6 300 fiches de sites, dont environ 500 sites fermés ou en double ; les deux outils de planification régionaux tiennent leur propre liste</td>
+</tr>
+<tr class="odd">
+<td>Portail des clients</td>
+<td>les consignes du site (accès, zones, produits autorisés), les réclamations, les contrôles de qualité</td>
+<td>les chefs d'équipe et les clients</td>
+<td>une fiche par site, créée à l'ouverture du site</td>
+</tr>
+<tr class="even">
+<td>Plateforme des capteurs de fréquentation, tenue par la jeune entreprise qui conduit le pilote</td>
+<td>les passages comptés par zone (sanitaires, salles de réunion)</td>
+<td>les capteurs, automatiquement</td>
+<td>260 sites des quarante clients pilotes ; les zones y portent des noms différents de ceux des consignes</td>
+</tr>
+</tbody>
+</table>
+<p>Un contrôle de mars 2029 a comparé 200 sites tirés au hasard : pour 60 d'entre eux (30 %), l'adresse diffère entre le PGI et le logiciel de planification ; pour 40 (20 %), la surface à nettoyer diffère de plus de 10 % entre le contrat et le planning. Le contrôleur de gestion rapproche chaque mois à la main, dans un tableur, les contrats, les heures planifiées, les réclamations et les contrôles : il y consacre cinq jours.</p>
+<p><strong>B. Les données des capteurs</strong></p>
+<p>Les 2 800 capteurs des sites pilotes transmettent un comptage toutes les deux minutes, soit environ deux millions de mesures par jour. Selon la direction commerciale, les 300 grands clients visés par le plan « CLAIRVESSE 2032 » représentent environ 2 600 sites : s'ils étaient tous équipés, les capteurs produiraient environ vingt millions de mesures par jour. Les capteurs comptent des passages ; ils n'identifient personne.</p>
+<p><strong>C. Les trois besoins exprimés au comité exécutif</strong></p>
+<ol type="1">
+<li>Un <strong>tableau de bord mensuel des contrats et de la qualité</strong>, par site, par agence, par direction régionale et par client : heures facturées, réclamations, résultats des contrôles.</li>
+<li>Des <strong>prévisions de passages</strong> par zone et par jour, pour ajuster les plannings des sites en nettoyage à la demande.</li>
+<li>Une <strong>vue unique du site pour chaque client</strong>, dans le portail : son contrat, les consignes, les passages, les contrôles et les réclamations.</li>
+</ol>
+<p><strong>D. Les trois propositions reçues</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Proposition</th>
+<th>Portée par</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Un entrepôt de données</strong></td>
+<td>le directeur financier</td>
+<td>alimenter chaque nuit, à partir du PGI, du logiciel de planification et du portail, une base historisée organisée pour l'analyse, qui produira le tableau de bord mensuel</td>
+</tr>
+<tr class="even">
+<td><strong>2. Un lac de données</strong></td>
+<td>le directeur commercial</td>
+<td>verser dans un même espace toutes les données brutes, sans les retraiter : mesures des capteurs, contrats, plannings, réclamations, photos des contrôles ; « les analystes y trouveront de quoi prévoir les passages »</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Un référentiel de données maîtres des sites et des clients</strong></td>
+<td>Mme Amandine CHAULVERT, responsable de la qualité</td>
+<td>attribuer à chaque site et à chaque client un identifiant unique dans le groupe, tenir une description de référence (adresse, surfaces, zones, client) validée par un responsable, et la diffuser aux quatre applications</td>
+</tr>
+</tbody>
+</table>
+<p><strong>E. La conclusion du directeur des systèmes d'information</strong></p>
+<p>« Chacun défend sa proposition. Le budget des projets de 2029 et 2030 ne permet d'en lancer que deux, l'une après l'autre. Je dois savoir lesquelles, et dans quel ordre. »</p>
+<p>Aucun nom de produit, aucun modèle de données, aucune requête, aucun détail technique des échanges et aucun chiffrage du projet ne sont attendus.</p>
+<h3 id="annexe-22--le-comité-qualité-du-premier-trimestre-2029-extraits-de-la-présentation-de-mme-amandine-chaulvert-responsable-de-la-qualité-et-du-compte-rendu-du-comité-avril-2029">ANNEXE 2.2 – Le comité qualité du premier trimestre 2029 (extraits de la présentation de Mme Amandine CHAULVERT, responsable de la qualité, et du compte rendu du comité, avril 2029)</h3>
+<p><strong>A. Les trois graphiques présentés</strong></p>
+<ul>
+<li><strong>Graphique 1 – « Réclamations par direction régionale, premier trimestre 2029 »</strong> : un camembert en trois dimensions, incliné, dont la part de la direction Sud-Ouest, en rouge vif, est placée au premier plan. Parts affichées : Sud-Ouest 35 %, Sud-Est 25 %, Ouest 20 %, Nord-Est 20 %. Aucun nombre de réclamations, aucune donnée d'activité ni aucune comparaison avec les trimestres précédents n'y figure.</li>
+<li><strong>Graphique 2 – « Direction Sud-Est : taux de conformité des contrôles de qualité »</strong> : deux barres verticales, « 2e trimestre 2027 : 94 % » et « 1er trimestre 2029 : 91 % » ; l'axe vertical est gradué de 90 % à 95 %, si bien que la barre de 2027 paraît quatre fois plus haute que celle de 2029.</li>
+<li><strong>Graphique 3 – « Les réclamations explosent alors que l'activité stagne »</strong> : deux courbes mensuelles de janvier 2028 à mars 2029 sur un même cadre. Les réclamations se lisent sur l'axe de gauche, gradué de 320 à 410 ; les heures facturées se lisent sur l'axe de droite, gradué de 0 à 1,5 million d'heures. La courbe des réclamations part du bas du cadre et finit en haut ; celle des heures paraît presque plate.</li>
+</ul>
+<p><strong>B. Les données jointes à la présentation</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur du groupe</th>
+<th>1er trimestre 2028</th>
+<th>1er trimestre 2029</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Heures facturées</td>
+<td>3,45 millions</td>
+<td>3,55 millions (+ 3 %)</td>
+</tr>
+<tr class="even">
+<td>Réclamations enregistrées dans le portail</td>
+<td>1 000</td>
+<td>1 200 (+ 20 %)</td>
+</tr>
+<tr class="odd">
+<td>dont signalements des occupants par un code affiché dans les sanitaires (dispositif ouvert en octobre 2028 sur tous les sites)</td>
+<td>0</td>
+<td>200</td>
+</tr>
+<tr class="even">
+<td>Réclamations pour 10 000 heures facturées</td>
+<td>environ 2,9</td>
+<td>environ 3,4</td>
+</tr>
+<tr class="odd">
+<td>Taux de conformité des contrôles de qualité réguliers (environ 6 000 contrôles par trimestre faits par les chefs d'équipe, chaque site au moins une fois)</td>
+<td>92 %</td>
+<td>92 %</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Direction régionale</th>
+<th>Sites</th>
+<th>Heures facturées au 1er trimestre 2029</th>
+<th>Réclamations au 1er trimestre 2029</th>
+<th>Réclamations pour 10 000 heures facturées</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sud-Ouest</td>
+<td>2 000</td>
+<td>1,40 million</td>
+<td>420</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>Sud-Est</td>
+<td>1 200</td>
+<td>0,75 million</td>
+<td>300</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>Ouest</td>
+<td>1 400</td>
+<td>0,80 million</td>
+<td>240</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>Nord-Est</td>
+<td>1 200</td>
+<td>0,60 million</td>
+<td>240</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td><strong>Groupe</strong></td>
+<td><strong>5 800</strong></td>
+<td><strong>3,55 millions</strong></td>
+<td><strong>1 200</strong></td>
+<td><strong>environ 3,4</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Taux de conformité des contrôles réguliers de la direction Sud-Est, par trimestre :</p>
+<table>
+<thead>
+<tr class="header">
+<th>2027 T1</th>
+<th>2027 T2</th>
+<th>2027 T3</th>
+<th>2027 T4</th>
+<th>2028 T1</th>
+<th>2028 T2</th>
+<th>2028 T3</th>
+<th>2028 T4</th>
+<th>2029 T1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>91 %</td>
+<td>94 %</td>
+<td>91 %</td>
+<td>92 %</td>
+<td>91 %</td>
+<td>92 %</td>
+<td>91 %</td>
+<td>92 %</td>
+<td>91 %</td>
+</tr>
+</tbody>
+</table>
+<p>Au deuxième trimestre 2027, la direction Sud-Est préparait le renouvellement de son plus gros contrat : les contrôles de ce trimestre avaient été annoncés aux équipes une semaine à l'avance.</p>
+<p><strong>C. Les nouveaux contrôles inopinés</strong></p>
+<p>Depuis janvier 2029, l'équipe qualité du siège fait des contrôles inopinés. Au premier trimestre 2029, elle en a fait 150, sur des sites choisis parmi les 600 sites qui avaient reçu au moins trois réclamations en 2028. Taux de conformité constaté : 80 %.</p>
+<p><strong>D. Extraits du compte rendu du comité qualité (avril 2029)</strong></p>
+<ul>
+<li>« La direction Sud-Est s'effondre : son taux de conformité est passé de 94 % à 91 %. Nous lui demandons un plan de redressement d'ici juin. » (Mme Karine POLVENIÈRE, directrice des opérations)</li>
+<li>« Les nouveaux contrôles confirment ce que nous pensions : avec 80 % de conformité, la qualité se dégrade partout. Il faut doubler les contrôles. » (le directeur régional Sud-Ouest)</li>
+<li>« Les réclamations explosent, et c'est la direction Sud-Ouest qui en a le plus. » (un membre du comité)</li>
+</ul>
+<p>Aucun calcul statistique et aucune requête ne sont attendus.</p>
+<h3 id="annexe-23--le-projet-de-charte-de-la-donnée-projet-rédigé-par-la-direction-générale-en-mars-2029-et-situations-relevées-en-avril-2029">ANNEXE 2.3 – Le projet de charte de la donnée (projet rédigé par la direction générale en mars 2029 et situations relevées en avril 2029)</h3>
+<p><strong>A. Le projet de charte (texte intégral)</strong></p>
+<blockquote>
+<p><strong>Charte de la donnée du groupe CLAIRVESSE</strong></p>
+<ol type="1">
+<li>Les données du groupe appartiennent à la DSI, qui en assure la gestion.</li>
+<li>Chaque salarié peut utiliser les données dont il a besoin pour son travail.</li>
+<li>Les données sont conservées sans limite de durée, car elles peuvent toujours servir.</li>
+<li>La DSI protège les données par des moyens techniques.</li>
+<li>Toute demande extérieure de données est soumise à la présidente.</li>
+</ol>
+</blockquote>
+<p><strong>B. Situations relevées en avril 2029</strong></p>
+<ul>
+<li><strong>Personne ne répond des données dans les métiers</strong> : quand l'adresse ou la surface d'un site diffère d'une application à l'autre (annexe 2.1), aucun responsable ne tranche ; chaque service corrige sa propre application.</li>
+<li><strong>Rien sur la qualité</strong> : aucune règle ne dit quand une donnée est juste, complète ou à jour, ni qui la vérifie.</li>
+<li><strong>Les pointages géolocalisés</strong> : l'application de pointage enregistre la position du téléphone de l'agent à son arrivée et à son départ du site. Ces positions sont conservées depuis 2025, sans durée fixée. En mars 2029, un chef d'équipe a demandé à la DSI les positions d'une agente sur trois mois « pour vérifier ses trajets ».</li>
+<li><strong>Les données des capteurs convoitées</strong> : trois clients pilotes (un gestionnaire d'immeubles de bureaux, une chaîne de magasins et un établissement d'enseignement supérieur) proposent d'acheter des tableaux de bord de l'occupation de leurs locaux, tirés des capteurs. Le gestionnaire d'immeubles voudrait aussi comparer ses immeubles « à ceux des autres clients équipés ». Dans quelques petits bureaux, un capteur ne compte les passages que d'une ou deux personnes.</li>
+<li><strong>Des tableurs régionaux</strong> : les quatre directions régionales tiennent environ 140 tableurs (plannings de remplacement, listes de sites, contacts des clients) sur les postes de leurs planificateurs, sans sauvegarde. En février 2029, la panne d'un poste de la direction Ouest a fait perdre le planning des remplacements, reconstitué en deux semaines.</li>
+</ul>
+<p>Aucune base légale à déterminer, aucune qualification des parties, aucune analyse juridique et aucune évaluation financière des données ne sont attendues.</p>
+<h3 id="annexe-24--le-reporting-mensuel-de-la-dsi-extrait-du-reporting-de-mars-2029-présenté-au-comité-exécutif-et-remarques-de-ses-membres-avril-2029">ANNEXE 2.4 – Le reporting mensuel de la DSI (extrait du reporting de mars 2029 présenté au comité exécutif et remarques de ses membres, avril 2029)</h3>
+<p><strong>A. Extrait du reporting de mars 2029 (6 des 25 indicateurs)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Février 2029</th>
+<th>Mars 2029</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tickets ouverts à l'assistance</td>
+<td>1 380</td>
+<td>1 450</td>
+</tr>
+<tr class="even">
+<td>Tickets clos</td>
+<td>1 390</td>
+<td>1 400</td>
+</tr>
+<tr class="odd">
+<td>Disponibilité des serveurs du siège</td>
+<td>99,9 %</td>
+<td>99,8 %</td>
+</tr>
+<tr class="even">
+<td>Volume de stockage utilisé</td>
+<td>41 To</td>
+<td>42 To</td>
+</tr>
+<tr class="odd">
+<td>Postes de travail installés au siège</td>
+<td>305</td>
+<td>310</td>
+</tr>
+<tr class="even">
+<td>Pages imprimées au siège</td>
+<td>175 000</td>
+<td>180 000</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Ce que l'on sait du reporting</strong></p>
+<ul>
+<li>Les 25 indicateurs ont été choisis en 2022 par le service des systèmes d'information et n'ont jamais changé ; ils sont tous tirés des outils techniques de ce service (assistance, serveurs, stockage, impression).</li>
+<li>Aucun indicateur n'a de cible, ni de commentaire, ni de responsable ; le document aligne douze pages de tableaux de chiffres, sans graphique d'évolution.</li>
+<li>Le reporting est envoyé par courriel aux neuf membres du comité exécutif le 15 du mois suivant ; il n'est inscrit à l'ordre du jour d'aucune réunion. Interrogés en avril 2029, deux membres sur neuf déclarent le lire.</li>
+<li>Le 27 mars 2029, le service en ligne de planification et de paie a été interrompu pendant dix heures, et la paie de mars a été versée avec deux jours de retard ; le reporting de mars n'en dit rien, car ce service n'est pas hébergé sur les serveurs du siège.</li>
+<li>Aucun indicateur ne porte sur l'avancement des projets du plan « CLAIRVESSE 2032 », sur la satisfaction des utilisateurs (agences, chefs d'équipe, agents, clients du portail), sur la qualité des données ou sur l'impact environnemental du SI.</li>
+</ul>
+<p><strong>C. Remarques des membres du comité exécutif</strong></p>
+<ul>
+<li>« En mars, la paie a été versée avec deux jours de retard, et le reporting affiche 99,8 % de disponibilité. Je veux savoir si le système d'information sert le plan, pas combien de pages nous imprimons. » (Mme Nathalie FERVALOUX, présidente-directrice générale)</li>
+<li>« Douze pages de chiffres sans cible : je ne sais jamais si c'est bien ou mal. » (le directeur financier)</li>
+<li>« Rien sur ce que vivent les agences, les chefs d'équipe et les agents. » (Mme Karine POLVENIÈRE, directrice des opérations)</li>
+<li>« Ces indicateurs sortent directement de nos outils ; personne ne nous a jamais dit ce que le comité attendait. » (M. Olivier QUERVANIL, directeur des systèmes d'information)</li>
+</ul>
+<p>Aucune analyse d'écarts et aucun calcul de coût ne sont attendus.</p>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et statut</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des agents (identité, plannings, pointages géolocalisés), des clients et des occupants des sites (contacts, réclamations) sont collectées pour des finalités déterminées, explicites et légitimes ; elles sont limitées à ce qui est nécessaire, exactes, conservées pendant une durée limitée et protégées par des mesures de sécurité adaptées ; le responsable du traitement tient un registre de ses traitements ; des passages comptés sans identifier les personnes ne sont pas des données personnelles</td>
+</tr>
+<tr class="even">
+<td>Données des produits connectés</td>
+<td>règlement (UE) 2023/2854 du 13 décembre 2023 (Data Act), applicable depuis le 12 septembre 2025</td>
+<td>l'utilisateur d'un produit connecté peut accéder aux données générées par son utilisation et en demander la transmission à un tiers de son choix</td>
+</tr>
+<tr class="odd">
+<td>Gestion des données</td>
+<td>DAMA-DMBOK (<em>Data Management Body of Knowledge</em>), DAMA International, 2e édition (2017), révision lancée en 2024</td>
+<td>référentiel de bonnes pratiques, ni norme ni logiciel : il organise la gestion des données en onze domaines (dont la qualité, la sécurité, les métadonnées, les données de référence et les données maîtres, les entrepôts de données et l'informatique décisionnelle) autour de la gouvernance des données ; on y associe les rôles de propriétaire et d'intendant des données</td>
+</tr>
+<tr class="even">
+<td>Amélioration continue</td>
+<td>roue de Deming (planifier, faire, vérifier, agir), notion de cours</td>
+<td>un dispositif de pilotage se revoit en boucle : on fixe les objectifs et les indicateurs, on les met en œuvre, on mesure leur utilité et leurs résultats, puis on ajuste les indicateurs, les cibles et les actions</td>
+</tr>
+</tbody>
+</table>
+<p>Aucune analyse juridique n'est attendue.</p>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Le groupe CLAIRVESSE décrit chacun de ses 5 800 sites dans quatre applications qui ne concordent pas, alors que les capteurs de fréquentation annoncent un flux de données sans précédent ; son comité qualité tire de graphiques trompeurs des conclusions hâtives ; son projet de charte de la donnée confie tout à la DSI et ne dit rien de la qualité ni de la durée de vie des données ; le reporting de la DSI n'est plus lu. La présidente vous demande d'organiser, de gouverner et de restituer les données et le pilotage du système d'information. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – L'architecture des données des sites (4,5 points)</strong></p>
+<p>Présentez l'entrepôt de données, le lac de données, l'architecture hybride (<em>lakehouse</em>) et le référentiel de données maîtres. Comparez ensuite, à partir de l'annexe 2.1, les trois propositions reçues selon quatre critères : les besoins servis, la nature des données, la qualité des données des sites et l'évolutivité. Recommandez enfin les deux projets à lancer en 2029 et 2030 et leur ordre, en précisant deux conditions de réussite. Aucun nom de produit, aucun modèle de données, aucune requête et aucun chiffrage du projet ne sont attendus.</p>
+<p><strong>2.2 – Les graphiques et les conclusions du comité qualité (4 points)</strong></p>
+<p>Critiquez, à partir de l'annexe 2.2, chacune des trois représentations présentées au comité qualité et proposez pour chacune une représentation adaptée. Relevez ensuite les deux biais qui fragilisent les deux premières conclusions du comité, puis formulez un diagnostic argumenté de la qualité des prestations au premier trimestre 2029. Aucun calcul statistique n'est attendu.</p>
+<p><strong>2.3 – La gouvernance stratégique de la donnée (2 points)</strong></p>
+<p>Proposez, à partir des annexes 2.3 et 2.5, une gouvernance stratégique de la donnée pour le groupe : les instances et les rôles, dont les propriétaires et les intendants des données, puis un principe de la future charte, appliqué au cas, pour chacun des cinq enjeux suivants : la qualité, la conformité, la sécurité, la valorisation et le cycle de vie des données. Aucune analyse juridique et aucune évaluation financière des données ne sont attendues.</p>
+<p><strong>2.4 – La revue du reporting de la DSI (2,5 points)</strong></p>
+<p>Relevez, à partir de l'annexe 2.4, trois faiblesses du reporting mensuel de la DSI au comité exécutif. Proposez ensuite une démarche d'amélioration continue de ce reporting fondée sur la roue de Deming (une action par étape), en précisant comment ses cibles seront revues, et un indicateur défini par sa formule, sa source, sa fréquence, sa cible et son axe. Aucune analyse d'écarts n'est attendue.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

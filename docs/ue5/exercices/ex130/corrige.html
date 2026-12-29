@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Orienter, organiser et faire évoluer le système d'information, Groupe CLAIRVESSE</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Orienter, organiser et faire évoluer le système d'information : Groupe CLAIRVESSE, propreté et services aux occupants, société à mission : stratégie du SI alignée sur la mission et trois technologies émergentes, modèles d'organisation de la DSI…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex130/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Orienter, organiser et faire évoluer le système d'information</h1><p class="cas">Groupe CLAIRVESSE, propreté et services aux occupants, société à mission : stratégie du SI alignée sur la mission et trois technologies émergentes, modèles d'organisation de la DSI, impacts du nettoyage à la demande sur les métiers, contrat d'un service en ligne de planification et de paie (SLA, OLA, réversibilité, sous-traitance des données), cahier des charges de l'application des agents, gouvernance des fiches sites</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 alignement stratégique (§ 1, alignement et SAM ; § 4, organisation de la DSI et rôle du DSI ; § 8, pièges), F02 gouvernance et référentiels (§ 1, norme, référentiel, solution ; § 2, gouvernance et management ; § 3, COBIT 2019 ; § 5, ITIL ; § 6, comitologie ; § 8, pièges), F03 architecture et cloud (§ 5.2, responsabilité partagée ; § 5.3, réversibilité et portabilité), F04 ESN et contrats (§ 3, SLA et OLA ; § 4, clauses critiques ; § 6, risques de la relation ; § 7, pièges), F05 projets et changement (§ 1, acteurs ; § 3, cahier des charges ; § 6, recette ; § 7, conduite du changement), F06 connaissances (§ 1, modèle SECI ; § 2.2, gouvernance ; § 2.3, appropriation ; § 6, pièges), F13 intelligence artificielle (§ 1, typologie ; § 2, effets métiers ; § 3, risques ; § 4, gouvernance ; § 5, AI Act), F15 RGPD opérationnel (§ 4, protection dès la conception ; § 5, contrat avec un prestataire ; § 7, transferts hors de l'Union européenne), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés les 25 et 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 La stratégie du système d'information d'une société à mission</td>
+<td><code>1.1.a</code> Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>1.2 L'organisation de la fonction système d'information</td>
+<td><code>1.2.b</code> Modèles organisationnels de la DSI (centralisée, décentralisée, bimodale, etc.)</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>1.3 Les impacts du nettoyage à la demande sur les métiers</td>
+<td><code>1.3.e</code> Impacts organisationnels, juridiques et comptables des nouvelles architectures sur la transformation des métiers</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>1.4 Le contrat de planification et de paie</td>
+<td><code>1.4.c</code> Cadre juridique applicable : responsabilité, confidentialité, SLA, RGPD</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>1.5 Le cahier des charges de l'application des agents</td>
+<td><code>1.5.c</code> Élaboration d'un cahier des charges fonctionnel et technique</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>1.6 La gouvernance des fiches sites</td>
+<td><code>1.6.c</code> Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs)</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Orienter, organiser et faire évoluer le système d'information</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (alignement stratégique et son extension à l'ESG et à l'IA, modèles d'organisation de la fonction SI, SLA et OLA, structure d'un cahier des charges, gouvernance d'un dispositif de connaissances) environ 3 points (items 1.1 a-1, 1.2 a-1, 1.4 a-1, 1.5 a-1 et 1.6 a-1, ainsi que la part de définition des autres items) ; analyse des annexes et recommandations environ 11 points, soit près de 80 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<p>Aucun droit des sociétés n'est attendu : la société anonyme, la qualité de société à mission, le comité de mission, la famille fondatrice et l'actionnariat des salariés sont des faits donnés par l'énoncé. Aucun droit des contrats au-delà du principe, aucun droit du travail ni de la paie, aucune règle comptable, aucune analyse stratégique générale du secteur, aucun calcul de rentabilité, aucun chiffrage du projet, aucune procédure de choix d'un prestataire, aucune règle d'hygiène ou de sécurité des produits et aucune gestion des compétences ne sont demandés.</p>
+<hr />
+<h3 id="11--la-stratégie-du-système-dinformation-dune-société-à-mission-35-points">1.1 – La stratégie du système d'information d'une société à mission (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.a</code> « Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes » ; le guide y rattache l'alignement « défini puis contextualisé » et son « évolution vers ESG et IA ». Limite : « Ne pas confondre alignement stratégique et simple adéquation technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (raison d'être et engagements, remarque du comité de mission, trois technologies, note de la présidente), 1.1 (plan « CLAIRVESSE 2032 », système d'information), 1.3 et 1.4 (pilote des capteurs hors du service des systèmes d'information, incidents), 1.7 (fiches sites périmées) et 1.8 (alignement, AI Act, RGPD).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Alignement stratégique défini (mise en cohérence permanente, dynamique, organisationnelle autant que technique) et extension montrée : dans une société à mission, les engagements ESG font partie de la stratégie que le SI doit servir et mesurer ; l'IA ouvre des opportunités et doit être gouvernée ; appliqué au cas (SI qui ne fournit aucune donnée sur les trois engagements, projets lancés par chaque direction)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois technologies appréciées, chacune avec un apport relié à un objectif du plan et à un engagement de la mission, une condition de réussite et un risque tirés des annexes (0,5 par technologie)</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois orientations de la stratégie du SI, reliées au plan et à la mission, qui ne se réduisent pas à une liste d'outils (1 pt pour trois ; 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Ordre d'engagement des trois technologies justifié par leurs conditions préalables et leurs risques, et arbitrage confié à une instance commune</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>L'alignement stratégique et son extension à l'ESG et à l'IA</em> (0,5 pt)</p>
+<p>L'<strong>alignement stratégique</strong> est la mise en cohérence permanente de la stratégie du système d'information avec la stratégie de l'organisation (annexe 1.8 ; F01 § 1). Il est <strong>dynamique</strong> (il se refait quand la stratégie change), <strong>bidirectionnel</strong> (une technologie peut ouvrir une stratégie nouvelle : c'est la perspective du potentiel concurrentiel du modèle SAM de Henderson et Venkatraman, 1993) et <strong>organisationnel</strong> autant que technique.</p>
+<p>Il s'<strong>étend</strong> aujourd'hui dans deux directions :</p>
+<ul>
+<li><strong>les dimensions ESG</strong> : dans une société à mission, la raison d'être et les engagements font partie de la stratégie de l'organisation. Un SI aligné ne sert donc pas seulement la performance commerciale ; il doit aussi servir et <strong>mesurer</strong> les engagements environnementaux (eau, produits), sociaux (qualité de l'emploi des agents) et de gouvernance (rendre compte aux clients et au comité de mission) ;</li>
+<li><strong>l'IA</strong> : elle rend possibles des stratégies nouvelles (le nettoyage à la demande suppose de prévoir l'usage des locaux), mais elle doit être gouvernée (décision humaine, maîtrise de l'IA du personnel, sobriété), et ses usages doivent eux-mêmes respecter la mission.</li>
+</ul>
+<p>En l'espèce, le SI de CLAIRVESSE n'est pas aligné sur la mission : selon le comité de mission, il « ne fournit aujourd'hui aucune donnée sur nos trois engagements » ; et trois directions lancent chacune leur technologie, sans arbitrage (annexe 1.2 D).</p>
+<p><em>L'appréciation des trois technologies</em> (1,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Technologie</th>
+<th>Apport (plan et mission)</th>
+<th>Condition de réussite</th>
+<th>Risque</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Autolaveuses autonomes connectées</strong></td>
+<td>engagement 1 et objectif 4 : eau et produit dosés et mesurés ; engagement 3 : surfaces lavées et consommations transmises, base d'un compte rendu au client ; engagement 2 : moins de tâches pénibles de nuit sur les grandes surfaces</td>
+<td>récupérer les données des machines (aujourd'hui sur le site internet du fabricant) et les rattacher au site et au contrat ; redéfinir avec eux le rôle des quatre agents de nuit de la gare (supervision des machines, finitions, zones inaccessibles), sans en traiter le droit ; décider après l'essai, mesures à l'appui</td>
+<td>inquiétude des agents sur leurs heures, contraire à l'engagement 2 si elle n'est pas traitée ; dépendance au fabricant et à ses données ; panne la nuit sans personne pour la constater ; machines connectées sur les sites des clients (leur sécurité n'est pas l'objet de la question)</td>
+</tr>
+<tr class="even">
+<td><strong>IA de planification prédictive</strong> (apprentissage automatique)</td>
+<td>objectif 1, cœur du plan : ajuster le nettoyage à l'usage réel ; engagement 1 : moins de passages inutiles, donc moins d'eau et de produits (premiers résultats : − 10 % d'heures, − 15 % de produits) ; engagement 3 : une prestation justifiée par l'usage</td>
+<td>des données fiables et suffisantes (six mois d'historique seulement, un capteur en panne trois jours) ; un dispositif réintégré dans le SI du groupe (données restées chez la jeune entreprise, deuxième application sur les téléphones) ; une proposition validée par le planificateur, qui garde la décision ; la maîtrise de l'IA des planificateurs (AI Act, en principe)</td>
+<td>erreur de prévision : salle non nettoyée avant une réunion de direction ; plannings qui changent chaque jour (« je ne sais plus dans quel ordre passer »), contraires à l'engagement 2 ; IA tenue pour infaillible ; dépendance à une jeune entreprise ; résultats du pilote lus comme causaux alors qu'ils portent sur six mois</td>
+</tr>
+<tr class="odd">
+<td><strong>Assistant d'IA générative</strong></td>
+<td>objectif 2 et engagement 2 : comprendre les consignes et se former dans sa langue (un agent sur trois lit difficilement le français ; plus de vingt langues) ; qualité des prestations et prévention des erreurs de consigne (produit inadapté, zone réservée : annexe 1.7)</td>
+<td>des consignes sources exactes et à jour : 35 % des fiches sites ne sont pas mises à jour depuis plus d'un an, et l'assistant traduirait des consignes périmées ; la gouvernance des fiches (question 1.6) est un <strong>préalable</strong> ; un outil sous contrat, et non un service grand public ; les consignes critiques (produits, zones réservées) traduites et validées à l'avance ; agents informés qu'ils échangent avec une IA (transparence, AI Act, en principe)</td>
+<td>traduction ou réponse fausse mais plausible (hallucination) sur un produit ou une zone ; consignes des clients transmises à un service extérieur ; consommation d'énergie contraire à la sobriété voulue par la mission ; téléphones anciens ; dépendance à l'éditeur</td>
+</tr>
+</tbody>
+</table>
+<p>L'IA de planification et l'assistant ne relèvent pas de la même famille : la première <strong>prédit</strong> une fréquentation à partir de données (apprentissage automatique), la seconde <strong>produit</strong> des contenus (traductions, réponses) en langage naturel, avec un risque propre d'erreur plausible (F13 § 1 ; ET-09).</p>
+<p><em>Trois orientations de la stratégie du système d'information</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Orientation</th>
+<th>Objectifs et engagements servis</th>
+<th>Contenu</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Un SI qui rend la mission mesurable et démontrable</strong></td>
+<td>objectifs 1 et 4 ; engagements 1 et 3</td>
+<td>chaque prestation est rattachée à son site et à son contrat, avec sa réalisation et ses consommations ; les mêmes données servent la facturation à la prestation, le compte rendu aux clients et le comité de mission</td>
+<td>données des capteurs, des machines et des prestataires maîtrisées par le groupe et garanties par les contrats ; le choix de l'architecture des données et la collecte des données de l'état de durabilité ne sont pas l'objet de la question</td>
+</tr>
+<tr class="even">
+<td><strong>2. Un SI au service des agents</strong></td>
+<td>objectif 2 ; engagement 2</td>
+<td>un seul point d'entrée sur le téléphone de l'agent (application unique : question 1.5), des consignes lisibles dans sa langue, des plannings plus stables et prévenus à l'avance ; le numérique améliore la qualité de l'emploi au lieu de la dégrader</td>
+<td>agents et chefs d'équipe associés aux choix ; prise en compte des téléphones anciens et des sites sans réseau</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Des technologies, dont l'IA, choisies et gouvernées en commun</strong></td>
+<td>objectif 3 ; gouvernance de la mission</td>
+<td>un portefeuille unique de projets arbitré par une instance commune selon la contribution au plan et à la mission ; essais limités et mesurés avant toute généralisation ; décision humaine sur ce que l'IA propose ; maîtrise de l'IA du personnel ; préférence pour la solution la plus sobre qui suffit ; sécurité et protection des données dès la conception</td>
+<td>instance réunissant la direction générale, les directions et le service des systèmes d'information (question 1.2) ; règles d'achat numérique communes</td>
+</tr>
+</tbody>
+</table>
+<p><em>L'ordre d'engagement des trois technologies</em> (0,5 pt)</p>
+<ol type="1">
+<li><strong>L'IA de planification prédictive d'abord</strong>, parce qu'elle sert le premier objectif du plan et qu'elle est déjà en pilote ; mais elle est d'abord <strong>reprise en main</strong> : réintégration dans le SI du groupe, fiabilisation des capteurs, validation par les planificateurs, avant toute extension au-delà des quarante clients pilotes.</li>
+<li><strong>L'assistant d'IA générative ensuite</strong>, une fois les fiches sites fiabilisées (question 1.6), par un essai sur quelques sites aux consignes validées.</li>
+<li><strong>Les autolaveuses en dernier</strong> : l'essai de la gare se poursuit et la décision est prise sur ses mesures ; elles ne concernent que les grandes surfaces et supposent de récupérer les données et de redéfinir le travail de nuit.</li>
+</ol>
+<p>Ces choix sont <strong>arbitrés par l'instance commune</strong> (orientation 3) et présentés au conseil d'administration de juin 2029 puis au comité de mission, et non laissés à chaque direction.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Lecture par le modèle SAM (potentiel concurrentiel pour les capteurs et l'IA de planification, exécution de la stratégie pour l'application des agents), valorisée si elle reste appliquée au cas.</li>
+<li>Autre ordre d'engagement (autolaveuses en premier, parce que l'essai est simple et mesurable), s'il est justifié par les conditions et les risques.</li>
+<li>Orientations formulées autrement (sobriété numérique, souveraineté sur les données des prestataires, SI « preuve de la mission »), si elles sont reliées au plan et à la mission et assorties d'une condition.</li>
+<li>Mention de COBIT 2019 (domaine « aligner, planifier, organiser ») en appui.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Alignement réduit à l'adoption de technologies</em> (« il faut équiper les sites de capteurs et d'autolaveuses ») (ET-06 ; <code>JUR-G02</code>).</li>
+<li><em>Stratégie réduite à une liste d'outils</em>, sans objectifs, engagements ni conditions (F01 § 8 ; <code>JUR-T01</code>).</li>
+<li><em>IA générative confondue avec l'apprentissage automatique</em> (ET-09) ; <em>opportunités sans risques</em> (ET-19) ; <em>IA présentée comme infaillible</em>, alors que le SI aide la décision humaine (<code>JUR-D06</code>).</li>
+<li><em>Résultats du pilote lus comme une preuve</em> (− 15 % de produits « grâce aux capteurs ») sans précaution sur la durée et les autres causes possibles (ET-26).</li>
+<li><em>Analyse stratégique générale du secteur, calcul de rentabilité, obligations de la société à mission, architecture des données ou exigences de l'état de durabilité</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alignement stratégique ; modèle SAM (Henderson et Venkatraman, 1993)</td>
+<td>cohérence permanente, bidirectionnelle ; perspectives d'alignement, en appui</td>
+<td><code>henderson_venkatraman_1993</code> ; F01 § 1</td>
+<td>publié [V]</td>
+</tr>
+<tr class="even">
+<td>Apprentissage automatique et IA générative</td>
+<td>typologie, risques, gouvernance</td>
+<td>F13 § 1, § 3 et § 4 ; ET-09 ; ET-19</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>AI Act (règlement (UE) 2024/1689, modifié par le règlement (UE) 2026/1744)</td>
+<td>maîtrise de l'IA depuis le 02/02/2025, transparence depuis le 02/08/2026, en principe</td>
+<td><code>ai_act</code> ; F13 § 5</td>
+<td>en vigueur ; application échelonnée [V]</td>
+</tr>
+<tr class="even">
+<td>COBIT 2019</td>
+<td>domaine « aligner, planifier, organiser », en appui</td>
+<td><code>cobit_2019</code> ; F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--lorganisation-de-la-fonction-système-dinformation-3-points">1.2 – L'organisation de la fonction système d'information (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.b</code> « Modèles organisationnels de la DSI (centralisée, décentralisée, bimodale, etc.) » ; le guide y rattache le positionnement du DSI et l'analyse d'un organigramme de DSI.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (organigramme, constats, options du consultant), 1.1 (seize agences, quatre directions régionales, 22 personnes au siège, 9 correspondants) et 1.8 (organisation de la fonction SI, COBIT 2019).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Modèles d'organisation rappelés et organisation actuelle caractérisée : service centralisé au siège pour le cœur administratif, informatique décentralisée de fait dans les régions, informatique parallèle de la direction commerciale, rattachement financier jusqu'en 2028, sans instance commune</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Deux limites tirées de l'annexe 1.3</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois options comparées selon trois critères appliqués au cas (1 pt ; 0,5 si une option manque ou si les critères ne sont pas appliqués)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Option recommandée et justifiée, avec ses conditions (modèle fédéral attendu, éventuellement enrichi d'un mode exploratoire au sein du service des systèmes d'information)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-5</td>
+<td>Rattachement du directeur des systèmes d'information à la direction générale (et non à la direction financière) et rôle des correspondants régionaux (relais, rattachements, missions)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>L'organisation actuelle</em> (0,5 pt)</p>
+<p>Une fonction SI <strong>centralisée</strong> confie à une direction unique la décision et l'exploitation ; une fonction <strong>décentralisée</strong> laisse chaque entité gérer son informatique ; le modèle <strong>fédéral</strong> combine une direction centrale, qui fixe la gouvernance, l'architecture, la sécurité et le socle commun, et des relais qui servent les besoins locaux ; le modèle <strong>bimodal</strong> fait coexister, <strong>au sein de la même direction des systèmes d'information</strong>, un mode stable et un mode exploratoire (annexe 1.8 ; F01 § 4).</p>
+<p>CLAIRVESSE juxtapose sans l'avoir choisi :</p>
+<ul>
+<li>un service <strong>centralisé</strong> de 22 personnes au siège, tourné jusqu'en 2028 vers les priorités de la direction administrative et financière (paie, facturation, comptabilité) ;</li>
+<li>une informatique <strong>décentralisée de fait</strong> dans les régions : neuf correspondants rattachés aux directeurs régionaux, deux outils de planification achetés sans le siège ;</li>
+<li>une <strong>informatique parallèle</strong> de la direction commerciale : le pilote des capteurs, conduit avec une jeune entreprise, hors du service des systèmes d'information.</li>
+</ul>
+<p>Aucune instance ne réunit ces acteurs : la fonction SI n'a pas de <strong>gouvernance</strong> (qui évalue, oriente et surveille), seulement une <strong>gestion</strong> courante (COBIT 2019, en appui ; F02 § 2).</p>
+<p><em>Deux limites</em> (0,5 pt)</p>
+<ul>
+<li><strong>Fragmentation et ressaisies</strong> : trois outils de planification, des heures recopiées chaque semaine dans le logiciel du groupe, une deuxième application sur les téléphones des agents, des données du pilote restées chez la jeune entreprise ; l'objectif 3 (fiabiliser le SI) est contredit.</li>
+<li><strong>Une stratégie sans porteur</strong> : rattaché à la direction financière, le service n'a lancé aucun projet du plan ; les projets naissent dans les directions sans arbitrage, et le siège apprend les achats après coup.</li>
+<li>Autres limites admises : sécurité réduite à un mi-temps d'un ingénieur de production ; correspondants soumis aux seules priorités régionales, sans règles communes.</li>
+</ul>
+<p><em>La comparaison des trois options</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>1. Centralisation complète</th>
+<th>2. Modèle fédéral</th>
+<th>3. Modèle bimodal proposé</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Cohérence et sécurité du SI</strong> (objectif 3)</td>
+<td>maximale : un seul décideur, outils régionaux abandonnés</td>
+<td>forte, si les règles communes (architecture, sécurité, achats) s'imposent à tous</td>
+<td>partielle : la cellule d'innovation a ses propres outils et prestataires, hors du service des systèmes d'information ; elle reproduit le pilote actuel</td>
+</tr>
+<tr class="even">
+<td><strong>Proximité des seize agences</strong></td>
+<td>faible : certaines agences sont à plusieurs heures de route ; 22 personnes au siège pour tout le groupe</td>
+<td>conservée : les correspondants restent en région comme relais</td>
+<td>inchangée, mais la question régionale n'est pas traitée</td>
+</tr>
+<tr class="odd">
+<td><strong>Capacité à innover vite</strong> (objectif 1, capteurs, IA)</td>
+<td>ralentie : tout passe par un siège déjà absorbé par la paie et la facturation</td>
+<td>possible, si les projets passent par une instance d'arbitrage et un mode d'essai encadré</td>
+<td>forte, mais au prix d'une informatique à deux vitesses : capteurs et IA, au cœur du plan, resteraient hors du SI qui doit les intégrer</td>
+</tr>
+</tbody>
+</table>
+<p>L'option 3 n'est d'ailleurs pas un modèle bimodal au sens strict : le mode exploratoire y est placé <strong>hors</strong> de la direction des systèmes d'information, ce qui institutionnalise l'informatique parallèle (F01 § 4).</p>
+<p><em>La recommandation</em> (0,5 pt)</p>
+<p>Le <strong>modèle fédéral</strong>, auquel on emprunte le meilleur du bimodal : un <strong>mode exploratoire au sein du service des systèmes d'information</strong> (essais conduits avec les directions demandeuses, qui restent maîtrise d'ouvrage, sur une architecture, une sécurité et des règles de données fixées par le service). Conditions :</p>
+<ul>
+<li>une <strong>charte des rôles</strong> écrite (qui décide, qui achète, qui exploite) ;</li>
+<li>un <strong>comité du numérique</strong>, présidé par la direction générale, qui arbitre un portefeuille unique (F02 § 6) ;</li>
+<li>une <strong>règle d'achat</strong> : aucun outil numérique acheté sans l'avis du service des systèmes d'information ;</li>
+<li>la reprise du pilote des capteurs dans ce cadre, et la convergence progressive des deux outils régionaux de planification.</li>
+</ul>
+<p><em>Le rattachement du DSI et le rôle des correspondants</em> (0,5 pt)</p>
+<ul>
+<li><strong>Rattachement du DSI</strong> : maintenir M. QUERVANIL à la <strong>direction générale</strong> (au directeur général adjoint chargé des fonctions support), et non revenir à la direction financière, dont les priorités étaient la paie, la facturation et la comptabilité, et qui n'a lancé aucun projet du plan (F01 § 4) ; il siège au comité de direction et présente le portefeuille au comité du numérique présidé par la présidente.</li>
+<li><strong>Correspondants régionaux</strong> : ils deviennent des <strong>relais</strong> du service des systèmes d'information, rattachés <strong>fonctionnellement</strong> au DSI (règles, architecture, sécurité, outils communs) et <strong>hiérarchiquement</strong> au directeur régional (proximité). Leurs missions : recueillir et porter au portefeuille les besoins des agences ; assister les agences et les agents ; déployer et accompagner les outils communs (application des agents) ; faire respecter les règles communes et signaler tout achat ; remonter les incidents. Le DSI les anime en réseau (réunion régulière, priorités communes).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Rattachement hiérarchique des correspondants au DSI et fonctionnel au directeur régional, si la proximité est organisée.</li>
+<li>Rattachement du DSI directement à la présidente, s'il est justifié par le poids stratégique du SI dans le plan.</li>
+<li>Recommandation d'un bimodal <strong>corrigé</strong> (cellule d'innovation placée dans le service des systèmes d'information), combiné à des relais régionaux : équivalent à la recommandation attendue.</li>
+<li>Comparaison rédigée plutôt qu'en tableau, ou critères différents (coût, capacité du siège, adhésion des directions régionales), s'ils sont appliqués au cas.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Fédéral confondu avec décentralisé</em> ; <em>bimodal confondu avec une cellule hors de la DSI ou avec un « hybride entre interne et externe »</em> (F01 § 8).</li>
+<li><em>Gouvernance confondue avec la gestion courante du service</em> (« il suffit de mieux traiter les demandes ») (F02 § 8).</li>
+<li><em>Recommandation sans les faits de l'annexe</em> (outils régionaux, pilote hors du service, rattachement financier) (<code>JUR-G05</code> ; <code>JUR-T03</code>).</li>
+<li><em>Positionnement d'un responsable de la sécurité, gestion des compétences ou droit du travail</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèles d'organisation de la DSI ; rôle et rattachement du DSI</td>
+<td>centralisé, décentralisé, fédéral, bimodal ; rattachement à la direction générale</td>
+<td>F01 § 4 et § 8</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Gouvernance et management ; comitologie</td>
+<td>comité du numérique, portefeuille unique</td>
+<td>F02 § 2 et § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>COBIT 2019</td>
+<td>distinction gouvernance et management, en appui</td>
+<td><code>cobit_2019</code> ; F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--les-impacts-du-nettoyage-à-la-demande-sur-les-métiers-2-points">1.3 – Les impacts du nettoyage à la demande sur les métiers (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des systèmes d'information : <code>1.3.e</code> « Impacts organisationnels, juridiques et comptables des nouvelles architectures sur la transformation des métiers ». Limite : « L'usage de l'IA doit notamment être analysé dans ses effets métiers et non uniquement comme outil technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (dispositif, résultats, incidents, témoignages), 1.3 (pilote hors du service des systèmes d'information), 1.1 (capteurs chez quarante clients pilotes, PGI) et 1.8 (objets connectés et services en ligne, RGPD).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Nouvelle architecture caractérisée (capteurs, plateforme en ligne de la jeune entreprise, planning calculé chaque nuit, application des agents, écran des chefs d'équipe, PGI) et impacts organisationnels sur les quatre acteurs, tirés de l'annexe 1.4 (1 pt pour les quatre ; 0,5 pour deux ou trois)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Impacts juridiques, en principe : un prix fondé sur des mesures (définition, accès du client aux justificatifs, contestation), preuve de la prestation, responsabilité envers le client malgré la panne d'un capteur ou d'un outil tiers, données personnelles des agents</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Impacts comptables, en principe : chiffre d'affaires plus variable, calculé à partir de données produites hors du PGI, d'où une piste d'audit de la tâche à la facture, des contrôles et un suivi des avoirs</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Une nouvelle architecture qui transforme les métiers</em> (1 pt)</p>
+<p>Le nettoyage à la demande relie des <strong>objets connectés</strong> (capteurs de passages), une <strong>plateforme en ligne</strong> exploitée par une jeune entreprise, un <strong>calcul de planning</strong> chaque nuit, une <strong>application</strong> sur le téléphone des agents, un <strong>écran</strong> de contrôle pour les chefs d'équipe et la <strong>facturation</strong> dans le PGI : la donnée d'usage décide du travail du lendemain et du montant facturé. Le changement est d'abord organisationnel.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Acteur</th>
+<th>Avant</th>
+<th>Avec le nettoyage à la demande</th>
+<th>Points d'attention</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Agents</strong></td>
+<td>un planning fixe, connu</td>
+<td>des tâches qui changent chaque nuit, reçues sur le téléphone et marquées « faites » une à une ; une deuxième application à installer</td>
+<td>perte de repères (« je ne sais plus dans quel ordre passer »), contraire à l'engagement 2 de la mission ; stabiliser une partie du planning, prévenir à l'avance, accompagner (F05 § 7)</td>
+</tr>
+<tr class="even">
+<td><strong>Chefs d'équipe</strong></td>
+<td>contrôle de la qualité sur place, encadrement de proximité</td>
+<td>contrôle sur écran des tâches déclarées faites</td>
+<td>une tâche déclarée n'est pas une tâche faite ; perte du lien avec les agents et les sites (« je ne vois plus ni les agents ni les sites ») ; l'écran doit cibler les visites, pas les remplacer</td>
+</tr>
+<tr class="odd">
+<td><strong>Planificateurs</strong></td>
+<td>ils construisaient les plannings et géraient les remplacements</td>
+<td>contournés : le planning arrive directement aux agents ; ils découvrent les changements le matin</td>
+<td>rôle à redéfinir : valider la proposition de la nuit, fixer les règles, traiter les exceptions (absences, capteur en panne) ; supprimer les tableurs parallèles (« l'outil décide, et moi je répare »)</td>
+</tr>
+<tr class="even">
+<td><strong>Facturation</strong></td>
+<td>un forfait, une facture par mois</td>
+<td>un montant variable calculé chaque mois à partir des tâches faites, rapproché à la main des contrats et du PGI</td>
+<td>charge manuelle et risque d'erreur ; interface à prévoir entre la plateforme et le PGI ; traitement des contestations (facture supérieure de 20 % contestée)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Impacts juridiques, en principe</em> (0,5 pt)</p>
+<ul>
+<li><strong>Un prix fondé sur des mesures</strong> : le contrat proposé au client doit dire comment la prestation est mesurée (passages, tâches faites), comment il consulte les justificatifs (par exemple sur le portail) et comment il conteste ; leur analyse juridique n'est pas attendue.</li>
+<li><strong>Preuve de la prestation</strong> : CLAIRVESSE doit pouvoir prouver chaque tâche facturée (données horodatées, conservées, non modifiables, rattachées au contrat) ; le client qui ne peut pas vérifier sa facture conteste.</li>
+<li><strong>Responsabilité</strong> : envers le client, c'est CLAIRVESSE qui répond de la salle non nettoyée, même si la cause est un capteur en panne ou l'outil de la jeune entreprise ; son recours dépend de son contrat avec ce prestataire (F03 § 5.2 ; F04 § 7).</li>
+<li><strong>Données personnelles</strong> : les capteurs comptent des passages sans identifier les personnes ; en revanche, les tâches marquées « faites », horodatées et rattachées à chaque agent, sont des données personnelles des agents, qui permettent de suivre leur activité : elles sont protégées et utilisées seulement pour les finalités annoncées (RGPD, en principe ; annexe 1.8).</li>
+</ul>
+<p><em>Impacts comptables, en principe</em> (0,5 pt)</p>
+<p>Le chiffre d'affaires des clients pilotes devient <strong>variable</strong> et il est calculé à partir de <strong>données produites hors du PGI</strong>, sur la plateforme d'un prestataire. Il faut donc une <strong>piste d'audit</strong> de la tâche faite à la facture, des <strong>contrôles</strong> (rapprochement automatique des tâches, des contrats et des factures ; détection des capteurs muets et des tâches anormales) et un <strong>suivi des avoirs</strong> consécutifs aux contestations. Les prévisions de facturation deviennent moins stables. Aucune écriture ni aucune règle comptable n'est attendue.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Impacts sur d'autres acteurs (clients, qui deviennent acteurs de la mesure ; commerciaux, qui vendent une nouvelle offre), valorisés dans la limite de l'item.</li>
+<li>Remarque sur les premiers résultats (− 10 % d'heures, − 15 % de produits, − 30 % de réclamations) : six mois de comparaison ne suffisent pas à établir la cause.</li>
+<li>Impacts comptables présentés comme un enjeu de fiabilité de l'information financière et de contrôle interne, sans règle comptable.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Impacts réduits à la technique</em> (capteurs, réseau, plateforme) sans les métiers (<code>JUR-T03</code> ; ET-20).</li>
+<li><em>Mesure présentée comme infaillible</em>, sans contrôle ni contestation possible (<code>JUR-D06</code>).</li>
+<li><em>« La panne vient du prestataire, la responsabilité aussi »</em> (F04 § 7).</li>
+<li><em>Droit du travail (temps de travail, modification des horaires), écritures ou règles de reconnaissance du chiffre d'affaires</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Transformation des métiers par les données</td>
+<td>effets sur les métiers, compétences, responsabilité, piste d'audit</td>
+<td>F13 § 2 ; <code>JUR-D03</code></td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Services en ligne et responsabilité partagée</td>
+<td>le client reste responsable de ses données et de ses usages</td>
+<td>F03 § 5.2 ; F04 § 7</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Conduite du changement</td>
+<td>rôles redéfinis, accompagnement</td>
+<td>F05 § 7</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>données des agents liées aux tâches, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--le-contrat-de-planification-et-de-paie-15-point">1.4 – Le contrat de planification et de paie (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.c</code> « Cadre juridique applicable : responsabilité, confidentialité, SLA, RGPD » ; le guide y rattache « SLA et OLA, pénalités, confidentialité, réversibilité et portabilité, sous-traitant au sens de l'art. 28 RGPD, localisation des données ». Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (extraits du contrat, note du responsable de la paie), 1.1 (logiciel de planification et de paie en ligne, 11 000 salariés) et 1.8 (niveaux de service, contrat de services numériques, RGPD).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>SLA et OLA distingués et appliqués à la chaîne de la paie : ce qui a manqué au SLA de l'éditeur (98 % mesurés par l'éditeur seul, sans période, rapport ni pénalité, rien sur les jours de paie : dix heures d'interruption restées dans l'engagement), à l'engagement du service des SI envers la paie (SLA interne : ni horaires d'assistance pendant la paie, ni délai de prise en charge, ni information de la direction) et à l'OLA entre l'assistance et l'équipe « études et projets » (ni transmission de l'incident, ni responsable du signalement à l'éditeur, ni escalade)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois insuffisances (réversibilité et portabilité ; traitement des données des salariés pour le compte du groupe ; localisation), chacune avec le principe de la clause à obtenir (1 pt pour trois ; 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>SLA et OLA dans la chaîne de la paie</em> (0,5 pt)</p>
+<p>Le <strong>SLA</strong> est l'engagement de niveaux de service <strong>mesurables</strong> pris par un fournisseur envers son client, avec une mesure contrôlable et des conséquences en cas de manquement ; un SLA peut être <strong>interne</strong>, quand le fournisseur est le service des systèmes d'information et le client un autre service du groupe ; l'<strong>OLA</strong> est l'<strong>accord interne entre les équipes de support</strong> d'une même organisation (délais, responsabilités, transmission des incidents) qui permet de tenir un SLA (annexe 1.8 ; ITIL, en principe ; F04 § 3 ; ET-22).</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Ce qui a manqué en mars 2029</th>
+<th>Ce qu'il faut obtenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>SLA de HORVELIA</strong></td>
+<td>98 % de disponibilité « mesurée par ses propres outils », sans période de mesure, sans rapport et sans pénalité : près de 15 heures d'interruption admises par mois, à n'importe quel moment ; l'interruption de dix heures du 27 mars, en plein calcul de la paie, reste « dans les 98 % »</td>
+<td>une disponibilité renforcée et un délai de rétablissement garanti (quelques heures) pendant les cinq jours de calcul de la paie, du 25 au 29 ; une mesure contrôlable par CLAIRVESSE et un rapport mensuel ; des pénalités effectivement appliquées</td>
+</tr>
+<tr class="even">
+<td><strong>Engagement du service des systèmes d'information envers la paie (SLA interne)</strong></td>
+<td>rien d'écrit : ni horaires d'assistance pendant la paie, ni délai de prise en charge, ni information de la direction ; l'appel a été traité le lendemain</td>
+<td>des horaires d'assistance renforcés du 25 au 29 ; un délai de prise en charge court ; l'information de la direction et une conduite à tenir si l'interruption dure</td>
+</tr>
+<tr class="odd">
+<td><strong>OLA entre l'assistance aux utilisateurs et l'équipe « études et projets »</strong></td>
+<td>l'assistance a pris l'appel, mais l'équipe qui suit le contrat d'HORVELIA n'a pas été saisie à temps : personne ne savait qui devait signaler l'incident à l'éditeur ni dans quel délai</td>
+<td>transmission immédiate de tout incident de la paie à l'équipe « études et projets » ; cette équipe désignée pour signaler l'incident à HORVELIA dans un délai fixé et suivre le rétablissement ; escalade au directeur des systèmes d'information</td>
+</tr>
+</tbody>
+</table>
+<p>Les trois se complètent : sans SLA adapté à la période de paie, l'éditeur ne s'engage à rien quand cela compte ; sans engagement interne ni OLA, le groupe ne sait ni servir la paie ni faire jouer l'engagement de l'éditeur.</p>
+<p><em>Trois insuffisances du contrat et le principe des clauses à obtenir</em> (1 pt)</p>
+<p>Le service est fourni en ligne : CLAIRVESSE ne détient pas l'outil, ses garanties tiennent au contrat, et il reste responsable des données de ses salariés (F03 § 5.2 ; F04 § 7).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Insuffisance (annexe 1.5)</th>
+<th>Principe de la clause à obtenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Réversibilité et portabilité</strong></td>
+<td>article 14 : données restituées « au format de l'éditeur », sans format documenté, délai, assistance ni essai ; rien sur l'historique (toute la paie depuis 2025)</td>
+<td>un plan de réversibilité : restitution de toutes les données et de leur historique dans un format ouvert et documenté, réutilisable par un autre logiciel ; délai fixé ; assistance de l'éditeur ; maintien du service pendant la transition ; essai de restitution avant l'échéance de décembre 2030 ; suppression attestée ensuite (F03 § 5.3 ; F04 § 4)</td>
+</tr>
+<tr class="even">
+<td><strong>Traitement des données des salariés pour le compte du groupe</strong></td>
+<td>aucun article sur les données personnelles, alors que le service contient l'identité, les coordonnées bancaires, les plannings, les heures pointées et les éléments de paie de 11 000 salariés</td>
+<td>un contrat qui encadre le traitement que l'éditeur fait des données pour le compte de CLAIRVESSE (RGPD, en principe ; annexe 1.8 ; F15 § 5) : traitement sur instructions du groupe, sécurité et confidentialité, recours à d'autres prestataires (dont l'hébergeur) soumis à l'accord préalable du groupe, aide et information sans délai en cas de violation, sort des données en fin de contrat, possibilité d'audit</td>
+</tr>
+<tr class="odd">
+<td><strong>Localisation des données</strong></td>
+<td>article 9 : hébergement par un sous-traitant non nommé, « dans ou hors de l'Union européenne »</td>
+<td>un lieu d'hébergement déclaré, de préférence dans l'Union européenne, et un hébergeur nommé ; une information préalable de tout changement, avec la possibilité de s'y opposer ; un hébergement hors de l'Union seulement avec les garanties prévues par le RGPD, en principe (F15 § 7)</td>
+</tr>
+</tbody>
+</table>
+<p>Le contrat court jusqu'en décembre 2030 : ces clauses sont à obtenir par avenant dès que possible, et au plus tard pour tout renouvellement ; leur négociation n'est pas demandée.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Les deux engagements internes (envers la paie et entre les équipes du service) réunis sous le nom d'« accord interne », sans perte de point, s'ils sont distingués du SLA de l'éditeur.</li>
+<li>Valeurs cibles proposées librement (99,5 % ou plus pendant la paie, rétablissement en deux ou quatre heures), si elles sont justifiées par la paie.</li>
+<li>Mention d'une clause d'audit, d'un comité de suivi du contrat ou d'un plan de secours de la paie.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>SLA et OLA confondus</em> ; SLA sans mesure contrôlable ni conséquence (ET-22 ; F04 § 7).</li>
+<li><em>Externalisation présentée comme un transfert de responsabilité</em> (« c'est HORVELIA qui répond des données ») (F04 § 7 ; <code>JUR-A05</code>).</li>
+<li><em>Données présentées comme appartenant à l'éditeur</em> ; réversibilité oubliée (<code>JUR-G11</code>).</li>
+<li><em>Analyse juridique des clauses, rôle juridique de chaque partie au regard du RGPD, négociation, calcul de paie</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SLA, OLA, pénalités</td>
+<td>engagement mesurable et accord interne</td>
+<td>F04 § 3 ; ET-22</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ITIL</td>
+<td>gestion des services et des niveaux de service, en principe</td>
+<td><code>itil</code> ; F02 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>Clauses critiques, réversibilité et portabilité</td>
+<td>plan de réversibilité, sous-traitance, localisation</td>
+<td>F04 § 4 ; F03 § 5.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>contrat avec un prestataire qui traite des données pour le compte d'un organisme ; transferts hors de l'Union, en principe</td>
+<td><code>rgpd</code> ; F15 § 5 et § 7</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--le-cahier-des-charges-de-lapplication-des-agents-2-points">1.5 – Le cahier des charges de l'application des agents (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de systèmes d'information : <code>1.5.c</code> « Élaboration d'un cahier des charges fonctionnel et technique » ; le guide y rattache la structure du cahier des charges, l'expression des besoins et le rôle des utilisateurs. Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (projet, témoignages), 1.4 (application du pilote, tâches marquées « faites »), 1.1 (application de pointage sur les téléphones personnels, PGI) et 1.8 (cahier des charges, RGPD).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Structure d'un cahier des charges fonctionnel (contexte, objectifs, périmètre, acteurs, processus, exigences fonctionnelles priorisées, règles de gestion, contraintes, critères d'acceptation) et technique (exigences non fonctionnelles et contraintes d'environnement) ; rédigé par la maîtrise d'ouvrage avec les utilisateurs</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois insuffisances du projet tirées de l'annexe 1.6</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux besoins exprimés comme des solutions reformulés en besoins fonctionnels, chacun avec un critère d'acceptation vérifiable</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Rôle des agents et des chefs d'équipe dans l'expression (ateliers, observation sur site, panel représentatif) et la validation (relecture, maquettes, recette sur des sites réels) des besoins</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La structure d'un cahier des charges fonctionnel et technique</em> (0,5 pt)</p>
+<p>Le cahier des charges exprime le <strong>besoin</strong> (ce que la solution doit permettre, et pourquoi) et les <strong>contraintes</strong> de son environnement, sans imposer la solution ; chaque exigence est vérifiable (annexe 1.8 ; F05 § 3).</p>
+<ul>
+<li><strong>Partie fonctionnelle</strong> : contexte et enjeux ; objectifs mesurables ; périmètre (inclus et exclus) ; acteurs et utilisateurs ; processus cibles ; exigences fonctionnelles priorisées ; règles de gestion ; volumes ; contraintes (protection des données, délais) ; critères d'acceptation.</li>
+<li><strong>Partie technique</strong> : exigences non fonctionnelles et contraintes d'environnement : terminaux à supporter, fonctionnement sans réseau, performances, langues et lisibilité, sécurité, interfaces (PGI, logiciel de planification et de paie, portail), hébergement, réversibilité, exploitabilité.</li>
+<li>Il est rédigé par la <strong>maîtrise d'ouvrage</strong> avec les utilisateurs et validé par le sponsor ; la maîtrise d'œuvre en garantit la faisabilité (F05 § 1).</li>
+</ul>
+<p><em>Trois insuffisances du projet</em> (0,5 pt)</p>
+<ul>
+<li><strong>Des besoins rédigés comme des solutions</strong> : code natif, position GPS, document PDF, bouton qui « envoie une requête », base du PGI ; le service des systèmes d'information, maîtrise d'œuvre, a écrit « ce qu'il savait faire » à la place de la maîtrise d'ouvrage.</li>
+<li><strong>Aucun objectif ni périmètre</strong> : pourquoi une application unique, pour quels processus (pointage, tâches, consignes, planning), pour quels utilisateurs (remplaçants compris) ; seul un délai est fixé, pour tous les sites à la fois.</li>
+<li><strong>Aucune exigence non fonctionnelle</strong> : fonctionnement sans réseau dans les sous-sols et les locaux techniques, langues, lisibilité pour un agent sur trois qui lit difficilement le français, téléphones anciens et peu de mémoire.</li>
+<li>Autres insuffisances admises : ni agent ni chef d'équipe consulté ; aucune priorisation ; aucun critère d'acceptation ; aucune contrainte de protection des données (position du téléphone personnel).</li>
+</ul>
+<p><em>Deux besoins reformulés</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Besoin exprimé comme une solution</th>
+<th>Besoin fonctionnel</th>
+<th>Critère d'acceptation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>B2 – Pointer par la position GPS du téléphone</td>
+<td>Enregistrer l'heure d'arrivée et de départ de l'agent sur le site, y compris en l'absence de réseau, et la transmettre automatiquement dès le retour du réseau</td>
+<td>en recette, sur un site en sous-sol sans réseau, tous les pointages effectués hors réseau sont enregistrés et transmis dans l'heure qui suit le retour du réseau</td>
+</tr>
+<tr class="even">
+<td>B3 – Afficher les consignes en PDF</td>
+<td>Permettre à l'agent, avant et pendant son intervention, de consulter les consignes du site qui le concernent, dans sa langue, sous une forme compréhensible par une personne qui lit peu (pictogrammes, photos, message oral)</td>
+<td>en recette, des agents du panel, dont des agents qui lisent difficilement le français, retrouvent sans aide la consigne d'une zone donnée en moins d'une minute, sur un téléphone de plus de six ans</td>
+</tr>
+</tbody>
+</table>
+<p>Autres reformulations admises : B4 (« signaler la réalisation de chaque tâche, ou l'impossibilité de la faire avec un motif, même sans réseau ») ; B1 (« fonctionner sur les téléphones des agents, y compris anciens ») ; B5 (« rendre disponibles les heures pointées et les tâches faites pour la paie et la facturation, sans ressaisie »). Le moyen de pointage (position, code du site, autre) se choisit ensuite, en ne recueillant que les données nécessaires (RGPD, en principe ; F15 § 4).</p>
+<p><em>Le rôle des agents et des chefs d'équipe</em> (0,5 pt)</p>
+<ul>
+<li><strong>Expression des besoins</strong> : un panel représentatif (agents de sites différents, de nuit et de jour, remplaçants, agents qui lisent peu, plusieurs langues) participe à des ateliers courts en agence et à l'observation du travail sur place (sous-sols, locaux techniques) ; les chefs d'équipe, <strong>utilisateurs clés</strong>, décrivent leurs processus (répartition des tâches, contrôle, remplacements) ; les correspondants régionaux relaient les situations locales.</li>
+<li><strong>Validation</strong> : les exigences reformulées leur sont présentées sous une forme accessible (oralement, avec des maquettes illustrées) ; ils testent les maquettes, puis réalisent la <strong>recette fonctionnelle</strong> sur des sites réels et avec des téléphones anciens ; les chefs d'équipe valident les parcours de leur métier. La direction des opérations, maîtrise d'ouvrage, valide le cahier des charges ; le service des systèmes d'information, maîtrise d'œuvre, en garantit la faisabilité (F05 § 1 et § 6).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres insuffisances ou autres reformulations, si elles s'appuient sur l'annexe 1.6 et si chaque critère d'acceptation est vérifiable.</li>
+<li>Mention d'une priorisation des exigences (par exemple selon la méthode MoSCoW), en complément.</li>
+<li>Rôle de la maîtrise d'ouvrage confié à une autre direction (ressources humaines, qualité), si les agents et les chefs d'équipe restent associés à l'expression et à la validation.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Besoins confondus avec des solutions</em> ; exigences non vérifiables (« application simple et rapide ») (F05 § 3).</li>
+<li><em>Utilisateurs consultés seulement à la recette</em> ; <em>maîtrise d'ouvrage et maîtrise d'œuvre inversées</em> (ET-32).</li>
+<li><em>Risques des téléphones personnels, sécurité de l'application, chiffrage du projet, choix d'une méthode de projet ou plan qualité</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cahier des charges</td>
+<td>partie fonctionnelle et technique, exigences vérifiables</td>
+<td>F05 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Acteurs du projet, recette</td>
+<td>maîtrise d'ouvrage, maîtrise d'œuvre, utilisateurs clés, recette fonctionnelle</td>
+<td>F05 § 1 et § 6 ; ET-32</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Protection des données dès la conception</td>
+<td>minimisation des données de pointage, en principe</td>
+<td>F15 § 4 ; <code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="16--la-gouvernance-des-fiches-sites-2-points">1.6 – La gouvernance des fiches sites (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du système d'information : <code>1.6.c</code> « Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs) ». Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le pilotage nécessite une approche systémique : outils, processus, culture. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.7 (fiches, tableau des rôles, constats), 1.6 (consultation depuis le téléphone, agents qui lisent peu), 1.1 (5 800 sites, portail des clients) et 1.8 (gouvernance d'un dispositif de connaissances, RGPD).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Gouvernance d'un dispositif de connaissances définie (rôles, règles, indicateurs ; démarche qui ne se réduit pas à un outil) et trois défaillances tirées de l'annexe 1.7</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Rôles et responsabilités attribués à des acteurs du cas (sponsor, responsable du dispositif, propriétaire et validateur de chaque fiche, contributeurs, service des systèmes d'information)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Mise à jour déclenchée par des événements nommés, avec le circuit qui suit (alerte, mise à jour, validation, information des agents, retrait de l'ancienne version) et une revue périodique en filet</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe), un d'usage et un de qualité, reliés aux constats (0,5 pour deux indicateurs complets ; 0 si un seul)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La gouvernance et trois défaillances</em> (0,5 pt)</p>
+<p><strong>Gouverner</strong> un dispositif de connaissances, c'est fixer qui en répond, qui produit, qui valide et qui anime, selon quelles règles de publication, de mise à jour et de retrait, et le piloter par des indicateurs d'usage et de qualité ; c'est une démarche qui associe outils, processus et culture, et non le choix d'un outil (annexe 1.8 ; F06 § 2.2 ; ET-21).</p>
+<p>Trois défaillances (parmi celles-ci) :</p>
+<ul>
+<li><strong>Personne ne valide ni ne met à jour</strong> : le tableau des rôles prévoit un auteur, mais ni validateur, ni responsable de la mise à jour (« en cas de besoin »), ni suivi de la qualité ; résultat : 35 % des fiches, soit environ 2 000, non mises à jour depuis plus d'un an, et deux incidents (produit inadapté sur un sol rénové, zone réservée absente de la fiche).</li>
+<li><strong>Des changements connus mais non reportés</strong> : les clients signalent leurs changements au commercial ou dans le portail, et personne ne les reporte ; quand un chef d'équipe change de site, ses fiches n'ont plus d'auteur.</li>
+<li><strong>Une diffusion qui n'atteint pas ceux qui en ont le plus besoin</strong> : les remplaçants ignorent la fiche ou ne la trouvent pas depuis leur téléphone.</li>
+<li><strong>Aucun pilotage</strong> : aucun indicateur d'usage ni d'actualité.</li>
+</ul>
+<p><em>Rôles et responsabilités</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rôle</th>
+<th>Titulaire proposé</th>
+<th>Responsabilités</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Sponsor</strong></td>
+<td>Mme Karine POLVENIÈRE, directrice des opérations</td>
+<td>répond du dispositif devant la direction générale ; fixe les priorités (zones réservées et produits d'abord) ; arbitre les moyens</td>
+</tr>
+<tr class="even">
+<td><strong>Responsable du dispositif</strong></td>
+<td>Mme Amandine CHAULVERT, responsable de la qualité</td>
+<td>fixe le modèle de fiche et les règles ; organise le rattrapage des fiches périmées et les revues ; suit les indicateurs ; anime les chefs d'équipe</td>
+</tr>
+<tr class="odd">
+<td><strong>Propriétaire de chaque fiche</strong></td>
+<td>le chef d'équipe du site, avec un suppléant</td>
+<td>met la fiche à jour à chaque événement ; transmet la propriété quand il change de site (aucune fiche sans propriétaire)</td>
+</tr>
+<tr class="even">
+<td><strong>Validateur</strong></td>
+<td>le responsable de l'agence, avec confirmation par l'interlocuteur du client pour les consignes du client (zones réservées, surfaces)</td>
+<td>valide toute création et toute modification avant publication</td>
+</tr>
+<tr class="odd">
+<td><strong>Contributeurs</strong></td>
+<td>agents, remplaçants, commerciaux, service clients du portail</td>
+<td>signalent un écart ou un changement ; les commerciaux transmettent les changements annoncés par le client</td>
+</tr>
+<tr class="even">
+<td><strong>Service des systèmes d'information</strong></td>
+<td>M. Olivier QUERVANIL et son équipe</td>
+<td>accès à la fiche depuis l'application des agents, avec le planning ; historique des versions ; alertes de mise à jour ; statistiques de consultation</td>
+</tr>
+</tbody>
+</table>
+<p><em>Une mise à jour déclenchée par des événements</em> (0,5 pt)</p>
+<ul>
+<li><strong>Événements déclencheurs</strong> : travaux ou rénovation chez le client (nouveau revêtement) ; création ou modification d'une zone réservée ; changement des produits ou des matériels autorisés ; changement des horaires ou des accès ; changement de chef d'équipe ; réclamation ou incident lié à une consigne ; avenant au contrat ou passage au nettoyage à la demande.</li>
+<li><strong>Circuit</strong> : l'événement, enregistré par le commercial, le portail ou l'agence, déclenche une alerte au propriétaire ; mise à jour dans un délai fixé (cinq jours ouvrés, immédiatement pour une zone réservée ou un produit) ; validation ; information des agents du site et des remplaçants prévus ; retrait et archivage de l'ancienne version.</li>
+<li><strong>Filet de sécurité</strong> : une revue annuelle de chaque fiche, en commençant par les 2 000 fiches non mises à jour depuis plus d'un an.</li>
+<li><strong>Appropriation</strong> : la fiche est présentée automatiquement au remplaçant avec son planning, avant sa première intervention, sous une forme lisible (F06 § 2.3).</li>
+</ul>
+<p><em>Deux indicateurs de pilotage</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Usage : part des premières interventions de remplaçants précédées de la consultation de la fiche</strong></td>
+<td>premières interventions d'un remplaçant sur un site précédées de la consultation de la fiche du site / premières interventions de remplaçants du mois × 100</td>
+<td>journaux de consultation des fiches, rapprochés des remplacements du logiciel de planification</td>
+<td>mensuelle</td>
+<td>au moins 95 % fin 2029 (aujourd'hui non mesuré)</td>
+<td>apprentissage</td>
+</tr>
+<tr class="even">
+<td><strong>Qualité : part des événements déclencheurs traités dans le délai</strong></td>
+<td>événements déclencheurs suivis d'une mise à jour validée de la fiche dans les cinq jours ouvrés / événements déclencheurs enregistrés du mois × 100</td>
+<td>portail des clients (journal des événements, dates de validation des fiches)</td>
+<td>mensuelle</td>
+<td>au moins 95 %, et 100 % pour les zones réservées et les produits autorisés</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p>Les journaux de consultation portent sur des salariés : ils sont agrégés et utilisés seulement pour piloter le dispositif (RGPD, en principe).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres titulaires (responsable d'agence comme propriétaire, directeur régional comme sponsor), si une seule personne répond de chaque fiche et si validation et mise à jour sont distinguées.</li>
+<li>Autres indicateurs complets : part des fiches validées depuis moins de douze mois (cible 100 % ; 65 % au plus mises à jour depuis moins d'un an aujourd'hui) ; nombre d'incidents liés à une fiche périmée (cible nulle) ; part des fiches sans propriétaire (cible nulle) ; axe client admis pour un indicateur relié aux réclamations.</li>
+<li>Mention du modèle SECI (externalisation du savoir des chefs d'équipe dans la fiche), en appui, si la réponse reste centrée sur la gouvernance.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à l'outil</em> (« il suffit de mettre les fiches dans l'application ») (ET-21 ; limite du programme).</li>
+<li><em>Rôles sans responsabilités précises</em> ou un seul « administrateur » qui fait tout (<code>JUR-T01</code>).</li>
+<li><em>Indicateurs incomplets ou génériques</em> (« nombre de fiches ») (ET-18 ; <code>JUR-A02</code>).</li>
+<li><em>Règles d'hygiène ou de sécurité des produits, codes d'accès et d'alarme, choix d'un outil, gestion des compétences des agents</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance des dispositifs de connaissances</td>
+<td>rôles, règles, indicateurs</td>
+<td>F06 § 2.2 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Appropriation</td>
+<td>intégration au flux de travail</td>
+<td>F06 § 2.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Modèle SECI (Nonaka et Takeuchi, 1995)</td>
+<td>externalisation des savoirs des chefs d'équipe, en appui</td>
+<td><code>nonaka_takeuchi_seci</code> ; F06 § 1</td>
+<td>publié [V]</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>journaux de consultation des salariés, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
