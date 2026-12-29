@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCG UE 5 : Fiabiliser, analyser et gouverner les données et piloter le support, Groupe VARENGEOL</title>
+<meta name="description" content="Sujet d'entraînement DSCG UE 5, session 2027, avec corrigé et barème. Fiabiliser, analyser et gouverner les données et piloter le support : Groupe VARENGEOL : qualité des données des clients et dictionnaire, méthodes d'analyse de données, cycle de vie et rôles de gouvernance des données, tableau…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex134/sujet.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>59 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Fiabiliser, analyser et gouverner les données et piloter le support</h1><p class="cas">Groupe VARENGEOL : qualité des données des clients et dictionnaire, méthodes d'analyse de données, cycle de vie et rôles de gouvernance des données, tableau de bord du centre de services</p><p><strong>DOSSIER 2 – FIABILISER, ANALYSER ET GOUVERNER LES DONNÉES ET PILOTER LE SUPPORT (13 points)</strong></p>
+<p>Durée conseillée : 59 min (13 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 45, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en février 2029. Le groupe VARENGEOL exploite trente-quatre campings et villages de vacances, vingt-deux sur le littoral et douze dans l'arrière-pays, qui proposent des emplacements nus et des hébergements locatifs (mobil-homes, chalets, tentes équipées), avec des piscines, des bars, des restaurants, des épiceries et des animations. Sa société de tête, VARENGEOL et Cie, est une société en commandite par actions non cotée fondée en 1971, dont le siège est à Tamarelle, une ville moyenne du sud-est de la France ; l'associé commandité est une société de la branche fondatrice de la famille, et les actions sont détenues par soixante et un membres de trois branches familiales. Le groupe gère 11 600 emplacements, dont 6 100 hébergements locatifs, et a vendu 310 000 séjours au cours de l'exercice clos le 30 septembre 2028 ; 58 % de ces séjours ont été vendus en direct (site, application, centre d'appels, accueil des domaines) et 42 % par des plateformes de réservation et des voyagistes. Son chiffre d'affaires a atteint 168 M€, dont 131 M€ pour l'hébergement et 37 M€ pour les services (restauration, épiceries, animations, locations de vélos). Il emploie 640 salariés permanents et jusqu'à 2 400 saisonniers en juillet et en août ; les domaines sont ouverts d'avril à octobre. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « Horizon 2033 », arrêté par la gérance et présenté au conseil de surveillance en 2028, fixe quatre objectifs : porter la part des ventes directes à 70 % ; allonger la saison des domaines de mars à novembre ; moderniser et fiabiliser le système d'information ; réduire les consommations d'eau et d'énergie et rendre les séjours accessibles aux personnes en situation de handicap. Le système d'information du groupe comprend un logiciel de gestion des réservations et des séjours utilisé en ligne par tous les domaines, un gestionnaire de canaux qui le relie aux plateformes de réservation, un site de réservation et une application des clients développés par une entreprise de services du numérique, un progiciel de gestion intégré (comptabilité, achats), des caisses dans les bars, les restaurants et les épiceries, ainsi que des équipements techniques connectés dans les domaines : barrières d'entrée à lecture des plaques d'immatriculation, bornes électriques des emplacements, gestion technique des piscines et compteurs d'eau et d'énergie. Le service des systèmes d'information du siège compte seize personnes ; dans chaque domaine, un assistant de direction sert de référent informatique. Les dépenses du système d'information se sont élevées à environ 4,6 M€ au cours du dernier exercice.</p>
+<p>Vous êtes le chargé (la chargée) de mission auprès du gérant, M. Thibault VARENGEOL, recruté(e) en octobre 2028 après plusieurs années de conseil en organisation. Le directeur des systèmes d'information, M. Damien VELMONTAIS, est rattaché au gérant ; le conseil de surveillance est présidé par Mme Françoise OSPRADEL. Le gérant vous confie trois travaux : planifier, gouverner et faire évoluer le système d'information (dossier 1) ; fiabiliser, analyser et gouverner les données et piloter le support (dossier 2) ; auditer, sécuriser et rendre responsable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-du-groupe-varengeol-et-chiffres-clés">ANNEXE 1.1 – Présentation du groupe VARENGEOL et chiffres clés</h3>
+<p>Le groupe VARENGEOL exploite des campings et des villages de vacances, appelés « domaines ». Sa société de tête, VARENGEOL et Cie, fondée en 1971 avec un premier camping, est une société en commandite par actions non cotée ; son siège est à Tamarelle, une ville moyenne du sud-est de la France. L'associé commandité est une société de la branche fondatrice de la famille ; les actions sont détenues par soixante et un membres de trois branches familiales. M. Thibault VARENGEOL est le gérant du groupe ; Mme Françoise OSPRADEL préside le conseil de surveillance ; M. Damien VELMONTAIS, directeur des systèmes d'information (DSI), est rattaché au gérant. L'exercice va du 1er octobre au 30 septembre : l'exercice clos le 30 septembre 2028 est le dernier exercice clos.</p>
+<p><strong>Les activités</strong></p>
+<ul>
+<li>Hébergement : emplacements nus (tentes, caravanes, camping-cars) et hébergements locatifs (mobil-homes, chalets, tentes équipées).</li>
+<li>Services : piscines, bars, restaurants, épiceries, animations, locations de vélos.</li>
+<li>Vente des séjours en direct (site de réservation, application des clients, centre d'appels, accueil des domaines) et par des plateformes de réservation et des voyagistes.</li>
+</ul>
+<p><strong>Le groupe VARENGEOL en quelques chiffres (exercice clos le 30 septembre 2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Domaines</td>
+<td>34, dont 22 sur le littoral et 12 dans l'arrière-pays</td>
+</tr>
+<tr class="even">
+<td>Période d'ouverture des domaines</td>
+<td>d'avril à octobre</td>
+</tr>
+<tr class="odd">
+<td>Emplacements</td>
+<td>11 600, dont 6 100 hébergements locatifs</td>
+</tr>
+<tr class="even">
+<td>Séjours vendus</td>
+<td>310 000</td>
+</tr>
+<tr class="odd">
+<td>Répartition des ventes de séjours</td>
+<td>58 % en direct ; 42 % par des plateformes de réservation et des voyagistes</td>
+</tr>
+<tr class="even">
+<td>Chiffre d'affaires</td>
+<td>168 M€, dont 131 M€ pour l'hébergement et 37 M€ pour les services</td>
+</tr>
+<tr class="odd">
+<td>Salariés permanents</td>
+<td>640</td>
+</tr>
+<tr class="even">
+<td>Saisonniers</td>
+<td>jusqu'à 2 400 en juillet et en août</td>
+</tr>
+<tr class="odd">
+<td>Service des systèmes d'information du siège</td>
+<td>16 personnes</td>
+</tr>
+<tr class="even">
+<td>Dépenses du système d'information</td>
+<td>environ 4,6 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>un logiciel de gestion des réservations et des séjours, fourni par un éditeur et utilisé en ligne par tous les domaines ;</li>
+<li>un gestionnaire de canaux, qui relie ce logiciel aux plateformes de réservation ;</li>
+<li>un site de réservation et une application des clients, développés par une entreprise de services du numérique (ESN) ;</li>
+<li>un progiciel de gestion intégré (PGI) pour la comptabilité et les achats ;</li>
+<li>des caisses dans les bars, les restaurants et les épiceries ;</li>
+<li>des équipements techniques connectés dans les domaines : barrières d'entrée à lecture des plaques d'immatriculation, bornes électriques des emplacements, gestion technique des piscines, compteurs d'eau et d'énergie.</li>
+</ul>
+<p>Dans chaque domaine, un assistant de direction sert de référent informatique.</p>
+<p><strong>Le plan « Horizon 2033 » (2028)</strong></p>
+<ol type="1">
+<li>Porter la part des ventes directes à 70 %.</li>
+<li>Allonger la saison des domaines de mars à novembre.</li>
+<li>Moderniser et fiabiliser le système d'information.</li>
+<li>Réduire les consommations d'eau et d'énergie et rendre les séjours accessibles aux personnes en situation de handicap.</li>
+</ol>
+<h3 id="annexe-21---un-client-quatre-fiches--extrait-du-fichier-des-clients-et-constats-de-mme-nathalie-bruscambel-responsable-de-la-relation-client-janvier-2029">ANNEXE 2.1 – « Un client, quatre fiches » (extrait du fichier des clients et constats de Mme Nathalie BRUSCAMBEL, responsable de la relation client, janvier 2029)</h3>
+<p><strong>A. Extrait du fichier des clients du logiciel de réservation (dix fiches)</strong></p>
+<p>Les numéros de téléphone sont masqués dans cet extrait. La colonne « Créée par » indique le canal par lequel la fiche a été créée.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Fiche</th>
+<th>Créée par</th>
+<th>Nom</th>
+<th>Prénom</th>
+<th>Adresse électronique</th>
+<th>Téléphone</th>
+<th>Pays</th>
+<th>Date de naissance</th>
+<th>Accepte les offres du groupe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>C-0097310</td>
+<td>centre d'appels</td>
+<td>CHAVRONNET</td>
+<td>Émilie</td>
+<td><a href="mailto:e.chavronnet@exemple.fr">e.chavronnet@exemple.fr</a></td>
+<td>06 XX XX 45 12</td>
+<td>France</td>
+<td>14/03/1984</td>
+<td>non</td>
+</tr>
+<tr class="even">
+<td>C-0104522</td>
+<td>site</td>
+<td>CHAVRONNET</td>
+<td>Émilie</td>
+<td><a href="mailto:emilie.chavronnet@exemple.fr">emilie.chavronnet@exemple.fr</a></td>
+<td>+33 6 XX XX 45 12</td>
+<td>France</td>
+<td>14/03/1984</td>
+<td>oui</td>
+</tr>
+<tr class="odd">
+<td>C-0118907</td>
+<td>accueil d'un domaine</td>
+<td>CHAVRONET</td>
+<td>Emilie</td>
+<td>(vide)</td>
+<td>06 XX XX 45 12</td>
+<td>FR</td>
+<td>01/01/1900</td>
+<td>(vide)</td>
+</tr>
+<tr class="even">
+<td>C-0121344</td>
+<td>plateforme de réservation</td>
+<td>Chavronnet</td>
+<td>E.</td>
+<td><a href="mailto:relais-7f3k2@plateforme-a.exemple">relais-7f3k2@plateforme-a.exemple</a></td>
+<td>(vide)</td>
+<td>Fr.</td>
+<td>(vide)</td>
+<td>(vide)</td>
+</tr>
+<tr class="odd">
+<td>C-0109876</td>
+<td>accueil d'un domaine</td>
+<td>HOLSTEDE</td>
+<td>Joris</td>
+<td><a href="mailto:j.holstede@exemple.nl">j.holstede@exemple.nl</a></td>
+<td>06 XX XX XX 88</td>
+<td>Hollande</td>
+<td>(vide)</td>
+<td>(vide)</td>
+</tr>
+<tr class="even">
+<td>C-0120015</td>
+<td>plateforme de réservation</td>
+<td>HOLSTEDE</td>
+<td>Joris</td>
+<td><a href="mailto:relais-9b1qa@plateforme-b.exemple">relais-9b1qa@plateforme-b.exemple</a></td>
+<td>(vide)</td>
+<td>NL</td>
+<td>(vide)</td>
+<td>(vide)</td>
+</tr>
+<tr class="odd">
+<td>C-0111203</td>
+<td>site</td>
+<td>WENDELHOF</td>
+<td>Anja</td>
+<td><a href="mailto:anja.wendelhof@exemple.de">anja.wendelhof@exemple.de</a></td>
+<td>+49 151 XXXX 2207</td>
+<td>Allemagne</td>
+<td>21/06/1990</td>
+<td>oui</td>
+</tr>
+<tr class="even">
+<td>C-0122480</td>
+<td>voyagiste (ressaisie au siège)</td>
+<td>WENDELHOF</td>
+<td>A.</td>
+<td>(vide)</td>
+<td>(vide)</td>
+<td>DE</td>
+<td>(vide)</td>
+<td>(vide)</td>
+</tr>
+<tr class="odd">
+<td>C-0116652</td>
+<td>centre d'appels</td>
+<td>DELVAUQUE</td>
+<td>Marc</td>
+<td>marc.delvauque@exemple</td>
+<td>0475 XX XX 31</td>
+<td>Belgique</td>
+<td>(vide)</td>
+<td>oui</td>
+</tr>
+<tr class="even">
+<td>C-0119934</td>
+<td>accueil d'un domaine</td>
+<td>DELVAUQUE</td>
+<td>Marc</td>
+<td><a href="mailto:marc.delvauque@exemple.be">marc.delvauque@exemple.be</a></td>
+<td>0475 XX XX 31</td>
+<td>BE</td>
+<td>01/01/1900</td>
+<td>(vide)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Contrôle de 2 000 fiches tirées au hasard parmi les quelque 1,6 million de fiches créées depuis 2019 (DSI, janvier 2029)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Constat</th>
+<th>Part des fiches contrôlées</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Client présent sous au moins deux fiches</td>
+<td>17 %</td>
+</tr>
+<tr class="even">
+<td>Adresse électronique de relais fournie par une plateforme de réservation (elle cesse de fonctionner après le séjour)</td>
+<td>29 %</td>
+</tr>
+<tr class="odd">
+<td>Téléphone sans indicatif du pays</td>
+<td>24 %</td>
+</tr>
+<tr class="even">
+<td>Date de naissance vide</td>
+<td>46 %</td>
+</tr>
+<tr class="odd">
+<td>Date de naissance « 01/01/1900 »</td>
+<td>3 %</td>
+</tr>
+<tr class="even">
+<td>Case « Accepte les offres du groupe » vide</td>
+<td>38 %</td>
+</tr>
+</tbody>
+</table>
+<p>Le pays est saisi de 41 façons différentes pour 12 pays (« France », « FR », « Fr. », « Pays-Bas », « NL », « Hollande »…). Les clients qui résident hors de France représentent 27 % des séjours.</p>
+<p><strong>C. Constats de Mme Nathalie BRUSCAMBEL</strong></p>
+<ul>
+<li>« À l'accueil, en pleine saison, les saisonniers créent une nouvelle fiche plutôt que de chercher celle du client : la file des arrivées attend. Au centre d'appels, la recherche se fait sur le nom exact ; une faute de frappe suffit à créer un double. »</li>
+<li>« Les plateformes nous transmettent une adresse de relais qui ne marche plus après le séjour : nous ne pouvons plus écrire au client. Les voyagistes ne nous transmettent ni adresse ni téléphone. »</li>
+<li>« Sur le site, le pays se choisit dans une liste ; dans le logiciel de réservation, à l'accueil et au centre d'appels, il se tape en texte libre. Le téléphone n'a aucun format imposé. »</li>
+<li>« La date de naissance est obligatoire dans l'écran de l'accueil et facultative ailleurs : certains saisonniers tapent 01/01/1900 pour pouvoir passer à l'écran suivant. Personne ne sait à quoi elle sert. »</li>
+<li>« La case des offres n'existe pas pour les réservations venues des plateformes et des voyagistes, et, à l'accueil, personne ne pose la question. Quand un client a répondu deux fois, nous ne savons pas quelle réponse est la bonne. »</li>
+<li>« Personne n'est chargé du fichier des clients : la direction commerciale l'utilise, la DSI le fait fonctionner et chaque domaine le remplit. »</li>
+</ul>
+<p><strong>D. Le programme de fidélité</strong></p>
+<p>Le programme de fidélité de la direction commerciale, qui sera lancé en mai 2029, reconnaîtra chaque client par son adresse électronique et cumulera ses séjours depuis 2019 ; les premières récompenses seront attribuées en 2030. La direction commerciale veut aussi adresser par courriel, dès l'automne 2029, des offres de séjours en mars et en novembre aux clients qui les acceptent.</p>
+<p>Aucun schéma de données, aucune requête et aucun modèle de données ne sont attendus.</p>
+<h3 id="annexe-22--quatre-questions-de-la-gérance-note-de-m-thibault-varengeol-et-données-disponibles-janvier-2029">ANNEXE 2.2 – Quatre questions de la gérance (note de M. Thibault VARENGEOL et données disponibles, janvier 2029)</h3>
+<p><strong>A. Note du gérant</strong></p>
+<p>« Le plan « Horizon 2033 » prévoit d'ouvrir les domaines de mars à novembre. Avant de décider quels domaines ouvrir et avec quelles offres, je veux des réponses à quatre questions.</p>
+<ol type="1">
+<li>Comment s'est réellement passée la saison 2028, domaine par domaine et canal par canal ? Je n'ai aujourd'hui qu'un tableau des séjours par mois pour l'ensemble du groupe.</li>
+<li>Quels groupes de clients se ressemblent, par leurs séjours (durée, période, type d'hébergement), leurs dépenses et leur provenance ? Je veux savoir à qui proposer des séjours en mars et en novembre.</li>
+<li>Combien de réservations pouvons-nous attendre en mars et en novembre, et dans quels domaines ? Nous n'avons jamais ouvert ces mois-là.</li>
+<li>Quelles offres proposer (durée du séjour, services inclus, avantages), à quels clients et à quel moment, pour remplir ces mois ?</li>
+</ol>
+<p>J'ai aussi relevé, dans le tableau de M. PELISSORT, qu'en avril et en octobre 2028 les 6 domaines dotés d'une piscine chauffée ont été occupés à 52 %, contre 31 % pour les 28 autres. Faut-il chauffer toutes les piscines ? »</p>
+<p><strong>B. Les données disponibles</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Données</th>
+<th>Où elles se trouvent</th>
+<th>Depuis</th>
+<th>Remarques</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Réservations (dates, domaine, type d'hébergement, canal de vente, nombre de personnes, montant, pays du client)</td>
+<td>logiciel de réservation</td>
+<td>2019</td>
+<td>d'avril à octobre seulement ; saisons 2020 et 2021 écourtées par la crise sanitaire ; fiches des clients de qualité inégale (annexe 2.1)</td>
+</tr>
+<tr class="even">
+<td>Ventes des caisses des bars, des restaurants et des épiceries</td>
+<td>progiciel de gestion intégré, par un fichier envoyé chaque soir</td>
+<td>avril 2028</td>
+<td>par domaine et par jour ; non rattachées au client ni au séjour</td>
+</tr>
+<tr class="odd">
+<td>Avis des clients (note sur 10 et commentaire)</td>
+<td>logiciel de réservation (questionnaire envoyé le lendemain du départ)</td>
+<td>2022</td>
+<td>18 % des clients répondent</td>
+</tr>
+<tr class="even">
+<td>Données météorologiques (températures et pluie, par jour et par commune)</td>
+<td>service public de données ouvertes</td>
+<td>plus de trente ans</td>
+<td>jamais utilisées par le groupe</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Informations complémentaires</strong></p>
+<ul>
+<li>Les 6 domaines dotés d'une piscine chauffée sont tous sur le littoral, à moins de 20 minutes d'une grande ville ; ils proposent surtout des chalets et figurent parmi les domaines les mieux notés par les clients.</li>
+<li>M. Lucas PELISSORT, contrôleur de gestion du siège, produit chaque mois les tableaux de bord de la gérance dans un tableur, à partir d'exports du logiciel de réservation ; il n'a pas de formation en statistique.</li>
+<li>Le groupe n'emploie aucun spécialiste des données ; la DSI n'a ni entrepôt de données ni outil d'analyse.</li>
+</ul>
+<p>Aucun calcul statistique, aucune requête, aucun nom de produit et aucune grille de prix ne sont attendus.</p>
+<h3 id="annexe-23--les-données-des-séjours-et-leur-conservation-inventaire-de-mme-pauline-tressague-personne-chargée-de-la-protection-des-données-et-extrait-de-la-politique-de-conservation-du-groupe-janvier-2029">ANNEXE 2.3 – Les données des séjours et leur conservation (inventaire de Mme Pauline TRESSAGUE, personne chargée de la protection des données, et extrait de la politique de conservation du groupe, janvier 2029)</h3>
+<p><strong>A. Inventaire de quatre catégories de données</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Catégorie</th>
+<th>Créées par</th>
+<th>Stockées</th>
+<th>Utilisées pour</th>
+<th>Conservation constatée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Réservations et factures des séjours (identité et coordonnées du client, dates, hébergement, montants)</td>
+<td>site, application, centre d'appels, gestionnaire de canaux, ressaisie des voyagistes, accueil des domaines</td>
+<td>logiciel de réservation, hébergé par son éditeur ; états des lieux et factures imprimés dans les domaines</td>
+<td>séjour, facturation, réclamations, statistiques</td>
+<td>toutes les réservations depuis 2019, y compris celles de clients venus une seule fois ; aucune suppression n'a jamais été faite</td>
+</tr>
+<tr class="even">
+<td>Lectures des plaques aux barrières (plaque, date et heure, barrière, photographie de l'avant du véhicule)</td>
+<td>caméras des barrières d'entrée</td>
+<td>serveur local de chaque domaine</td>
+<td>ouverture de la barrière ; recherche en cas d'incident signalé (vol, accrochage)</td>
+<td>sans limite depuis l'installation des barrières (2021 à 2024 selon les domaines) : environ 9 millions de lectures par saison</td>
+</tr>
+<tr class="odd">
+<td>Avis des clients (note, commentaire, nom, séjour)</td>
+<td>questionnaire envoyé le lendemain du départ</td>
+<td>logiciel de réservation</td>
+<td>amélioration des domaines ; certains avis publiés sur le site avec le prénom et l'initiale du nom</td>
+<td>sans limite depuis 2022 : environ 56 000 avis par an</td>
+</tr>
+<tr class="even">
+<td>Données des saisonniers (identité, coordonnées, poste, plannings)</td>
+<td>directeurs de domaine, au recrutement et chaque semaine</td>
+<td>tableurs sur le serveur local de chaque domaine ; dossiers papier</td>
+<td>plannings de la saison ; éléments transmis au siège pour la paie</td>
+<td>tableurs des saisons depuis 2015 sur les serveurs des domaines</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Extrait de la politique de conservation du groupe</strong></p>
+<p>La politique a été arrêtée par la gérance en mars 2024 et diffusée aux directeurs de domaine ; elle n'a jamais été appliquée. Les durées ci-dessous sont fixées par le groupe et sont à prendre telles quelles.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Catégorie</th>
+<th>Usage courant</th>
+<th>Archivage (accès restreint)</th>
+<th>Sort final</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Réservations (données du client et du séjour)</td>
+<td>jusqu'à 3 ans après le dernier séjour du client</td>
+<td>aucun</td>
+<td>suppression, ou anonymisation pour les statistiques</td>
+</tr>
+<tr class="even">
+<td>Factures des séjours</td>
+<td>2 ans après le séjour</td>
+<td>jusqu'à 10 ans après la fin de l'exercice, accès réservé à la comptabilité</td>
+<td>destruction</td>
+</tr>
+<tr class="odd">
+<td>Lectures des plaques aux barrières</td>
+<td>30 jours après la sortie du véhicule ; en cas d'incident signalé, les lectures concernées sont gardées jusqu'au règlement de l'incident</td>
+<td>aucun</td>
+<td>suppression automatique</td>
+</tr>
+<tr class="even">
+<td>Avis des clients</td>
+<td>3 ans après leur dépôt</td>
+<td>aucun</td>
+<td>suppression et retrait du site</td>
+</tr>
+<tr class="odd">
+<td>Données des saisonniers dans les domaines</td>
+<td>jusqu'à la fin de la saison suivante</td>
+<td>dossier transmis au service du personnel du siège</td>
+<td>suppression des copies des domaines</td>
+</tr>
+</tbody>
+</table>
+<p>Règles communes : une donnée supprimée disparaît des sauvegardes au plus tard 3 mois après ; un document qui existe sur papier et en version numérique n'a qu'un exemplaire de référence, l'autre étant détruit.</p>
+<p><strong>C. Constats de Mme Pauline TRESSAGUE</strong></p>
+<ul>
+<li>Le système des barrières permet de régler une durée de conservation des lectures ; personne ne l'a réglée.</li>
+<li>Les sauvegardes des serveurs locaux des domaines sont copiées chaque semaine au siège depuis 2019 et n'ont jamais été purgées ; celles du logiciel de réservation sont gérées par l'éditeur, selon des règles que la DSI ne connaît pas.</li>
+<li>Dans les domaines, les états des lieux signés, les factures imprimées et les fiches des saisonniers sont rangés dans des cartons, à côté de copies numérisées sur le serveur local : personne ne sait quel exemplaire fait foi, ni quand détruire l'un ou l'autre.</li>
+<li>Personne ne sait qui décide de la suppression. M. Damien VELMONTAIS : « La DSI garde tout : personne ne lui a jamais demandé de supprimer quoi que ce soit. » Mme TRESSAGUE : « Je peux conseiller et contrôler, pas décider à la place des directions. » Un directeur de domaine : « Les cartons, c'est le siège qui décide, non ? »</li>
+<li>Le groupe n'a pas de responsable de la sécurité des systèmes d'information : la DSI s'occupe de la sécurité en plus de ses autres missions. Aucune instance ne traite des données.</li>
+</ul>
+<p>Aucune base légale à qualifier, aucune durée légale à rechercher et aucune analyse juridique ne sont attendues ; les durées sont celles de la politique du groupe.</p>
+<h3 id="annexe-24--le-support-informatique-en-saison-note-de-m-fabien-sauvergnat-responsable-du-centre-de-services-et-données-de-la-saison-2028-octobre-2028">ANNEXE 2.4 – Le support informatique en saison (note de M. Fabien SAUVERGNAT, responsable du centre de services, et données de la saison 2028, octobre 2028)</h3>
+<p><strong>A. Le centre de services</strong></p>
+<p>Le centre de services du siège compte 4 personnes toute l'année, renforcées par 2 techniciens saisonniers en juillet et en août. Il est ouvert du lundi au samedi, de 8 h à 20 h, et reçoit par téléphone et par courriel les demandes des référents informatiques des domaines (les assistants de direction) et des services du siège. Pour une panne de barrière ou de borne électrique, il enregistre l'appel et le transmet au technicien du domaine ou au prestataire de maintenance des barrières. Aucun délai n'est convenu avec les domaines et les tickets n'ont pas de priorité.</p>
+<p><strong>B. Le suivi actuel : nombre de tickets ouverts par mois, présenté chaque mois au comité de direction</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Mois de 2028</th>
+<th>avril</th>
+<th>mai</th>
+<th>juin</th>
+<th>juillet</th>
+<th>août</th>
+<th>septembre</th>
+<th>octobre</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tickets ouverts</td>
+<td>300</td>
+<td>450</td>
+<td>900</td>
+<td>3 100</td>
+<td>2 900</td>
+<td>700</td>
+<td>350</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Les tickets de juillet et d'août 2028, reclassés à la main par M. SAUVERGNAT pour cette note</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Catégorie</th>
+<th>Tickets</th>
+<th>Résolus dès le premier appel</th>
+<th>Délai moyen de résolution</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Comptes et mots de passe (saisonniers, référents)</td>
+<td>1 600</td>
+<td>85 %</td>
+<td>1 heure</td>
+</tr>
+<tr class="even">
+<td>Logiciel de réservation (accès, lenteurs, erreurs)</td>
+<td>1 400</td>
+<td>40 %</td>
+<td>9 heures</td>
+</tr>
+<tr class="odd">
+<td>Postes de travail, imprimantes et téléphones des accueils</td>
+<td>1 000</td>
+<td>45 %</td>
+<td>2 jours</td>
+</tr>
+<tr class="even">
+<td>Barrières et bornes électriques</td>
+<td>900</td>
+<td>5 %</td>
+<td>27 heures</td>
+</tr>
+<tr class="odd">
+<td>Wi-Fi des clients</td>
+<td>600</td>
+<td>30 %</td>
+<td>1 jour</td>
+</tr>
+<tr class="even">
+<td>Caisses</td>
+<td>120</td>
+<td>25 %</td>
+<td>1 jour</td>
+</tr>
+<tr class="odd">
+<td>Autres</td>
+<td>380</td>
+<td>50 %</td>
+<td>1 jour</td>
+</tr>
+<tr class="even">
+<td><strong>Ensemble</strong></td>
+<td><strong>6 000</strong></td>
+<td><strong>environ 47 %</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Attente moyenne au téléphone avant d'obtenir un technicien : 4 minutes du lundi au vendredi, 35 minutes le samedi, jour des arrivées et des départs.</p>
+<p><strong>D. Les équipements des domaines en juillet et en août 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Équipement</th>
+<th>Nombre</th>
+<th>Pannes</th>
+<th>Durée moyenne de fonctionnement d'un équipement entre deux pannes</th>
+<th>Durée moyenne de réparation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Barrières d'entrée</td>
+<td>70</td>
+<td>140, dont 40 % un samedi</td>
+<td>environ 31 jours</td>
+<td>9 heures (2 heures quand le technicien du domaine est présent, soit pour les trois quarts des pannes ; 30 heures pour les autres, survenues le soir ou le week-end, en attendant le prestataire)</td>
+</tr>
+<tr class="even">
+<td>Bornes électriques des emplacements nus</td>
+<td>5 500</td>
+<td>1 100</td>
+<td>environ 310 jours</td>
+<td>30 heures</td>
+</tr>
+</tbody>
+</table>
+<p>Les pannes sont relevées dans les comptes rendus des techniciens des domaines et du prestataire ; 340 pannes de bornes, signalées directement au technicien du domaine, n'ont pas donné lieu à un ticket.</p>
+<p><strong>E. La disponibilité du logiciel de réservation (hébergé par son éditeur)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Mois</th>
+<th>Disponibilité</th>
+<th>Interruptions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>juillet 2028</td>
+<td>98,4 %</td>
+<td>deux interruptions, de 5 heures et de 7 heures, deux samedis d'arrivée</td>
+</tr>
+<tr class="even">
+<td>août 2028</td>
+<td>100 %</td>
+<td>aucune</td>
+</tr>
+</tbody>
+</table>
+<p>Le contrat de l'éditeur prévoit une disponibilité d'au moins 99,5 % par mois.</p>
+<p><strong>F. Enquête auprès des 34 directeurs de domaine (septembre 2028, 30 réponses)</strong></p>
+<ul>
+<li>Note moyenne donnée au centre de services : 5,8 sur 10.</li>
+<li>24 directeurs sur 30 jugent l'attente trop longue le samedi ; 25 sur 30 jugent les techniciens compétents.</li>
+<li>« Le samedi, on attend une demi-heure au téléphone pendant que la file des arrivées s'allonge devant la barrière. »</li>
+<li>« Pour une borne en panne, le centre de services prend l'appel mais ne peut rien faire : le client attend son électricité jusqu'au lendemain. »</li>
+</ul>
+<p>Aucune analyse d'écarts et aucun calcul au-delà d'une lecture des tableaux ne sont attendus.</p>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Qualité des données</td>
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>norme qui décrit les caractéristiques de la qualité des données, dont l'exactitude, la complétude, la cohérence, l'actualité et l'accessibilité</td>
+</tr>
+<tr class="even">
+<td>Gestion des données</td>
+<td>DAMA-DMBOK (<em>Data Management Body of Knowledge</em>), DAMA International, 2e édition (2017), révision lancée en 2024</td>
+<td>référentiel de bonnes pratiques, ni norme ni logiciel : la gouvernance des données y est au centre de onze domaines (dont la qualité, la sécurité, les métadonnées, les données de référence) ; il décrit les rôles de propriétaire et d'intendant des données</td>
+</tr>
+<tr class="odd">
+<td>Gestion des services informatiques</td>
+<td>ITIL 4 (2019), PeopleCert ; ITIL (version 5) publiée en 2026</td>
+<td>référentiel de bonnes pratiques, ni norme ni logiciel : pratiques de gestion des services, dont le centre de services, la gestion des incidents et des problèmes, les niveaux de service convenus avec les utilisateurs et l'amélioration continue</td>
+</tr>
+<tr class="even">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des clients (identité, coordonnées, séjours, plaques d'immatriculation lues aux barrières, avis) et des saisonniers (identité, plannings) sont collectées pour des finalités déterminées, limitées à ce qui est nécessaire, exactes et tenues à jour, conservées pendant une durée limitée et protégées par des mesures de sécurité adaptées ; aucune analyse juridique n'est attendue</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Le plan « Horizon 2033 » veut porter les ventes directes à 70 % et ouvrir les domaines de mars à novembre. Or un même client figure sous plusieurs fiches que le futur programme de fidélité ne saura pas rapprocher, la gérance pose des questions que personne au groupe ne sait traiter, les données des séjours sont gardées sans limite sans que personne ne décide de leur sort, et le support informatique n'est suivi que par un nombre de tickets. M. VARENGEOL vous demande de fiabiliser, d'analyser et de gouverner les données et de piloter le support. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – La qualité des données des clients (4 points)</strong></p>
+<p>Présentez les dimensions de la qualité des données, en vous appuyant sur ISO/IEC 25012, et le rôle d'un dictionnaire de données. Diagnostiquez ensuite, à partir de l'annexe 2.1, quatre défauts du fichier des clients, en rattachant chacun à une dimension de la qualité et en indiquant sa cause et sa conséquence pour le groupe. Proposez enfin l'entrée du dictionnaire de données pour deux attributs du fichier, deux règles de maintien de la qualité, et le rôle du propriétaire et de l'intendant de ces données au sein du groupe. Aucun schéma de données, aucune requête et aucun modèle de données ne sont attendus.</p>
+<p><strong>2.2 – Les méthodes d'analyse au service de la saison longue (4 points)</strong></p>
+<p>Présentez les analyses descriptive, exploratoire, prédictive et prescriptive, et distinguez la science des données de l'informatique décisionnelle. Associez ensuite chacune des quatre questions du gérant (annexe 2.2) à une méthode d'analyse, en précisant les données mobilisées et une limite. Répondez, en l'argumentant, à la question du gérant sur les piscines chauffées, puis formulez deux conditions d'organisation pour que le groupe puisse répondre à ces questions. Aucun calcul statistique, aucune requête et aucun nom de produit ne sont attendus.</p>
+<p><strong>2.3 – Le cycle de vie et la gouvernance des données des séjours (2,5 points)</strong></p>
+<p>Décrivez, à partir des annexes 2.3 et 2.5, le cycle de vie de deux catégories de données de l'inventaire (création, stockage, usage, archivage, suppression), en appliquant la politique de conservation du groupe, et relevez deux écarts entre cette politique et la pratique. Proposez ensuite une matrice des rôles pour ces deux catégories (propriétaire, intendant, dépositaire, personne chargée de la protection des données, responsable de la sécurité), puis le rôle d'un comité de gouvernance des données, en vous appuyant sur le DAMA-DMBOK. Aucune base légale à qualifier, aucune durée légale à rechercher et aucune analyse juridique ne sont attendues.</p>
+<p><strong>2.4 – Le tableau de bord du centre de services en saison (2,5 points)</strong></p>
+<p>Distinguez les indicateurs de performance et les indicateurs de qualité du système d'information, puis critiquez, à partir de l'annexe 2.4, le suivi actuel du centre de services. Proposez ensuite le tableau de bord du centre de services pour la saison : quatre indicateurs justifiés par l'annexe, dont la résolution au premier contact et un indicateur fondé sur la durée moyenne de réparation (MTTR) ou la durée moyenne entre deux pannes (MTBF) des équipements des domaines ; deux d'entre eux au moins sont précisés par leur formule, leur source, leur fréquence, leur cible et leur axe. Aucune analyse d'écarts n'est attendue.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

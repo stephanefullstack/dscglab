@@ -1,0 +1,1205 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Planifier, gouverner et faire évoluer le système d'information, Groupe VARENGEOL</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Planifier, gouverner et faire évoluer le système d'information : Groupe VARENGEOL : schéma directeur distingué d'un plan de projet, arbitrage du portefeuille de projets entre la DSI et les métiers, cartographie en couches du parcours client…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex133/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Planifier, gouverner et faire évoluer le système d'information</h1><p class="cas">Groupe VARENGEOL : schéma directeur distingué d'un plan de projet, arbitrage du portefeuille de projets entre la DSI et les métiers, cartographie en couches du parcours client, sécurisation de la relation avec une ESN, pilotage et risques d'un projet de caisses, conduite du changement</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 schéma directeur et portefeuille (§ 3.1 et § 3.2 ; § 8, pièges), F02 gouvernance et référentiels (§ 2, gouvernance et management ; § 3, COBIT 2019 ; § 5, ArchiMate ; § 6, comitologie), F03 architecture (§ 1, couches ; § 2, cartographies ; § 3, intégration point à point), F04 ESN et contrats (§ 1, typologie ; § 4, clauses critiques ; § 6, risques de la relation ; § 7, pièges), F05 projets et changement (§ 1, acteurs ; § 5, risques projet ; § 6, recette, mise en production et maintenance ; § 7, conduite du changement et ADKAR, avec renvoi à la fiche F07 de l'UE 3 pour les huit étapes de Kotter ; § 8, erreurs de gestion de projet par phase), F06 connaissances (§ 1, savoirs tacites ; § 2.3, appropriation ; § 6, pièges), F15 RGPD opérationnel (principes), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés les 25 et 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 Du « schéma directeur » de la DSI à un véritable schéma directeur du système d'information</td>
+<td><code>1.1.c</code> Méthodologies de planification stratégique du SI</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>1.2 L'arbitrage des projets entre la DSI, la gérance et les directions métiers</td>
+<td><code>1.2.c</code> Enjeux relationnels entre DSI, direction générale et directions métiers</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td>1.3 La cartographie du parcours du client</td>
+<td><code>1.3.b</code> Cartographie applicative et fonctionnelle des SI</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>1.4 La relation avec l'ESN TORVANEL Numérique</td>
+<td><code>1.4.a</code> Concevoir, négocier et sécuriser des relations contractuelles avec des prestataires de services numériques (ESN), en tenant compte des enjeux opérationnels et juridiques</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>1.5 Le projet de remplacement des caisses</td>
+<td><code>1.5.a</code> Piloter un projet de système d'information, depuis la rédaction du cahier des charges jusqu'à l'analyse des risques et du plan qualité, dans une logique de performance durable ; <code>1.5.e</code> Identification et gestion des risques (maintenance, évolutivité, sécurité)</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>1.6 La conduite du changement autour du guide d'ouverture et de fermeture des domaines</td>
+<td><code>1.6.e</code> Leviers d'appropriation et de transformation des pratiques professionnelles</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Planifier, gouverner et faire évoluer le système d'information</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (schéma directeur et démarche, gouvernance et gestion courante, quatre couches de la cartographie, régie et forfait, types de maintenance, modèle de Kotter, ou ADKAR) environ 4 points (items 1.1 a-1, la part de définition de 1.2 a-2, 1.3 a-1, 1.4 a-1, la part de définition de 1.5 a-3 et de 1.6 a-1 et a-2) ; analyse des annexes et recommandations environ 10 points, soit plus de 70 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<p>Aucun droit des sociétés n'est attendu : la commandite par actions, la gérance, l'associé commandité et le conseil de surveillance sont des faits donnés par l'énoncé. Aucun calcul de rentabilité, aucun chiffrage de projet, aucune analyse stratégique générale du secteur, aucun droit des contrats au-delà du principe, aucun droit du travail, aucune règle comptable, aucune règle d'hygiène ou de sécurité des piscines, aucune procédure de choix d'un prestataire et aucune gestion des compétences ne sont demandés.</p>
+<hr />
+<h3 id="11--du--schéma-directeur--de-la-dsi-à-un-véritable-schéma-directeur-du-système-dinformation-35-points">1.1 – Du « schéma directeur » de la DSI à un véritable schéma directeur du système d'information (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.c</code> « Méthodologies de planification stratégique du SI ». Le périmètre y rattache le schéma directeur du SI (diagnostic, vision cible, axes, feuille de route, indicateurs), distingué du plan de projet opérationnel.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (document de la DSI, constats du diagnostic), 1.1 (plan « Horizon 2033 », système d'information) et 1.8 (schéma directeur).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Schéma directeur défini (planification du SI sur trois à cinq ans, à partir de la stratégie) et distingué d'un plan de projet (un objet, un livrable, des tâches et des dates) ; étapes de la démarche et leurs productions : cadrage, diagnostic, orientations et vision cible, axes, feuille de route priorisée, pilotage par des indicateurs et révision (1 pt si la distinction et au moins quatre étapes avec leurs productions sont présentées ; 0,5 si la distinction ou les étapes manquent)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois insuffisances du document de la DSI, appuyées sur l'annexe 1.2 (absence de diagnostic, de vision cible, de lien avec « Horizon 2033 », de priorités ou d'indicateurs ; projets techniques et métiers mêlés ; calendrier sans rapport avec la capacité ; projets clés absents)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois axes du schéma directeur, chacun rattaché à un ou plusieurs objectifs du plan et justifié par un constat de l'annexe 1.2 (1 pt pour trois axes rattachés et justifiés ; 0,5 pour deux, ou pour trois axes non rattachés aux objectifs)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Feuille de route en trois étapes datées et ordonnées (fiabiliser d'abord, puis développer, puis étendre), qui reprend des projets de l'annexe et en ajoute ceux qui manquent</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-5</td>
+<td>Un indicateur par axe, complet (formule, source, fréquence, cible, axe de pilotage), cohérent avec les objectifs du plan (0,5 si les trois indicateurs sont complets ; 0 sinon)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Le schéma directeur, la démarche et ses productions</em> (1 pt)</p>
+<p>Un <strong>schéma directeur du système d'information</strong> est un document de planification qui fixe, pour <strong>trois à cinq ans</strong> et à partir de la stratégie de l'organisation, les orientations du SI, la cible à atteindre et la trajectoire pour y parvenir : un <strong>portefeuille de projets priorisé</strong>, des moyens et un dispositif de pilotage (annexe 1.8 ; F01 § 3.1). Un <strong>plan de projet</strong> organise la réalisation d'<strong>un</strong> projet déjà décidé : un objet, des livrables, des tâches, des ressources, des dates et un chef de projet. Le schéma directeur dit <strong>pourquoi</strong> et <strong>dans quel ordre</strong> on lance des projets ; le plan de projet dit <strong>comment</strong> on en conduit un.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Production</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Cadrage</td>
+<td>commanditaire (le gérant), comité qui suit la démarche, périmètre et calendrier</td>
+</tr>
+<tr class="even">
+<td>2. Diagnostic de l'existant</td>
+<td>cartographies, forces et faiblesses du SI, incidents, satisfaction des utilisateurs, capacité de la DSI</td>
+</tr>
+<tr class="odd">
+<td>3. Orientations et vision cible</td>
+<td>traduction de la stratégie (« Horizon 2033 ») en besoins ; description du SI visé en 2033 (applications, données, organisation)</td>
+</tr>
+<tr class="even">
+<td>4. Axes</td>
+<td>trois à cinq grandes orientations, chacune reliée à un objectif stratégique</td>
+</tr>
+<tr class="odd">
+<td>5. Feuille de route</td>
+<td>projets priorisés et ordonnés par étapes, jalons, ordre de grandeur des moyens, risques</td>
+</tr>
+<tr class="even">
+<td>6. Pilotage</td>
+<td>indicateurs par axe, revue annuelle en comité stratégique, révision du schéma</td>
+</tr>
+</tbody>
+</table>
+<p><em>Trois insuffisances du document de la DSI</em> (0,5 pt)</p>
+<ul>
+<li><strong>Une liste de projets, pas un schéma directeur</strong> : quatorze projets datés avec un chef de projet, sans diagnostic de l'existant ni description du SI visé en 2033 (« ni état des lieux, ni description du système d'information visé »).</li>
+<li><strong>Aucun lien avec « Horizon 2033 »</strong> : le document ne cite pas le plan ; des objectifs n'ont aucun projet (rien pour l'ouverture de mars à novembre : hivernage des équipements, contrats de support annuels ; rien pour l'accessibilité) ou un projet tardif (télérelève des compteurs d'eau en 2031-2032, alors que les consommations par domaine sont inconnues) ; le programme de fidélité, central pour les ventes directes, est absent.</li>
+<li><strong>Ni priorités ni indicateurs</strong> : projets techniques internes (messagerie, postes de travail) placés en tête au même rang que les projets métiers ; sept projets commencent ou se poursuivent en 2029, sans rapport avec la capacité de la DSI (annexe 1.3) ; aucun indicateur ne permet de savoir si le SI sert la stratégie.</li>
+<li>Autres insuffisances admises : document de quatre pages dont deux sans contenu ; aucun sponsor métier, des chefs de projet presque tous de la DSI ; aucun risque ni moyen indiqué ; site de réservation refondu en 2030-2031 seulement, alors que sa lenteur sur téléphone freine les ventes directes.</li>
+</ul>
+<p><em>Trois axes rattachés aux objectifs d'« Horizon 2033 »</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Objectifs du plan</th>
+<th>Constats de l'annexe 1.2</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Axe 1. Vendre en direct sur tous les écrans</strong></td>
+<td>1 (ventes directes de 58 % à 70 %) ; 4 (accessibilité)</td>
+<td>70 % des visites sur téléphone mais 25 % des réservations du site ; 8 secondes par page ; 30 000 séjours ressaisis ; 600 réservations en double</td>
+<td>site et application rapides sur téléphone et accessibles ; disponibilités envoyées aux plateformes sans délai ; réservations des voyagistes intégrées sans ressaisie ; programme de fidélité intégré au SI</td>
+</tr>
+<tr class="even">
+<td><strong>Axe 2. Un SI fiable et ouvert de mars à novembre</strong></td>
+<td>2 (saison de mars à novembre) ; 3 (moderniser et fiabiliser)</td>
+<td>équipements non conçus pour le froid ; contrats de support d'avril à octobre ; 120 incidents des caisses ; logiciel de réservation inaccessible deux samedis</td>
+<td>caisses et logiciel de réservation fiabilisés ; équipements des domaines inventoriés et rendus utilisables hors saison ; contrats de support couvrant toute la période d'ouverture ; liaisons des domaines de l'arrière-pays sécurisées</td>
+</tr>
+<tr class="odd">
+<td><strong>Axe 3. Piloter l'eau et l'énergie domaine par domaine</strong></td>
+<td>4 (réduire les consommations) ; 3</td>
+<td>9 domaines sur 34 avec des compteurs connectés, relevés non centralisés ; consommations connues à la facture annuelle</td>
+<td>compteurs connectés dans tous les domaines, relevés centralisés, suivi des consommations par domaine et par mois, alertes en cas de fuite</td>
+</tr>
+</tbody>
+</table>
+<p><em>Une feuille de route en trois étapes</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Période</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Fiabiliser et gouverner</strong></td>
+<td>2029</td>
+<td>seconde phase des caisses conditionnée à la correction des anomalies (question 1.5) ; fiabilité du logiciel de réservation avant l'été ; instances de gouvernance (question 1.2) ; sécurisation de la relation avec l'ESN (question 1.4) ; inventaire des équipements des domaines et de leurs contrats de support ; messagerie et postes de travail différés</td>
+</tr>
+<tr class="even">
+<td><strong>2. Développer les ventes directes et préparer l'allongement de la saison</strong></td>
+<td>2030-2031</td>
+<td>refonte du site et de l'application, accessibles, en un seul projet ; gestionnaire de canaux mis à jour sans délai et intégration des voyagistes ; contrats de support annuels ; équipements adaptés dans dix domaines pilotes ouverts en mars et en novembre ; compteurs connectés dans tous les domaines</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Étendre et piloter</strong></td>
+<td>2032-2033</td>
+<td>ouverture de mars à novembre étendue aux autres domaines ; programme de fidélité relié aux séjours et aux achats ; suivi des consommations par domaine ; révision du schéma directeur pour la période suivante</td>
+</tr>
+</tbody>
+</table>
+<p><em>Un indicateur par axe</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe de pilotage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>Part des séjours vendus en direct</strong></td>
+<td>séjours vendus en direct (site, application, centre d'appels, accueil) / séjours vendus × 100</td>
+<td>logiciel de réservation (canal d'origine de chaque séjour)</td>
+<td>trimestrielle</td>
+<td>70 % en 2033, contre 58 % sur l'exercice 2027-2028</td>
+<td>client</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>Part des domaines dont le SI est prêt à fonctionner de mars à novembre</strong></td>
+<td>domaines dont les équipements connectés sont utilisables hors saison et dont les contrats de support couvrent mars à novembre / 34 domaines × 100</td>
+<td>inventaire des équipements et des contrats tenu par la DSI avec le service technique</td>
+<td>semestrielle</td>
+<td>10 domaines pilotes en 2031, 100 % des 34 domaines en 2033</td>
+<td>processus</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Part des domaines dont la consommation d'eau est relevée automatiquement chaque jour</strong></td>
+<td>domaines dont les relevés des compteurs d'eau connectés sont centralisés chaque jour / 34 domaines × 100</td>
+<td>relevés centralisés des compteurs d'eau connectés</td>
+<td>trimestrielle</td>
+<td>100 % en 2031, contre 9 domaines sur 34 en 2028</td>
+<td>environnement</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres découpages en axes (par exemple un axe « fiabiliser le SI » séparé d'un axe « allonger la saison », ou un axe « gouverner le SI et ses prestataires »), dès lors que chaque axe est rattaché à un objectif du plan et appuyé sur un constat de l'annexe 1.2.</li>
+<li>Démarche présentée en cinq étapes (diagnostic, vision cible, axes, feuille de route, indicateurs) sans étape de cadrage : acceptée.</li>
+<li>Feuille de route en trois étapes de durée différente (par exemple 2029, 2030-2032, 2033), si l'ordre est justifié : fiabiliser avant de développer.</li>
+<li>Autres indicateurs complets : part des réservations du site faites depuis un téléphone (25 % en 2028) ; nombre de réservations en double par saison (600 en 2028) ; consommation d'eau par séjour et par domaine, en indicateur de résultat de l'axe 3 ; part des pages du site et de l'application jugées accessibles, en appui de l'axe 1.</li>
+<li>Mention du portefeuille applicatif (conserver, faire évoluer, remplacer, retirer) en appui du diagnostic.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Schéma directeur confondu avec un plan de projet ou réduit à une liste de projets ou d'outils</em> : reprendre ou réordonner les quatorze projets sans diagnostic ni vision cible (ET-07 ; F01 § 8).</li>
+<li><em>Axes sans rattachement à la stratégie</em> (« moderniser l'informatique ») ou démarche récitée sans application au cas (<code>JUR-T01</code>).</li>
+<li><em>Indicateurs incomplets ou sans cible</em> (ET-18).</li>
+<li><em>Chiffrage des projets, calcul de rentabilité ou analyse stratégique générale du secteur de l'hôtellerie de plein air</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Schéma directeur du SI</td>
+<td>horizon de trois à cinq ans, démarche en six étapes, axes, feuille de route, pilotage</td>
+<td>F01 § 3.1 ; ET-07</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Portefeuille applicatif et de projets</td>
+<td>arbitrage par la valeur, le risque et le coût</td>
+<td>F01 § 3.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Pièges du schéma directeur</td>
+<td>confusion avec un plan de projet, horizon d'un an, absence de priorisation</td>
+<td>F01 § 8 ; ET-07</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--larbitrage-des-projets-entre-la-dsi-la-gérance-et-les-directions-métiers-25-points">1.2 – L'arbitrage des projets entre la DSI, la gérance et les directions métiers (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.c</code> « Enjeux relationnels entre DSI, direction générale et directions métiers » ; le périmètre y rattache les instances de gouvernance, les rôles, les arbitrages et les conflits de priorités.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (demandes de 2029, témoignages, constats), 1.2 (liste de projets de la DSI) et 1.8 (gouvernance du SI, COBIT 2019, RGPD).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Deux conflits de priorités analysés, chacun avec ses acteurs, les faits de l'annexe 1.3 et sa cause (0,5 par conflit)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Gouvernance du SI distinguée de la gestion courante du service des SI ; trois instances (comité stratégique, comité d'arbitrage du portefeuille, comités de pilotage des projets), chacune avec sa composition, sa fréquence et son rôle, appliquées au cas (1 pt si la distinction et les trois instances sont complètes ; 0,5 si la distinction manque ou si une instance est incomplète)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois règles d'arbitrage, dont une qui fixe le sort des projets menés hors de la DSI (programme de fidélité)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Deux conflits de priorités</em> (1 pt)</p>
+<p>Les demandes de 2029 représentent <strong>3 500 jours</strong> de travail de la DSI pour une capacité de <strong>2 500 jours</strong> consacrée aux projets : il manque <strong>1 000 jours</strong>, soit environ <strong>40 %</strong> de la capacité. Il faut donc choisir, et personne n'est en position de le faire collectivement.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Conflit</th>
+<th>Acteurs</th>
+<th>Faits de l'annexe 1.3</th>
+<th>Cause</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Développer les ventes ou fiabiliser l'exploitation</strong></td>
+<td>direction commerciale (refonte de l'application, gestionnaire de canaux : 1 100 jours) / direction de l'exploitation (caisses, fiabilité du logiciel de réservation : 900 jours) / directeurs de domaine (Wi-Fi : 700 jours), arbitrés par le gérant</td>
+<td>chaque directeur obtient l'accord du gérant, « qui dit oui à chacun » ; le gérant « donne souvent raison au dernier qui est venu » ; le DSI « ne peut pas tout faire en même temps » ; promesses répétées sur le Wi-Fi (« on nous répond que c'est prévu »)</td>
+<td>aucune instance ni aucun critère commun : les arbitrages se font en tête-à-tête, au cas par cas ; aucune priorité n'est rattachée aux objectifs d'« Horizon 2033 » ni à la capacité de la DSI ; la liste de la DSI (annexe 1.2) n'ordonne rien</td>
+</tr>
+<tr class="even">
+<td><strong>2. Un projet lancé hors de la DSI</strong></td>
+<td>direction commerciale et agence de communication / DSI</td>
+<td>programme de fidélité commandé sur le budget de la direction commerciale, sans avis de la DSI, lancé en mai 2029 ; le DSI l'apprend quand l'agence demande un accès à la base des clients ; l'agence attend un fichier des clients et de leurs achats chaque nuit</td>
+<td>la DSI est vue comme un goulet (« la DSI n'a jamais le temps ») et contournée ; aucune règle n'oblige à déclarer un projet numérique ; conséquences : charge imprévue pour la DSI, liaison avec les caisses que le SI ne permet pas encore (annexe 1.4), données personnelles des clients confiées à un tiers sans cadre (RGPD, en principe)</td>
+</tr>
+<tr class="odd">
+<td>Autre conflit admis : <strong>les domaines contre le siège</strong></td>
+<td>directeurs de domaine / DSI et gérance</td>
+<td>Wi-Fi demandé depuis trois ans, prévu de 2029 à 2031 dans la liste de la DSI</td>
+<td>les besoins des domaines ne sont portés par aucun représentant dans une instance</td>
+</tr>
+</tbody>
+</table>
+<p><em>La gouvernance du SI et ses instances</em> (1 pt)</p>
+<p>La <strong>gouvernance du système d'information</strong> est le dispositif par lequel la direction <strong>évalue</strong> les besoins et les options, <strong>oriente</strong> par des priorités et des décisions, et <strong>surveille</strong> les résultats du SI au service de la stratégie ; la <strong>gestion courante</strong> du service des SI (exploitation, support, conduite des projets décidés, relations quotidiennes avec les prestataires) est du ressort du DSI et de ses équipes (annexe 1.8 ; F02 § 2 ; COBIT 2019, en appui). Arbitrer entre la refonte de l'application et le Wi-Fi est une décision de gouvernance ; organiser le travail des seize personnes du service ne l'est pas.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance</th>
+<th>Composition</th>
+<th>Fréquence</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Comité stratégique du SI</strong></td>
+<td>présidé par le gérant ; directrice commerciale, directeur de l'exploitation, direction administrative et financière, deux directeurs de domaine (un du littoral, un de l'arrière-pays), DSI ; la présidente du conseil de surveillance informée de ses décisions</td>
+<td>deux fois par an (avant la saison et à la fin de la saison)</td>
+<td>valide le schéma directeur et ses révisions (question 1.1) ; fixe chaque année les priorités et la répartition de la capacité de la DSI entre les axes ; examine les indicateurs des axes</td>
+</tr>
+<tr class="even">
+<td><strong>Comité d'arbitrage du portefeuille de projets</strong></td>
+<td>DSI, un représentant de chaque direction (commerciale, exploitation, administrative et financière, directeurs de domaine), contrôleur de gestion</td>
+<td>mensuelle</td>
+<td>reçoit toutes les demandes, les classe selon les règles ci-dessous, lance, reporte ou arrête les projets dans l'enveloppe fixée par le comité stratégique ; publie la liste des priorités</td>
+</tr>
+<tr class="odd">
+<td><strong>Comité de pilotage de chaque projet</strong></td>
+<td>sponsor métier (par exemple le directeur de l'exploitation pour les caisses), chef de projet, DSI, prestataires, utilisateurs clés des domaines</td>
+<td>mensuelle, plus souvent avant un déploiement</td>
+<td>suit l'avancement, les risques et la qualité ; décide des étapes (lancement de la recette, déploiement) ; remonte au comité d'arbitrage ce qui dépasse son mandat</td>
+</tr>
+</tbody>
+</table>
+<p><em>Trois règles d'arbitrage</em> (0,5 pt)</p>
+<ol type="1">
+<li><strong>Un guichet unique et des critères connus de tous</strong> : toute demande est déposée auprès du comité d'arbitrage, décrite par son objectif et son sponsor ; elle est classée selon sa contribution aux objectifs d'« Horizon 2033 », le risque qu'elle réduit pour l'exploitation et la charge pour la DSI ; le gérant ne tranche plus en tête-à-tête.</li>
+<li><strong>Une capacité réservée à la fiabilité</strong> : une part de la capacité de la DSI (par exemple 900 jours sur 2 500, un peu plus d'un tiers) est réservée en priorité au maintien en condition et à la fiabilité (caisses, logiciel de réservation avant l'été) ; le reste est réparti entre les axes du schéma directeur ; ce qui n'entre pas dans la capacité est reporté et le report est annoncé.</li>
+<li><strong>Aucun projet numérique hors du portefeuille</strong> : tout projet qui utilise des données du groupe ou se relie au SI, même financé par une direction et réalisé par un tiers, est déclaré au comité d'arbitrage avant toute commande, reçoit un avis de la DSI (liaisons avec le SI, sécurité, données personnelles) et entre dans le portefeuille. Le programme de fidélité est déclaré dès maintenant : son calendrier est réexaminé avec la DSI, la transmission des données des clients à l'agence est encadrée (finalité, données limitées au nécessaire, engagement de confidentialité : RGPD, en principe) et sa liaison avec les caisses est rattachée à la seconde phase du projet des caisses.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres conflits pertinents : DSI contre direction commerciale sur le site et l'application (dépendance à l'ESN) ; DSI juge et partie, qui place ses propres projets (messagerie, postes de travail) en tête de sa liste.</li>
+<li>Comité stratégique trimestriel, comité d'arbitrage bimestriel : acceptés si la fréquence est justifiée par la saison.</li>
+<li>Autres règles : un projet sans sponsor métier n'est pas lancé ; aucune promesse aux domaines sans inscription au portefeuille ; enveloppe annuelle par axe ; un projet en retard est revu avant d'en lancer un autre.</li>
+<li>Interlocuteurs désignés à la DSI pour chaque direction, en appui des instances.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gouvernance confondue avec la gestion courante du service des SI</em> (organisation interne de la DSI, outil de suivi des tickets) (F02 § 8 ; <code>JUR-G06</code>).</li>
+<li><em>Conflits décrits sans cause</em>, réduits à des personnes (« le gérant ne sait pas dire non ») (<code>JUR-T03</code>).</li>
+<li><em>Instances sans composition, sans fréquence ou sans rôle</em>, ou sans lien avec les conflits analysés (<code>JUR-T01</code>).</li>
+<li><em>Interdire tout projet hors de la DSI sans l'intégrer au portefeuille</em>, ou au contraire accepter le programme de fidélité tel quel sans regarder les données des clients transmises.</li>
+<li><em>Droit des sociétés</em> (pouvoirs du gérant, de l'associé commandité ou du conseil de surveillance), <em>calcul de rentabilité des projets ou gestion des compétences de la DSI</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance et management du SI</td>
+<td>évaluer, orienter, surveiller ; management distinct</td>
+<td>F02 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>COBIT 2019</td>
+<td>référentiel de gouvernance et de management publié par l'ISACA, en appui</td>
+<td><code>cobit_2019</code> ; F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>Comitologie du SI</td>
+<td>comité stratégique, comité d'arbitrage du portefeuille, comités de pilotage</td>
+<td>F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Relations DSI / DG / métiers ; SI réalisés hors de la DSI</td>
+<td>DSI contournée, projets des métiers sans avis</td>
+<td>F01 § 4 ; F04 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données des clients transmises à l'agence, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--la-cartographie-du-parcours-du-client-25-points">1.3 – La cartographie du parcours du client (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des systèmes d'information : <code>1.3.b</code> « Cartographie applicative et fonctionnelle des SI » ; le périmètre y rattache la cartographie en couches, les flux et les zones de rupture. Limite : « Ne pas réduire l'urbanisation à une vision strictement technique : elle s'inscrit dans une stratégie globale. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (parcours du client, installations techniques), 1.1 (système d'information) et 1.8 (cartographie du système d'information, ArchiMate 3.2).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Quatre couches présentées et distinguées : métier (processus, acteurs), fonctionnelle (fonctions, indépendamment des logiciels), applicative (applications, flux), technique (serveurs, réseaux, hébergement)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Schéma à main levée : étapes du parcours (réservation, avant l'arrivée, arrivée, séjour, départ), applications de l'annexe 1.4 et flux principaux légendés par leur mode (automatique, fichier, ressaisie, papier) (1 pt si les étapes, les principales applications (site et application, logiciel de réservation, gestionnaire de canaux, tableurs des voyagistes et des arrivées, système des barrières, caisses, PGI, système des bornes) et les flux légendés y figurent, sans exhaustivité exigée ; 0,5 si les modes des flux ne sont pas distingués)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois zones de rupture tirées du schéma, chacune avec sa conséquence pour le client et pour le groupe (1 pt pour trois ; 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les quatre couches</em> (0,5 pt)</p>
+<p>Une cartographie du SI le représente en <strong>quatre couches</strong> reliées entre elles (annexe 1.8 ; F03 § 1 et § 2) :</p>
+<ul>
+<li><strong>métier</strong> : les processus, leurs étapes et les acteurs (ici le parcours du client, de la réservation au départ) ;</li>
+<li><strong>fonctionnelle</strong> : les fonctions du SI qui servent ces processus (réserver, attribuer un hébergement, encaisser, facturer), indépendamment des logiciels ;</li>
+<li><strong>applicative</strong> : les applications qui portent ces fonctions et les <strong>flux</strong> qui les relient, caractérisés par leur nature, leur sens, leur fréquence et leur mode ;</li>
+<li><strong>technique</strong> : les serveurs, les réseaux et l'hébergement sur lesquels tournent les applications.</li>
+</ul>
+<p>Les correspondances entre couches font apparaître les ressaisies, les doublons et les ruptures. ArchiMate 3.2 est un langage de modélisation en couches qui peut servir à les représenter ; il n'est pas exigé ici.</p>
+<p><em>La cartographie du parcours du client</em> (1 pt)</p>
+<p>Représentation attendue : en haut, les étapes du parcours ; au-dessous, les applications (boîtes) et les flux (flèches légendées) ; en bas, quelques mentions de la couche technique. Une présentation en tableau est acceptée.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape (couche métier)</th>
+<th>Applications</th>
+<th>Flux</th>
+<th>Mode</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Réservation</strong></td>
+<td>site et application (ESN) ; centre d'appels ; gestionnaire de canaux et plateformes ; tableurs des voyagistes</td>
+<td>F1 site et application → logiciel de réservation (réservations, plaques)</td>
+<td>automatique, immédiat</td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td>F2 centre d'appels → logiciel de réservation</td>
+<td>saisie directe</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td>F3 plateformes ↔︎ gestionnaire de canaux ↔︎ logiciel de réservation (réservations ; hébergements libres)</td>
+<td>automatique, <strong>une fois par heure</strong> dans le sens des disponibilités</td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td>F4 tableurs des voyagistes → logiciel de réservation (environ 30 000 séjours par an)</td>
+<td><strong>ressaisie</strong> au siège, chaque semaine</td>
+</tr>
+<tr class="odd">
+<td><strong>Avant l'arrivée</strong></td>
+<td>logiciel de réservation ; tableur des arrivées ; système des barrières (serveur local)</td>
+<td>F5 logiciel de réservation → tableur des arrivées → système des barrières (plaques)</td>
+<td><strong>export puis ressaisie</strong>, chaque matin, dans chaque domaine</td>
+</tr>
+<tr class="even">
+<td><strong>Arrivée</strong></td>
+<td>barrières ; logiciel de réservation (accueil)</td>
+<td>F6 barrière : lecture de la plaque, ouverture si la plaque a été saisie</td>
+<td>automatique, sinon ouverture manuelle</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td>F7 accueil → logiciel de réservation (attribution de l'hébergement) ; état des lieux</td>
+<td>saisie ; <strong>papier</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Séjour</strong></td>
+<td>caisses (serveur de l'éditeur) ; PGI ; système des bornes (serveur local) ; Wi-Fi</td>
+<td>F8 caisses → PGI (ventes du jour)</td>
+<td><strong>fichier</strong>, chaque soir</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td><strong>aucun flux</strong> caisses ↔︎ logiciel de réservation</td>
+<td>rupture</td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td>F9 liste des arrivées → système des bornes (mise en service)</td>
+<td><strong>ressaisie</strong> à l'accueil</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td>inscriptions aux animations ; code du Wi-Fi</td>
+<td><strong>papier</strong>, remise à l'accueil</td>
+</tr>
+<tr class="even">
+<td><strong>Départ</strong></td>
+<td>logiciel de réservation</td>
+<td>F10 logiciel de réservation → client (facture sans les achats des caisses ; questionnaire de satisfaction)</td>
+<td>automatique ; état des lieux <strong>papier</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Couche technique, en quelques mots : logiciel de réservation hébergé par l'éditeur, site et application par l'ESN, caisses reliées au serveur de l'éditeur des caisses par internet ; un serveur local par domaine pour les barrières, les bornes et la gestion technique des piscines ; une seule liaison internet par domaine, par fibre dans 22 domaines et par liaison radio de faible débit dans 12 domaines de l'arrière-pays.</p>
+<p>Commentaire attendu : le <strong>logiciel de réservation</strong> est le pivot du parcours, mais les applications des domaines (barrières, bornes, caisses) n'en reçoivent rien automatiquement ; chaque étape de l'arrivée et du séjour repose sur un export, une ressaisie ou du papier fait par l'accueil.</p>
+<p><em>Trois zones de rupture</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Zone de rupture</th>
+<th>Où elle apparaît</th>
+<th>Conséquence pour le client</th>
+<th>Conséquence pour le groupe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Les réservations des voyagistes et les disponibilités des plateformes</strong></td>
+<td>F3 et F4 : mise à jour des disponibilités une fois par heure ; tableurs ressaisis chaque semaine</td>
+<td>hébergement vendu deux fois (600 réservations en double en 2028), client relogé ou renvoyé</td>
+<td>deux assistantes occupées à ressaisir environ 30 000 séjours ; erreurs ; image dégradée auprès des clients et des plateformes</td>
+</tr>
+<tr class="even">
+<td><strong>2. Les plaques d'immatriculation et l'arrivée</strong></td>
+<td>F5 et F6 : plaques exportées puis ressaisies chaque matin ; barrière fermée si la plaque manque</td>
+<td>attente à la barrière le jour de l'arrivée, premier contact négatif</td>
+<td>charge de l'accueil aux heures de pointe ; ouvertures manuelles ; données personnelles (plaques) copiées dans des tableurs dans chaque domaine</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Les caisses séparées du séjour</strong></td>
+<td>aucun flux caisses ↔︎ logiciel de réservation ; F8 par fichier vers le PGI</td>
+<td>pas de note unique : paiement à chaque achat, facture de départ sans les achats</td>
+<td>aucune vue des dépenses de chaque client pendant son séjour, ce qui prive le programme de fidélité de ses données ; services (37 M€) suivis à part de l'hébergement</td>
+</tr>
+<tr class="even">
+<td>Autres zones admises : <strong>mise en service des bornes ressaisie</strong> à partir de la liste des arrivées (oubli, client sans électricité) ; <strong>papier</strong> pour les états des lieux et les animations (rien n'est exploitable) ; <strong>avis</strong> des plateformes hors du SI du groupe ; <strong>liaisons radio</strong> des 12 domaines de l'arrière-pays, point unique de défaillance pour les caisses en ligne</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Couche fonctionnelle ajoutée au schéma (réserver, préparer l'arrivée, accueillir, encaisser, facturer, recueillir la satisfaction) : valorisée dans l'item a-2.</li>
+<li>Schéma en couloirs (un couloir par acteur : client, siège, accueil, caisses) ou tableau à la place du schéma.</li>
+<li>Mention, en conclusion, d'un échange par une couche d'intégration plutôt que par ressaisies, sans architecture cible détaillée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Couches confondues</em> : fonctions nommées par des logiciels, ou couche technique détaillée (débits, matériels) (F03 § 7 ; ET-20).</li>
+<li><em>Schéma sans légende</em> ou flux manuels non distingués des flux automatiques (<code>JUR-T10</code>).</li>
+<li><em>Ruptures sans conséquence</em>, ou conséquences pour le seul groupe, sans le client (<code>JUR-T03</code>).</li>
+<li><em>Diagnostic de la qualité des données des clients, analyse de sécurité des barrières ou des bornes, détail technique des échanges ou solution du marché</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Couches et cartographies</td>
+<td>métier, fonctionnelle, applicative, technique ; flux, ressaisies, ruptures</td>
+<td>F03 § 1 et § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Intégration point à point</td>
+<td>fragilité des échanges par fichiers et ressaisies</td>
+<td>F03 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>ArchiMate 3.2</td>
+<td>langage de modélisation en couches, en principe</td>
+<td><code>archimate_3_2</code> ; F02 § 5</td>
+<td>en vigueur [S]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--la-relation-avec-lesn-torvanel-numérique-15-point">1.4 – La relation avec l'ESN TORVANEL Numérique (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.a</code> « Concevoir, négocier et sécuriser des relations contractuelles avec des prestataires de services numériques (ESN), en tenant compte des enjeux opérationnels et juridiques ». Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (note du DSI, extrait des conditions de la relation), 1.3 (refonte de l'application demandée pour 2029) et 1.8 (relation avec une ESN, RGPD).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Régie et forfait distingués (mise à disposition de compétences sous la direction du client, au temps passé ; livrable défini à prix et délai fixés, le prestataire s'engageant sur le résultat) et appliqués au cas : une régie sans pilotage par le client, un forfait proposé sur un besoin de deux pages</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois risques de la relation, appuyés sur l'annexe 1.5 (dépendance à deux personnes, perte de maîtrise faute de code et de documentation, mises en production non validées, forfait sur un besoin flou, données des clients sans cadre)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois mesures, dont au moins une opérationnelle (documentation, transfert de compétences, environnement de test et validation des mises en production) et une juridique de principe (droits sur le code, engagement du forfait sur un cahier des charges et une recette, confidentialité et données des clients)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Régie et forfait</em> (0,5 pt)</p>
+<p>En <strong>régie</strong>, l'ESN met à disposition des compétences, facturées au temps passé, <strong>sous la direction du client</strong>, qui garde la maîtrise et le risque du résultat ; au <strong>forfait</strong>, elle s'engage à livrer un résultat défini, à prix et délai fixés, ce qui suppose un besoin stable et précisément spécifié (annexe 1.8 ; F04 § 1). La relation avec TORVANEL Numérique est une régie <strong>sans pilotage</strong> : 450 jours par an, réalisés « selon les demandes transmises » au fil de l'eau, sans recette ni validation par VARENGEOL. Le forfait proposé pour la refonte de l'application reposerait sur une expression des besoins de deux pages : le prix et le délai seraient fixés sur un besoin flou, ce qui annonce des avenants et des désaccords sur ce qui était compris.</p>
+<p><em>Trois risques de la relation</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque</th>
+<th>Faits de l'annexe 1.5</th>
+<th>Conséquence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Dépendance à deux personnes</strong></td>
+<td>deux développeurs connaissent seuls le code ; l'un quitte l'ESN à l'été 2029 ; aucune documentation</td>
+<td>évolutions et corrections ralenties ou impossibles en pleine saison ; refonte de l'application compromise</td>
+</tr>
+<tr class="even">
+<td><strong>2. Perte de maîtrise de ses propres outils de vente</strong></td>
+<td>code conservé chez l'ESN, sans copie ; rien de prévu sur le code ni sur la documentation</td>
+<td>VARENGEOL ne peut ni changer de prestataire ni reprendre le site et l'application, qui portent l'objectif de 70 % de ventes directes</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Qualité des mises en production</strong></td>
+<td>aucun environnement de test ; mises en production le vendredi soir, sans validation ; paiement bloqué 6 heures un samedi d'août 2028</td>
+<td>ventes perdues aux moments les plus chargés ; anomalies découvertes par les clients</td>
+</tr>
+<tr class="even">
+<td>Autres risques admis : <strong>forfait sur un besoin de deux pages</strong> (avenants, délai de mai 2030 non tenu) ; <strong>données des clients sans cadre</strong> (rien n'est prévu sur la confidentialité, alors que le site et l'application traitent identité, coordonnées et séjours)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><em>Trois mesures qui sécurisent la relation</em> (0,5 pt)</p>
+<ul>
+<li><strong>Opérationnelle : documenter et partager la connaissance du code avant l'été 2029</strong> : documentation du site et de l'application exigée et remise à chaque nouvelle version ; transfert de compétences vers un second développeur de l'ESN et vers un développeur ou un chef de projet de la DSI, qui suit le code ; copie du code tenue à jour dans un espace de VARENGEOL (F04 § 6).</li>
+<li><strong>Opérationnelle : aucune mise en production sans validation</strong> : un environnement de test chez VARENGEOL (ou fourni par l'ESN et accessible au groupe), une recette par la direction commerciale et la DSI avant chaque mise en production, des mises en production planifiées hors des jours d'arrivée et un retour arrière prévu.</li>
+<li><strong>Juridique, en principe</strong> : dans le bon de commande ou le contrat, des <strong>droits sur le code</strong> développé pour VARENGEOL (cession ou licence, avec remise du code source et de la documentation), une clause de <strong>confidentialité</strong> et l'encadrement des <strong>données des clients</strong> (l'ESN agit pour le compte du groupe : RGPD, en principe) ; pour la refonte, un <strong>forfait engagé sur un cahier des charges</strong> rédigé par la direction commerciale et la DSI, avec une <strong>recette</strong> avant réception et des pénalités de retard (F04 § 4). Aucune analyse juridique de ces clauses n'est attendue.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Garder la régie pour la refonte, pilotée par un chef de projet de VARENGEOL et des itérations courtes, plutôt qu'un forfait : accepté si la réponse explique que le besoin n'est pas encore stable.</li>
+<li>Dépôt du code chez un tiers, accessible si l'ESN cesse d'assurer le service, à la place de la remise directe du code.</li>
+<li>Mention d'une clause de réversibilité (assistance au transfert vers un autre prestataire) en appui, sans développement.</li>
+<li>Comité de suivi trimestriel de la relation et indicateurs (délai de correction, anomalies après mise en production) comme mesure opérationnelle.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Régie et forfait inversés</em> (« en régie, l'ESN garantit le résultat ») (ET-31 ; F04 § 7).</li>
+<li><em>Mesures uniquement juridiques</em>, sans transfert de compétences ni validation des mises en production, ou uniquement opérationnelles.</li>
+<li><em>Accepter le forfait tel qu'il est proposé</em>, sans cahier des charges ni recette.</li>
+<li><em>Analyse juridique des clauses, régime des droits d'auteur sur le logiciel, procédure de choix d'un autre prestataire</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Typologie des contrats</td>
+<td>régie, forfait</td>
+<td>F04 § 1 ; ET-31</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Clauses critiques (principes)</td>
+<td>propriété et code source, confidentialité, données personnelles</td>
+<td>F04 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Risques de la relation</td>
+<td>dépendance, défaillance, départ de compétences clés</td>
+<td>F04 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>données des clients traitées par l'ESN, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--le-projet-de-remplacement-des-caisses-2-points">1.5 – Le projet de remplacement des caisses (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de systèmes d'information : <code>1.5.a</code> « Piloter un projet de système d'information, depuis la rédaction du cahier des charges jusqu'à l'analyse des risques et du plan qualité, dans une logique de performance durable » (le périmètre y rattache le diagnostic des erreurs de pilotage d'un projet, structuré par les grandes phases) ; <code>1.5.e</code> « Identification et gestion des risques (maintenance, évolutivité, sécurité) ». Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (journal du projet, informations sur la seconde phase, échelle), 1.4 (liaisons des domaines, caisses séparées du logiciel de réservation) et 1.8 (pilotage et risques d'un projet, maintenance, RGPD).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Erreurs de pilotage classées par phase (cadrage, conception, réalisation et recette, déploiement), chacune tirée du journal et assortie de sa conséquence (1 pt si les quatre phases sont traitées ; 0,5 pour deux ou trois)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Trois risques de la seconde phase (maintenance, évolutivité, sécurité), formulés par leur cause et leur effet, évalués avec l'échelle fournie (probabilité, impact, criticité lue dans la matrice)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Maintenances corrective, évolutive et adaptative distinguées ; une mesure par risque, avec le type de maintenance concerné lorsqu'il y en a un</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les erreurs de pilotage, phase par phase</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Erreurs (annexe 1.6)</th>
+<th>Conséquences</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Cadrage</strong></td>
+<td>note d'une page sans objectif mesurable ; date imposée (« avant la saison 2028 ») sans analyse des risques ; cheffe de projet comptable, à mi-temps, sans expérience de projet ; comité de pilotage abandonné après janvier, sponsor absent</td>
+<td>personne ne peut dire si le projet réussit ; aucun arbitrage quand le retard survient ; la date l'emporte sur la qualité</td>
+</tr>
+<tr class="even">
+<td><strong>Conception</strong></td>
+<td>besoins recueillis dans deux grands domaines du littoral sur 34 ; ni l'arrière-pays ni les responsables de bar et d'épicerie consultés ; solution choisie qui ne fonctionne qu'en ligne ; aucune liaison prévue avec le logiciel de réservation</td>
+<td>la contrainte des 12 domaines reliés par liaison radio est ignorée ; caisses bloquées à chaque coupure ; note unique du séjour impossible</td>
+</tr>
+<tr class="odd">
+<td><strong>Réalisation et recette</strong></td>
+<td>retard de paramétrage de six semaines absorbé en réduisant la recette de 10 à 2 jours ; recette au siège, sur la fibre, et non dans les conditions réelles d'un domaine</td>
+<td>anomalies découvertes en saison (ventes enregistrées deux fois, écarts de caisse dans 15 domaines) ; 120 incidents en juillet et en août</td>
+</tr>
+<tr class="even">
+<td><strong>Déploiement</strong></td>
+<td>170 caisses mises en service dans les 34 domaines le même jour, sans domaine pilote ; anciennes caisses reprises le jour même, sans retour arrière possible ; formation des saisonniers la veille de l'ouverture</td>
+<td>aucune possibilité de corriger avant la généralisation ; saisonniers non formés ; ventes notées sur papier puis ressaisies</td>
+</tr>
+</tbody>
+</table>
+<p><em>Les trois risques de la seconde phase et leur évaluation</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque (type)</th>
+<th>Cause et effet (annexe 1.6)</th>
+<th>Probabilité</th>
+<th>Impact</th>
+<th>Criticité</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>R1 – Anomalies non corrigées et maintenance limitée</strong> (maintenance)</td>
+<td>6 anomalies toujours ouvertes, dont les ventes enregistrées deux fois ; contrat de maintenance limité aux anomalies bloquantes et à la période d'avril à octobre, alors que la seconde phase démarre en avril 2029 et que des domaines ouvriront en mars et en novembre : nouvelles anomalies non corrigées à temps, écarts de caisse qui se reportent sur les notes des clients</td>
+<td>3 – probable</td>
+<td>3 – important</td>
+<td><strong>élevée</strong></td>
+</tr>
+<tr class="even">
+<td><strong>R2 – Une liaison propre à VARENGEOL avec le logiciel de réservation</strong> (évolutivité)</td>
+<td>liaison développée spécifiquement par l'éditeur des caisses, alors que l'éditeur du logiciel de réservation annonce une nouvelle version pour 2030 et que le programme de fidélité aura besoin des achats : liaison à refaire, report des achats sur la note interrompu, évolutions coûteuses</td>
+<td>3 – probable</td>
+<td>3 – important</td>
+<td><strong>élevée</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>R3 – Identifiants partagés et données des clients affichées à la caisse</strong> (sécurité)</td>
+<td>tous les saisonniers d'une caisse utilisent le même identifiant ; la caisse affichera le nom et le numéro d'hébergement du client et permettra de reporter un achat sur sa note : achats imputés à tort ou détournés sans que l'on sache qui les a saisis, données des clients exposées</td>
+<td>4 – quasi certaine (identifiants déjà partagés)</td>
+<td>3 – important</td>
+<td><strong>critique</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>Les types de maintenance et les mesures</em> (0,5 pt)</p>
+<p>La <strong>maintenance corrective</strong> corrige les anomalies constatées ; la <strong>maintenance évolutive</strong> ajoute ou modifie des fonctions à la demande des utilisateurs ; la <strong>maintenance adaptative</strong> fait suivre au logiciel les évolutions de son environnement (nouvelle version d'un logiciel relié, système, réseau, réglementation) sans changer ses fonctions (annexe 1.8 ; F05 § 6).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque</th>
+<th>Mesure</th>
+<th>Type de maintenance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R1</td>
+<td><strong>réduire</strong> : correction des 6 anomalies et recette dans un domaine relié par liaison radio, <strong>conditions</strong> du lancement de la seconde phase ; contrat de maintenance étendu à toute la période d'ouverture (mars à novembre), avec des délais de correction selon la gravité ; seconde phase déployée d'abord dans deux domaines pilotes (un du littoral, un de l'arrière-pays)</td>
+<td>corrective</td>
+</tr>
+<tr class="even">
+<td>R2</td>
+<td><strong>réduire</strong> : liaison fondée sur les interfaces publiées des deux logiciels et documentée, plutôt que sur un développement propre à VARENGEOL ; éditeur du logiciel de réservation associé dès la conception ; essais de non-régression prévus à chaque nouvelle version ; liaison inscrite à la feuille de route du schéma directeur (question 1.1) avec le programme de fidélité</td>
+<td>évolutive (la liaison elle-même) et adaptative (la nouvelle version de 2030)</td>
+</tr>
+<tr class="odd">
+<td>R3</td>
+<td><strong>réduire</strong> : un identifiant personnel pour chaque saisonnier, des droits limités à sa caisse et à ses fonctions ; affichage à la caisse limité au strict nécessaire pour reporter un achat (numéro d'hébergement et nom, sans coordonnées) ; contrôle de ces exigences lors de la recette ; données personnelles des clients protégées (RGPD, en principe)</td>
+<td>aucune (exigence de sécurité du projet, contrôlée à la recette)</td>
+</tr>
+</tbody>
+</table>
+<p>Le risque R3 est critique et R1 et R2 sont élevés : le comité de pilotage, rétabli avec un sponsor présent, conditionne le lancement d'avril 2029 au traitement de R1 et de R3.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Erreurs classées dans des phases voisines (le choix d'une caisse uniquement en ligne en cadrage ou en réalisation), si chaque erreur est tirée du journal et a sa conséquence.</li>
+<li>Autre risque de maintenance : fonctionnement hors connexion promis « sans date » (maintenance adaptative attendue de l'éditeur pour les liaisons radio) ; autre risque d'évolutivité : ouverture de mars à novembre non prévue par le contrat.</li>
+<li>Cotations différentes, si elles sont justifiées par un fait de l'annexe et lues correctement dans la matrice (une probabilité 3 et un impact 4 donnent une criticité critique ; une probabilité 2 et un impact 3, une criticité moyenne).</li>
+<li>Mesures de traitement nommées (éviter, réduire, transférer, accepter) et responsables désignés (sponsor, cheffe de projet, DSI) : valorisés.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Erreurs listées sans phase ni conséquence</em>, ou réduites à « le projet a pris du retard » (<code>JUR-P03</code> ; F05 § 8).</li>
+<li><em>Risques génériques</em> (« risque technique ») sans cause tirée de l'annexe ; criticité qui ne correspond pas à la matrice fournie (seuils inventés, ou probabilité et impact inversés à la lecture).</li>
+<li><em>Types de maintenance confondus</em> : la liaison avec le logiciel de réservation présentée comme de la maintenance corrective.</li>
+<li><em>Sécurité réduite à une liste d'outils techniques</em> ou test technique de sécurité des caisses (ET-01) — non demandés.</li>
+<li><em>Chiffrage du projet, écarts de caisse traités comme une question comptable, cahier des charges complet ou plan qualité</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Erreurs de gestion de projet par phase</td>
+<td>cadrage, conception, réalisation et recette, déploiement</td>
+<td>F05 § 8 ; <code>JUR-P03</code></td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Acteurs du projet</td>
+<td>sponsor, chef de projet, utilisateurs clés, comité de pilotage</td>
+<td>F05 § 1 ; F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Risques projet</td>
+<td>identifier, évaluer sur l'échelle donnée, traiter, suivre ; maintenance, évolutivité, sécurité</td>
+<td>F05 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Recette, mise en production, maintenance</td>
+<td>recette en conditions réelles, bascule progressive, maintenance corrective, évolutive, adaptative</td>
+<td>F05 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données des clients affichées à la caisse, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="16--la-conduite-du-changement-autour-du-guide-douverture-et-de-fermeture-des-domaines-2-points">1.6 – La conduite du changement autour du guide d'ouverture et de fermeture des domaines (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du système d'information : <code>1.6.e</code> « Leviers d'appropriation et de transformation des pratiques professionnelles » ; le périmètre y rattache la conduite du changement (résistances, communication, formation, ADKAR, Kotter). Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le lien avec la gestion des compétences (RH) est complémentaire mais distinct. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.7 (constats, témoignages), 1.2 (allongement de la saison) et 1.8 (conduite du changement, modèle de Kotter, ADKAR, RGPD).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Résistances analysées à partir de l'annexe 1.7 (au moins trois, distinguant les directeurs de domaine et les saisonniers), en rappelant que l'appropriation ne se réduit pas à la mise en ligne d'un outil</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Démarche de conduite du changement : modèle présenté (huit étapes de Kotter, ou ADKAR avec un choix justifié) et chaque étape appliquée au cas, aux directeurs de domaine et aux saisonniers (1 pt si au moins six étapes de Kotter, ou les cinq étapes d'ADKAR, sont appliquées aux deux publics ; 0,5 si le modèle est appliqué à un seul public ou si plusieurs étapes sont récitées sans application)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Un indicateur d'appropriation complet (formule, source, fréquence, cible, axe), relié aux constats (7 directeurs sur 34 ; opérations d'ouverture et de fermeture) (0 si un champ manque)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les résistances au guide</em> (0,5 pt)</p>
+<p>L'<strong>appropriation</strong> d'un dispositif de connaissances est le processus par lequel ceux à qui il est destiné le comprennent, l'adoptent et l'intègrent à leur travail ; elle dépend de la culture, des processus et du sens donné, pas seulement de l'outil (F06 § 2.3 ; ET-21). Le guide a été publié, il n'a pas été approprié : 7 directeurs de domaine sur 34 l'ont ouvert en 2028.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Public</th>
+<th>Résistance</th>
+<th>Faits de l'annexe 1.7</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Directeurs de domaine anciens (18 sur 34 depuis plus de quinze ans)</td>
+<td><strong>attachement à des savoirs propres et sentiment que le guide les ignore</strong> : « chaque domaine est différent », « un guide écrit au siège ne connaît pas ma piscine » ; leurs carnets contiennent des savoirs que le guide n'a pas recueillis</td>
+<td>carnet tenu depuis trente ans ; guide rédigé au siège</td>
+</tr>
+<tr class="even">
+<td>Tous les directeurs</td>
+<td><strong>absence de sens et de légitimité</strong> : personne n'a expliqué pourquoi le guide existait ; le gérant n'en a jamais parlé ; personne ne sait si l'on peut le compléter</td>
+<td>témoignages de M. POURCHERAN et de la directrice arrivée en 2026</td>
+</tr>
+<tr class="odd">
+<td>Saisonniers de l'équipe technique</td>
+<td><strong>inaccessibilité dans le travail</strong> : guide sur l'intranet, depuis l'ordinateur de l'accueil, avec un identifiant ; introuvable sur le téléphone, au bord de la piscine ou devant une borne</td>
+<td>« je ne l'ai jamais trouvé sur mon téléphone » ; « je fais comme le technicien me montre »</td>
+</tr>
+<tr class="even">
+<td>Techniciens qui partent</td>
+<td><strong>savoirs tacites, transmis par le geste</strong> : « je le montre, je ne l'écris pas »</td>
+<td>deux départs en 2029, une vingtaine de domaines chacun</td>
+</tr>
+</tbody>
+</table>
+<p>L'enjeu grandit : les opérations d'ouverture et de fermeture vont passer de <strong>68</strong> à <strong>136</strong> par an avec la saison de mars à novembre, au moment où les deux techniciens expérimentés partent ; les incidents de l'ouverture d'avril 2028 (piscine ouverte en retard dans 5 domaines, bornes mal réglées dans 8) montrent ce que coûte une connaissance qui ne circule pas.</p>
+<p><em>Une démarche fondée sur les huit étapes de Kotter</em> (1 pt)</p>
+<p>Le modèle de Kotter (1995-1996) décrit la conduite d'un changement collectif en <strong>huit étapes</strong> : rendre le changement urgent, réunir une coalition qui le porte, bâtir une vision, la faire connaître, lever les obstacles, obtenir des succès rapides et visibles, consolider ces succès et ancrer les nouvelles pratiques dans la culture (annexe 1.8 ; F05 § 7). Il convient ici parce que le changement est collectif et culturel (passer des carnets individuels à un savoir partagé entre 34 domaines) et qu'il doit être porté par la direction.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Application aux directeurs de domaine</th>
+<th>Application aux saisonniers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Créer l'urgence</strong></td>
+<td>le gérant présente lui-même, à la réunion des directeurs avant l'ouverture d'avril 2029, les incidents d'avril 2028, le départ des deux techniciens et le passage de 68 à 136 opérations par an</td>
+<td>les chefs d'équipe technique expliquent, à l'arrivée de chaque saisonnier, ce qu'une erreur de mise en service coûte aux clients</td>
+</tr>
+<tr class="even">
+<td><strong>2. Former une coalition</strong></td>
+<td>M. ORNASSIER, directeur de l'exploitation, M. POURCHERAN, responsable du service technique, les deux techniciens avant leur départ et quatre ou cinq directeurs respectés, dont des anciens et la directrice arrivée en 2026</td>
+<td>un saisonnier expérimenté par domaine, relais de ses collègues</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Bâtir une vision</strong></td>
+<td>« ouvrir et fermer chaque domaine sans incident, en mars comme en avril, grâce à un savoir partagé » : le guide devient le guide de chaque domaine, enrichi par lui</td>
+<td>« trouver en une minute, sur place, comment faire »</td>
+</tr>
+<tr class="even">
+<td><strong>4. Communiquer la vision</strong></td>
+<td>réunion des directeurs, message du gérant, présence du sujet à l'ordre du jour de chaque réunion d'exploitation</td>
+<td>courte présentation à l'arrivée de chaque saisonnier, affichage dans les locaux techniques</td>
+</tr>
+<tr class="odd">
+<td><strong>5. Lever les obstacles</strong></td>
+<td>chaque directeur complète la fiche de son domaine avec son carnet (le savoir de chacun est reconnu et conservé) ; règles simples de mise à jour et de validation par le service technique</td>
+<td>guide consultable depuis le téléphone, sans identifiant supplémentaire, au plus près de l'équipement ; fiches courtes, en photographies et en vidéos tournées par les techniciens avant leur départ (passage du tacite à l'explicite)</td>
+</tr>
+<tr class="even">
+<td><strong>6. Obtenir des succès rapides</strong></td>
+<td>quatre domaines pilotes ouvrent en avril 2029 avec leur fiche complétée ; leurs résultats (aucun retard, aucune borne mal réglée) sont présentés à tous</td>
+<td>les saisonniers des domaines pilotes témoignent de ce que le guide leur a évité</td>
+</tr>
+<tr class="odd">
+<td><strong>7. Consolider</strong></td>
+<td>extension aux 34 domaines pour la fermeture d'octobre 2029, puis aux ouvertures partielles de mars ; retour d'expérience après chaque campagne</td>
+<td>binômes entre saisonniers anciens et nouveaux, le guide servant de support</td>
+</tr>
+<tr class="even">
+<td><strong>8. Ancrer dans la culture</strong></td>
+<td>la liste de contrôle du guide devient la procédure d'ouverture et de fermeture de chaque domaine ; les contributions des directeurs sont reconnues par le gérant</td>
+<td>le guide fait partie de l'accueil de chaque saisonnier, chaque saison</td>
+</tr>
+</tbody>
+</table>
+<p><em>Un indicateur d'appropriation</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Part des ouvertures et fermetures de domaine conduites avec la liste de contrôle du guide validée</strong></td>
+<td>opérations d'ouverture et de fermeture dont la liste de contrôle du guide a été validée dans le guide numérique / opérations d'ouverture et de fermeture de la période × 100</td>
+<td>validations enregistrées dans le guide numérique, rapprochées du calendrier des ouvertures et fermetures tenu par le service technique</td>
+<td>à chaque campagne d'ouverture et de fermeture</td>
+<td>100 % des domaines pilotes à l'ouverture d'avril 2029 ; 100 % des 34 domaines à partir de la fermeture d'octobre 2029</td>
+<td>apprentissage</td>
+</tr>
+</tbody>
+</table>
+<p>Les validations enregistrées concernent des salariés : elles sont suivies par domaine, pour piloter le dispositif (RGPD, en principe).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li><strong>ADKAR</strong> (Prosci, Hiatt), si le choix est justifié par la nature individuelle de l'appropriation, en particulier pour les saisonniers renouvelés chaque année : conscience (pourquoi le guide), désir (ce qu'il apporte à chacun), connaissance (où le trouver, comment s'en servir), capacité (s'en servir devant l'équipement, avec un binôme), renforcement (validation de la liste de contrôle, reconnaissance) ; les cinq étapes appliquées aux deux publics donnent 1 point.</li>
+<li>Autres indicateurs complets : part des directeurs de domaine ayant complété la fiche de leur domaine (7 directeurs sur 34 avaient ouvert le guide en 2028) ; nombre d'incidents à l'ouverture par campagne, en indicateur de résultat, avec un axe processus ; part des saisonniers techniques ayant consulté le guide pendant leur saison.</li>
+<li>Présentation par étape regroupant les deux publics : acceptée si chacun est nommé.</li>
+<li>Mention du modèle SECI (socialisation par les binômes, externalisation par les vidéos des techniciens) en appui de l'étape 5.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à un outil documentaire</em> (« refaire le guide sur une autre plateforme ») (ET-21 ; limite du programme ; F06 § 6).</li>
+<li><em>Étapes de Kotter récitées sans application</em> aux directeurs et aux saisonniers (<code>JUR-T01</code> ; <code>JUR-P04</code>).</li>
+<li><em>ADKAR attribué à l'auteur des huit étapes</em>, ou ADKAR choisi sans justification.</li>
+<li><em>Indicateur incomplet ou sans cible</em> (ET-18).</li>
+<li><em>Choix d'un outil, gestion des compétences des techniciens, règles d'hygiène ou de sécurité des piscines</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Huit étapes de la conduite du changement (Kotter)</td>
+<td>urgence, coalition, vision, communication, obstacles levés, succès rapides, consolidation, ancrage</td>
+<td><code>kotter_8_etapes</code> ; F05 § 7 (renvoi à la fiche F07 de l'UE 3, § 2.2)</td>
+<td>publié [V pour la référence, S pour la formulation des étapes]</td>
+</tr>
+<tr class="even">
+<td>ADKAR (Prosci, Hiatt)</td>
+<td>conscience, désir, connaissance, capacité, renforcement, en réponse tolérée</td>
+<td><code>adkar</code> ; F05 § 7</td>
+<td>publié [V]</td>
+</tr>
+<tr class="odd">
+<td>Appropriation d'un dispositif de connaissances ; savoirs tacites</td>
+<td>culture, sens, intégration au travail ; tacite et explicite</td>
+<td>F06 § 1 et § 2.3 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>validations enregistrées par des salariés, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
