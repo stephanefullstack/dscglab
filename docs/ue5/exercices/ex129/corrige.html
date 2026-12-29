@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Évaluer, sécuriser et rendre plus sobre le système d'information, Groupe BRESCALIN</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Évaluer, sécuriser et rendre plus sobre le système d'information : Groupe BRESCALIN : évaluation du processus de reprise des véhicules d'occasion selon quatre critères, paiement en jetons adossés à l'euro et cadre réglementaire émergent, IA de…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex129/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 3</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Évaluer, sécuriser et rendre plus sobre le système d'information</h1><p class="cas">Groupe BRESCALIN : évaluation du processus de reprise des véhicules d'occasion selon quatre critères, paiement en jetons adossés à l'euro et cadre réglementaire émergent, IA de détection de la fraude, politique de cybersécurité fondée sur l'analyse des risques, bonnes pratiques Green IT</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F10 audit et fiabilisation (§ 1.1, audit du SI et critères de performance et de conformité ; § 3, séparation des tâches, habilitations et piste d'audit), F11 blockchain et cryptoactifs (§ 1, registre distribué et clés ; § 3.1, ce que MiCA régit, jetons de monnaie électronique et prestataires agréés ; § 3.2, ce qu'il ne régit pas ; § 3.4, ISO 22739) et <code>commun/fiches/sapin2_lcbft_mica.md</code> (§ 3.2 à § 3.4, catégories de jetons, émetteurs et prestataires), F12 sécurité et résilience (§ 1, CID et traçabilité, politique de sécurité, acteurs ; § 2, ISO/IEC 27001:2022, ISO/IEC 27005:2022 et EBIOS Risk Manager ; § 3, gestion des identités et double authentification ; § 5, fraude au faux ordre de virement et rançongiciel), F13 intelligence artificielle (§ 1, apprentissage automatique et IA générative ; § 2, détection de la fraude et analyse comportementale ; § 3, biais et dépendance ; § 4, gouvernance de l'IA ; § 5, AI Act et calendrier après le règlement (UE) 2026/1744), F14 numérique responsable (§ 2, RGESN ; § 3, Green IT et actions par domaine ; § 4, durée de vie des équipements ; § 5, mutualisation et achats responsables), F15 RGPD opérationnel (§ 2, registre des traitements ; § 3, analyse d'impact ; § 4, protection des données dès la conception ; § 5, prestataires qui traitent des données pour le compte du groupe), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition. Les réponses attendues sont volontairement complètes et dépassent ce qu'une copie peut écrire en 1 h 03 : chaque item est acquis dès que son contenu essentiel est présent et appliqué au cas. À la question 3.2 notamment (1 point, environ 4 minutes et demie), une copie peut traiter chaque item en quelques lignes.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3.1 L'évaluation du processus de reprise des véhicules d'occasion</td>
+<td><code>3.2.c</code> Critères de performance et de conformité : fiabilité, efficacité, sécurité, conformité RGPD, etc.</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>3.2 Le paiement en jetons adossés à l'euro</td>
+<td><code>3.3.d</code> Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), NEP, normes ISO</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3.3 L'intelligence artificielle contre la fraude</td>
+<td><code>4.1.f</code> Apports potentiels de l'intelligence artificielle dans la détection et la prévention des risques</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>3.4 La politique de cybersécurité du groupe</td>
+<td><code>4.2.b</code> Élaboration d'une politique de cybersécurité fondée sur l'analyse des risques</td>
+<td>3,5</td>
+</tr>
+<tr class="odd">
+<td>3.5 Des showrooms et un site plus sobres</td>
+<td><code>4.3.d</code> Bonnes pratiques Green IT : éco-conception, mutualisation, cycle de vie des équipements</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 3 – Évaluer, sécuriser et rendre plus sobre le système d'information</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (les quatre critères, cadre de MiCA et d'ISO 22739, IA de détection, politique de sécurité fondée sur l'analyse des risques, Green IT) environ 2,5 points (les items 3.1-1, 3.3-1, 3.4-1 et 3.5-1, et la moitié de l'item 3.2-1) ; analyse des annexes et recommandations environ 11,5 points, soit environ 82 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<hr />
+<h3 id="31--lévaluation-du-processus-de-reprise-des-véhicules-doccasion-25-points">3.1 – L'évaluation du processus de reprise des véhicules d'occasion (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.2 – Auditer, contrôler et évaluer la performance et la conformité des systèmes d'information : <code>3.2.c</code> « Critères de performance et de conformité : fiabilité, efficacité, sécurité, conformité RGPD, etc. » (critères définis, constat tiré de l'annexe, recommandation ; conformité au RGPD : registre, prestataires ; piste d'audit en principe). Limites : ni démarche complète d'une mission, ni facteurs de succès d'un audit ; aucune norme d'audit ; aucun audit légal ; aucune écriture ; aucune règle des formalités d'immatriculation.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.1 (processus, constats de l'auditrice interne sur 200 reprises de 2028), annexe 3.6 (RGPD) et annexe 1.1 (application de reprise sur tablette, logiciels de gestion de concession, deuxième et troisième objectifs de « BRESCALIN 2032 »).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Les quatre critères définis en une phrase chacun : fiabilité (données exactes, complètes, vérifiables), efficacité (le processus atteint son objectif dans les délais), sécurité (confidentialité, intégrité, disponibilité, traçabilité), conformité au RGPD (traitement inscrit au registre, données limitées, durée de conservation, sécurité, prestataire encadré) ; l'évaluation rapproche un constat du critère et la recommandation traite la cause</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Fiabilité : constat (15 % des reprises au-dessus de la cote de plus de 10 % sans validation, environ 0,9 M€ si l'échantillon est représentatif ; 25 % des dossiers sans les douze photos ; 12 % d'écarts à la ressaisie) et recommandation (validation par un responsable au-delà d'un écart à la cote, photos obligatoires avant validation, transmission automatique au logiciel)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Efficacité : constat (ressaisie à quatre jours en moyenne, jusqu'à dix, véhicule absent du stock ; six jours de panne dont deux samedis, environ 140 reprises sur papier) et recommandation (liaison de l'application avec le logiciel de concession, procédure de secours, engagement de disponibilité de l'éditeur)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Sécurité : constat (compte commun et mot de passe au dos des tablettes, aucune traçabilité de qui modifie une cote ; un tiers des tablettes sans verrouillage, deux perdues ; téléphones personnels pendant les pannes) et recommandation (comptes nominatifs, verrouillage, effacement à distance, journal des modifications de cote)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Conformité au RGPD : constat (environ 2 400 copies de pièces d'identité dans les galeries depuis 2026 ; application absente du registre ; aucune durée de conservation ; contrat de l'éditeur muet) et recommandation (photos enregistrées seulement dans l'application, purge des galeries, registre complété, durée fixée, contrat écrit avec l'éditeur)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p>Les items 2 à 5 rémunèrent chacun un critère appliqué : constat de l'annexe et recommandation. Un critère sans constat ou sans recommandation vaut au plus la moitié de l'item.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les quatre critères</em> (item 1)</p>
+<p>Évaluer un processus, c'est rapprocher des <strong>constats</strong>, fondés sur des faits vérifiables, d'un <strong>critère</strong> fixé à l'avance ; l'écart fonde l'appréciation, et la <strong>recommandation</strong> traite la cause de l'écart (F10 § 1.1) :</p>
+<ul>
+<li>la <strong>fiabilité</strong> exige des données exactes, complètes et vérifiables : ici, une reprise enregistrée au bon prix, avec un état du véhicule documenté et identique dans tous les outils ;</li>
+<li>l'<strong>efficacité</strong> mesure l'atteinte de l'objectif du processus dans les délais voulus : ici, reprendre le véhicule au juste prix et le mettre vite en vente, ce qui sert le deuxième objectif de « BRESCALIN 2032 » ;</li>
+<li>la <strong>sécurité</strong> couvre la confidentialité, l'intégrité, la disponibilité et la traçabilité des données et des outils ;</li>
+<li>la <strong>conformité au RGPD</strong> exige un traitement inscrit au registre, des données limitées au nécessaire, une durée de conservation définie, des mesures de sécurité et des prestataires encadrés par un contrat écrit (annexe 3.6).</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Constat tiré de l'annexe 3.1</th>
+<th>Recommandation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Fiabilité</strong> (item 2)</td>
+<td><strong>insuffisante</strong> : 30 reprises sur 200 (<strong>15 %</strong>) ont été conclues à plus de 10 % au-dessus de la <strong>cote interne</strong>, sans justification ni validation ; si l'échantillon est représentatif, environ <strong>900 reprises</strong> et environ <strong>0,9 M€</strong> de pertes à la revente en 2028 ; <strong>25 %</strong> des dossiers n'ont pas les douze photos, et les défauts sont découverts à la réception ; <strong>12 %</strong> des dossiers présentent un écart entre la fiche et le logiciel après ressaisie</td>
+<td><strong>contrôle dans l'application</strong> : au-delà d'un écart fixé à la cote (par exemple 5 %), la reprise exige une justification écrite et la validation du chef des ventes ; validation impossible tant que les douze photos ne sont pas prises ; <strong>transmission automatique</strong> de la fiche au logiciel de concession, qui supprime la ressaisie et ses écarts</td>
+</tr>
+<tr class="even">
+<td><strong>Efficacité</strong> (item 3)</td>
+<td><strong>insuffisante</strong> : la fiche est ressaisie en moyenne <strong>quatre jours ouvrés</strong> après la reprise, jusqu'à dix : le véhicule n'apparaît dans aucun stock et sa préparation pour la vente attend ; l'application a été <strong>indisponible six jours</strong>, dont <strong>deux samedis</strong>, sans procédure de secours : environ <strong>140 reprises</strong> sur papier, à ressaisir</td>
+<td><strong>liaison</strong> de l'application avec les logiciels de concession (fiche transmise dès la signature) ; <strong>procédure de secours</strong> écrite (fiche papier type, saisie dans l'application dès son retour, photos prises avec une tablette de secours et jamais avec un téléphone personnel) ; <strong>engagement de disponibilité</strong> et information en cas de panne demandés à l'éditeur, avec priorité au samedi</td>
+</tr>
+<tr class="odd">
+<td><strong>Sécurité</strong> (item 4)</td>
+<td><strong>insuffisante</strong> : <strong>compte commun</strong> par site, mot de passe <strong>inscrit au dos des tablettes</strong> : on ne peut savoir quel vendeur a saisi ou modifié une cote, ce qui empêche aussi d'expliquer les surévaluations (traçabilité, intégrité) ; <strong>un tiers</strong> des tablettes sans code de verrouillage, <strong>deux tablettes perdues</strong> en 2028 avec leurs données ; photos des pièces d'identité prises avec des <strong>téléphones personnels</strong> pendant les pannes (confidentialité)</td>
+<td><strong>comptes nominatifs</strong> pour chaque vendeur et mot de passe retiré des tablettes ; <strong>journal des modifications</strong> de cote (qui, quand, quel écart), qui crée une piste d'audit (F10 § 3) ; <strong>verrouillage obligatoire</strong> et <strong>effacement à distance</strong> des tablettes perdues ; interdiction des téléphones personnels pour les pièces d'identité</td>
+</tr>
+<tr class="even">
+<td><strong>Conformité au RGPD</strong> (item 5)</td>
+<td><strong>non conforme</strong> : environ <strong>2 400 photos</strong> de pièces d'identité et de certificats d'immatriculation sur dix tablettes, gardées depuis <strong>2026</strong> dans des galeries partagées, sans nécessité ; l'application <strong>n'est pas inscrite au registre</strong> ; <strong>aucune durée de conservation</strong> n'est fixée ; le <strong>contrat de l'éditeur</strong>, qui héberge les fiches, ne dit rien de la protection ni de la suppression des données</td>
+<td>photos prises <strong>dans l'application</strong>, enregistrées avec la fiche et jamais dans la galerie ; <strong>purge</strong> immédiate des galeries ; <strong>registre complété</strong> (finalité, données, personnes concernées, destinataires, durée, mesures de sécurité) ; <strong>durée de conservation</strong> fixée pour les fiches et les copies ; <strong>contrat écrit</strong> avec l'éditeur sur la sécurité, la confidentialité et la suppression des données (F15 § 2 et § 5)</td>
+</tr>
+</tbody>
+</table>
+<p>Les critères se renforcent : le compte commun est à la fois un défaut de sécurité et la raison pour laquelle personne ne peut expliquer les surévaluations ; la ressaisie nuit à la fois à la fiabilité et à l'efficacité. Je commencerais par les recommandations sur la fiabilité de la cotation et sur les comptes nominatifs, parce que leur effet financier est le plus fort, puis par la purge des pièces d'identité, la plus simple à réaliser.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Efficience mentionnée en plus des quatre critères (temps de ressaisie consommé au regard du résultat), sans être exigée.</li>
+<li>Constats rattachés à un autre critère s'ils sont justifiés : écarts de ressaisie classés en efficacité ; tablettes perdues classées en RGPD (violation possible de données) ; pannes classées en sécurité (disponibilité).</li>
+<li>Recommandations présentées en plan d'action avec un responsable et une échéance, ou rattachées à ISO/IEC 27001:2022 (mesures relatives aux accès et aux fournisseurs), si chacune répond à un constat.</li>
+<li>Appréciation graduée (« partiellement satisfaisant ») si elle est justifiée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Critères récités sans application</em> au processus de reprise, ou recommandation sans constat de l'annexe (<code>JUR-T01</code>, <code>ET-39</code>).</li>
+<li><em>Démarche complète d'une mission d'audit</em> ou facteurs de succès à la place de l'évaluation demandée (<code>JUR-T07</code>).</li>
+<li><em>Évaluation confondue avec l'audit légal des comptes</em>, ou traitement des pertes de revente par des écritures (<code>ET-34</code>).</li>
+<li><em>Dérive vers le droit des données personnelles</em> (bases légales, droits des personnes, pouvoirs de l'autorité de contrôle) ou vers la réglementation de l'immatriculation, qui ne sont pas demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Audit du SI, critères de performance et de conformité</td>
+<td>critère, constat, appréciation, recommandation ; fiabilité, efficacité, sécurité, conformité</td>
+<td>F10 § 1.1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Habilitations et piste d'audit</td>
+<td>comptes nominatifs, journal des modifications, validation par un responsable</td>
+<td>F10 § 3 ; F12 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>registre des traitements, durée de conservation, minimisation, prestataire encadré par un contrat écrit</td>
+<td><code>rgpd</code> ; F15 § 2 et § 5</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="32--le-paiement-en-jetons-adossés-à-leuro-1-point">3.2 – Le paiement en jetons adossés à l'euro (1 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.3 – Appréhender les usages et les enjeux des technologies de la blockchain et des cryptoactifs : <code>3.3.d</code> « Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), NEP, normes ISO » (catégories de jetons, émetteurs, prestataires agréés, fin des enregistrements nationaux ; ISO 22739, norme de vocabulaire). Limites : aucune analyse juridique ; aucune règle fiscale ; aucune écriture ; aucun développement ; aucun portefeuille de jetons à organiser.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.2 (courriel du client, plaquette de MONEVRANCE, réaction de M. LANDRIVEL), annexe 3.6 (MiCA, ISO 22739:2024) et annexe 1.1 (centres de véhicules d'occasion, deuxième objectif de « BRESCALIN 2032 »).</p>
+<p><strong>Barème indicatif (1 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Cadre appliqué au cas, en principe : jetons adossés à une seule monnaie officielle = catégorie des jetons de monnaie électronique, dont l'émetteur doit être un établissement de crédit ou de monnaie électronique (statut ignoré par le client) ; service de MONEVRANCE (recevoir les jetons, les échanger contre des euros) = service sur cryptoactifs soumis à agrément ; enregistrement national de 2023 insuffisant depuis le 2 juillet 2026, « agréée par les autorités européennes » à vérifier ; ISO 22739 = vocabulaire, « plateforme conforme » sans portée ; MiCA ne supprime ni le risque de l'émetteur ni celui du prestataire</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Recommandation motivée : ne pas accepter l'offre en l'état ; n'accepter qu'avec un prestataire dont l'agrément est vérifié sur la liste officielle et des jetons d'un émetteur autorisé, véhicule remis seulement après réception des euros, aucun jeton conservé par le groupe (refus de la proposition de M. LANDRIVEL) ; sinon virement bancaire</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Le cadre réglementaire, en principe</em> (item 1)</p>
+<ul>
+<li><strong>Les jetons du client</strong> : le <strong>règlement MiCA</strong> (règlement (UE) 2023/1114, applicable depuis le 30 décembre 2024, et depuis le 30 juin 2024 pour les jetons stables) encadre l'émission des jetons stables ; un jeton qui vise à conserver une valeur stable en se référant à <strong>une seule monnaie officielle</strong>, l'euro, relève de la catégorie des <strong>jetons de monnaie électronique</strong>, qui ne peuvent être émis que par un <strong>établissement de crédit</strong> ou un <strong>établissement de monnaie électronique</strong> (annexe 3.6 ; F11 § 3.1). Le client <strong>ignore le statut de l'émetteur</strong> : la promesse « un jeton vaut toujours un euro » ne vaut que ce que vaut l'émetteur, et rien ne garantit qu'il est autorisé.</li>
+<li><strong>Le service de MONEVRANCE</strong> : recevoir les jetons sur son portefeuille et les <strong>échanger contre des euros</strong> versés au groupe est un <strong>service sur cryptoactifs</strong>, réservé aux prestataires <strong>agréés</strong> selon MiCA (ou aux établissements déjà régulés qui l'ont notifié). MONEVRANCE invoque un <strong>enregistrement national de 2023</strong> : depuis le <strong>2 juillet 2026</strong>, seuls les prestataires agréés selon MiCA peuvent exercer en France ; « agréée par les autorités européennes » ne dit ni par quelle autorité ni pour quels services : l'agrément est à <strong>vérifier sur la liste officielle</strong> de l'autorité compétente.</li>
+<li><strong>ISO 22739:2024</strong> fixe seulement le <strong>vocabulaire</strong> des chaînes de blocs et des registres distribués (portefeuille, jeton, nœud) ; elle aide à lire la plaquette et à rédiger les exigences du groupe, mais ce n'est <strong>ni une norme d'exigences ni une norme certifiable</strong> : « plateforme conforme à la norme ISO 22739 » n'apporte aucune garantie (F11 § 3.4).</li>
+<li>MiCA protège contre les prestataires non autorisés ; il ne supprime ni le <strong>risque de l'émetteur</strong> ni le <strong>risque du prestataire</strong> : la plaquette propose de remettre le véhicule <strong>dès réception des jetons</strong>, alors que les euros n'arrivent que <strong>sous 48 heures</strong> : pendant ce délai, le groupe supporte 85 000 € de risque.</li>
+</ul>
+<p><em>Recommandation au président</em> (item 2)</p>
+<p>Je recommande de <strong>ne pas accepter l'offre de MONEVRANCE en l'état</strong>. Le groupe ne peut accepter ce paiement qu'à quatre conditions :</p>
+<ul>
+<li>l'<strong>agrément MiCA</strong> du prestataire est vérifié sur la liste officielle, ou le service est fourni par un établissement déjà régulé ;</li>
+<li>les jetons sont des jetons de monnaie électronique d'un <strong>émetteur autorisé</strong> ;</li>
+<li>le véhicule n'est remis qu'<strong>après réception des euros</strong> sur le compte du groupe ;</li>
+<li><strong>aucun jeton n'est conservé</strong> par le groupe. La proposition de M. LANDRIVEL est à refuser : le groupe n'a ni l'organisation ni la sécurité nécessaires pour conserver des jetons, puisque la perte de la clé privée vaut perte des jetons (F11 § 1), et ce n'est pas son métier.</li>
+</ul>
+<p>Une commission de 850 € (1 %) pour un seul client ne justifie pas un nouveau canal. À défaut, le groupe propose au client un <strong>virement bancaire</strong> avant la livraison. Une généralisation ne serait étudiée qu'au vu d'une demande réelle de la clientèle.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Refus pur et simple du paiement en jetons, s'il est justifié par l'incertitude sur l'émetteur et sur le prestataire et par l'absence de besoin réel.</li>
+<li>Acceptation encadrée par la banque du groupe, qui fournirait elle-même le service après notification, si les conditions de remise du véhicule et l'absence de jetons détenus par le groupe sont posées.</li>
+<li>Mention de la vigilance sur l'origine des fonds d'un paiement inhabituel, sans analyse juridique.</li>
+<li>Mention de la volatilité des autres cryptoactifs, distinguée des jetons de monnaie électronique.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Attribuer au règlement sur les cryptoactifs des questions qu'il ne traite pas</em> (impôts, règles des comptes), ou le présenter comme une garantie de valeur (<code>ET-35</code>).</li>
+<li><em>ISO 22739 présentée comme une norme certifiable</em> ou comme une garantie de qualité de la plateforme : c'est un vocabulaire.</li>
+<li><em>Enregistrement national présenté comme suffisant</em> après le 2 juillet 2026, ou agrément accepté sur la seule foi de la plaquette.</li>
+<li><em>Opportunités sans risques</em> : l'enthousiasme du directeur des véhicules d'occasion repris sans examen (<code>ET-19</code>).</li>
+<li><em>Analyse juridique développée</em> des jetons ou des contrats, ou détail technique de la chaîne de blocs — non attendus (<code>JUR-T07</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MiCA</td>
+<td>jetons de monnaie électronique, émetteurs autorisés, prestataires de services sur cryptoactifs agréés, fin des enregistrements nationaux au 2 juillet 2026</td>
+<td><code>mica</code> ; F11 § 3.1 et § 3.2 ; fiche commune § 3.2 à § 3.4</td>
+<td>applicable depuis le 30/12/2024</td>
+</tr>
+<tr class="even">
+<td>ISO 22739:2024</td>
+<td>vocabulaire des chaînes de blocs et des registres distribués, non norme d'exigences, non certifiable</td>
+<td><code>iso_22739_2024</code> ; F11 § 3.4</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Clés et conservation</td>
+<td>perte de la clé privée = perte des jetons</td>
+<td>F11 § 1</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="33--lintelligence-artificielle-contre-la-fraude-35-points">3.3 – L'intelligence artificielle contre la fraude (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.1 – Identifier, analyser et gérer les risques liés aux systèmes d'information : <code>4.1.f</code> « Apports potentiels de l'intelligence artificielle dans la détection et la prévention des risques » (détection de la fraude, analyse comportementale des connexions ; limites : fausses alertes, biais, explicabilité ; conditions d'usage). Limites : aucun développement d'algorithme ; aucun droit du crédit ; aucune qualification pénale ; aucun classement juridique d'un outil au regard de l'AI Act.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.3 (note de Mme VALMESTE, propositions de FINELVA et d'ORBELTIS, position du président), annexe 3.6 (AI Act, RGPD) et annexe 1.1 (logiciels de concession, portails des constructeurs, progiciel de comptabilité, ORBELTIS, troisième objectif de « BRESCALIN 2032 »).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Apport de l'IA à la détection des risques présenté : apprentissage automatique qui apprend à partir de données à classer des cas ou à repérer des écarts au comportement habituel, et produit un score ou une alerte, non une certitude ; distinct de l'IA générative (utilisée ici par les fraudeurs)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Apports des deux outils appliqués au cas : FINELVA (contrôle de toutes les pièces des 10 000 demandes, traces invisibles à l'œil comme les deux faux fabriqués par IA générative, contrôle homogène dans toutes les concessions) ; ORBELTIS (surveillance continue des connexions de 600 utilisateurs, détection des cas de 2028 : compte d'un vendeur parti, 3 000 fiches exportées un dimanche, commande de nuit depuis l'étranger, journaux que personne ne lit)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Trois limites justifiées par l'annexe (par exemple : fausses alertes, environ 300 dossiers authentiques signalés par an contre six fraudes, et vingt alertes par semaine ; données d'entraînement inconnues, biais et performance non vérifiée sur les dossiers du groupe, une falsification sur dix non détectée ; score sans explication ; surveillance limitée aux heures ouvrées alors que les fraudes ont eu lieu un samedi, un dimanche et de nuit ; pièces conservées cinq ans par FINELVA) ; deux limites justifiées valent 0,5</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Supervision humaine et données : aucun blocage automatique, le score déclenche un examen par une personne désignée selon une procédure (pièces originales, contre-appel) ; destinataire des alertes d'ORBELTIS et suite à leur donner définis, y compris la nuit et le week-end ; essai sur les dossiers du groupe avant décision ; données limitées et durée de conservation fixée</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>AI Act et RGPD en principe : approche par les risques, maîtrise de l'IA du personnel qui traite les alertes, documentation et classement de l'outil à demander à FINELVA, l'annexe III vise l'évaluation de la solvabilité mais exclut la détection des fraudes financières : contrôle humain et qualité des données sont ici des conditions de bon usage, et non des obligations du haut risque ; RGPD : registre, finalité, minimisation, durée, contrat écrit avec FINELVA et ORBELTIS, analyse d'impact avant déploiement (évaluation de personnes, décision automatisée, usage innovant, grande échelle)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Recommandation motivée, en réponse au président (par exemple : oui aux deux outils comme aides à la détection, essai de l'outil de FINELVA sans blocage automatique, service d'ORBELTIS avec un circuit d'alerte, mesures organisationnelles immédiates)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Ce que l'IA apporte à la détection des risques</em> (item 1)</p>
+<p>Les outils de détection reposent sur l'<strong>apprentissage automatique</strong> : un modèle apprend à partir de données, soit à <strong>classer</strong> des cas à partir d'exemples connus (documents authentiques et falsifiés), soit à repérer des <strong>écarts au comportement habituel</strong> d'un compte (analyse comportementale). Il produit un <strong>score</strong> ou une <strong>alerte</strong>, c'est-à-dire une probabilité, et non une certitude : l'IA n'est pas infaillible, elle oriente le contrôle humain (F13 § 1 et § 2). Il ne faut pas la confondre avec l'<strong>IA générative</strong>, qui produit des contenus nouveaux : ici, c'est elle qui sert aux fraudeurs pour fabriquer des justificatifs crédibles. L'IA sert ainsi à la <strong>détection</strong>, et à la <strong>prévention</strong> quand l'alerte arrive avant la perte.</p>
+<p><em>Les apports des deux outils</em> (item 2)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Outil</th>
+<th>Apports appliqués au cas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Détection des documents falsifiés (FINELVA)</strong></td>
+<td>contrôle de <strong>toutes les pièces</strong> des quelque <strong>10 000 demandes</strong> annuelles, au lieu d'un contrôle à l'œil par des vendeurs ; repérage de traces <strong>invisibles à l'œil</strong> (retouche de l'image, incohérences), comme les deux faux justificatifs fabriqués par IA générative ; contrôle <strong>homogène</strong> dans toutes les concessions, alors que quatre des six fraudes sont passées par la même concession, un samedi ; enjeu : 240 k€ de véhicules disparus et 90 k€ de pertes pour le groupe en 2028</td>
+</tr>
+<tr class="even">
+<td><strong>Détection des connexions anormales (ORBELTIS)</strong></td>
+<td><strong>surveillance continue</strong> des connexions des quelque <strong>600 utilisateurs</strong> aux logiciels de concession, au progiciel de comptabilité et aux portails ; elle aurait signalé les cas de 2028 : le <strong>compte d'un vendeur parti</strong> depuis trois mois qui exporte environ <strong>3 000 fiches</strong> un dimanche, la commande de pièces de <strong>25 k€</strong> passée de nuit <strong>depuis l'étranger</strong> ; elle exploite des journaux que <strong>personne ne lit</strong> aujourd'hui et qui ne sont gardés que 30 jours</td>
+</tr>
+</tbody>
+</table>
+<p><em>Trois limites</em> (item 3)</p>
+<ol type="1">
+<li><strong>Les fausses alertes</strong> : 3 % des dossiers authentiques signalés, c'est environ <strong>300 dossiers par an</strong> contre <strong>six</strong> fraudes découvertes en 2028, soit une cinquantaine de fausses alertes pour une fraude. Le <strong>blocage automatique</strong> voulu par FINELVA écarterait chaque année quelque 300 clients honnêtes : ventes perdues, image dégradée, sentiment d'injustice. ORBELTIS annonce en outre une <strong>vingtaine d'alertes par semaine</strong> au début : sans organisation, elles seront ignorées.</li>
+<li><strong>Des données d'entraînement inconnues et une performance non vérifiée</strong> : FINELVA ne dit ni l'origine ni la période des « millions de documents » ; s'ils ne représentent pas les clients du groupe (clients professionnels, documents étrangers, nouveaux procédés de falsification), l'outil peut être <strong>biaisé</strong> et signaler plus souvent certains profils. « Neuf falsifications sur dix » est une annonce commerciale, non vérifiée sur les dossiers du groupe, et laisse passer une fraude sur dix.</li>
+<li><strong>L'opacité du score</strong> : le score de 0 à 100 n'indique pas ce qui le motive ; le groupe ne peut ni expliquer un refus au client, ni corriger une erreur, ni améliorer ses propres contrôles.</li>
+</ol>
+<p>D'autres limites sont acceptées : <strong>surveillance d'ORBELTIS limitée aux heures ouvrées</strong>, alors que les fraudes ont eu lieu un samedi, un dimanche et de nuit ; personne au groupe pour recevoir les alertes ; <strong>dépendance</strong> envers FINELVA, qui conserverait <strong>cinq ans</strong> des pièces, y compris celles des dossiers de BELCAURE Finance, pour améliorer son outil ; <strong>course aux armements</strong> : les fraudeurs adapteront leurs faux à l'outil.</p>
+<p><em>Supervision humaine et données</em> (item 4)</p>
+<ul>
+<li><strong>Aucune décision automatique</strong> : un score élevé déclenche un <strong>examen par une personne désignée</strong> et formée (par exemple un responsable administratif par concession, ou une cellule au siège, distincte du vendeur qui a intérêt à conclure la vente), selon une procédure écrite : demande des pièces originales, contre-appel de l'employeur ou de la banque, vérification de l'adresse de livraison. La décision de financer reste celle de l'organisme de financement.</li>
+<li><strong>Circuit des alertes d'ORBELTIS</strong> : un destinataire désigné au groupe, des actions prévues pour chaque type d'alerte (suspendre un compte, bloquer une commande), une <strong>astreinte</strong> pour les alertes graves la nuit et le week-end.</li>
+<li><strong>Données</strong> : essai sur les dossiers du groupe, dont les six fraudes de 2028, pour mesurer la détection et les fausses alertes avant toute décision ; seuil ajusté au vu de l'essai ; données transmises limitées au nécessaire ; durée de conservation fixée par écrit, sans réutilisation des dossiers de BELCAURE Finance par FINELVA ; journaux de connexion conservés assez longtemps pour enquêter, mais pour une durée définie.</li>
+</ul>
+<p><em>AI Act et RGPD, en principe</em> (item 5)</p>
+<ul>
+<li><strong>AI Act</strong> (règlement (UE) 2024/1689, modifié par le règlement (UE) 2026/1744) : approche par les risques. Le groupe, qui <strong>utiliserait</strong> ces outils, doit assurer depuis le 2 février 2025 un niveau suffisant de <strong>maîtrise de l'IA</strong> de son personnel, à commencer par ceux qui traiteront les alertes. Le classement des outils n'est pas à établir : le groupe demande à FINELVA, qui le fournit, sa documentation et son classement. L'annexe III range parmi les systèmes à haut risque l'évaluation de la solvabilité des personnes, dont les obligations (gestion des risques, qualité des données, journalisation, <strong>contrôle humain</strong>) s'appliqueront à compter du <strong>2 décembre 2027</strong>, mais elle en exclut les systèmes utilisés pour détecter les fraudes financières : le groupe ne fonde donc pas le contrôle humain sur ces obligations, il l'impose comme condition d'usage, et demande à FINELVA de confirmer que son outil se limite à la détection de la fraude (annexe 3.6 ; F13 § 5).</li>
+<li><strong>RGPD</strong> : les deux outils traitent des données personnelles, celles des <strong>clients</strong> (pièces d'identité, revenus) et celles des <strong>salariés</strong> (connexions). Le groupe les inscrit au <strong>registre</strong>, limite leur usage à la lutte contre la fraude et à la sécurité, fixe une <strong>durée de conservation</strong> et encadre FINELVA et ORBELTIS par un <strong>contrat écrit</strong>. Une <strong>analyse d'impact</strong> est à conduire avant le déploiement, car l'outil de FINELVA évalue des personnes, à grande échelle et de façon innovante, et pourrait conduire à une décision automatisée (annexe 3.6 ; F15 § 3).</li>
+</ul>
+<p><em>Recommandation</em> (item 6)</p>
+<p>Je recommande au président d'adopter les deux outils comme des <strong>aides à la détection</strong>, et non comme des décideurs. Un outil « fiable à 90 % » laisserait passer une fraude sur dix et bloquerait environ 300 clients honnêtes par an.</p>
+<ul>
+<li><strong>Outil de FINELVA</strong> : essai de trois mois sur toutes les demandes, en mode alerte seulement, puis décision au vu des fraudes détectées et des fausses alertes.</li>
+<li><strong>Service d'ORBELTIS</strong> : adoption, avec un circuit d'alerte et une astreinte définis avant la mise en service.</li>
+<li><strong>Mesures immédiates sans IA</strong> : suppression des comptes des salariés partis ; limitation des exports de fiches clients ; contrôle renforcé des dossiers de financement le samedi.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Analyse comportementale désignée par son sigle anglais, ou outil d'ORBELTIS rapproché d'un service de supervision de la sécurité, en principe, sans détail technique.</li>
+<li>Autres limites justifiées : coût de l'abonnement, charge de travail de l'examen des alertes, risque de voir les vendeurs contourner l'outil.</li>
+<li>Recommandation de refuser l'outil de FINELVA, si elle est justifiée par l'opacité, la conservation des pièces et la dépendance, et assortie de mesures organisationnelles de vérification des dossiers.</li>
+<li>Mention de la gouvernance de l'IA (référent, inventaire des usages, charte), sans développement.</li>
+<li>Candidat qui relève qu'un blocage automatique du dossier se rapproche d'une décision sur l'accès au crédit et demande à FINELVA de confirmer le classement de l'outil, sans le classer lui-même.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>IA présentée comme infaillible</em>, ou décision automatique acceptée sans contrôle humain (<code>ET-19</code>).</li>
+<li><em>IA de détection confondue avec l'IA générative</em> (<code>ET-09</code>).</li>
+<li><em>Outil de détection de la fraude présenté comme à haut risque</em> au titre de l'évaluation de la solvabilité, sans voir l'exception de l'annexe III.</li>
+<li><em>Calendrier de l'AI Act daté faux</em> : les obligations des systèmes à haut risque de l'annexe III ne s'appliquent qu'à compter du 2 décembre 2027 ; ou classement détaillé de l'outil, qui n'est pas demandé.</li>
+<li><em>Apports et limites récités sans les chiffres de l'annexe</em> (300 fausses alertes, six fraudes, vingt alertes par semaine) (<code>JUR-T01</code>, <code>JUR-T03</code>).</li>
+<li><em>Dérive vers le droit du crédit, la qualification pénale de la fraude ou les droits des personnes</em> — hors programme.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>IA de détection</td>
+<td>apprentissage automatique, score, analyse comportementale, distinction avec l'IA générative, biais, dépendance, validation humaine</td>
+<td>F13 § 1 à § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>AI Act</td>
+<td>approche par les risques, maîtrise de l'IA, haut risque de l'annexe III, contrôle humain</td>
+<td><code>ai_act</code> ; <code>omnibus_numerique_ia</code> ; F13 § 5</td>
+<td>en vigueur, application échelonnée ; haut risque de l'annexe III au 02/12/2027</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>registre, finalité, minimisation, durée de conservation, contrat avec les prestataires, analyse d'impact</td>
+<td><code>rgpd</code> ; F15 § 2, § 3 et § 5</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="34--la-politique-de-cybersécurité-du-groupe-35-points">3.4 – La politique de cybersécurité du groupe (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.2 – Concevoir, mettre en œuvre et contrôler une politique de sécurité des systèmes d'information : <code>4.2.b</code> « Élaboration d'une politique de cybersécurité fondée sur l'analyse des risques » (CID et traçabilité ; objectifs, périmètre, principes, organisation, mesures ; charte et sensibilisation ; mesures suivies par des indicateurs). Limites : aucune mise en œuvre technique ; aucun test technique de sécurité ; aucun paramétrage d'équipement ; aucune démarche de certification ; aucun atelier détaillé d'EBIOS Risk Manager ; aucun assujettissement à un cadre.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.4 (fraude du 12 septembre 2028, cinq scénarios de l'analyse des risques, constats, position du président), annexe 3.6 (ISO/IEC 27001:2022, ISO/IEC 27005:2022, EBIOS Risk Manager, RGPD) et annexe 1.1 (implantations, applications, ORBELTIS, troisième objectif de « BRESCALIN 2032 »).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Politique de sécurité du SI définie (document approuvé par la direction qui fixe objectifs de confidentialité, d'intégrité, de disponibilité et de traçabilité, périmètre, principes, organisation, règles et contrôle, décliné en charte et en procédures) et fondée sur l'analyse des risques (mesures choisies et hiérarchisées selon la gravité et la vraisemblance des scénarios, risque résiduel accepté par la direction) ; ni charte seule, ni liste d'outils</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Objectifs et périmètre appliqués au cas : disponibilité des ventes et des ateliers, intégrité des paiements et des commandes, confidentialité des données des 210 000 clients et des vendeurs repris, traçabilité ; tous les sites, applications (dont portails, outil de relation client, application de reprise, progiciel en ligne, tableurs), équipements, données, personnes et prestataires (ORBELTIS, éditeurs)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Principes et organisation : approche par les risques, moindre privilège et comptes nominatifs, séparation des tâches pour les opérations sensibles, vérification par un second canal, sauvegardes protégées, sensibilisation, sécurité dans les projets et les achats ; président qui signe et accepte les risques, responsable de la sécurité à désigner, service des SI, ORBELTIS engagée par écrit, directeurs de concession, responsable comptable, salariés (charte)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Une mesure prioritaire justifiée pour chacun des cinq scénarios (contre-appel et double validation des changements de coordonnées bancaires et des règlements ; sauvegardes déconnectées et restauration essayée ; comptes nominatifs et double authentification sur les portails ; exports limités et tracés ; verrouillage et effacement à distance des tablettes) ; trois ou quatre mesures justifiées valent 0,5</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Ordre de priorité justifié par le niveau de risque et par la facilité de mise en œuvre (fraude au virement, déjà survenue, puis rançongiciel, puis portails, fuite, tablettes) ; des échéances sont appréciées sans être exigées</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Suivi et révision : indicateurs suivis par le président, revue annuelle de la politique et de l'analyse des risques, révision après tout incident grave ou changement majeur (modèle d'agent), contrôle par l'audit interne, amélioration continue</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Définition</em> (item 1)</p>
+<p>La <strong>politique de sécurité du système d'information</strong> est le document de référence, <strong>approuvé et signé par la direction</strong>, qui fixe les <strong>objectifs</strong> de sécurité (confidentialité, intégrité, disponibilité et traçabilité de l'information), le <strong>périmètre</strong>, les <strong>principes</strong>, l'<strong>organisation</strong> et les rôles, les <strong>règles</strong> et le <strong>dispositif de contrôle</strong> ; elle se décline en <strong>charte</strong> opposable aux utilisateurs et en <strong>procédures</strong> (F12 § 1). Elle est <strong>fondée sur l'analyse des risques</strong> quand ses mesures sont choisies et hiérarchisées à partir des scénarios appréciés selon leur <strong>gravité</strong> et leur <strong>vraisemblance</strong>, et quand la direction accepte en connaissance de cause les <strong>risques résiduels</strong>. C'est la logique des lignes directrices d'ISO/IEC 27005:2022, de la méthode EBIOS Risk Manager et de l'appréciation des risques exigée par ISO/IEC 27001:2022 (annexe 3.6). Comme le demande le président, ce n'est <strong>pas une liste de logiciels</strong> : la fraude de septembre 2028 n'a exploité aucune faille technique, mais l'absence de règle.</p>
+<p><em>Objectifs et périmètre</em> (item 2)</p>
+<ul>
+<li><p><strong>Objectifs</strong> :</p>
+<ul>
+<li><strong>disponibilité</strong> des logiciels de concession et des portails, sans lesquels ventes et ateliers s'arrêtent ;</li>
+<li><strong>intégrité</strong> des paiements, des coordonnées bancaires, des commandes et des cotes ;</li>
+<li><strong>confidentialité</strong> des données des quelque <strong>210 000 clients</strong>, des vendeurs de véhicules repris et des salariés ;</li>
+<li><strong>traçabilité</strong> des actions sensibles (qui a modifié un RIB, une cote, qui a exporté la base).</li>
+</ul>
+<p>Ces objectifs servent le troisième objectif de « BRESCALIN 2032 » et préparent le modèle d'agent, qui multipliera les échanges de données avec les constructeurs A et B.</p></li>
+<li><p><strong>Périmètre</strong> :</p>
+<ul>
+<li>les sites : siège, douze concessions, deux centres de véhicules d'occasion, atelier de carrosserie ;</li>
+<li>les applications : trois logiciels de concession, quatre portails, outil de relation client, site des véhicules d'occasion, application de reprise, progiciel de comptabilité et de paie en ligne, tableurs, services en ligne achetés par les concessions ;</li>
+<li>les équipements : postes, 150 tablettes, serveurs ;</li>
+<li>les données et les 820 salariés ;</li>
+<li>les prestataires : ORBELTIS, éditeurs, organismes de financement raccordés.</li>
+</ul></li>
+</ul>
+<p><em>Principes et organisation</em> (item 3)</p>
+<p><strong>Principes</strong> :</p>
+<ul>
+<li>approche par les risques ;</li>
+<li><strong>moindre privilège</strong> et <strong>comptes nominatifs</strong>, sans compte partagé ;</li>
+<li><strong>séparation des tâches</strong> pour les opérations sensibles (modifier un RIB, régler un fournisseur) ;</li>
+<li><strong>vérification par un second canal</strong> de toute demande inhabituelle reçue par courriel ;</li>
+<li><strong>sauvegardes protégées</strong> et restauration éprouvée ;</li>
+<li><strong>sensibilisation</strong> de tous les salariés ;</li>
+<li>sécurité intégrée aux <strong>projets</strong> et aux <strong>achats</strong>, y compris ceux des concessions ;</li>
+<li>protection des données dès la conception (F15 § 4).</li>
+</ul>
+<p><strong>Organisation</strong> :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Acteur</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Président</td>
+<td>signe la politique, arbitre les moyens, accepte les risques résiduels ; en rend compte aux associés</td>
+</tr>
+<tr class="even">
+<td>Responsable de la sécurité du SI, <strong>à désigner</strong></td>
+<td>pilote la politique, l'analyse des risques, les incidents et la sensibilisation ; rattaché au (à la) secrétaire général(e), et non à ORBELTIS, pour garder son indépendance vis-à-vis de l'exploitation</td>
+</tr>
+<tr class="odd">
+<td>Responsable des SI et son service</td>
+<td>appliquent la politique dans les projets, les accès et les achats informatiques</td>
+</tr>
+<tr class="even">
+<td>ORBELTIS</td>
+<td>applique les exigences de sécurité du groupe dans l'exploitation (sauvegardes, droits, surveillance), qui doivent être écrites</td>
+</tr>
+<tr class="odd">
+<td>Directeurs de concession</td>
+<td>responsables des accès de leurs équipes aux portails ; un correspondant sécurité par site</td>
+</tr>
+<tr class="even">
+<td>Responsable comptable</td>
+<td>procédures de règlement et de modification des coordonnées bancaires</td>
+</tr>
+<tr class="odd">
+<td>Salariés</td>
+<td>respectent la charte ; signalent toute demande suspecte</td>
+</tr>
+</tbody>
+</table>
+<p><em>Une mesure prioritaire par scénario</em> (item 4)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Scénario (niveau)</th>
+<th>Mesure prioritaire</th>
+<th>Pourquoi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fraude au virement (élevé)</td>
+<td>tout changement de coordonnées bancaires est <strong>vérifié par contre-appel</strong> à un numéro déjà connu, jamais celui du courriel, et validé par une <strong>seconde personne</strong> ; les règlements au-delà d'un montant fixé exigent deux validations ; sensibilisation de la comptabilité</td>
+<td>une seule personne a pu modifier le RIB et régler 380 k€ ; environ 25 tentatives en 2028</td>
+</tr>
+<tr class="even">
+<td>Rançongiciel sur un logiciel de concession (élevé)</td>
+<td><strong>sauvegardes déconnectées</strong> du réseau, conservées hors du site, et <strong>restauration essayée</strong> chaque trimestre ; suppression des droits d'administrateur sur les postes</td>
+<td>le disque branché en permanence serait chiffré avec le serveur ; une restauration jamais essayée n'existe pas</td>
+</tr>
+<tr class="odd">
+<td>Prise de contrôle d'un compte de portail (élevé)</td>
+<td><strong>comptes nominatifs</strong> et <strong>double authentification</strong> sur les portails A et B, à demander à C et D ; <strong>suppression des comptes</strong> au départ de chaque salarié</td>
+<td>identifiants partagés, double authentification disponible mais non activée, comptes des salariés partis toujours actifs</td>
+</tr>
+<tr class="even">
+<td>Fuite de la base des clients (moyen)</td>
+<td><strong>export de la base réservé</strong> à quelques personnes habilitées, exports tracés ; messageries personnelles interdites par la charte</td>
+<td>tout vendeur peut aujourd'hui exporter 210 000 clients</td>
+</tr>
+<tr class="odd">
+<td>Vol de tablettes de reprise (moyen)</td>
+<td><strong>verrouillage obligatoire</strong> et <strong>gestion de la flotte</strong> avec effacement à distance ; aucune copie de pièce d'identité dans la galerie</td>
+<td>un tiers des tablettes sans code ; copies de pièces d'identité dans les galeries</td>
+</tr>
+</tbody>
+</table>
+<p><em>Ordre de priorité</em> (item 5)</p>
+<ol type="1">
+<li><strong>Fraude au virement</strong>, dans le mois : risque élevé, <strong>déjà réalisé</strong> (380 k€) et répété (25 tentatives) ; la mesure est une procédure, rapide et peu coûteuse.</li>
+<li><strong>Rançongiciel</strong>, dans le trimestre : gravité maximale (4), arrêt des ventes et des ateliers ; la mesure demande des travaux d'ORBELTIS.</li>
+<li><strong>Portails des constructeurs</strong>, dans le trimestre : risque élevé ; activer la double authentification déjà proposée est rapide.</li>
+<li><strong>Fuite de la base des clients</strong>, dans le semestre : risque moyen, mais gravité 4, ce qui la place avant les tablettes.</li>
+<li><strong>Tablettes de reprise</strong>, dans le semestre : risque moyen, gravité 2 ; la mesure rejoint les recommandations sur la reprise.</li>
+</ol>
+<p><em>Suivi et révision</em> (item 6)</p>
+<ul>
+<li><strong>Tableau de bord</strong> de la sécurité présenté chaque trimestre au président, avec des indicateurs d'efficacité des mesures :</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Part des changements de coordonnées bancaires vérifiés</td>
+<td>nombre de changements de coordonnées bancaires vérifiés par contre-appel et validés par une seconde personne / nombre total de changements enregistrés × 100</td>
+<td>journal des modifications du progiciel de comptabilité et fiches de contrôle de la comptabilité</td>
+<td>mensuelle</td>
+<td>100 % dès juillet 2029</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td>Part des comptes des portails nominatifs et protégés par double authentification</td>
+<td>nombre de comptes d'accès aux portails des constructeurs nominatifs et protégés par double authentification / nombre total de comptes d'accès aux portails × 100</td>
+<td>inventaire des comptes tenu par le service des SI avec les directeurs de concession</td>
+<td>trimestrielle</td>
+<td>100 % à la fin de 2029 pour les portails A et B</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Revue annuelle</strong> de la politique et de l'analyse des risques, et <strong>révision</strong> après tout incident grave ou changement majeur : passage au modèle d'agent, nouveaux échanges avec les constructeurs, nouvel outil.</li>
+<li><strong>Contrôle</strong> par l'audit interne, sur échantillon des accès et des procédures.</li>
+<li><strong>Amélioration continue</strong>, dans la logique d'ISO/IEC 27001:2022, sans démarche de certification.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Politique présentée selon une autre trame, si les objectifs, le périmètre, les principes, l'organisation, les mesures par scénario, la priorité et la révision y figurent.</li>
+<li>Ordre différent si le candidat le justifie : rançongiciel en premier pour sa gravité, ou portails avant le rançongiciel pour la rapidité de la mesure.</li>
+<li>Autres mesures justifiées : plan de continuité en principe pour le rançongiciel ; procédure d'arrivée et de départ des salariés pour les portails ; clause de sécurité écrite dans le contrat d'ORBELTIS, sans instances de pilotage.</li>
+<li>Responsable de la sécurité rattaché au président, s'il est indépendant de l'exploitation.</li>
+<li>Autres indicateurs complets : taux de réussite des restaurations essayées, part des salariés sensibilisés dans l'année.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Politique de sécurité réduite à une charte ou à une liste d'outils techniques</em> (<code>ET-27</code>, <code>ET-01</code>).</li>
+<li><em>Confusion entre norme, méthode et solution</em> : ISO/IEC 27001 est une norme, EBIOS Risk Manager une méthode (<code>JUR-S06</code>).</li>
+<li><em>Objectifs CID oubliés</em> ou réduits à la confidentialité, alors que la fraude porte atteinte à l'intégrité et le rançongiciel à la disponibilité (<code>JUR-S01</code>).</li>
+<li><em>Responsable de la sécurité présenté comme un technicien</em> ou confié au prestataire d'exploitation (<code>ET-15</code>).</li>
+<li><em>Mesures techniques détaillées</em> (paramétrage, architecture, test technique de sécurité) ou <em>démarche de certification</em> — hors programme (<code>JUR-T12</code>).</li>
+<li><em>Mesures sans lien avec les scénarios</em> ou ordre de priorité non justifié par l'analyse des risques (<code>JUR-T03</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Politique de sécurité du SI</td>
+<td>CID et traçabilité, objectifs, périmètre, principes, organisation, charte ; acteurs et responsable de la sécurité</td>
+<td>F12 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ISO/IEC 27001:2022</td>
+<td>appréciation et traitement des risques, amélioration continue, en principe, sans certification</td>
+<td><code>iso_27001_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 27005:2022</td>
+<td>lignes directrices de gestion des risques (identification, analyse, évaluation, traitement)</td>
+<td><code>iso_27005_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>EBIOS Risk Manager</td>
+<td>méthode d'appréciation des risques numériques, écosystème, citée sans ateliers détaillés</td>
+<td><code>ebios_rm_1_5</code> ; F12 § 2</td>
+<td>en vigueur (version 1.5, 2024)</td>
+</tr>
+<tr class="odd">
+<td>Menaces</td>
+<td>fraude au faux ordre de virement (contre-appel), rançongiciel (sauvegardes hors ligne)</td>
+<td>F12 § 4 et § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>protection des données dès la conception</td>
+<td><code>rgpd</code> ; F15 § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="35--des-showrooms-et-un-site-plus-sobres-35-points">3.5 – Des showrooms et un site plus sobres (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.3 – Intégrer les enjeux de durabilité et de sobriété numérique dans le management des SI : <code>4.3.d</code> « Bonnes pratiques Green IT : éco-conception, mutualisation, cycle de vie des équipements ». Limites : aucun calcul d'émissions, aucun chiffre d'étude nationale, aucune analyse de coûts, aucun assujettissement à un cadre.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.5 (constats de Mme LORVALIN, témoignages), annexe 3.6 (RGESN) et annexe 1.1 (site des véhicules d'occasion, application de reprise sur tablette, ORBELTIS, quatrième objectif de « BRESCALIN 2032 »).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Green IT défini (réduire l'empreinte environnementale du système d'information lui-même sur tout son cycle de vie : concevoir, acheter, utiliser, faire durer, réemployer), distingué de la seule économie d'énergie ; fabrication des équipements souvent prépondérante ; trois axes présentés</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Écoconception : deux pratiques appliquées (site des véhicules d'occasion allégé selon le RGESN : photos adaptées à l'écran et chargées à la demande, vidéo au clic, purge des photos des véhicules vendus ; affichage et bornes dimensionnés au juste besoin : programmation hors des 60 heures d'ouverture, vidéos plus légères, utilité des bornes réexaminée)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Mutualisation : deux pratiques appliquées (douze serveurs utilisés à environ 10 % regroupés sur une infrastructure virtualisée commune exploitée par ORBELTIS ; 140 imprimantes individuelles remplacées par les 16 copieurs partagés avec impression libérée ; ou vidéos téléchargées une seule fois par concession)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Cycle de vie : deux pratiques appliquées (tablettes renouvelées selon leur état et gardées quatre à cinq ans, 75 achats par an ramenés à environ 30 sur cinq ans, réparation des écrans, réemploi ou reconditionnement au lieu de la destruction ; achats centralisés avec critères environnementaux de durabilité, de réparabilité et de reprise)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Trois indicateurs complets (formule, source, fréquence, cible, axe) reliés aux pratiques et différents d'un indicateur de durée d'usage ; 0,5 par indicateur complet</td>
+<td>1,5</td>
+</tr>
+</tbody>
+</table>
+<p>Une pratique générique, sans lien avec un constat de l'annexe 3.5, vaut au plus la moitié de l'item de son axe ; un indicateur auquel manque l'un des cinq éléments ne compte pas.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Le Green IT</em> (item 1)</p>
+<p>Le <strong>Green IT</strong> regroupe les pratiques qui réduisent l'empreinte environnementale du <strong>système d'information lui-même</strong> sur tout son <strong>cycle de vie</strong> : concevoir des services sobres, acheter des équipements durables, les utiliser au juste besoin, les faire durer, puis les réemployer ou les recycler. Il ne se réduit pas à une <strong>économie d'énergie</strong> : pour les terminaux, c'est souvent la <strong>fabrication</strong> qui pèse le plus, d'où l'importance de leur durée de vie (F14 § 3). Il s'organise ici selon trois axes : l'<strong>écoconception</strong> des services (le RGESN de l'annexe 3.6), la <strong>mutualisation</strong> des ressources et la maîtrise du <strong>cycle de vie</strong> des équipements. Il sert directement le quatrième objectif de « BRESCALIN 2032 ».</p>
+<p><em>Deux bonnes pratiques par axe</em> (items 2 à 4)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Bonne pratique appliquée à l'annexe 3.5</th>
+<th>Effet attendu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Écoconception</strong> (item 2)</td>
+<td><strong>alléger le site des véhicules d'occasion</strong>, en appliquant le RGESN : photos adaptées à la taille de l'écran, une dizaine affichées d'abord et les autres chargées à la demande, alors que la plupart des visiteurs regardent moins de dix photos ; vidéo lancée seulement au clic ; <strong>purge</strong> des photos des véhicules vendus après une durée fixée, au lieu de 360 000 photos de plus chaque année</td>
+<td>une page d'annonce de quelques mégaoctets au lieu d'environ 30 Mo ; un site plus rapide sur téléphone (70 % des visites ; témoignage du client) ; moins de données stockées et transférées</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>dimensionner l'affichage et les bornes au juste besoin</strong> : écrans programmés pour s'allumer seulement pendant les 60 heures d'ouverture, au lieu des 168 heures d'une semaine (près des deux tiers des heures d'allumage supprimées) ; vidéos moins lourdes que la très haute définition ; utilité des douze bornes réexaminée (cinq usages par jour, configuration déjà faite sur les sites des constructeurs) : mise en veille ou retrait au remplacement</td>
+<td>moins d'électricité et d'équipements sollicités ; moins de bornes à renouveler</td>
+</tr>
+<tr class="odd">
+<td><strong>Mutualisation</strong> (item 3)</td>
+<td><strong>regrouper les douze serveurs des concessions</strong>, utilisés à environ 10 % de leur capacité, sur une infrastructure virtualisée commune exploitée par ORBELTIS, et fermer les locaux climatisés des concessions</td>
+<td>beaucoup moins de serveurs à fabriquer, à alimenter et à refroidir ; à condition que les liaisons des concessions soient fiables</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>remplacer les 140 imprimantes individuelles</strong> par les 16 copieurs partagés, un par site, avec impression recto verso par défaut et impression libérée par badge ; ou <strong>télécharger une seule fois par concession</strong> les vidéos des constructeurs, au lieu d'un téléchargement par écran</td>
+<td>moins d'appareils à fabriquer et à entretenir, moins de papier ; moins de données transférées chaque nuit</td>
+</tr>
+<tr class="odd">
+<td><strong>Cycle de vie des équipements</strong> (item 4)</td>
+<td><strong>faire durer les tablettes</strong> : renouvellement selon leur état et non systématiquement tous les deux ans ; durée portée à quatre ou cinq ans (150 tablettes : 75 achats par an sur deux ans, environ 30 sur cinq ans, soit 60 % de moins) ; <strong>réparation</strong> des écrans cassés et coques de protection ; <strong>réemploi ou reconditionnement</strong> des tablettes remplacées après effacement des données, au lieu de leur destruction</td>
+<td>moins d'équipements fabriqués, premier levier pour les terminaux ; témoignage du réceptionnaire</td>
+</tr>
+<tr class="even">
+<td></td>
+<td><strong>acheter responsable et centralisé</strong> : achats d'écrans, de bornes et de tablettes regroupés par le service des SI au lieu de concession par concession, avec des <strong>critères environnementaux</strong> : durabilité, garantie longue, réparabilité, disponibilité des pièces, consommation en veille, matériel reconditionné quand il convient, reprise en fin de vie</td>
+<td>des équipements qui durent plus longtemps et une fin de vie maîtrisée</td>
+</tr>
+</tbody>
+</table>
+<p><em>Trois indicateurs</em> (item 5)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Poids moyen d'une page d'annonce du site des véhicules d'occasion (écoconception)</td>
+<td>somme des données transférées à l'ouverture des pages d'annonce / nombre de pages d'annonce ouvertes</td>
+<td>mesures du service des SI sur le site des véhicules d'occasion</td>
+<td>mensuelle</td>
+<td>3 Mo au plus à la fin de 2030, contre environ 30 Mo en 2029</td>
+<td>environnement</td>
+</tr>
+<tr class="even">
+<td>Taux moyen d'utilisation de la capacité des serveurs (mutualisation)</td>
+<td>capacité moyenne utilisée par les serveurs du groupe / capacité installée × 100</td>
+<td>relevés de supervision fournis par ORBELTIS</td>
+<td>mensuelle</td>
+<td>au moins 50 % à la fin de 2030, contre environ 10 % dans les concessions en 2029</td>
+<td>environnement</td>
+</tr>
+<tr class="odd">
+<td>Part des achats informatiques comportant des critères environnementaux (cycle de vie)</td>
+<td>nombre d'achats d'écrans, de bornes, de tablettes et d'imprimantes dont le cahier des charges comporte des critères de durabilité, de réparabilité et de reprise / nombre total de ces achats × 100</td>
+<td>registre des achats tenu par le service des SI</td>
+<td>semestrielle</td>
+<td>100 % dès 2030, contre 0 % en 2028</td>
+<td>environnement</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Pratiques classées dans un autre axe, si le classement est justifié : programmation des écrans présentée comme une pratique de sobriété des usages, rattachée à l'écoconception du service d'affichage ; achats responsables rattachés au cycle de vie ou présentés à part.</li>
+<li>Durées cibles différentes pour les tablettes (trois ou quatre ans), si elles sont justifiées ; ordres de grandeur exprimés qualitativement.</li>
+<li>Hébergement en nuage proposé pour la mutualisation, si la limite est vue : l'empreinte est déplacée chez le fournisseur sans disparaître (F14 § 5).</li>
+<li>Autres indicateurs complets : part des écrans éteints hors des heures d'ouverture ; part des tablettes remplacées réemployées ou reconditionnées ; nombre de serveurs physiques en service.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Green IT confondu avec la seule économie d'énergie</em> (extinction des écrans pour toute réponse) (<code>ET-12</code>).</li>
+<li><em>Empreinte réduite à l'électricité</em>, fabrication des équipements oubliée (<code>ET-38</code>).</li>
+<li><em>Pratiques génériques</em> sans lien avec l'annexe, ou un axe sans pratique (<code>JUR-T01</code>).</li>
+<li><em>Indicateur incomplet</em> (sans formule, source, fréquence, cible ou axe) ou générique (<code>ET-18</code>).</li>
+<li><em>Calcul d'émissions, chiffre d'étude nationale ou analyse de coûts introduits</em> — non attendus.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Green IT</td>
+<td>définition, actions par domaine (matériel, hébergement, logiciels, usages, achats), fabrication souvent prépondérante pour les terminaux</td>
+<td>F14 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGESN</td>
+<td>écoconception, juste besoin, contenus allégés</td>
+<td><code>rgesn_2024</code> ; F14 § 2</td>
+<td>en vigueur (version 2, 17/05/2024)</td>
+</tr>
+<tr class="odd">
+<td>Durée de vie, mutualisation, achats responsables</td>
+<td>achats évités par l'allongement de la durée de vie ; virtualisation ; critères d'achat</td>
+<td>F14 § 4 et § 5</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

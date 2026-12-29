@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Organiser, analyser et protéger les données et maîtriser les coûts du SI, Groupe BRESCALIN</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Organiser, analyser et protéger les données et maîtriser les coûts du SI : Groupe BRESCALIN : standards d'échange avec les constructeurs, les financeurs et les plateformes d'annonces, chaîne de traitement d'un taux de fidélisation à l'atelier…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex128/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, analyser et protéger les données et maîtriser les coûts du SI</h1><p class="cas">Groupe BRESCALIN : standards d'échange avec les constructeurs, les financeurs et les plateformes d'annonces, chaîne de traitement d'un taux de fidélisation à l'atelier, données des clients comme patrimoine immatériel, analyse fine des coûts du SI et leviers d'optimisation</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 7, interopérabilité ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.4, cycle de vie ; § 8.5, Data Act ; § 8.6, valeur des données et donnée comme actif ; § 10, pièges), F08 décisionnel et visualisation (§ 1, chaîne de traitement ; § 2, méthodes d'analyse ; § 3, tableau de bord et indicateurs ; § 7, pièges, dont corrélation et causalité), F09 performance du SI (§ 2, contrôle de gestion appliqué aux SI ; § 4, indicateurs à cinq champs ; § 7, pièges), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les échanges avec les constructeurs, les organismes de financement et les plateformes d'annonces</td>
+<td><code>2.1.d</code> Normes et standards d'interopérabilité (XML, API, formats ouverts)</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>2.2 Le taux de fidélisation à l'atelier</td>
+<td><code>2.2.b</code> Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>2.3 Le patrimoine de données du groupe</td>
+<td><code>2.3.f</code> Notions de valeur, de patrimoine immatériel et de risque lié aux actifs numériques</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.4 Les coûts du système d'information</td>
+<td><code>3.1.a</code> Mettre en œuvre des dispositifs de pilotage de la performance SI, en intégrant une analyse fine des coûts, des indicateurs et des leviers d'optimisation via des tableaux de bord</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Organiser, analyser et protéger les données et maîtriser les coûts du SI</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (format d'échange structuré, interface de programmation, format ouvert, niveaux d'interopérabilité, chaîne de traitement des données, corrélation et causalité, patrimoine immatériel, valeur d'usage et valeur d'échange, structure des dépenses du SI, ratio des dépenses du SI au chiffre d'affaires, indicateur à cinq champs) environ 3 points (l'item 2.1-1, la moitié des items 2.1-3, 2.2-1, 2.2-5 et 2.3-1, et le quart des items 2.3-2, 2.4-1 et 2.4-3) ; analyse des annexes et recommandations environ 9 points, soit 75 %. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<hr />
+<h3 id="21--les-échanges-avec-les-constructeurs-les-organismes-de-financement-et-les-plateformes-dannonces-35-points">2.1 – Les échanges avec les constructeurs, les organismes de financement et les plateformes d'annonces (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.d</code> « Normes et standards d'interopérabilité (XML, API, formats ouverts) », rôle des formats structurés, des interfaces de programmation et des formats ouverts, choix d'un standard adapté à un échange, conditions organisationnelles de l'interopérabilité. Limites : aucun modèle de données, aucune requête, aucun schéma XML ou JSON à écrire, aucun détail technique des échanges, aucun produit du marché ; ni cartographie du SI ni architecture cible, ni analyse des contrats de financement, ni risque de fraude aux financements.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (quatre échanges : 14 000 commandes saisies dans les portails puis ressaisies, 700 écarts, interface proposée par les constructeurs A et B et inutilisée ; 10 000 demandes de financement, interface documentée de FINELVA reliée au seul logiciel n° 1, dossiers numérisés envoyés par courriel à BELCAURE Finance, 1 200 dossiers incomplets, deux heures contre trois jours ; annonces par fichier XML nocturne, deux structures de fichier, véhicules vendus encore en ligne deux jours, 300 appels par mois, 150 prix erronés, passage d'AUTONELLE à une interface au 1er octobre 2029 ; 40 000 alertes des véhicules connectés dans deux formats propres ; nouvelle version de l'interface de FINELVA, 400 demandes ressaisies, raccordement non documenté, identifiant partagé) ; annexe 2.5 (interopérabilité, DAMA-DMBOK, RGPD, Data Act) ; annexe 1.1 (applications du groupe, plan « BRESCALIN 2032 »).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Format d'échange structuré (XML), interface de programmation (API) et format ouvert présentés, chacun avec son intérêt et une illustration tirée de l'annexe 2.1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Trois des quatre échanges analysés : difficultés appuyées sur l'annexe 2.1 et standard d'échange adapté, justifié (0,5 par échange)</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Deux conditions d'interopérabilité durable, appliquées au cas (documentation et responsable de chaque échange, gestion des versions, sécurité des accès, règles communes de codification) (0,5 chacune)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les trois notions</strong> (1 pt) (F07 § 7 ; annexe 2.5). L'<strong>interopérabilité</strong> est la capacité de systèmes différents à échanger des données et à les utiliser sans intervention manuelle ; les standards d'échange en sont le socle technique :</p>
+<ul>
+<li>un <strong>format d'échange structuré</strong>, tel que <strong>XML</strong>, décrit chaque donnée par une balise et la range dans une structure hiérarchique définie à l'avance (par un schéma), si bien qu'une application peut lire le fichier sans ressaisie et contrôler qu'il est complet ; transmis sous forme de fichier, il sert aux <strong>échanges par lots</strong>, à intervalles réguliers (le fichier des annonces déposé chaque nuit) ; c'est le mode d'échange par fichier, et non le format, qui empêche l'information de circuler à l'instant, puisqu'une interface de programmation peut aussi transmettre des données en XML ; JSON, plus léger, joue le même rôle, notamment avec les interfaces de programmation ;</li>
+<li>une <strong>interface de programmation (API)</strong> est un point d'accès qu'une application ouvre à d'autres pour leur permettre de lire ou d'envoyer des données, ou de déclencher un traitement, selon un <strong>contrat publié</strong> (données attendues, réponses, versions, droits d'accès) ; l'échange se fait <strong>à l'événement</strong>, sans fichier ni intervention humaine : la demande de financement transmise à FINELVA reçoit une réponse en deux heures environ ;</li>
+<li>un <strong>format ouvert</strong> est un format dont la <strong>spécification est publique</strong> et utilisable par tous, sans dépendance à un éditeur ni à un partenaire ; il garantit que les données restent lisibles par n'importe quel partenaire et dans la durée, à l'inverse du format propre au constructeur A ; une structure de fichier propre à une seule plateforme (AUTONELLE), même en XML, oblige en outre à produire un fichier par partenaire.</li>
+</ul>
+<p>Ces standards règlent la forme de l'échange (interopérabilité technique et syntaxique) ; ils ne suffisent pas sans un sens partagé des données (codes des modèles, des options, du statut « vendu ») et sans règles d'organisation (responsables, versions, accès).</p>
+<p><strong>Trois des quatre échanges</strong> (1,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Échange</th>
+<th>Difficultés (annexe 2.1)</th>
+<th>Standard adapté et justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Commandes de véhicules neufs</strong></td>
+<td>chaque commande est saisie deux fois (14 000 en 2028), les confirmations et les dates de livraison sont recopiées ; 700 écarts (5 %) entre le portail et le logiciel, découverts à la livraison ou à la facturation ; les portails changent de version plusieurs fois par an</td>
+<td>utiliser l'<strong>interface de programmation</strong> que proposent déjà les constructeurs A et B : la commande saisie une seule fois est transmise au constructeur, et la confirmation et la date de livraison reviennent automatiquement dans le logiciel de la concession ; les écarts disparaissent avec la ressaisie. Pour C et D, demander au moins un <strong>fichier structuré</strong> des confirmations, en attendant une interface. Le groupe dépend du contrat de l'interface fixé par chaque constructeur : il doit en suivre les versions</td>
+</tr>
+<tr class="even">
+<td><strong>Demandes de financement</strong></td>
+<td>deux façons opposées d'échanger : FINELVA expose une interface documentée, mais seules les concessions de la marque A y sont reliées, les autres ressaisissent sur l'extranet ; BELCAURE Finance reçoit des documents numérisés par courriel, non structurés, qu'il faut relire et ressaisir : 30 % de dossiers incomplets, trois jours de délai contre deux heures ; des copies de pièces d'identité circulent par simple courriel</td>
+<td><strong>étendre l'interface de FINELVA</strong> aux logiciels n° 2 et n° 3 (ou la raccorder une seule fois au groupe), puisqu'elle est documentée et donne une réponse en deux heures ; demander à BELCAURE Finance une <strong>interface de programmation</strong> ou, à défaut, une transmission <strong>structurée</strong> (formulaire de données structurées, pièces déposées dans un espace d'échange protégé), avec un <strong>contrôle de complétude</strong> avant envoi, qui réduit les 30 % de dossiers incomplets ; les données personnelles des clients ne transitent plus par simple courriel (RGPD, en principe : sécurité adaptée ; annexe 2.5)</td>
+</tr>
+<tr class="odd">
+<td><strong>Annonces des véhicules d'occasion</strong></td>
+<td>le fichier XML n'est produit qu'une fois par nuit, à partir de deux sources qui ne concordent pas (tableur du stock commun et logiciels) : véhicules vendus encore en ligne jusqu'à deux jours (300 appels par mois), 150 prix erronés ; deux structures de fichier à tenir ; AUTONELLE n'acceptera plus de fichier au 1er octobre 2029</td>
+<td>d'abord <strong>une seule source</strong> du stock et des prix (le site des véhicules d'occasion, alimenté sans tableur parallèle) ; puis une transmission <strong>à l'événement par interface de programmation</strong> : obligatoire pour AUTONELLE à l'échéance, à proposer à ROULAVIA et OCCAMIRA, afin qu'une vente retire l'annonce dans l'heure ; le fichier XML, déjà standard et commun à deux plateformes, reste acceptable tant qu'une plateforme n'a pas d'interface, à condition d'être produit plus souvent qu'une fois par nuit</td>
+</tr>
+<tr class="even">
+<td><strong>Alertes des véhicules connectés</strong></td>
+<td>deux formats propres à chaque constructeur, l'un par fichier, l'autre en consultation sur portail et export en tableur ; 40 000 alertes lues à la main, quand les réceptionnaires en ont le temps ; aucune n'arrive dans les logiciels de concession</td>
+<td>demander aux constructeurs A et B une <strong>interface de programmation</strong> ou au moins un <strong>format structuré ouvert et documenté</strong>, commun aux deux, pour que les alertes alimentent automatiquement la prise de rendez-vous de l'atelier ; le Data Act (annexe 2.5, en principe) permet à l'utilisateur d'un produit connecté de demander la transmission des données générées par son usage à un tiers de son choix, ce qui peut appuyer, avec l'accord de l'utilisateur du véhicule (son propriétaire ou son locataire), la demande du groupe ; seules les données utiles au rendez-vous sont reçues (RGPD, en principe)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Deux conditions d'interopérabilité durable</strong> (1 pt) parmi (F07 § 7 ; annexe 2.5 ; DAMA-DMBOK, domaine de l'intégration et de l'interopérabilité) :</p>
+<ol type="1">
+<li><strong>Documenter chaque échange et lui donner un responsable</strong> : tenir la liste des échanges (partenaire, données, format, fréquence, responsable métier, responsable technique, contact chez le partenaire) et la documentation de chaque raccordement ; le raccordement à FINELVA ne doit plus être connu du seul technicien d'ORBELTIS.</li>
+<li><strong>Gérer les versions</strong> : suivre les annonces de nouvelles versions des partenaires (FINELVA a prévenu six mois à l'avance, AUTONELLE change au 1er octobre 2029, les portails changent plusieurs fois par an), planifier l'adaptation, tester avant l'arrêt de l'ancienne version et prévoir une période de coexistence ; les 400 demandes ressaisies de 2028 venaient d'un préavis non exploité.</li>
+<li><strong>Sécuriser les accès</strong> : un identifiant par application ou par utilisateur, et non un identifiant et un mot de passe partagés par toutes les concessions de la marque A ; des droits limités aux données nécessaires, retirés au départ d'une personne ; des transmissions protégées pour les données personnelles (pièces d'identité, justificatifs), conformément au principe de sécurité du RGPD.</li>
+<li><strong>Convenir de règles communes</strong> avec chaque partenaire : codification partagée (modèles, options, statut « réservé » ou « vendu »), définition des données échangées, interlocuteurs désignés, traitement des anomalies ; c'est la dimension organisationnelle et sémantique de l'interopérabilité.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>JSON présenté à la place ou à côté de XML comme format d'échange structuré, s'il est expliqué.</li>
+<li>Échange de données informatisé cité pour les commandes aux constructeurs, s'il est présenté comme un échange structuré entre entreprises selon une norme commune.</li>
+<li>Analyse des quatre échanges : les trois meilleures sont retenues.</li>
+<li>Point d'échange commun du groupe (une seule interface vers chaque partenaire, quel que soit le logiciel de concession) proposé, s'il n'est pas développé en architecture cible.</li>
+<li>Engagement de niveau de service du partenaire sur son interface (disponibilité, préavis des versions) proposé comme condition, sans analyse juridique.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Interopérabilité réduite à sa dimension technique</em> (<code>ET-36</code>) — choisir un format sans responsable, sans gestion des versions ni règles communes.</li>
+<li><em>Détail technique des échanges, schéma XML ou JSON écrit</em> (<code>JUR-T07</code>) — non demandé.</li>
+<li><em>Format ouvert confondu avec un fichier lisible par tous</em> — un dossier numérisé en image se lit à l'écran, mais il n'est ni structuré ni exploitable par une application.</li>
+<li><em>Interface de programmation présentée comme un logiciel à acheter</em> — c'est un point d'accès défini par un contrat publié.</li>
+<li><em>Proposer de quitter les portails ou de changer de partenaires</em> — les portails sont imposés par les constructeurs et la question porte sur les standards d'échange.</li>
+<li><em>Hors sujet vers la cartographie du SI, l'architecture cible ou la détection de la fraude aux financements</em> — non demandés.</li>
+<li><em>Définitions sans illustration tirée de l'annexe</em> (<code>JUR-T01</code>) — morceau de cours.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Interopérabilité, formats structurés, interfaces de programmation, formats ouverts</td>
+<td>définitions, niveaux technique, syntaxique, sémantique et organisationnel</td>
+<td>F07 § 7 ; annexe 2.5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révisée en 2024</td>
+<td>domaine de l'intégration et de l'interopérabilité</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2023/2854 (Data Act), applicable depuis le 12/09/2025</td>
+<td>accès de l'utilisateur aux données de son produit connecté et transmission à un tiers, en principe</td>
+<td><code>data_act</code> ; F07 § 8.5 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>minimisation et sécurité des données personnelles échangées, en principe</td>
+<td><code>rgpd</code> ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--le-taux-de-fidélisation-à-latelier-4-points">2.2 – Le taux de fidélisation à l'atelier (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.b</code> « Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution », chaîne appliquée à un indicateur de l'après-vente, nettoyage décrit et non exécuté (doublons, formats, catégories mêlées, données mal rattachées), règles de calcul écrites, restitution par concession ; lecture critique d'une corrélation. Limites : aucun calcul statistique, aucune requête, aucune manipulation d'un outil, aucun produit du marché ; ni tableau de bord ESG, ni outil décisionnel à choisir.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (demande de M. MONTARGUEL : clients ayant acheté en 2025, revenus à l'atelier en 2027 ou en 2028, par concession, comité des associés de juin 2029 puis chaque trimestre ; données dans trois logiciels, chaque concession ne voit que ses clients ; essai de deux concessions : 1 800 et 1 500 véhicules vendus, 30 % et 5 % de flottes, 40 % et 10 % de contrats d'entretien, unité comptée, rapprochement et garanties traités différemment, 62 % et 31 % ; fiches en double, 10 % et 15 % ; plaques sous deux formats ; numéro de série sur toutes les ventes et 70 % des ordres de réparation ; flottes mêlées aux particuliers ; position de M. DUBREUVAL) ; annexe 1.1 (douze concessions, trois logiciels, plan « BRESCALIN 2032 » : développer l'après-vente).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Chaîne de traitement présentée comme une démarche (cinq étapes, règles écrites, responsables) ; collecte appliquée au cas : ventes de 2025 et ordres de réparation de 2027 et 2028 des trois logiciels, interventions sous garantie comprises, douze concessions</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Nettoyage : trois anomalies de l'annexe 2.2, chacune avec son effet sur le taux et son traitement (0,5 par anomalie)</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Structuration : identifiant unique du client et du véhicule (numéro de série), règles de calcul écrites et communes (population, unité comptée, retour, garanties, flottes à part), base commune aux trois logiciels</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Analyse et restitution : taux par concession, comparé à la moyenne du groupe, ventilé (particuliers et flottes, neufs et occasion, marques), commenté au comité des associés chaque trimestre ; indicateur défini par écrit et joint à la restitution (formule, population, source, fréquence)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Affirmation de M. DUBREUVAL : corrélation et causalité distinguées ; au moins deux facteurs qui expliquent l'écart sans les contrats (méthodes de calcul différentes, flottes, marques, choix des clients qui souscrivent) ; vérification proposée (comparer, après nettoyage et dans une même concession, les clients avec et sans contrat, de profil comparable, sur plusieurs années)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La chaîne de traitement et la collecte</strong> (0,5 pt) (F08 § 1). La <strong>chaîne de traitement des données</strong> est la démarche qui transforme des données dispersées en une information fiable pour décider : <strong>collecte</strong> des données sources, <strong>nettoyage</strong>, <strong>structuration</strong> (rapprochement et chargement dans une base organisée pour l'analyse), <strong>analyse</strong>, <strong>restitution</strong>. Ce n'est pas un outil : chaque étape a des règles écrites et un responsable. Ici, M. MONTARGUEL est le propriétaire de l'indicateur (il en fixe la définition), Mme PERMONTEL conduit le calcul, le service des SI organise les extractions.</p>
+<ul>
+<li><strong>Collecte</strong> : extraire, à la même date et selon les mêmes règles dans les <strong>trois logiciels</strong>, les factures de vente de 2025 (véhicules neufs et d'occasion, avec le numéro de série) et <strong>tous</strong> les ordres de réparation de 2027 et 2028 des <strong>douze concessions</strong>, interventions sous garantie comprises, et non ceux de la seule concession vendeuse ; seules les données nécessaires sont reprises (identifiant du client, type de client, véhicule, dates, nature de l'intervention, existence d'un contrat d'entretien), en application du principe de minimisation du RGPD.</li>
+</ul>
+<p><strong>Le nettoyage : trois anomalies</strong> (1,5 pt) parmi :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anomalie (annexe 2.2)</th>
+<th>Effet sur le taux</th>
+<th>Traitement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Fiches clients en double</strong> (10 % dans la concession 1, 15 % dans la concession 8), créées à la vente puis à l'atelier avec une orthographe ou une adresse différente</td>
+<td>un client revenu à l'atelier sous une autre fiche n'est pas reconnu : le taux est <strong>sous-estimé</strong></td>
+<td>rapprocher les fiches (nom normalisé, adresse, téléphone, véhicule), <strong>fusionner</strong> les doublons sous un identifiant unique au lieu de les supprimer ; corriger à la source : rechercher le client avant de créer une fiche</td>
+</tr>
+<tr class="even">
+<td><strong>Plaques sous deux formats</strong> (« AB-123-CD » ou « AB123CD »)</td>
+<td>le rapprochement par la plaque (concession 8) échoue pour une partie des véhicules : taux <strong>sous-estimé</strong></td>
+<td>normaliser le format avant tout rapprochement (majuscules, sans tirets) et rapprocher de préférence par le <strong>numéro de série</strong>, présent sur toutes les factures de vente ; rendre sa saisie obligatoire à la réception de l'atelier (70 % des ordres seulement)</td>
+</tr>
+<tr class="odd">
+<td><strong>Flottes mêlées aux particuliers</strong> (30 % des ventes de la concession 1, 5 % de la concession 8 ; une entreprise de 40 véhicules compte pour 1 ou pour 40)</td>
+<td>la concession 1 compte chaque véhicule, mais rapproche les ventes et les interventions par le numéro de client : il suffit qu'un véhicule d'une flotte revienne pour que tous les véhicules de l'entreprise, qui partagent ce numéro, soient comptés comme revenus, d'où un taux <strong>gonflé</strong> ; la concession 8 compte la même flotte comme un seul client : les deux taux ne portent pas sur la même population</td>
+<td>marquer le type de client (particulier, entreprise) et présenter les flottes à part ; fixer une seule unité de compte pour tout le groupe</td>
+</tr>
+<tr class="even">
+<td><strong>Interventions sous garantie facturées au constructeur</strong> (comptées dans la concession 1, pas dans la concession 8)</td>
+<td>un client venu pour une intervention sous garantie n'apparaît pas comme revenu : taux <strong>sous-estimé</strong> là où elles sont exclues</td>
+<td>rattacher l'ordre de réparation au <strong>véhicule</strong> (numéro de série) et au client qui l'utilise, et non au payeur ; compter la visite comme un retour</td>
+</tr>
+<tr class="odd">
+<td><strong>Client entretenu dans une autre concession du groupe</strong>, inconnu de celle-ci</td>
+<td>un client fidèle au groupe paraît perdu</td>
+<td>rapprocher au niveau du groupe, sur les douze ateliers</td>
+</tr>
+</tbody>
+</table>
+<p><strong>La structuration</strong> (0,5 pt) :</p>
+<ul>
+<li>un <strong>identifiant unique du client</strong> pour le groupe, avec une table de correspondance des numéros de client des trois logiciels, et le <strong>numéro de série</strong> comme identifiant du véhicule ;</li>
+<li>des <strong>règles de calcul écrites et communes</strong> (fiche de définition de l'indicateur) : population (acheteurs d'un véhicule neuf ou d'occasion en 2025 dans l'une des douze concessions, particuliers et entreprises distingués) ; unité comptée (le client pour les particuliers, le véhicule pour les flottes, par exemple, mais la même partout) ; retour (au moins un ordre de réparation, payant ou sous garantie, dans n'importe quel atelier du groupe en 2027 ou en 2028) ;</li>
+<li>une <strong>base commune</strong> de l'après-vente, alimentée chaque mois par les extractions des trois logiciels et historisée, où le taux est calculé une seule fois pour toutes les concessions.</li>
+</ul>
+<p><strong>L'analyse et la restitution</strong> (0,5 pt) (F08 § 2 et 3) :</p>
+<ul>
+<li><strong>analyse descriptive</strong> : taux par concession, comparé à la moyenne du groupe, puis ventilé par marque, par type de client (particuliers, flottes), par véhicule neuf ou d'occasion, et selon l'existence d'un contrat d'entretien ; repérer où vont les clients (autre concession du groupe, perte) ;</li>
+<li><strong>restitution</strong> : un tableau d'une page pour le comité des associés, présenté en juin 2029 puis chaque trimestre : taux par concession, évolution, commentaire et action décidée ; la définition de l'indicateur est jointe pour que chaque associé lise le même chiffre (fiche de l'indicateur donnée à titre de modèle : la cible et l'axe ne sont pas exigés) :</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Taux de fidélisation à l'atelier</td>
+<td>clients ayant acheté un véhicule neuf ou d'occasion en année N dans une concession du groupe et revenus au moins une fois dans un atelier du groupe en N+2 ou N+3, interventions sous garantie comprises / clients ayant acheté un véhicule en N ; particuliers et flottes présentés séparément</td>
+<td>base commune alimentée par les trois logiciels (factures de vente, ordres de réparation, interventions sous garantie), identifiant unique du client, numéro de série</td>
+<td>trimestrielle, en cumul sur la période d'observation de la cohorte</td>
+<td>+ 5 points d'ici 2031 par rapport à la première mesure fiable de juin 2029, pour chaque concession</td>
+<td>client</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'affirmation de M. DUBREUVAL</strong> (1 pt) (F08 § 7 ; <code>erreurs_types.md</code>). Une <strong>corrélation</strong> constate que deux grandeurs varient ensemble ; une <strong>causalité</strong> suppose de montrer que l'une produit l'autre, toutes choses égales par ailleurs. Ici, même la corrélation n'est pas établie :</p>
+<ul>
+<li><strong>les deux taux ne sont pas comparables</strong> : la concession 1 a compté les véhicules, y compris ceux des flottes, rapproché par le numéro de client et compté les garanties ; la concession 8 a compté les fiches, rapproché par la plaque et exclu les garanties. Une partie de l'écart, peut-être la totalité, vient de la mesure ;</li>
+<li><strong>d'autres facteurs expliquent l'écart</strong> : 30 % de flottes contre 5 % (dans la concession 1, les véhicules d'une flotte sont comptés un par un mais rapprochés par le numéro de client de l'entreprise : un seul retour suffit à les compter tous), deux marques et deux clientèles différentes ;</li>
+<li><strong>le sens de la relation est incertain</strong> : les acheteurs qui souscrivent un contrat d'entretien sont souvent ceux qui comptaient déjà revenir ; le contrat peut être une conséquence de la fidélité autant que sa cause ;</li>
+<li><strong>deux concessions</strong> ne permettent pas de généraliser au groupe.</li>
+</ul>
+<p><strong>Comment la vérifier</strong> : après nettoyage et avec les règles communes, comparer <strong>dans chaque concession</strong> le taux des acheteurs <strong>avec</strong> contrat et celui des acheteurs <strong>sans</strong> contrat, à profil comparable (particuliers seulement, même marque, véhicule neuf ou d'occasion, même ancienneté du véhicule) ; observer plusieurs cohortes ; au besoin, proposer le contrat à une partie des acheteurs d'une période et comparer leur retour à celui des autres. La décision de faire vendre davantage de contrats dans toutes les concessions attend ce résultat.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Étapes nommées autrement (extraction, transformation et chargement ; stockage dans un entrepôt ou un magasin de données de l'après-vente), si les cinq fonctions de la chaîne y figurent.</li>
+<li>Unité comptée différente (le véhicule partout, ou le client partout), si elle est la même dans tout le groupe et si les flottes sont présentées à part.</li>
+<li>Exclusion des flottes de l'indicateur, suivies par un indicateur distinct, si elle est justifiée.</li>
+<li>Cible exprimée autrement (seuil d'alerte par concession, niveau fixé après la première mesure), si elle est datée et justifiée.</li>
+<li>Vérification par la comparaison de concessions de même marque et de même taille, à méthodes identiques, si les flottes sont mises à part.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Chaîne de traitement réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>) — « il suffit d'acheter un outil de tableaux de bord ».</li>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>) — donner raison à M. DUBREUVAL sur la seule comparaison des deux taux.</li>
+<li><em>Anomalies citées sans effet sur le taux ni traitement</em> (<code>JUR-T01</code>, <code>JUR-T03</code>).</li>
+<li><em>Doublons supprimés au lieu d'être fusionnés</em> — on perd l'historique du client.</li>
+<li><em>Généralisation au groupe à partir de deux concessions</em> (<code>JUR-D06</code>).</li>
+<li><em>Calcul statistique, requête ou formule de tableur proposés</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution</td>
+<td>étapes, règles, responsables</td>
+<td>F08 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Analyse descriptive, tableau de bord et indicateur à cinq champs</td>
+<td>restitution au comité des associés</td>
+<td>F08 § 2 et 3 ; F09 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Corrélation et causalité</td>
+<td>lecture critique d'un écart</td>
+<td>F08 § 7 ; <code>erreurs_types.md</code></td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--le-patrimoine-de-données-du-groupe-25-points">2.3 – Le patrimoine de données du groupe (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.f</code> « Notions de valeur, de patrimoine immatériel et de risque lié aux actifs numériques », données comme actif immatériel, valeur d'usage et valeur d'échange, risques de fuite, de perte, d'altération, d'obsolescence et de perte de maîtrise, mesures de protection générales. Limites : aucune analyse juridique, aucune base légale à qualifier, aucune qualification des parties, aucune évaluation financière, aucun traitement comptable ; il n'est pas demandé de décider de la réponse au constructeur A ni à COTAVIEL ; ni alignement sur le modèle d'agent, ni politique de cybersécurité, ni évaluation du processus de reprise.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (210 000 clients dans trois logiciels et l'outil de relation client, 50 000 inactifs depuis plus de cinq ans, exports ouverts à tous les vendeurs ; historiques de 300 000 véhicules ; cotes internes de 120 000 véhicules depuis 2012 dans un tableur partagé, modifiable par une trentaine de personnes, sans historique ni sauvegarde identifiée ; export de 9 000 clients par un associé parti ; aucune donnée inventoriée ni responsable ; demande de transmission mensuelle du constructeur A, 70 000 clients, sans accès réciproque ; proposition d'achat des cotes par COTAVIEL ; question du président) ; annexe 2.5 (RGPD, DAMA-DMBOK) ; annexe 1.1 (groupe fondé en 1991, plan « BRESCALIN 2032 » : après-vente et occasion).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Patrimoine immatériel défini (actif non physique, accumulé, source d'avantage durable, qui s'inventorie, se gère et se protège) et appliqué au groupe (données accumulées depuis 1991, convoitées par le constructeur A et par COTAVIEL, jamais inventoriées)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Valeur appréciée pour les trois ensembles : valeur d'usage, valeur d'échange ou rareté, éléments qui la réduisent (1 pour les trois, 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Trois risques tirés de l'annexe 2.3 (fuite par export, perte de maîtrise par la transmission au constructeur A, perte ou altération des cotes, obsolescence et conservation sans limite, perte d'avantage par la cession des cotes)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Deux mesures de protection appliquées au cas (inventaire et classification avec propriétaires ; maîtrise des accès et des exports ; sauvegarde et contrôle des cotes ; conditions posées à toute transmission ; tri et durées de conservation)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Un patrimoine immatériel</strong> (0,5 pt) (F07 § 8.6). Les données sont un <strong>actif immatériel</strong> : elles n'ont pas de forme physique, elles se sont <strong>accumulées dans le temps</strong> (depuis 1991 pour les clients, depuis 2012 pour les cotes), elles procurent un <strong>avantage durable</strong> (le président le dit : « la connaissance de nos clients et de leurs véhicules », que les constructeurs n'ont pas) et elles ont une <strong>valeur d'usage</strong> (servir l'après-vente et l'occasion) et parfois une <strong>valeur d'échange</strong> (le constructeur A les réclame, COTAVIEL veut acheter les cotes). Comme tout patrimoine, elles s'<strong>inventorient</strong>, se confient à des <strong>responsables</strong>, s'entretiennent (qualité) et se <strong>protègent</strong> ; faute de quoi elles se dégradent ou partent. Or le groupe ne les a jamais inventoriées et aucune n'a de responsable. L'approche reste de gestion : ni évaluation financière ni traitement comptable.</p>
+<p><strong>La valeur de trois ensembles de données</strong> (1 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Ensemble</th>
+<th>Valeur d'usage pour le groupe</th>
+<th>Valeur d'échange, rareté</th>
+<th>Ce qui réduit la valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Base des clients</strong> (210 000)</td>
+<td>relancer l'entretien, proposer le renouvellement du véhicule et la reprise, cibler l'occasion ; avec le modèle d'agent, c'est ce qui permet au groupe de garder un lien propre avec ses clients</td>
+<td>convoitée par le constructeur A (70 000 clients de la marque) et emportée par un ancien associé : sa valeur est reconnue par d'autres ; ce sont des données personnelles, qui ne se vendent pas comme une marchandise (RGPD, en principe : finalités déterminées)</td>
+<td>dispersée dans trois logiciels et l'outil de relation client, doublons, 50 000 clients inactifs depuis plus de cinq ans, près d'un quart de la base</td>
+</tr>
+<tr class="even">
+<td><strong>Historiques d'entretien</strong> (300 000 véhicules)</td>
+<td>planifier l'atelier, proposer l'entretien au bon moment, diagnostiquer plus vite, estimer un véhicule repris (un véhicule entretenu dans le réseau se revend mieux) : cœur de l'après-vente, objectif du plan « BRESCALIN 2032 »</td>
+<td>rare : seul le réparateur la détient, le constructeur A la demande ; elle se rattache à des clients identifiés, donc à des données personnelles</td>
+<td>éclatée concession par concession, sans identifiant commun ; plus utile une fois reliée au numéro de série et aux alertes des véhicules</td>
+</tr>
+<tr class="odd">
+<td><strong>Cotes des véhicules d'occasion</strong> (120 000 véhicules depuis 2012)</td>
+<td>fixer le prix de chaque reprise et de chaque revente, prévoir le délai de vente : elle conditionne la marge de l'occasion, l'une des activités les plus rentables du groupe</td>
+<td>savoir propre au groupe, tiré de dix-sept ans de transactions, qui intéresse COTAVIEL ; vendue, elle profiterait aussi aux distributeurs et aux garages concurrents à qui COTAVIEL vend ses estimations : sa rareté, donc son avantage, disparaîtrait</td>
+<td>fragile : tableur modifiable par une trentaine de personnes, sans historique ni sauvegarde ; périssable : les cotes anciennes perdent de leur intérêt</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trois risques</strong> (0,5 pt) parmi :</p>
+<ul>
+<li><strong>la fuite</strong> : un associé parti a emporté 9 000 clients sans que personne le remarque, et tous les vendeurs peuvent encore exporter toute la base ; le groupe perd des clients et manque à l'obligation de sécurité du RGPD (en principe) ;</li>
+<li><strong>la perte de maîtrise</strong> : transmettre chaque mois au constructeur A l'identité, les véhicules et l'historique de 70 000 clients, sans accès réciproque, revient à céder la part la plus précieuse du patrimoine et à dépendre du constructeur pour la relation avec ses propres clients ;</li>
+<li><strong>la perte ou l'altération</strong> : une erreur de manipulation ou la perte du classeur des cotes effacerait dix-sept ans de savoir, sans possibilité de reconstitution (ni historique, ni sauvegarde identifiée) ;</li>
+<li><strong>l'obsolescence et la conservation sans limite</strong> : 50 000 clients inactifs depuis plus de cinq ans, des doublons, des données jamais triées : un coût et un risque sans valeur correspondante, contraires au principe de conservation limitée du RGPD (en principe) ;</li>
+<li><strong>la perte d'avantage</strong> : céder les cotes à COTAVIEL, qui revend ses estimations à d'autres, banaliserait un savoir qui donne au groupe son avantage dans les reprises.</li>
+</ul>
+<p><strong>Deux mesures de protection</strong> (0,5 pt) parmi (F07 § 8.1 et 8.6 ; DAMA-DMBOK, gouvernance des données ; annexe 2.5) :</p>
+<ul>
+<li><strong>inventorier et classer</strong> les ensembles de données (contenu, localisation, sensibilité, valeur, durée de conservation) et désigner pour chacun un <strong>propriétaire</strong> métier (le directeur de l'après-vente pour les historiques, la direction des véhicules d'occasion pour les cotes, la direction commerciale pour les clients) et un intendant qui en suit la qualité ;</li>
+<li><strong>maîtriser les accès et les exports</strong> : droits limités à la fonction et à la concession, exports massifs soumis à autorisation et tracés, accès retirés au départ d'une personne ;</li>
+<li><strong>mettre les cotes à l'abri</strong> : application avec historique des modifications, droits de modification réservés à quelques personnes, sauvegardes régulières et testées ;</li>
+<li><strong>poser des conditions à toute transmission ou cession</strong>, décidées par la direction et non au fil des demandes : données strictement nécessaires, usage défini, contrepartie et accès réciproque, sans analyse juridique ;</li>
+<li><strong>trier et fixer des durées de conservation</strong> : archiver ou supprimer les clients inactifs au terme d'une durée définie, fusionner les doublons.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>« Actif informationnel » ou « capital informationnel » à la place de patrimoine immatériel, s'il est défini.</li>
+<li>Valeur appréciée selon d'autres critères (valeur stratégique, coût de reconstitution, valeur pour un tiers), s'ils sont appliqués aux trois ensembles.</li>
+<li>Risque de non-conformité au RGPD retenu comme l'un des trois risques, s'il est relié à un fait de l'annexe et exprimé en principe.</li>
+<li>Comité de gouvernance des données ou responsable des données du groupe proposé comme mesure, s'il est relié à l'inventaire et aux propriétaires.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Évaluation financière des données ou inscription au bilan</em> — hors programme de l'UE 5.</li>
+<li><em>Données personnelles des clients présentées comme une propriété du groupe, libre de vente</em> (F07 § 10) — elles sont protégées par le RGPD.</li>
+<li><em>Analyse juridique de la demande du constructeur A ou du départ de l'associé</em> — non demandée.</li>
+<li><em>Décision de répondre au constructeur A ou de vendre les cotes à COTAVIEL</em> (<code>JUR-T07</code>) — non demandée : les demandes illustrent la valeur et les risques.</li>
+<li><em>Mesures réduites à des outils techniques de sécurité</em> (F07 § 8.6) — la protection d'un patrimoine commence par l'inventaire, les responsables et les règles d'accès.</li>
+<li><em>Valeur affirmée sans application aux trois ensembles</em> (<code>JUR-T01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Donnée comme actif, valeur d'usage et valeur d'échange, risques</td>
+<td>patrimoine immatériel, inventaire, classification, propriétaire</td>
+<td>F07 § 8.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révisée en 2024</td>
+<td>gouvernance des données, rôles de propriétaire et d'intendant</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.1 et 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>finalités déterminées, conservation limitée et sécurité des données des clients, en principe</td>
+<td><code>rgpd</code> ; F07 § 8.4 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--les-coûts-du-système-dinformation-2-points">2.4 – Les coûts du système d'information (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.a</code> « Mettre en œuvre des dispositifs de pilotage de la performance SI, en intégrant une analyse fine des coûts, des indicateurs et des leviers d'optimisation via des tableaux de bord », structure des dépenses du SI, lecture d'un coût par unité d'activité et d'un ratio au chiffre d'affaires, leviers d'optimisation chiffrés, indicateur de suivi. Limites : additions et multiplications simples sur des sommes rondes ; aucune règle comptable, aucune analyse d'écarts, aucun coût complet au sens du contrôle de gestion ; ni coût total de possession, ni refacturation, ni gouvernance du contrat de l'ESN.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (dépenses de 2028 par nature : 4 100 k€, dont licences 1 100 k€ (440 licences, 2, 3 et 2,5 k€), portails 600 k€ fixés par concession et non négociables, ESN 900 k€ au forfait jusqu'à fin 2030, matériels 500, personnel 600, télécommunications 200 en douze contrats, autres 200 dont 60 k€ de prise de rendez-vous ; dépenses propres des concessions 2 100 k€ et coût par véhicule neuf de 100 à 300 €, 150 € en moyenne ; ratio de 0,8 % et repère de 0,7 à 1,2 % ; trois logiciels aux mêmes fonctions ; 40 licences inutilisées ; offres de télécommunications (− 20 %) et de prise de rendez-vous (25 k€) ; aucun suivi en cours d'année) ; annexe 1.1 (chiffre d'affaires de 520 M€, 14 000 véhicules neufs, trois logiciels).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Structure et différences analysées : logiciels et portails 1 700 k€, plus de 40 % des dépenses, en grande partie imposés par les constructeurs ; ESN 900 k€ au forfait jusqu'à fin 2030 ; trois logiciels pour les mêmes fonctions ; coût par véhicule neuf de 100 à 300 € expliqué par des abonnements fixes et des prix de licence rapportés à des volumes différents, et non par la gestion des concessions ; ratio de 0,8 % dans le bas du repère, qui mesure un effort et non une performance</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Trois leviers chiffrés : licences inutilisées 20 + 30 + 50 = 100 k€ ; télécommunications 200 × 20 % = 40 k€ ; prise de rendez-vous 12 × 5 − 25 = 35 k€ ; total 175 k€, un peu plus de 4 % des dépenses (1 pour les trois, 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Un indicateur de suivi des coûts du SI, avec sa formule, sa source, sa fréquence, sa cible et son axe, relié à un constat de l'annexe</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La structure des dépenses et les différences entre concessions</strong> (0,5 pt) (F09 § 2) :</p>
+<ul>
+<li><strong>une dépense en grande partie imposée</strong> : les licences des logiciels de concession (1 100 k€) et les abonnements aux portails (600 k€) font 1 700 k€, <strong>plus de 40 %</strong> des 4 100 k€ ; les portails sont fixés par les constructeurs et non négociables, les logiciels n° 1 et n° 2 sont imposés par les constructeurs A et B. Le contrat d'ORBELTIS (900 k€, un peu plus d'un cinquième) est forfaitaire jusqu'à la fin de 2030, et le personnel (600 k€) ne se réduit pas à court terme : à court terme, la marge de manœuvre porte sur les licences, les télécommunications, les matériels et les autres dépenses ;</li>
+<li><strong>une redondance de structure</strong> : trois logiciels assurent les mêmes fonctions, avec trois contrats de maintenance, trois rythmes de mises à jour et trois raccordements au progiciel de comptabilité ; ce coût ne se réduit qu'à long terme ;</li>
+<li><strong>le coût par véhicule neuf</strong> va de <strong>100 €</strong> (concession 3) à <strong>300 €</strong> (concessions 5 et 12), pour 150 € en moyenne. Les écarts tiennent d'abord à des <strong>coûts fixes rapportés à des volumes différents</strong> : l'abonnement au portail est le même pour chaque concession d'une marque (55 k€ pour la concession 12, qui vend 600 véhicules neufs, soit près du tiers des 180 k€ de ses dépenses propres) ; ils tiennent ensuite au <strong>prix des licences</strong>, plus élevé pour le logiciel imposé par le constructeur B (3 k€ contre 2 k€ pour le A). Ils traduisent la marque et la taille, pas la qualité de la gestion : ils ne servent pas à classer les directeurs de concession ; ils ne couvrent d'ailleurs que les dépenses propres, sans les dépenses communes, ni l'activité de l'atelier et de l'occasion ;</li>
+<li><strong>le ratio de 0,8 %</strong> se situe dans le bas du repère de la profession (0,7 % à 1,2 %, valeur fictive) : il mesure un <strong>effort</strong>, pas une performance. Un ratio bas n'est pas la preuve d'un SI efficace : il ne compte pas les coûts cachés (ressaisies des commandes et des dossiers de financement, tableurs, appels pour des véhicules déjà vendus), et il peut signaler un sous-investissement au moment où le plan veut fiabiliser le SI. Enfin, personne ne suit ces dépenses en cours d'année : les directeurs découvrent leur coût à la clôture.</li>
+</ul>
+<p><strong>Trois leviers d'optimisation chiffrés</strong> (1 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Levier</th>
+<th>Calcul (annexe 2.4)</th>
+<th>Gain annuel</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Résilier les 40 licences inutilisées à leur échéance, et revoir les licences à chaque départ</td>
+<td>10 × 2 + 10 × 3 + 20 × 2,5 = 20 + 30 + 50</td>
+<td><strong>100 k€</strong></td>
+</tr>
+<tr class="even">
+<td>Regrouper les douze contrats de télécommunications en un contrat unique, à service égal</td>
+<td>200 × 20 %</td>
+<td><strong>40 k€</strong></td>
+</tr>
+<tr class="odd">
+<td>Remplacer les douze abonnements de prise de rendez-vous en ligne par un abonnement de groupe</td>
+<td>12 × 5 − 25 = 60 − 25</td>
+<td><strong>35 k€</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td>100 + 40 + 35</td>
+<td><strong>175 k€</strong>, un peu plus de 4 % des 4 100 k€</td>
+</tr>
+</tbody>
+</table>
+<p>Ces gains sont modestes au regard du total, parce que l'essentiel des dépenses est imposé ou engagé ; ils ont aussi un effet d'exemple : chaque concession voit que le SI se gère. Le levier de long terme, la réduction du nombre de logiciels de concession, n'est pas chiffrable avec les données de l'annexe.</p>
+<p><strong>Un indicateur de suivi des coûts du SI</strong> (0,5 pt) parmi (F09 § 4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dépenses propres du SI par véhicule neuf vendu</td>
+<td>dépenses propres du SI de la concession (licences, abonnement au portail, matériels, télécommunications) / véhicules neufs vendus par la concession ; moyenne du groupe et comparaison entre concessions d'une même marque</td>
+<td>factures des fournisseurs classées par concession et par nature dans le progiciel de comptabilité ; ventes des logiciels de gestion de concession</td>
+<td>trimestrielle, en cumul annuel</td>
+<td>environ 140 € en moyenne en 2030 (150 € en 2028) : si les 100 k€ de licences et les 40 k€ de télécommunications portent sur les concessions, leurs dépenses propres passent de 2 100 à 1 960 k€ pour 14 000 véhicules</td>
+<td>financier</td>
+</tr>
+<tr class="even">
+<td>Taux d'utilisation des licences payées</td>
+<td>licences utilisées au moins une fois au cours des 90 derniers jours / licences payées, par logiciel de gestion de concession</td>
+<td>consoles d'administration des trois logiciels ; liste des salariés présents ; factures des éditeurs</td>
+<td>trimestrielle, et avant chaque échéance annuelle des licences</td>
+<td>au moins 98 % à la fin de 2029 (environ 91 % à la fin de 2028 : 400 sur 440)</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre indicateur complet et relié au cas (dépenses du SI rapportées au chiffre d'affaires, part des dépenses imposées par les constructeurs, économies réalisées rapportées aux économies prévues).</li>
+<li>Calcul des licences par le prix moyen (40 × 2,5 = 100 k€), qui donne le même résultat.</li>
+<li>Hypothèse d'un gain partiel la première année (licences résiliées à leur échéance), si elle est expliquée.</li>
+<li>Analyse de la part des prestations externes (ESN) ou du personnel interne dans la structure, si elle est reliée au cas.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Réduire les abonnements aux portails ou le contrat d'ORBELTIS</em> — les premiers sont non négociables, le second est forfaitaire jusqu'à fin 2030.</li>
+<li><em>Coût par véhicule lu comme une performance des directeurs de concession</em> — il reflète la marque et la taille.</li>
+<li><em>Ratio bas présenté comme la preuve d'un SI efficace</em> — il mesure un effort.</li>
+<li><em>Analyse d'écarts budgétaires ou coût complet calculé</em> — hors programme de l'UE 5 (UE 3).</li>
+<li><em>Indicateur sans source ni cible</em> (<code>ET-18</code>) ; <em>indicateurs de coûts dans une logique fermée</em> (<code>JUR-A03</code>).</li>
+<li><em>Hors sujet vers la gouvernance du contrat de l'ESN</em> — non demandée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contrôle de gestion appliqué au SI : structure des dépenses, coûts directs et communs, coûts cachés, ratio des dépenses du SI au chiffre d'affaires</td>
+<td>lecture et analyse</td>
+<td>F09 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Indicateur à cinq champs (formule, source, fréquence, cible, axe)</td>
+<td>indicateur de suivi des coûts</td>
+<td>F09 § 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
