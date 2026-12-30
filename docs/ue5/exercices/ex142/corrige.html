@@ -1,0 +1,1020 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Orienter, piloter et organiser le système d'information de la chambre, CCI Arvelonne-Tréfanges</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Orienter, piloter et organiser le système d'information de la chambre : CCI Arvelonne-Tréfanges : schéma directeur du SI après la fusion, tableau de bord du SI à quatre axes pour les élus, architecture héritée et cible avec assistant…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex142/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Orienter, piloter et organiser le système d'information de la chambre</h1><p class="cas">CCI Arvelonne-Tréfanges : schéma directeur du SI après la fusion, tableau de bord du SI à quatre axes pour les élus, architecture héritée et cible avec assistant d'orientation et capteurs de fréquentation, gouvernance du contrat d'infogérance et plan de sortie, critères d'acceptation de la recette du logiciel unique de formation, gestion des connaissances des conseillers d'entreprise</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 alignement stratégique (§ 3.1, schéma directeur, démarche et erreur type ; § 3.2, portefeuille de projets ; § 6, structure du tableau de bord ; § 8, pièges), F02 gouvernance et référentiels (§ 1, norme, référentiel, solution ; § 2, gouvernance et management ; § 3, COBIT 2019 ; § 5, ITIL ; § 6, comitologie), F03 architecture et urbanisation (§ 1, zones, quartiers, îlots et règles d'urbanisme ; § 2, cartographies ; § 3, intégration ; § 6, architecture cible ; § 7, pièges), F04 ESN et contrats (§ 3, niveaux de service et pénalités ; § 4, clauses d'audit et de réversibilité ; § 5, gouvernance de la relation ; § 6, risques de dépendance ; § 7, pièges), F05 projets (§ 1, acteurs ; § 6, plan d'assurance qualité, recette, mise en production), F06 connaissances (§ 1, savoirs tacites et explicites ; § 2, dispositif, gouvernance, appropriation ; § 6, pièges), F09 performance du SI (§ 4, tableau de bord et indicateurs à cinq champs), F13 intelligence artificielle (§ 1, typologie ; § 3, risques ; § 4, gouvernance ; § 5, AI Act), F14 numérique responsable (§ 3 et § 4, en appui de l'indicateur de réemploi et de l'accessibilité), F15 RGPD opérationnel (en principe), <code>erreurs_types.md</code>, et la base des référentiels datés (entrées vérifiées les 25 et 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 Le schéma directeur du système d'information 2029-2032</td>
+<td><code>1.1.c</code> Méthodologies de planification stratégique du SI</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>1.2 Le tableau de bord du système d'information pour le bureau et le comité de direction</td>
+<td><code>1.2.e</code> Construction et pilotage de tableaux de bord SI intégrant des dimensions ESG (environnementales, sociales, de gouvernance)</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td>1.3 L'architecture héritée et l'architecture cible</td>
+<td><code>1.3.a</code> Concevoir, cartographier et évaluer l'architecture des systèmes d'information dans une logique d'urbanisation cohérente, en intégrant les technologies émergentes</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>1.4 La gouvernance du contrat d'infogérance</td>
+<td><code>1.4.e</code> Gouvernance de la relation client-prestataire (pilotage de la prestation, indicateurs de suivi, clauses d'audit)</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>1.5 La recette du logiciel unique de gestion de la formation</td>
+<td><code>1.5.f</code> Mise en œuvre et contrôle du plan qualité</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>1.6 Les connaissances des conseillers d'entreprise</td>
+<td><code>1.6.a</code> Mettre en œuvre une stratégie de gestion des connaissances soutenue par les systèmes d'information, en assurant son pilotage, sa gouvernance et son appropriation organisationnelle</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Orienter, piloter et organiser le système d'information de la chambre</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (schéma directeur et plan de projet, tableau de bord du SI intégrant l'ESG, évaluation d'une architecture et urbanisation, leviers de gouvernance d'une relation avec un prestataire, plan qualité et plan de tests, composantes d'une stratégie de gestion des connaissances) environ 3 points (items 1.1-1, 1.2-1, 1.3-1, 1.4-1, 1.5-1 et 1.6-1) ; analyse des annexes et recommandations environ 10 points, soit plus des trois quarts. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, soit environ 58 minutes.</p>
+<p>Aucun droit public n'est attendu : le statut d'établissement public de la chambre, son assemblée générale élue, son bureau, la fusion de 2022 et sa ressource fiscale affectée sont des faits donnés par l'énoncé, qui ne s'analysent pas juridiquement. Aucune règle de l'organisation des chambres, aucune règle de l'achat public (aucune procédure de choix d'un prestataire n'est à organiser), aucune analyse juridique du contrat d'infogérance, aucune règle de l'apprentissage ou de son financement, aucun chiffrage du projet, aucun calcul de rentabilité, aucune analyse des coûts par activité, aucun calcul d'émissions et aucune gestion des compétences ne sont demandés.</p>
+<hr />
+<h3 id="11--le-schéma-directeur-du-système-dinformation-2029-2032-3-points">1.1 – Le schéma directeur du système d'information 2029-2032 (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.c</code> « Méthodologies de planification stratégique du SI ». Notion incluse : schéma directeur (diagnostic, vision cible, axes, feuille de route, indicateurs) distingué du plan de projet opérationnel. Limite : « Ne pas confondre alignement stratégique et simple adéquation technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (constats de la DSI, neuf projets, tailles, prérequis, échéances, capacité, propos des directeurs), 1.1 (objectifs d'« Entreprendre 2031 », système d'information) et 1.8 (schéma directeur, gouvernance).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1-1</td>
+<td>Schéma directeur présenté (document de planification à trois à cinq ans, établi à partir de la stratégie ; démarche : cadrage, diagnostic, orientations, cible, portefeuille ordonnancé, pilotage et révision) et distingué du plan d'un projet ; appliqué à une chambre sans schéma directeur depuis 2020</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>1.1-2</td>
+<td>Quatre constats du diagnostic, chacun appuyé sur un fait chiffré de l'annexe 1.2 (doublons et fichiers des entreprises, portail et ressaisies, DSI absorbée et capacité limitée, absence d'arbitrage et échéance de l'infogérance)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>1.1-3</td>
+<td>Vision cible formulée en services rendus, et trois axes rattachés chacun à un objectif d'« Entreprendre 2031 », avec les projets qu'ils regroupent (0,5 pour la vision et la cohérence d'ensemble, 0,5 pour les trois axes)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>1.1-4</td>
+<td>Feuille de route en trois étapes qui place les neuf projets en respectant les prérequis (P2 et P8 avant P3, P3 avant P4, P2 avant P6, P8 avant P7), la capacité (deux grands projets et un projet moyen au plus) et les échéances (P9 fin 2030, P5 fin 2032), avec les arbitrages expliqués aux directions (1 pt si les trois contraintes sont respectées et les arbitrages justifiés ; 0,5 si une contrainte est violée ou si les arbitrages ne sont pas expliqués)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Le schéma directeur et le plan d'un projet</em> (0,5 pt)</p>
+<p>Le <strong>schéma directeur du système d'information</strong> est le document qui planifie, sur <strong>trois à cinq ans</strong> et <strong>à partir de la stratégie de l'organisation</strong>, l'évolution de son système d'information. Sa démarche enchaîne : un <strong>cadrage</strong> (commanditaire, instance de validation) ; un <strong>diagnostic</strong> de l'existant (applications, données, organisation de la DSI, satisfaction des utilisateurs, prestataires) ; les <strong>orientations</strong> tirées de la stratégie et des besoins des métiers ; une <strong>cible</strong> (vision, architecture, organisation) ; un <strong>portefeuille de projets</strong> priorisé et ordonnancé, avec des moyens en ordre de grandeur et des risques ; un <strong>pilotage</strong> par indicateurs et une <strong>révision annuelle</strong> (annexe 1.8 ; F01 § 3.1). Il se distingue du <strong>plan d'un projet</strong>, qui organise les tâches, les délais, les ressources et les livrables d'<strong>un seul</strong> projet déjà décidé : le schéma directeur dit quels projets mener, pourquoi et dans quel ordre ; le plan de projet dit comment mener chacun d'eux (ET-07). À la CCI Arvelonne-Tréfanges, le dernier schéma directeur, celui de l'ancienne chambre d'Arvelonne, s'est arrêté en 2020 ; la chambre fusionnée n'en a jamais eu, alors qu'une fusion est le cas type où il faut planifier les infrastructures, les données, les applications et l'organisation (<code>JUR-G08</code>).</p>
+<p><em>Quatre constats du diagnostic</em> (0,5 pt)</p>
+<ol type="1">
+<li><strong>Un système d'information doublé par la fusion</strong> : deux logiciels de relation avec les entreprises (A et B), deux logiciels de gestion de la formation (C et D), deux hébergements ; deux fichiers des entreprises (28 000 et 20 000 fiches), dont environ 6 000 entreprises en double, sans responsable. La chambre paie et maintient deux fois les mêmes fonctions, contre l'objectif 4 d'« Entreprendre 2031 ».</li>
+<li><strong>Un guichet unique de façade</strong> : le portail, unique depuis 2024, renvoie par courriel vers l'un ou l'autre site, où la demande est ressaisie ; une entreprise n'a pas la même histoire à Arvelonne et à Tréfanges (« l'antenne de Tréfanges ignore ce qu'elles ont fait avec Arvelonne »). L'objectif 1 n'est pas servi par le SI.</li>
+<li><strong>Une DSI absorbée par l'exploitation et à la capacité limitée</strong> : environ 70 % du temps de ses 22 personnes va à l'exploitation et aux applications en double, 20 % seulement aux projets ; elle ne peut mener que deux grands projets et un projet moyen à la fois, alors que neuf projets sont demandés, dont cinq grands.</li>
+<li><strong>Aucune gouvernance des choix</strong> : aucun schéma directeur depuis 2020, des projets lancés par chaque direction au fil des budgets, jamais arbitrés par le comité de direction, des demandes concurrentes pour 2029 (P3, P4, P7) ; dans le même temps, deux échéances s'imposent : le contrat d'infogérance prend fin le 31 décembre 2030 (P9), et la billetterie ne sera plus maintenue après 2032 (P5).</li>
+</ol>
+<p><em>La vision cible et trois axes</em> (1 pt)</p>
+<p><strong>Vision cible pour 2032</strong> : « Un système d'information unifié autour d'un référentiel unique des entreprises, qui offre aux entreprises, aux apprenants et aux visiteurs un seul point d'entrée et une même réponse sur tout le territoire ; une DSI qui consacre l'essentiel de son temps aux projets plutôt qu'aux doublons ; des prestataires pilotés ; un SI exemplaire dans l'accompagnement des transitions des PME. » La vision dit ce que le SI apporte à la chambre, et non quels logiciels acheter.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Objectif d'« Entreprendre 2031 »</th>
+<th>Projets regroupés</th>
+<th>Résultat attendu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Axe 1 — Un guichet unique pour les entreprises</strong></td>
+<td>1 : offrir aux entreprises un guichet unique sur tout le territoire</td>
+<td>P2 référentiel unique des entreprises, P3 logiciel unique de relation, P4 assistant d'orientation</td>
+<td>une entreprise connue une seule fois, suivie par tous les conseillers des deux sites, orientée dès le portail</td>
+</tr>
+<tr class="even">
+<td><strong>Axe 2 — Un socle unifié, maîtrisé et sécurisé</strong></td>
+<td>4 : maîtriser les coûts et sécuriser les services après la fusion</td>
+<td>P1 logiciel unique de gestion de la formation (qui sert aussi l'objectif 2), P8 plateforme d'échanges, P9 échéance de l'infogérance et hébergement unique, P5 nouvelle billetterie, P7 capteurs (jauges de sécurité)</td>
+<td>plus aucune fonction en double fin 2031, un hébergement unique, des échanges sans ressaisie, un prestataire piloté</td>
+</tr>
+<tr class="odd">
+<td><strong>Axe 3 — Des services numériques pour les transitions des PME</strong></td>
+<td>3 : accompagner la transition écologique et numérique des PME</td>
+<td>P6 plateforme de données de durabilité ; exemplarité de la chambre (réemploi des équipements, accessibilité des services en ligne, annexe 1.3)</td>
+<td>un service nouveau pour les PME, appuyé sur le référentiel des entreprises, et une chambre qui applique à son SI ce qu'elle conseille</td>
+</tr>
+</tbody>
+</table>
+<p><em>La feuille de route en trois étapes</em> (1 pt)</p>
+<p>Contraintes lues dans l'annexe 1.2 : au plus <strong>deux grands projets</strong> et <strong>un projet moyen</strong> en même temps (grand ≈ 12 mois, moyen ≈ 6 mois) ; prérequis : <strong>P2 et P8 avant P3</strong>, <strong>P3 avant P4</strong>, <strong>P2 avant P6</strong>, <strong>P8 avant P7</strong> ; échéances : <strong>P1</strong> stabilisé fin 2029, <strong>P9</strong> terminé au 31 décembre 2030, <strong>P5</strong> terminé avant la fin de 2032.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Période</th>
+<th>Grands projets (deux au plus)</th>
+<th>Projet moyen (un au plus)</th>
+<th>Jalons et justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1 — Sécuriser et préparer les fondations</strong></td>
+<td>2e semestre 2029</td>
+<td>P1 (bascule et stabilisation), P9 (préparation de l'échéance de l'infogérance)</td>
+<td>P8 plateforme d'échanges</td>
+<td>P1 et P9 ne peuvent attendre (rentrée, échéance à dix-huit mois) et occupent les deux places de grands projets : <strong>le référentiel (P2) ne peut pas démarrer avant 2030</strong>. P8 est le prérequis de P3 et de P7. Jalon : décision sur l'infogérance avant la fin de 2029</td>
+</tr>
+<tr class="even">
+<td><strong>2 — Unifier les données et le socle</strong></td>
+<td>2030</td>
+<td>P2 référentiel unique des entreprises, P9 (transition vers le prestataire retenu, hébergement unique au 31/12/2030)</td>
+<td>P8 (démarrée à l'automne 2029, après la bascule ; fin au 1er semestre 2030), puis P7 capteurs au 2e semestre</td>
+<td>P2 démarre dès que P1 libère sa place ; P7 attend P8 et la place du projet moyen. Jalons : un seul fichier des entreprises fin 2030 ; un seul hébergement au 1er janvier 2031</td>
+</tr>
+<tr class="odd">
+<td><strong>3 — Ouvrir le guichet unique et les nouveaux services</strong></td>
+<td>2031-2032</td>
+<td>P3 logiciel unique de relation (2031), P5 nouvelle billetterie (2e semestre 2031 – 1er semestre 2032)</td>
+<td>P6 plateforme de durabilité (1er semestre 2031), puis P4 assistant d'orientation (2032)</td>
+<td>P3 attend P2 et P8 ; P6 attend P2 ; P4 attend P3 ; P5 se termine avant la fin de la maintenance de 2032. Jalon : guichet unique opérationnel fin 2031, horizon d'« Entreprendre 2031 »</td>
+</tr>
+</tbody>
+</table>
+<p>Arbitrages à expliquer aux directions : le logiciel unique de relation et l'assistant d'orientation, demandés pour 2029, ne peuvent pas venir avant leurs fondations (un logiciel unique alimenté par deux fichiers contradictoires reproduirait les doublons ; un assistant qui envoie des courriels à deux sites ne serait pas un guichet unique) ; les capteurs, « petit projet », attendent la plateforme d'échanges pour ne pas créer un silo de plus. Le levier de capacité est la fin des doublons elle-même : chaque fonction unifiée rend à la DSI une partie des 70 % de temps d'exploitation.</p>
+<p><strong>Pilotage du schéma directeur</strong> : il est adopté par le bureau à l'automne 2029, comme le demande la directrice générale ; un comité stratégique du numérique (directrice générale, directeurs, vous-même, le DSI) suit chaque trimestre les jalons et arbitre toute nouvelle demande au regard des axes ; le schéma est révisé chaque année ; ses indicateurs alimentent le tableau de bord de la question 1.2 (jalons tenus, fonctions en double).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres constats tirés de l'annexe 1.2 (deux hébergements exploités séparément, fiches d'entreprises sans responsable, projets des directions concurrents), si quatre constats distincts sont appuyés sur des faits.</li>
+<li>Autres axes (un axe propre à la formation rattaché à l'objectif 2, avec P1 ; un axe « données et pilotage »), si chacun est rattaché à un objectif d'« Entreprendre 2031 » et si tous les projets y trouvent leur place.</li>
+<li>Autre ordonnancement qui respecte les prérequis, la capacité et les échéances (P7 au 1er semestre 2030 si P8 est terminé, P6 au 2e semestre 2031, P5 commencé en 2032), ou hypothèse explicite d'un renfort temporaire de la DSI.</li>
+<li>Mention du portefeuille de projets évalué par la valeur, le risque et l'effort (F01 § 3.2), ou de COBIT 2019 pour le domaine « aligner, planifier, organiser », en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Schéma directeur confondu avec un plan de projet</em> ou réduit à une liste de projets sans diagnostic, vision ni axes (ET-07 ; <code>JUR-G08</code>).</li>
+<li><em>Feuille de route qui ignore les prérequis</em> (logiciel unique de relation avant le référentiel des entreprises, assistant avant le logiciel de relation) <em>ou la capacité</em> (cinq grands projets lancés en 2029) (<code>JUR-T08</code>).</li>
+<li><em>Stratégie réduite à l'achat de logiciels</em> ou à la standardisation d'un progiciel (ET-06 ; <code>JUR-G02</code>).</li>
+<li><em>Chiffrage du projet, calcul de rentabilité ou analyse stratégique générale du territoire</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Schéma directeur du SI</td>
+<td>démarche, contenu, horizon de trois à cinq ans, distinction avec le plan de projet</td>
+<td>F01 § 3.1 ; ET-07</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Portefeuille de projets</td>
+<td>arbitrage par la valeur, le risque et l'effort ; ordonnancement</td>
+<td>F01 § 3.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>COBIT 2019 (ISACA)</td>
+<td>gouvernance distincte du management ; domaine « aligner, planifier, organiser », en principe</td>
+<td><code>cobit_2019</code> ; F02 § 2 et § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="even">
+<td>Comitologie</td>
+<td>comité stratégique du numérique</td>
+<td>F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--le-tableau-de-bord-du-système-dinformation-pour-le-bureau-et-le-comité-de-direction-25-points">1.2 – Le tableau de bord du système d'information pour le bureau et le comité de direction (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.e</code> « Construction et pilotage de tableaux de bord SI intégrant des dimensions ESG (environnementales, sociales, de gouvernance) ». Notion incluse : tableau de bord équilibré à quatre axes dont un axe de durabilité, indicateurs justifiés avec formule, source, fréquence et cible. Limite : « Le pilotage ESG est à comprendre dans une logique d'indicateurs intégrés, non isolés. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (reporting mensuel, attentes des élus et de la directrice générale, mesures disponibles, valeurs de 2028 et cibles), 1.1 (objectifs d'« Entreprendre 2031 ») et 1.8 (tableau de bord du SI, gouvernance).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.2-1</td>
+<td>Principes du tableau de bord : quatre axes adaptés de l'IT Balanced Scorecard et reliés à la stratégie, indicateurs environnementaux, sociaux et de gouvernance intégrés, peu d'indicateurs, une cible et un commentaire par indicateur, destinataires et rythme</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>1.2-2</td>
+<td>Trois défauts du reporting actuel, appuyés sur l'annexe 1.3</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>1.2-3</td>
+<td>Quatre axes, dont un axe de durabilité, et un indicateur par axe relié à une attente de l'annexe 1.3, avec sa valeur de 2028 et sa cible ; destinataires et rythme (bureau, comité de direction)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>1.2-4</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe), dont celui de l'axe de durabilité (0,5 par indicateur)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les principes</em> (0,5 pt)</p>
+<p>Un <strong>tableau de bord du système d'information</strong> donne à ceux qui décident une vue courte et régulière de ce que le SI apporte à la stratégie, de la qualité du service, de l'avancement des projets et des risques. L'<strong>IT Balanced Scorecard</strong> (Van Grembergen, 2001) l'organise en perspectives équilibrées (contribution à l'organisation, utilisateurs, excellence opérationnelle, orientation future) ; le sujet zéro en retient une variante à <strong>quatre axes</strong> (performance financière, qualité de service, projets et innovation, durabilité et ESG) ; le programme demande d'y <strong>intégrer</strong> les dimensions environnementale, sociale et de gouvernance, reliées aux autres axes, et non de les isoler (annexe 1.8 ; F01 § 6 ; F09 § 4). Règles : peu d'indicateurs (quatre à huit), chacun relié à un objectif, avec une formule, une source fiable, une fréquence, une <strong>cible</strong> et un commentaire ; un niveau de détail adapté au destinataire.</p>
+<p><em>Trois défauts du reporting actuel</em> (0,5 pt)</p>
+<ol type="1">
+<li><strong>Des indicateurs de moyens techniques, sans lien avec la stratégie ni avec les attentes</strong> : disponibilité des serveurs, tickets, espace disque, courriels bloqués ; rien sur les doublons et les coûts (trésorier), les services aux apprenants et aux entreprises (vice-présidente), l'empreinte et l'accessibilité (élu référent), les projets et la sécurité des personnes (directrice générale), ni sur « Entreprendre 2031 » (ET-18).</li>
+<li><strong>Un document qui ne permet pas de décider</strong> : 25 indicateurs sur 30 pages, sans cible ni commentaire ; une disponibilité de 99,9 % des serveurs n'empêche pas que « le portail est tombé deux fois pendant les inscriptions de mai » (annexe 1.5) : le reporting mesure ce qui est facile, pas ce qui compte.</li>
+<li><strong>Un mauvais circuit et une source non vérifiée</strong> : présenté au seul comité de direction, jamais au bureau, qui gouverne la chambre ; établi pour l'essentiel à partir des rapports de l'ESN, que la chambre ne contre-vérifie pas (annexe 1.5).</li>
+</ol>
+<p><em>Le tableau de bord proposé</em> (0,5 pt)</p>
+<ul>
+<li><strong>Destinataires et rythme</strong> : le <strong>bureau</strong> reçoit chaque trimestre une page (quatre indicateurs, cible, tendance, commentaire de deux lignes, décision attendue) ; le <strong>comité de direction</strong> reçoit chaque mois la même page, détaillée par direction et complétée des indicateurs de suivi des projets et du prestataire ; les 25 indicateurs techniques restent un outil de la DSI. Vous en êtes responsable ; chaque indicateur a un propriétaire de sa donnée.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Attente servie</th>
+<th>Indicateur</th>
+<th>Valeur 2028</th>
+<th>Cible</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Maîtrise des coûts</strong> (financier)</td>
+<td>trésorier : doublons de la fusion</td>
+<td>nombre de fonctions assurées par deux applications ou deux hébergements</td>
+<td>3</td>
+<td>aucune fin 2031 (2 fin 2029 après P1, 1 fin 2030 après P9)</td>
+</tr>
+<tr class="even">
+<td><strong>Service aux apprenants et aux entreprises</strong> (client)</td>
+<td>vice-présidente : services aux apprenants et aux entreprises</td>
+<td>délai moyen de traitement d'une inscription déposée sur le portail</td>
+<td>8 jours ouvrés</td>
+<td>2 jours ouvrés en 2031</td>
+</tr>
+<tr class="odd">
+<td><strong>Projets et sécurité</strong> (processus)</td>
+<td>directrice générale : projets</td>
+<td>part des jalons des projets du SI tenus à la date prévue</td>
+<td>40 % (4 sur 10)</td>
+<td>80 % en 2030</td>
+</tr>
+<tr class="even">
+<td><strong>Durabilité</strong> (environnement, social, gouvernance)</td>
+<td>élu référent : empreinte du SI</td>
+<td>part des équipements numériques réformés remis en réemploi</td>
+<td>10 % (40 sur 400)</td>
+<td>50 % en 2031</td>
+</tr>
+</tbody>
+</table>
+<p>L'intégration de l'ESG : l'indicateur de réemploi sert aussi la maîtrise des coûts (des équipements reconditionnés ou revendus) et devra figurer dans les exigences du futur contrat d'infogérance, qui couvre la gestion des postes (P9) ; l'accessibilité des services en ligne (S) sert l'axe client ; la sensibilisation à la sécurité (G) sert l'axe des projets et de la sécurité. Le tableau de bord suit aussi les jalons du schéma directeur (question 1.1).</p>
+<p><em>Deux indicateurs complets</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Part des équipements numériques réformés remis en réemploi</strong></td>
+<td>équipements numériques réformés dans l'année remis en réemploi (reconditionnement, don, revente) / équipements numériques réformés dans l'année × 100</td>
+<td>inventaire des équipements tenu par la DSI, rapproché des bordereaux de reprise des équipements</td>
+<td>semestrielle, au bureau et au comité de direction</td>
+<td>50 % en 2031 (10 % en 2028 : 40 sur 400)</td>
+<td>environnement</td>
+</tr>
+<tr class="even">
+<td><strong>Délai moyen de traitement d'une inscription déposée sur le portail</strong></td>
+<td>somme des délais, en jours ouvrés, entre le dépôt de l'inscription sur le portail et sa confirmation à l'apprenant / nombre d'inscriptions confirmées dans le mois</td>
+<td>horodatage du portail et du logiciel unique de gestion de la formation, au lieu du relevé manuel des campus</td>
+<td>mensuelle au comité de direction, trimestrielle au bureau</td>
+<td>2 jours ouvrés en 2031 (8 jours ouvrés en 2028)</td>
+<td>client</td>
+</tr>
+<tr class="odd">
+<td><strong>Nombre de fonctions assurées par deux applications ou deux hébergements</strong></td>
+<td>nombre de fonctions (relation avec les entreprises, gestion de la formation, hébergement…) assurées en double à la fin du trimestre</td>
+<td>inventaire des applications et cartographie tenus par la DSI</td>
+<td>trimestrielle, au bureau</td>
+<td>aucune fin 2031 (3 en 2028)</td>
+<td>financier</td>
+</tr>
+<tr class="even">
+<td><strong>Part des jalons des projets du SI tenus à la date prévue</strong></td>
+<td>jalons du schéma directeur atteints à la date prévue dans le trimestre / jalons prévus dans le trimestre × 100</td>
+<td>comptes rendus des comités de projet, consolidés par la DSI dans le planning du schéma directeur</td>
+<td>trimestrielle, au bureau et au comité de direction</td>
+<td>80 % en 2030 (40 % en 2028 : 4 sur 10)</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p>Deux indicateurs complets sont attendus, dont celui de l'axe de durabilité ; les quatre sont donnés ici. Le premier répond à l'élu référent sans exiger de mesure d'empreinte ni de calcul d'émissions : faire durer et réemployer les équipements est le principal levier du numérique responsable, qui ne se réduit pas à l'électricité (ET-12 ; ET-38 ; F14 § 3). Le deuxième rend visible ce que vit l'apprenant, et non l'état des serveurs.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres indicateurs complets pris dans l'annexe 1.3 : dépenses du SI rapportées aux ressources (environ 5,6 % en 2028, cible 5 % au plus en 2032, axe financier) ; apprenants satisfaits des services en ligne (60 %, cible 80 % en 2031, axe client) ; services en ligne conformes aux règles d'accessibilité retenues par la chambre (3 sur 12, cible 12 sur 12 en 2031, axe social, possible pour l'axe de durabilité) ; collaborateurs et vacataires sensibilisés à la sécurité dans l'année (30 %, cible 90 % en 2030, axe gouvernance ou processus).</li>
+<li>Axes de l'IT Balanced Scorecard (contribution à l'organisation, utilisateurs, excellence opérationnelle, orientation future) à la place de la structure du sujet zéro, si un axe porte la durabilité et si les indicateurs ESG restent reliés aux autres.</li>
+<li>Autres défauts : aucun indicateur sur les prestataires ; aucune tendance ; aucun propriétaire des données, s'ils sont appuyés sur l'annexe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Indicateurs ESG isolés dans une liste séparée</em>, génériques, ou tableau de bord limité aux indicateurs techniques de la DSI (limite du programme ; ET-18).</li>
+<li><em>Indicateur incomplet</em> (sans source, sans fréquence ou sans cible) ou non relié à une attente de l'annexe (<code>JUR-A02</code>).</li>
+<li><em>Calcul d'émissions, chiffres d'empreinte inventés, analyse des coûts par activité, règles de gouvernance des établissements publics</em> (<code>JUR-T07</code>) — non demandés.</li>
+<li><em>Numérique responsable réduit à l'électricité</em> (ET-12 ; ET-38).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>IT Balanced Scorecard (Van Grembergen, 2001)</td>
+<td>perspectives du tableau de bord appliqué au SI</td>
+<td><code>van_grembergen_it_bsc</code> ; F01 § 6 ; F09 § 4</td>
+<td>modèle théorique, publié [V] (référence)</td>
+</tr>
+<tr class="even">
+<td>Indicateurs à cinq champs</td>
+<td>formule, source, fréquence, cible, axe ; ESG intégré</td>
+<td>F09 § 4 ; F14 § 4 ; ET-18</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Numérique responsable</td>
+<td>allongement de la durée de vie, réemploi ; accessibilité</td>
+<td>F14 § 3 et § 4 ; ET-12</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>COBIT 2019 (ISACA)</td>
+<td>la direction évalue, oriente et surveille</td>
+<td><code>cobit_2019</code> ; F02 § 2</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--larchitecture-héritée-et-larchitecture-cible-2-points">1.3 – L'architecture héritée et l'architecture cible (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des systèmes d'information : <code>1.3.a</code> « Concevoir, cartographier et évaluer l'architecture des systèmes d'information dans une logique d'urbanisation cohérente, en intégrant les technologies émergentes (blockchain, IA, registres distribués,…) ». Limites : « Ne pas réduire l'urbanisation à une vision strictement technique : elle s'inscrit dans une stratégie globale. » « L'usage de l'IA doit notamment être analysé dans ses effets métiers et non uniquement comme outil technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (applications et échanges, constats, deux projets), 1.2 (projets P2, P8, P4, P7), 1.7 (fiches pratiques des conseillers, en appui de la condition de l'assistant) et 1.8 (urbanisation, IA générative et AI Act, données personnelles).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.3-1</td>
+<td>Principes d'évaluation d'une architecture (cohérence avec les processus et la stratégie, redondance, intégration des échanges, évolutivité et dépendances, sécurité) et urbanisation définie (zones, quartiers, îlots, zone d'échange, une fonction une fois, une donnée de référence un propriétaire ; démarche stratégique)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>1.3-2</td>
+<td>Trois faiblesses de l'architecture héritée, chacune appuyée sur l'annexe 1.4 et sur sa conséquence pour les entreprises ou les apprenants</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>1.3-3</td>
+<td>Architecture cible urbanisée : zones et quartiers, référentiel unique des entreprises avec un propriétaire, plateforme d'échanges par laquelle passent tous les échanges, justification</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>1.3-4</td>
+<td>Assistant d'orientation et capteurs placés dans la cible, avec une condition d'intégration précise pour chacun (0,5 si les deux projets sont placés et assortis chacun d'une condition appliquée au cas ; 0 sinon)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Évaluer une architecture et l'urbaniser</em> (0,5 pt)</p>
+<p>On <strong>évalue une architecture</strong> au regard de la stratégie qu'elle doit servir, selon quelques critères : sa <strong>cohérence</strong> avec les processus de l'organisation (suit-elle une entreprise ou un apprenant de bout en bout ?) ; sa <strong>redondance</strong> (fonctions et données en double) ; la qualité de ses <strong>échanges</strong> (automatiques et supervisés, ou ressaisies, courriels et tableurs) ; son <strong>évolutivité</strong> et ses <strong>dépendances</strong> (peut-on remplacer une application sans tout reprendre ?) ; sa <strong>sécurité</strong> (F03 § 2 et § 3). <strong>Urbaniser</strong> le SI, c'est l'organiser, comme une ville, en <strong>zones</strong>, <strong>quartiers</strong> et <strong>îlots</strong> peu dépendants les uns des autres, reliés par une <strong>zone d'échange</strong> commune ; une fonction n'est assurée qu'une fois, une donnée de référence a un seul propriétaire, et chaque îlot est remplaçable sans toucher aux autres (annexe 1.8 ; F03 § 1). C'est une démarche au service de la stratégie (ici, le guichet unique d'« Entreprendre 2031 »), et non un inventaire technique (ET-20).</p>
+<p><em>Trois faiblesses de l'architecture héritée</em> (0,5 pt)</p>
+<ol type="1">
+<li><strong>Des fonctions et des données en double</strong> : deux logiciels de relation, deux logiciels de formation, et une même entreprise présente dans quatre fichiers ou plus, sous des noms et des coordonnées différents ; environ 6 000 entreprises en double entre A et B. Aucune vue unique de l'entreprise : le guichet unique est impossible.</li>
+<li><strong>Des échanges improvisés et des ressaisies</strong> : le portail n'a aucun lien automatique (courriels, puis ressaisie), les factures passent par des fichiers mensuels, les comptes de la plateforme de formation à distance sont créés à la main, le rapport d'activité aux élus est rapproché à la main à partir de quatre extractions ; environ quatre personnes à temps plein ressaisissent. Conséquences : erreurs, délais (huit jours ouvrés pour traiter une inscription, annexe 1.3), chiffres contestables.</li>
+<li><strong>Aucune règle d'architecture ni cartographie</strong> : aucune cartographie depuis la fusion ; chaque liaison est construite au cas par cas entre deux applications ; le logiciel unique de gestion de la formation bascule avec ses liaisons « après la bascule » ; et les deux projets des directions sont proposés comme des services isolés, hébergés chez leurs fournisseurs, sans lien avec le reste : l'architecture se dégrade à chaque nouveau projet.</li>
+</ol>
+<p><em>L'architecture cible</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Zone</th>
+<th>Quartiers et îlots</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Relation et canaux</strong></td>
+<td>portail, point d'entrée unique ; quartier « orientation » où se place l'<strong>assistant d'orientation</strong></td>
+<td>un seul accès pour les entreprises, les porteurs de projet et les apprenants</td>
+</tr>
+<tr class="even">
+<td><strong>Métiers</strong></td>
+<td>quartier « appui aux entreprises » (logiciel unique de relation, service des documents pour l'export) ; quartier « formation » (logiciel unique de gestion de la formation, plateforme de formation à distance) ; quartier « parc des expositions » (billetterie, <strong>capteurs de fréquentation</strong>)</td>
+<td>une fonction, une application, pour les deux sites</td>
+</tr>
+<tr class="odd">
+<td><strong>Référentiels</strong></td>
+<td><strong>référentiel unique des entreprises</strong> et de leurs dirigeants, dont le propriétaire est la direction de l'appui aux entreprises et que la DSI administre ; référentiels des apprenants et des collaborateurs</td>
+<td>une donnée de référence, un propriétaire : toutes les applications (relation, export, billetterie, formation, progiciel commun) lisent la même entreprise</td>
+</tr>
+<tr class="even">
+<td><strong>Échanges</strong></td>
+<td><strong>plateforme d'échanges</strong>, par laquelle passent tous les échanges entre applications et avec les fournisseurs extérieurs, supervisée par la DSI</td>
+<td>fin des courriels, des fichiers et des tableurs ; une nouvelle application se raccorde une fois</td>
+</tr>
+<tr class="odd">
+<td><strong>Pilotage</strong></td>
+<td>tableau de bord du SI (question 1.2), rapport d'activité aux élus alimenté par les référentiels</td>
+<td>des chiffres produits une fois, sans rapprochement manuel</td>
+</tr>
+<tr class="even">
+<td><strong>Support</strong></td>
+<td>progiciel de gestion commun</td>
+<td>alimenté par la plateforme d'échanges</td>
+</tr>
+</tbody>
+</table>
+<p>La cible se construit dans l'ordre du schéma directeur (question 1.1) : plateforme d'échanges et référentiel d'abord, logiciel unique de relation ensuite. Un comité d'architecture vérifie que chaque nouveau projet s'y conforme (F02 § 6).</p>
+<p><em>Deux projets et leurs conditions d'intégration</em> (0,5 pt)</p>
+<ul>
+<li><strong>L'assistant d'orientation</strong> se place dans le quartier « orientation » de la zone relation. <strong>Condition</strong> : il ne répond qu'à partir d'un catalogue des dispositifs et de fiches pratiques <strong>validés et tenus à jour</strong> (question 1.6), et il crée la demande du porteur de projet dans le logiciel unique de relation, par la plateforme d'échanges, au lieu d'un courriel ; c'est pourquoi il vient après P3. Une IA générative produit des réponses <strong>plausibles mais non garanties exactes</strong> : l'essai l'a montré (35 questions sur 50 bien orientées, des dispositifs supprimés, deux réponses différentes à une même question) ; il n'est pas infaillible et ne remplace pas le conseiller, qui confirme l'orientation (F13 § 1 et § 3 ; ET-19). Les visiteurs sont informés qu'ils échangent avec une IA, dans l'esprit des obligations de transparence de l'AI Act applicables depuis le 2 août 2026 ; les conseillers sont formés à son usage (maîtrise de l'IA depuis le 2 février 2025) ; les données personnelles recueillies (nom, téléphone, projet) sont limitées au nécessaire et protégées par le RGPD, en principe.</li>
+<li><strong>Les capteurs de fréquentation</strong> se placent dans le quartier « parc des expositions ». <strong>Condition</strong> : leurs données appartiennent à la chambre et remontent par la plateforme d'échanges vers la billetterie et le pilotage (rapprocher billets vendus et fréquentation réelle, chiffres remis aux organisateurs), au lieu de rester sur la plateforme du fournisseur ; la chambre garde la possibilité de les récupérer en fin d'abonnement (réversibilité), et les capteurs, objets connectés, sont séparés des autres équipements du réseau du parc, en principe. Ils ne filment pas et n'identifient personne : ils ne traitent pas de données personnelles.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Schéma d'architecture cible en blocs, lisible, légendé et commenté, à la place du tableau.</li>
+<li>Autres faiblesses : service des documents pour l'export isolé du fichier des entreprises ; dépendance envers les fournisseurs des deux projets (plateformes hébergées chez eux, abonnement) ; liaisons du logiciel unique de formation reportées.</li>
+<li>Autres conditions : journalisation des réponses de l'assistant et revue régulière de leur qualité ; clause de réversibilité avec les deux fournisseurs ; mesure de l'effet des capteurs sur la sécurité des manifestations.</li>
+<li>Mention de The TOGAF Standard (10e édition, The Open Group) comme référentiel d'architecture d'entreprise, en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Urbanisation réduite à une liste d'applications ou à des choix techniques</em>, sans règles ni cible (ET-20 ; <code>JUR-G07</code>).</li>
+<li><em>Projets ajoutés à côté de l'existant</em>, sans référentiel ni plateforme d'échanges, ou IA présentée comme un outil technique sans effet sur l'orientation des porteurs de projet et le travail des conseillers (limite du programme ; <code>JUR-T09</code>).</li>
+<li><em>IA générative présentée comme infaillible</em> ou confondue avec l'apprentissage automatique (ET-09 ; ET-19).</li>
+<li><em>Schéma technique, modèle de données, choix de formats d'échange ou analyse juridique de l'AI Act</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Urbanisation et architecture cible</td>
+<td>zones, quartiers, îlots ; règles d'urbanisme ; méthode de la cible</td>
+<td>F03 § 1, § 3 et § 6 ; ET-20</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>IA générative et AI Act</td>
+<td>contenus plausibles non garantis ; transparence depuis le 02/08/2026, maîtrise de l'IA depuis le 02/02/2025</td>
+<td><code>ai_act</code> ; F13 § 1, § 3 et § 5</td>
+<td>en vigueur ; application échelonnée [V]</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>données des porteurs de projet, en principe</td>
+<td><code>rgpd</code> ; F15</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="even">
+<td>The TOGAF Standard (10e édition)</td>
+<td>référentiel d'architecture d'entreprise, en principe (réponse tolérée)</td>
+<td><code>togaf_10</code> ; F02 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--la-gouvernance-du-contrat-dinfogérance-2-points">1.4 – La gouvernance du contrat d'infogérance (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.e</code> « Gouvernance de la relation client-prestataire (pilotage de la prestation, indicateurs de suivi, clauses d'audit) ». Notion incluse : comité de suivi, indicateurs de qualité de service (taux de respect des engagements, délai de résolution), clause d'audit, plan de sortie. Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (extraits du contrat, engagements de niveau de service, reporting de 2028, constats), 1.2 (projet P9) et 1.8 (gestion des services et relation avec un prestataire).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.4-1</td>
+<td>Leviers de gouvernance de la relation : instances à plusieurs niveaux, engagements mesurés par le client, reporting contre-vérifié, pénalités appliquées, clause d'audit, plan d'amélioration, réversibilité préparée ; le client reste responsable</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>1.4-2</td>
+<td>Analyse du reporting : un incident sur cinq exclu par l'ESN seule ; taux recalculé d'environ 78 % (3 880 sur 5 000), sous le seuil de 95 % ; priorité 1 : 54 % (40 % des incidents critiques exclus) ; reporting non vérifiable ; conclusion nuancée</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>1.4-3</td>
+<td>Instances de suivi (au moins deux niveaux, composition, fréquence) et trois indicateurs de suivi, dont un complet</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>1.4-4</td>
+<td>Usage de la clause d'audit (moment, objet, suites) et contenu du plan de sortie à dix-huit mois de l'échéance (au moins quatre éléments appliqués au cas)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les leviers de gouvernance</em> (0,5 pt)</p>
+<p>La <strong>gouvernance de la relation</strong> avec un prestataire réunit les instances, les rôles, les indicateurs et les règles par lesquels le client oriente, pilote et contrôle la prestation pendant toute la durée du contrat, puis en prépare la fin. Ses leviers : des <strong>instances</strong> à trois niveaux (stratégique, pilotage, opérationnel) ; des <strong>engagements de niveau de service</strong> mesurables, dont la méthode de mesure est connue et <strong>contrôlée par le client</strong> ; des <strong>pénalités</strong> effectivement appliquées ; un <strong>plan d'amélioration</strong> ; la <strong>clause d'audit</strong> ; la <strong>réversibilité</strong>, préparée bien avant l'échéance ; un responsable du contrat qui garde la compétence de contrôler. Externaliser ne transfère pas la responsabilité : la chambre reste responsable de son SI et des données qu'elle confie (annexe 1.8 ; F04 § 3 à § 5 ; ITIL 4, référentiel de bonnes pratiques, F02 § 5).</p>
+<p><em>L'analyse du reporting de l'ESN</em> (0,5 pt)</p>
+<ul>
+<li><strong>Un taux flatteur</strong> : l'ESN affiche 97 % (3 880 incidents résolus dans le délai sur 4 000 retenus), mais elle a exclu 1 000 incidents sur 5 000, soit <strong>un sur cinq</strong>, classés « en attente du client » par ses propres techniciens, sans durée maximale ni validation de la chambre.</li>
+<li><strong>Le taux recalculé</strong> : en réintégrant les incidents exclus, 3 880 incidents sur 5 000 sont résolus dans le délai, soit <strong>environ 78 %</strong>, très en dessous du seuil de 95 % sous lequel le contrat prévoit des pénalités, qui n'ont jamais été dues. Ce chiffre est un minimum : une partie des incidents exclus a pu être résolue dans le délai, ou retardée à juste titre par l'utilisateur. Le vrai taux se situe entre environ 78 % (aucune exclusion justifiée) et environ 98 % ((3 880 + 1 000) / 5 000, si tous les incidents exclus avaient été résolus dans le délai), et la chambre ne peut pas le connaître.</li>
+<li><strong>Les incidents critiques</strong> : en priorité 1 (portail, gestion de la formation, billetterie, messagerie), 40 des 100 incidents ont été exclus ; 54 seulement sur 100 sont résolus dans le délai de 4 heures ouvrées, soit 54 % : les pannes les plus graves sont les plus exclues, comme le portail tombé deux fois pendant les inscriptions.</li>
+<li><strong>Une relation sans pilotage</strong> : rapport établi par l'ESN seule, sans accès de la chambre à l'outil ; un seul comité, en mars 2026 ; clause d'audit jamais utilisée ; pas d'inventaire ni de comptes d'administration détenus par la chambre : la chambre dépend d'un prestataire qu'elle ne contrôle pas, à dix-huit mois de l'échéance.</li>
+</ul>
+<p><em>Les instances et trois indicateurs</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Instance</th>
+<th>Composition (chambre / ESN)</th>
+<th>Fréquence</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Comité stratégique</strong></td>
+<td>la directrice générale, vous-même, le DSI / un dirigeant de l'ESN et le directeur du compte</td>
+<td>une fois par an, et en septembre 2029 pour préparer la décision de renouvellement</td>
+<td>orientations, bilan, résultats de l'audit, échéance et plan de sortie</td>
+</tr>
+<tr class="even">
+<td><strong>Comité de pilotage</strong></td>
+<td>vous-même ou le DSI, le responsable du contrat à la DSI / le directeur du compte, le responsable du centre de services</td>
+<td>mensuel jusqu'à l'échéance (trimestriel prévu au contrat, rétabli et renforcé)</td>
+<td>engagements mesurés par la chambre, pénalités, plan d'amélioration, risques, préparation de la sortie</td>
+</tr>
+<tr class="odd">
+<td><strong>Comité opérationnel</strong></td>
+<td>le responsable du contrat et un correspondant par direction / le responsable du centre de services</td>
+<td>hebdomadaire pendant les périodes sensibles (inscriptions, rentrée, grandes manifestations), mensuel sinon</td>
+<td>incidents en cours, validation des incidents « en attente du client », changements programmés</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Taux de respect des délais de résolution, tous incidents compris</strong></td>
+<td>incidents du mois résolus dans le délai de leur priorité, attente non validée par la chambre comprise / incidents du mois × 100</td>
+<td>extraction mensuelle de l'outil de suivi des incidents de l'ESN par la DSI, grâce à un accès en lecture obtenu de l'ESN</td>
+<td>mensuelle, au comité de pilotage</td>
+<td>95 % au moins, seuil du contrat (environ 78 % en 2028 en réintégrant les exclusions)</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td><strong>Taux de résolution des incidents de priorité 1 en 4 heures ouvrées</strong></td>
+<td>incidents de priorité 1 du mois résolus en 4 heures ouvrées / incidents de priorité 1 du mois × 100</td>
+<td>même extraction, rapprochée des signalements des directions</td>
+<td>mensuelle, au comité de pilotage</td>
+<td>100 %, chaque dépassement analysé (54 % en 2028 en réintégrant les exclusions)</td>
+<td>client</td>
+</tr>
+<tr class="odd">
+<td><strong>Part des incidents « en attente du client » validés par la chambre</strong></td>
+<td>incidents classés « en attente du client » dans le mois et validés par le correspondant de la chambre / incidents classés « en attente du client » dans le mois × 100</td>
+<td>outil de suivi des incidents, champ de validation ajouté ; relevé du comité opérationnel</td>
+<td>mensuelle, au comité opérationnel</td>
+<td>100 % dès le 2e semestre 2029 (aucune validation en 2028, 1 000 incidents exclus)</td>
+<td>gouvernance</td>
+</tr>
+</tbody>
+</table>
+<p>Un indicateur complet est attendu ; les trois sont donnés ici. Le troisième rend fiables les deux autres : une exclusion n'est plus décidée par l'ESN seule.</p>
+<p><em>La clause d'audit et le plan de sortie</em> (0,5 pt)</p>
+<ul>
+<li><strong>Clause d'audit</strong> : la chambre l'utilise <strong>maintenant</strong>, au 2e semestre 2029, avec le préavis d'un mois prévu, <strong>avant</strong> de décider du renouvellement. Auditeur choisi par la chambre ; objet : la fiabilité du reporting (règles de classement « en attente du client », exactitude des délais), le respect des engagements de disponibilité, l'exploitation des deux salles (sauvegardes et restaurations, comptes d'administration, documentation) ; suites : rapport présenté au comité de pilotage puis au comité stratégique, plan d'actions de l'ESN avec échéances, éléments versés au dossier de décision (F04 § 4).</li>
+<li><strong>Plan de sortie</strong>, à préparer dès juin 2029 (dix-huit mois avant le 31 décembre 2030), que le contrat soit renouvelé ou non : (1) <strong>inventaire complet</strong> de ce que l'ESN héberge et exploite (applications, données, sauvegardes, comptes d'administration, documentation d'exploitation, postes) ; (2) <strong>restitution des données</strong> dans des formats exploitables et documentés, avec un <strong>test de restitution</strong> en 2030 ; (3) <strong>transfert des comptes d'administration</strong> et des connaissances d'exploitation au nouveau prestataire ou à la DSI ; (4) <strong>calendrier</strong> : décision avant la fin de 2029, transition en 2030, regroupement des deux hébergements, <strong>maintien du service</strong> par l'ESN sortante pendant la transition, sans interruption aux périodes sensibles (rentrée, inscriptions, grandes manifestations) ; (5) <strong>assistance de l'ESN sortante</strong> précisée par écrit, la clause actuelle renvoyant à des conditions « à définir d'un commun accord » ; (6) une <strong>équipe de la chambre</strong> chargée de la transition (projet P9). Sans plan de sortie, la chambre ne peut ni changer de prestataire ni négocier un renouvellement : elle est dépendante (F04 § 4 et § 6 ; F03 § 5.3).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres indicateurs complets : disponibilité mensuelle du portail et du logiciel de gestion de la formation mesurée par la chambre (cible 99,5 %) ; part des pénalités dues effectivement appliquées ; satisfaction des utilisateurs après la clôture d'un incident.</li>
+<li>Deux niveaux d'instances seulement (pilotage et opérationnel) si le comité stratégique est remplacé par le comité stratégique du numérique de la chambre, qui traite l'échéance.</li>
+<li>Mention de la norme ISO/IEC 20000-1 (management des services, édition 2018) comme exigence possible du futur contrat, en principe, sans démarche de certification à conduire.</li>
+<li>Lecture de la réversibilité par la souveraineté et la portabilité des données (F03 § 5.3), en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Taux de 97 % accepté sans lire les exclusions</em>, ou recalcul sans conclusion ni nuance (<code>JUR-T08</code>).</li>
+<li><em>Gouvernance de la relation confondue avec le suivi technique des tickets</em>, ou externalisation présentée comme un transfert de responsabilité (F04 § 7 ; <code>JUR-A05</code>).</li>
+<li><em>Engagements de niveau de service sans mesure par le client</em>, indicateurs repris des seuls rapports du prestataire, ou SLA et OLA confondus (ET-22).</li>
+<li><em>Analyse juridique du contrat, procédure de choix d'un nouveau prestataire, choix d'un type de contrat ou analyse des coûts de l'infogérance</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance de la relation</td>
+<td>trois niveaux de comités ; rôle du client</td>
+<td>F04 § 5 ; F02 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Engagements de niveau de service et pénalités</td>
+<td>engagements mesurables, mesure par le client</td>
+<td>F04 § 3 ; ET-22</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Clauses d'audit et de réversibilité</td>
+<td>objet, accès, suites ; plan de réversibilité testé</td>
+<td>F04 § 4 ; F03 § 5.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ITIL 4 (PeopleCert)</td>
+<td>gestion des services et des incidents, en principe</td>
+<td><code>itil_4</code> ; F02 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 20000-1:2018</td>
+<td>management des services, en principe (réponse tolérée)</td>
+<td><code>iso_20000_1_2018</code> ; F02 § 5</td>
+<td>en vigueur [S]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--la-recette-du-logiciel-unique-de-gestion-de-la-formation-15-point">1.5 – La recette du logiciel unique de gestion de la formation (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de systèmes d'information : <code>1.5.f</code> « Mise en œuvre et contrôle du plan qualité ». Notion incluse : plan qualité et plan de tests (recette fonctionnelle et technique, critères d'acceptation), revue de projet. Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (projet, plan de tests de l'éditeur, anomalies ouvertes, scénarios non testés, participants et positions), 1.2 (projet P1) et 1.8 (plan qualité et plan de tests).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.5-1</td>
+<td>Rôle du plan qualité (référence validée par le client : organisation, tests, recette, anomalies, critères d'acceptation) et du plan de tests (unitaires, intégration, recette fonctionnelle par les utilisateurs, recette technique), critères d'acceptation et revue de projet, appliqués au constat que le plan ne fixe aucun critère chiffré</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>1.5-2</td>
+<td>Trois critères d'acceptation mesurables et trois tests manquants, appuyés sur l'annexe 1.6</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>1.5-3</td>
+<td>Position argumentée sur la bascule de juillet 2029 (risques pour la rentrée et la facturation, alternative possible grâce à la prolongation de la maintenance de C et D, décision formelle sur les critères), et conséquence sur la feuille de route</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Plan qualité, plan de tests, critères d'acceptation et revue de projet</em> (0,5 pt)</p>
+<p>Le <strong>plan qualité</strong> du projet, validé par le client et par le prestataire, fixe l'organisation et les responsabilités, la gestion des documents et des versions, les tests et la recette, le traitement des anomalies et les <strong>critères d'acceptation</strong> ; il sert à piloter le prestataire et à décider. Le <strong>plan de tests</strong> enchaîne les <strong>tests unitaires</strong> (chaque fonction isolée), les <strong>tests d'intégration</strong> (les fonctions et les liaisons entre applications), la <strong>recette fonctionnelle</strong>, conduite par les utilisateurs clés sur des scénarios métiers de bout en bout, et la <strong>recette technique</strong> (volumes, performances, reprise des données, exploitation) ; les anomalies sont classées par gravité, et la recette se conclut par un procès-verbal, avec ou sans réserves. Les <strong>critères d'acceptation</strong> sont les conditions mesurables, fixées à l'avance, qui permettent de prononcer la recette et de décider la mise en production. La <strong>revue de projet</strong> est le point de contrôle formel où l'on compare l'état du projet à ces critères et où l'on décide de la suite : poursuivre, corriger ou reporter (annexe 1.8 ; F05 § 6). Ici, le plan qualité ne fixe <strong>aucun critère chiffré</strong> et le plan de tests de l'éditeur s'arrête aux tests unitaires : rien ne permet de décider la bascule autrement qu'à la date.</p>
+<p><em>Trois critères d'acceptation et trois tests manquants</em> (0,5 pt)</p>
+<p>Critères d'acceptation de la mise en production :</p>
+<ol type="1">
+<li><strong>Aucune anomalie bloquante</strong> ouverte, <strong>aucune anomalie majeure sur les contrats d'apprentissage ni sur la facturation</strong>, et au plus cinq anomalies majeures dans les autres domaines, chacune avec un contournement écrit, un responsable et une date de correction (aujourd'hui : 6 bloquantes, dont 3 sur la facturation, 2 sur les contrats et 1 sur la reprise, et 30 majeures, dont 14 sur les contrats et la facturation).</li>
+<li><strong>Les scénarios de bout en bout réussis</strong> : de l'inscription au contrat d'apprentissage, au planning et à la facture transmise au progiciel commun, pour les apprentis, les étudiants et les stagiaires, dont la facturation aux financeurs et aux entreprises, sur les deux campus.</li>
+<li><strong>La reprise des données contrôlée et la recette signée</strong> : dossiers en cours des deux campus repris, rapprochements sans écart (nombre d'apprenants, de contrats et de factures en cours entre C, D et le nouveau logiciel), et procès-verbal de recette signé par les utilisateurs clés des deux campus.</li>
+</ol>
+<p>Tests manquants :</p>
+<ol type="1">
+<li><strong>Un test de volume</strong> : l'enregistrement de contrats en nombre comparable aux 1 400 de la rentrée (50 seulement en recette) et l'afflux des connexions de septembre.</li>
+<li><strong>Un cycle complet de facturation</strong>, aux financeurs et aux entreprises, jusqu'à la transmission au progiciel commun, avec ses tests d'intégration.</li>
+<li><strong>Une reprise à blanc des historiques des deux campus</strong>, y compris les données du logiciel D de Tréfanges, jamais extraites, suivie d'une recette par des utilisateurs clés de Tréfanges, absents jusqu'ici.</li>
+</ol>
+<p><em>Position sur la bascule de juillet 2029</em> (0,5 pt)</p>
+<p><strong>En l'état, la bascule de juillet ne doit pas être décidée.</strong> Six anomalies bloquantes portent précisément sur ce qui fait la rentrée et les ressources de la formation (contrats, facturation, reprise) ; les 30 majeures sont renvoyées « après la bascule » ; les scénarios critiques n'ont jamais été testés ; deux utilisateurs clés sur huit, soit un quart, tous d'Arvelonne, ont participé. Basculer « coûte que coûte » ferait courir le risque d'une rentrée sans contrats enregistrés et d'une facturation arrêtée, que redoute le DSI, sur une activité de 34 M€ de ressources. Les contrats de maintenance de C et D pouvant être prolongés jusqu'au 31 décembre 2029, une solution existe : <strong>faire la rentrée sur les anciens logiciels</strong>, mener en septembre et octobre la recette complète (volumes, facturation, reprise des deux campus) avec les utilisateurs clés libérés des examens, et <strong>basculer en novembre au plus tard</strong>, pour garder jusqu'au 31 décembre la possibilité d'un retour arrière sur C et D, à une date décidée lors d'une revue de projet formelle sur les trois critères. Si, lors d'une revue tenue début juillet, les critères étaient atteints, la bascule de juillet resterait possible, avec un plan de retour arrière. Le report décale la stabilisation du logiciel au début de 2030 ; le schéma directeur (question 1.1) en tient compte en différant d'autant le démarrage du référentiel des entreprises, ce que sa révision permet.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Bascule progressive (formation continue et école d'abord, CFA ensuite), si elle est argumentée par les risques et accompagnée de critères.</li>
+<li>Maintien de juillet <strong>sous conditions</strong> strictes, vérifiées lors d'une revue formelle (critères atteints, plan de retour arrière, assistance renforcée de l'éditeur pendant la rentrée), si la position est argumentée.</li>
+<li>Autres critères : délai de traitement d'un contrat ou d'une facture dans le nouveau logiciel ; formation des utilisateurs des deux campus terminée.</li>
+<li>Mention d'ISO 9001:2026, norme de management de la qualité, en principe, sans démarche à conduire.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Critères d'acceptation vagues</em> (« logiciel satisfaisant », « peu d'anomalies ») au lieu de seuils mesurables (<code>JUR-T03</code>).</li>
+<li><em>Bascule maintenue sans conditions</em> ou report décidé sans alternative pour la rentrée (<code>JUR-T08</code>).</li>
+<li><em>Tests unitaires de l'éditeur pris pour une recette</em>, ou recette confiée au seul éditeur ; maîtrise d'ouvrage et maîtrise d'œuvre inversées (ET-32).</li>
+<li><em>Chiffrage du projet, analyse d'écarts ou choix d'une méthode de projet</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Plan qualité, plan de tests, recette</td>
+<td>contenu, critères d'acceptation, classement des anomalies, procès-verbal, mise en production, retour arrière</td>
+<td>F05 § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Acteurs du projet</td>
+<td>maîtrise d'ouvrage, maîtrise d'œuvre, utilisateurs clés, revue de projet</td>
+<td>F05 § 1 ; F02 § 6 ; ET-32</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>ISO 9001:2026</td>
+<td>management de la qualité, en principe (réponse tolérée)</td>
+<td><code>iso_9001_2026</code> ; F05 § 6</td>
+<td>en vigueur [S]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="16--les-connaissances-des-conseillers-dentreprise-2-points">1.6 – Les connaissances des conseillers d'entreprise (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du système d'information : <code>1.6.a</code> « Mettre en œuvre une stratégie de gestion des connaissances soutenue par les systèmes d'information, en assurant son pilotage, sa gouvernance et son appropriation organisationnelle ». Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le pilotage nécessite une approche systémique : outils, processus, culture. » « Le lien avec la gestion des compétences (RH) est complémentaire mais distinct. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.7 (constats, témoignages), 1.1 (objectifs d'« Entreprendre 2031 ») et 1.8 (gestion des connaissances).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.6-1</td>
+<td>Composantes d'une stratégie de gestion des connaissances (diagnostic des savoirs critiques, objectifs, dispositif : processus et outils, gouvernance, pilotage, appropriation ; savoirs tacites et explicites ; outils, processus et culture ; distincte de la gestion des compétences)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>1.6-2</td>
+<td>Deux objectifs reliés à « Entreprendre 2031 » et aux constats, et gouvernance : rôles (commanditaire, animateur, référents valideurs, contributeurs, DSI) et règles de validation et de mise à jour</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>1.6-3</td>
+<td>Un indicateur de pilotage complet (formule, source, fréquence, cible, axe), relié aux objectifs</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>1.6-4</td>
+<td>Trois leviers d'appropriation appliqués aux conseillers</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les composantes d'une stratégie de gestion des connaissances</em> (0,5 pt)</p>
+<p>La <strong>gestion des connaissances</strong> organise l'identification, la formalisation, le partage, la validation, la mise à jour et la réutilisation des connaissances d'une organisation, qu'elles soient <strong>tacites</strong> (savoir-faire dans la tête des personnes, comme celui des deux conseillers de l'export) ou <strong>explicites</strong> (fiches, procédures, modèles). Une stratégie comprend : un <strong>diagnostic</strong> des savoirs critiques, de leurs détenteurs et des risques de perte ; des <strong>objectifs</strong> reliés à la stratégie ; un <strong>dispositif</strong> qui combine <strong>processus</strong> (capitaliser, valider, réviser), <strong>outils</strong> (base de connaissances, espace d'échange, lien avec les applications métiers) et <strong>culture</strong> ; une <strong>gouvernance</strong> (rôles, règles) ; un <strong>pilotage</strong> par indicateurs ; des <strong>leviers d'appropriation</strong> (annexe 1.8 ; F06 § 1 et § 2). Elle ne se réduit pas à un outil documentaire : les 600 fiches dispersées dans deux dossiers partagés le montrent (ET-21) ; et elle est distincte de la gestion des compétences, qui n'est pas traitée ici.</p>
+<p><em>Les objectifs et la gouvernance</em> (0,5 pt)</p>
+<ul>
+<li><strong>Objectif 1 — Une même réponse, juste, sur tout le territoire</strong> (objectif 1 d'« Entreprendre 2031 », guichet unique) : d'ici fin 2030, toute question fréquente des entreprises a une fiche commune aux deux sites, validée et datée, au lieu de quatre réponses différentes pour six conseillers et de deux fiches par sujet.</li>
+<li><strong>Objectif 2 — Préserver les savoirs critiques avant les départs</strong> (objectifs 1 et 4, continuité et sécurité des services après la fusion) : formaliser avant 2030 les savoirs de l'export et des documents pour l'export, aujourd'hui dans deux têtes, dont l'une part en 2030, puis ceux des huit conseillers qui partent d'ici 2031, soit environ un sur cinq.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Rôle</th>
+<th>Titulaire</th>
+<th>Responsabilités</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Commanditaire</td>
+<td>Mme Laurence BRAQUENEL, directrice de l'appui aux entreprises</td>
+<td>fixe les objectifs, donne le temps, arbitre, suit l'indicateur au comité de direction</td>
+</tr>
+<tr class="even">
+<td>Animateur (gestionnaire des connaissances)</td>
+<td>un conseiller expérimenté désigné, avec du temps réservé</td>
+<td>tient la liste des thèmes critiques, anime la communauté des deux sites, relance les contributions et les révisions</td>
+</tr>
+<tr class="odd">
+<td>Référents valideurs par domaine</td>
+<td>un conseiller par domaine (création et transmission, international et export, transitions), dont les deux conseillers de l'export</td>
+<td>valident chaque fiche, fusionnent les doublons des deux sites, la revoient chaque année ou à chaque changement de dispositif</td>
+</tr>
+<tr class="even">
+<td>Contributeurs</td>
+<td>les 38 conseillers</td>
+<td>rédigent une fiche après une question nouvelle, signalent une fiche périmée</td>
+</tr>
+<tr class="odd">
+<td>DSI</td>
+<td>M. Kévin ORDALIER</td>
+<td>base de connaissances unique, accès depuis le logiciel de relation, archivage des anciens dossiers partagés ; plus tard, alimentation de l'assistant d'orientation par les seules fiches validées</td>
+</tr>
+</tbody>
+</table>
+<p>Règles : chaque fiche a un auteur, un référent valideur, une date de validation et une date de revue ; une seule fiche par sujet pour les deux sites ; une fiche non revue depuis un an est signalée, une fiche périmée est retirée ; les anciens dossiers partagés sont figés puis archivés.</p>
+<p><em>Un indicateur de pilotage</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Part des thèmes critiques couverts par une fiche commune validée et à jour</strong></td>
+<td>thèmes critiques dotés d'une fiche commune aux deux sites, validée par un référent et revue depuis moins de douze mois / thèmes critiques recensés par la direction × 100</td>
+<td>liste des thèmes critiques tenue par l'animateur, rapprochée de la base de connaissances (dates de validation et de revue)</td>
+<td>trimestrielle, au comité de direction de l'appui aux entreprises</td>
+<td>100 % des thèmes de l'export avant le départ en retraite de 2030 ; 100 % de tous les thèmes critiques fin 2031</td>
+<td>apprentissage</td>
+</tr>
+</tbody>
+</table>
+<p><em>Trois leviers d'appropriation</em> (0,5 pt)</p>
+<ol type="1">
+<li><strong>Faire compter la capitalisation</strong> : du temps réservé chaque mois aux référents et à l'animateur, et la contribution aux fiches intégrée aux objectifs des conseillers, aujourd'hui fondés sur le seul nombre d'entreprises accompagnées (« ne compte pas ») ; l'exemplarité de la directrice, qui fait de la fiche validée la référence de toute réponse.</li>
+<li><strong>Intégrer la base au travail quotidien</strong> : un seul point d'entrée, ouvert depuis le logiciel de relation ; une question entre collègues passe par un espace d'échange commun aux deux sites, et sa réponse devient une fiche : le conseiller de l'export répond une fois au lieu de « plusieurs fois par semaine ».</li>
+<li><strong>Transmettre le tacite avant les départs</strong> : des binômes entre les conseillers qui partent ou les experts de l'export et des conseillers des deux sites, avec des entretiens d'explicitation conclus par des fiches ; une rencontre mensuelle des conseillers des deux sites sur les cas nouveaux ; les nouveaux arrivants commencent par la base et par un binôme, et non plus seulement « sur le tas ».</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres objectifs reliés au plan (accueillir plus vite les nouveaux conseillers, préparer une base fiable pour l'assistant d'orientation), s'ils sont fondés sur les constats.</li>
+<li>Autre indicateur complet : part des questions entre conseillers résolues par une fiche existante ; délai moyen de réponse à une question d'un conseiller de Tréfanges ; part des fiches revues depuis moins de douze mois.</li>
+<li>Lecture par le modèle SECI (Nonaka et Takeuchi, 1995) : socialisation par les binômes, externalisation par les entretiens d'explicitation, combinaison dans la base, internalisation par l'usage, sans développement du modèle.</li>
+<li>Autres leviers : reconnaissance des auteurs (fiches signées, valorisation en réunion), contenus utiles d'abord (les questions les plus fréquentes), si la gestion des compétences n'est pas traitée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à un outil documentaire</em> (« installer une base de fiches ») ou à la numérisation des 600 fiches (ET-21 ; limite du programme).</li>
+<li><em>Gestion des compétences traitée</em> (recrutement, plan de formation, entretiens, remplacement des départs) : non demandée ; limite du programme (<code>JUR-T07</code>).</li>
+<li><em>Assistant d'IA présenté comme la solution</em> qui remplace les conseillers ou se nourrit de fiches non validées (ET-19).</li>
+<li><em>Stratégie sans lien avec les constats et les témoignages</em> (<code>JUR-T01</code> ; <code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gestion des connaissances</td>
+<td>savoirs tacites et explicites ; dispositif, gouvernance, appropriation</td>
+<td>F06 § 1 et § 2 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Modèle SECI (Nonaka et Takeuchi, 1995)</td>
+<td>réponse tolérée, en principe</td>
+<td><code>nonaka_takeuchi_seci</code> ; F06 § 1</td>
+<td>modèle théorique, publié [S]</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

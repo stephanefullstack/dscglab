@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCG UE 5 : Modéliser, traiter et valoriser les données et analyser les coûts du SI, CCI Arvelonne-Tréfanges</title>
+<meta name="description" content="Sujet d'entraînement DSCG UE 5, session 2027, avec corrigé et barème. Modéliser, traiter et valoriser les données et analyser les coûts du SI : CCI Arvelonne-Tréfanges : MCD et MLD de l'accompagnement des entreprises, chaîne de traitement des indicateurs de résultats du CFA et de l'école, valeur…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex143/sujet.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>59 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Modéliser, traiter et valoriser les données et analyser les coûts du SI</h1><p class="cas">CCI Arvelonne-Tréfanges : MCD et MLD de l'accompagnement des entreprises, chaîne de traitement des indicateurs de résultats du CFA et de l'école, valeur et risques des fichiers de la chambre, coûts du SI par activité et doublons de la fusion</p><p><strong>DOSSIER 2 – MODÉLISER, TRAITER ET VALORISER LES DONNÉES ET ANALYSER LES COÛTS DU SI (13 points)</strong></p>
+<p>Durée conseillée : 59 min (13 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 48, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en juin 2029. La CCI Arvelonne-Tréfanges est une chambre de commerce et d'industrie territoriale, établissement public dont l'assemblée générale réunit 40 chefs d'entreprise élus. Elle est née le 1er janvier 2022 de la fusion de deux chambres voisines, celle d'Arvelonne, une ville moyenne du nord-ouest de la France où se trouve son siège, et celle de Tréfanges, où elle conserve un campus et une antenne. Son territoire compte 46 000 entreprises du commerce, de l'industrie et des services. La chambre exerce trois métiers : l'appui aux entreprises (création et transmission, développement international et délivrance des documents pour l'export, transitions écologique et numérique), avec 9 500 entreprises accompagnées en 2028 ; la formation, avec une école de commerce et de gestion de 1 100 étudiants, un centre de formation d'apprentis (CFA) de 1 400 apprentis et 6 000 stagiaires de formation continue par an ; la gestion du parc des expositions et du centre des congrès d'Arvelonne, qui accueillent 120 manifestations et 350 000 visiteurs par an. En 2028, ses ressources ont atteint 64 M€, dont 34 M€ pour la formation, 12 M€ pour le parc des expositions et le centre des congrès, 7 M€ de prestations aux entreprises, 9 M€ de ressource fiscale affectée et 2 M€ d'autres produits. La chambre emploie 480 collaborateurs permanents (160 dans la formation, 120 dans l'appui aux entreprises, dont 38 conseillers d'entreprise, 70 au parc des expositions et au centre des congrès, 130 dans les fonctions support) et fait appel à 260 intervenants vacataires. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le projet de mandature « Entreprendre 2031 », adopté par l'assemblée générale en 2027, fixe quatre objectifs : offrir aux entreprises un guichet unique sur tout le territoire ; former aux métiers que recherchent les entreprises locales ; accompagner la transition écologique et numérique des PME ; maîtriser les coûts et sécuriser les services après la fusion. La direction des systèmes d'information, de 22 personnes, gère un système d'information encore marqué par la fusion : deux logiciels de gestion de la relation avec les entreprises, un par ancienne chambre ; deux logiciels de gestion de la formation (inscriptions, plannings, contrats d'apprentissage, facturation), dont le remplacement par un logiciel unique est en cours ; un portail Internet unique depuis 2024, avec des services en ligne (inscriptions, demandes de documents pour l'export) ; une plateforme de formation à distance ; un logiciel de gestion des manifestations et de la billetterie du parc des expositions ; un progiciel de gestion commun depuis 2023 pour la comptabilité, les achats et la paie. L'hébergement, le centre de services et la gestion des postes de travail sont confiés à une entreprise de services du numérique (ESN) par un contrat d'infogérance. Les dépenses du système d'information se sont élevées à environ 3,6 M€ en 2028.</p>
+<p>Vous êtes le directeur (la directrice) de la performance et du numérique de la chambre, recruté(e) en septembre 2028 après dix ans dans un cabinet d'audit et de conseil, et rattaché(e) à la directrice générale, Mme Corinne VALMESSAC. Le président, M. Gérald TRAMBERT, dirigeant d'une PME de mécanique de précision, est élu par l'assemblée générale ; le directeur des systèmes d'information, M. Kévin ORDALIER, vous est rattaché. La directrice générale vous confie trois travaux : orienter, piloter et organiser le système d'information de la chambre (dossier 1) ; modéliser, traiter et valoriser les données et analyser les coûts du SI (dossier 2) ; évaluer, sécuriser et rendre durable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-la-cci-arvelonne-tréfanges-et-chiffres-clés">ANNEXE 1.1 – Présentation de la CCI Arvelonne-Tréfanges et chiffres clés</h3>
+<p>La CCI Arvelonne-Tréfanges est une chambre de commerce et d'industrie territoriale, établissement public né le 1er janvier 2022 de la fusion de la chambre d'Arvelonne et de celle de Tréfanges, deux chambres voisines. Son siège est à Arvelonne, ville moyenne du nord-ouest de la France ; elle conserve un campus et une antenne à Tréfanges, ville du même territoire. Son assemblée générale réunit 40 chefs d'entreprise élus ; elle a élu président M. Gérald TRAMBERT, dirigeant d'une PME de mécanique de précision. La directrice générale, Mme Corinne VALMESSAC, dirige les services de la chambre. Le directeur (la directrice) de la performance et du numérique, recruté(e) en septembre 2028, lui est rattaché(e) ; M. Kévin ORDALIER, directeur des systèmes d'information, est rattaché au directeur (à la directrice) de la performance et du numérique. Mme Laurence BRAQUENEL dirige l'appui aux entreprises, M. Olivier PELTRIAUX la formation, et M. Julien MARSANGIER le parc des expositions et le centre des congrès. L'exercice correspond à l'année civile : l'exercice 2028 est le dernier exercice clos.</p>
+<p><strong>La chambre en quelques chiffres (2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Territoire</td>
+<td>46 000 entreprises du commerce, de l'industrie et des services</td>
+</tr>
+<tr class="even">
+<td>Appui aux entreprises</td>
+<td>création et transmission, développement international et délivrance des documents pour l'export, transitions écologique et numérique ; 9 500 entreprises accompagnées ; 38 conseillers d'entreprise, répartis entre Arvelonne et Tréfanges</td>
+</tr>
+<tr class="odd">
+<td>Formation</td>
+<td>école de commerce et de gestion : 1 100 étudiants ; centre de formation d'apprentis (CFA) : 1 400 apprentis ; formation continue : 6 000 stagiaires par an ; deux campus, à Arvelonne et à Tréfanges</td>
+</tr>
+<tr class="even">
+<td>Parc des expositions et centre des congrès d'Arvelonne</td>
+<td>120 manifestations et 350 000 visiteurs par an</td>
+</tr>
+<tr class="odd">
+<td>Ressources</td>
+<td>64 M€ : formation 34 M€ ; parc des expositions et centre des congrès 12 M€ ; prestations aux entreprises 7 M€ ; ressource fiscale affectée 9 M€ ; autres produits 2 M€</td>
+</tr>
+<tr class="even">
+<td>Collaborateurs permanents</td>
+<td>480 : formation 160 ; appui aux entreprises 120, dont 38 conseillers d'entreprise ; parc des expositions et centre des congrès 70 ; fonctions support 130, dont les 22 personnes de la direction des systèmes d'information (DSI)</td>
+</tr>
+<tr class="odd">
+<td>Intervenants vacataires</td>
+<td>260</td>
+</tr>
+<tr class="even">
+<td>Dépenses du système d'information</td>
+<td>environ 3,6 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li><strong>Relation avec les entreprises</strong> : le logiciel A, hérité de l'ancienne chambre d'Arvelonne, et le logiciel B, hérité de l'ancienne chambre de Tréfanges, chacun avec son propre fichier des entreprises.</li>
+<li><strong>Gestion de la formation</strong> (inscriptions, plannings, contrats d'apprentissage, facturation) : le logiciel C au campus d'Arvelonne et le logiciel D au campus de Tréfanges ; leur remplacement par un logiciel unique de gestion de la formation est en cours.</li>
+<li><strong>Autres applications</strong> : un portail Internet unique depuis 2024, avec des services en ligne (inscriptions, demandes de documents pour l'export) ; une plateforme de formation à distance ; un logiciel de gestion des manifestations et de la billetterie du parc des expositions ; un progiciel de gestion commun depuis 2023 pour la comptabilité, les achats et la paie.</li>
+<li><strong>Exploitation</strong> : l'hébergement, le centre de services et la gestion des postes de travail sont confiés à une entreprise de services du numérique, l'ESN infogérante, par un contrat d'infogérance.</li>
+</ul>
+<p><strong>Le projet de mandature « Entreprendre 2031 » (adopté par l'assemblée générale en 2027)</strong></p>
+<ol type="1">
+<li>Offrir aux entreprises un guichet unique sur tout le territoire.</li>
+<li>Former aux métiers que recherchent les entreprises locales.</li>
+<li>Accompagner la transition écologique et numérique des PME.</li>
+<li>Maîtriser les coûts et sécuriser les services après la fusion.</li>
+</ol>
+<h3 id="annexe-21--les-règles-de-gestion-de-laccompagnement-des-entreprises-note-de-mme-laurence-braquenel-directrice-de-lappui-aux-entreprises-pour-le-futur-logiciel-unique-de-relation-avec-les-entreprises-mai-2029">ANNEXE 2.1 – Les règles de gestion de l'accompagnement des entreprises (note de Mme Laurence BRAQUENEL, directrice de l'appui aux entreprises, pour le futur logiciel unique de relation avec les entreprises, mai 2029)</h3>
+<p><strong>A. Pourquoi un modèle commun</strong></p>
+<p>Les logiciels A et B n'enregistrent pas l'accompagnement de la même façon : le logiciel A, à Arvelonne, ouvre un dossier par demande, sans lien avec les ateliers ; le logiciel B, à Tréfanges, rattache tout au contact du dirigeant, si bien qu'une entreprise dont le dirigeant change perd son historique. Avant tout choix d'un logiciel unique de relation avec les entreprises, je souhaite faire valider par les conseillers des deux sites un modèle des données de l'accompagnement, construit à partir des règles ci-dessous.</p>
+<p><strong>B. Les règles de gestion</strong></p>
+<ul>
+<li><strong>RG1</strong> – Une entreprise est identifiée par son numéro SIREN (neuf chiffres) ; on connaît sa raison sociale, son secteur (commerce, industrie ou services) et son effectif. Une entreprise peut figurer dans le fichier sans avoir jamais été accompagnée.</li>
+<li><strong>RG2</strong> – Un conseiller d'entreprise est identifié par son matricule ; on connaît son nom et son site de rattachement (Arvelonne ou Tréfanges).</li>
+<li><strong>RG3</strong> – Un dispositif d'accompagnement est identifié par un code ; on connaît son intitulé (par exemple « Créer en confiance » ou « Premiers pas à l'export ») et son domaine (création, transmission, international ou transitions). Chaque dispositif a un seul conseiller responsable ; un conseiller peut être responsable de plusieurs dispositifs, ou d'aucun.</li>
+<li><strong>RG4</strong> – Une entreprise suit zéro, un ou plusieurs dispositifs ; un dispositif peut être suivi par plusieurs entreprises, ou par aucune s'il vient d'être ouvert. Pour chaque dispositif suivi par une entreprise, on enregistre la date d'entrée, l'étape atteinte (diagnostic, plan d'action, mise en œuvre ou clôture) et le résultat (par exemple « entreprise créée », « reprise conclue » ou « abandon »), qui reste vide tant que l'accompagnement n'est pas clos. Une entreprise ne suit qu'une fois un même dispositif.</li>
+<li><strong>RG5</strong> – Chaque entreprise accompagnée a un conseiller référent, son interlocuteur unique quel que soit le dispositif ; seul le référent actuel est conservé. Une entreprise qui n'a jamais été accompagnée n'a pas de référent ; un conseiller est le référent de plusieurs entreprises, ou d'aucune s'il vient d'arriver.</li>
+<li><strong>RG6</strong> – Un atelier collectif est identifié par un numéro ; on connaît sa date, son thème et son lieu. Un atelier relève d'un seul dispositif ; un dispositif peut ne proposer aucun atelier.</li>
+<li><strong>RG7</strong> – Une entreprise s'inscrit à zéro, un ou plusieurs ateliers ; pour chaque inscription, on enregistre le nombre de participants que l'entreprise inscrit (le dirigeant et, le cas échéant, des salariés) ; une entreprise ne s'inscrit qu'une fois à un même atelier. Un atelier peut n'avoir encore reçu aucune inscription.</li>
+</ul>
+<p>Les secteurs, les domaines et les sites ne sont pas à modéliser en entités, et les participants aux ateliers ne sont pas identifiés un par un. Le nombre d'entreprises suivies par un conseiller, le nombre total de participants d'un atelier et la durée d'un accompagnement se déduisent des données enregistrées : ils ne sont pas à conserver. Aucune requête, aucun modèle physique et aucune normalisation au-delà de la troisième forme normale ne sont attendus ; aucun logiciel n'est à choisir.</p>
+<h3 id="annexe-22--les-résultats-du-cfa-et-de-lécole-note-de-m-olivier-peltriaux-directeur-de-la-formation-et-extraits-des-sources-mai-2029">ANNEXE 2.2 – Les résultats du CFA et de l'école (note de M. Olivier PELTRIAUX, directeur de la formation, et extraits des sources, mai 2029)</h3>
+<p><strong>A. La demande</strong></p>
+<p>« À partir de la rentrée 2029, le bureau de la chambre (le président et sept élus) veut disposer chaque année de deux indicateurs de résultats du CFA et de l'école : le taux de réussite aux examens et le taux d'insertion à six mois. Ils seront présentés au bureau, publiés sur le portail pour les futurs apprentis et étudiants, et remis aux entreprises qui accueillent nos apprentis. Aujourd'hui, chaque campus les calcule à sa façon, et le portail affiche "90 % de réussite et 90 % d'insertion", qui sont les chiffres du seul campus d'Arvelonne. »</p>
+<p><strong>B. Les sources</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Contenu</th>
+<th>Tenue par</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Logiciel C (campus d'Arvelonne)</td>
+<td>inscriptions, parcours, dates d'entrée et de sortie, résultats aux examens saisis à la main à partir des relevés reçus</td>
+<td>service de la formation du campus d'Arvelonne</td>
+</tr>
+<tr class="even">
+<td>Logiciel D (campus de Tréfanges)</td>
+<td>mêmes données</td>
+<td>service de la formation du campus de Tréfanges</td>
+</tr>
+<tr class="odd">
+<td>Enquête en ligne auprès des anciens apprentis, six mois après leur sortie</td>
+<td>situation déclarée : en emploi, en poursuite d'études, en recherche d'emploi, autre</td>
+<td>chaque campus, avec son propre questionnaire</td>
+</tr>
+<tr class="even">
+<td>Fichiers tenus par les campus et par l'école</td>
+<td>relevés des résultats aux examens recopiés dans des tableurs ; pour l'école, fichier des diplômés tenu par son service des relations avec les entreprises à partir du réseau des anciens élèves</td>
+<td>services de la formation des deux campus ; service des relations avec les entreprises de l'école</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Ce que chaque campus a calculé pour les apprentis sortis en 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Campus d'Arvelonne</th>
+<th>Campus de Tréfanges</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Apprentis inscrits en dernière année en 2027-2028</td>
+<td>400</td>
+<td>300</td>
+</tr>
+<tr class="even">
+<td>Résultats aux examens non saisis dans le logiciel</td>
+<td>40</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td>Admis</td>
+<td>324</td>
+<td>240</td>
+</tr>
+<tr class="even">
+<td>Règle de calcul du taux de réussite</td>
+<td>admis / apprentis dont le résultat est saisi</td>
+<td>admis / apprentis inscrits en dernière année</td>
+</tr>
+<tr class="odd">
+<td><strong>Taux de réussite affiché</strong></td>
+<td><strong>90 %</strong></td>
+<td><strong>80 %</strong></td>
+</tr>
+<tr class="even">
+<td>Anciens apprentis à interroger six mois après leur sortie</td>
+<td>400</td>
+<td>300</td>
+</tr>
+<tr class="odd">
+<td>Réponses à l'enquête</td>
+<td>160, soit 40 %</td>
+<td>180, soit 60 %</td>
+</tr>
+<tr class="even">
+<td>Ce qui est compté comme une « insertion »</td>
+<td>un emploi de toute durée, même une mission de quelques jours, ou une poursuite d'études</td>
+<td>un emploi d'au moins six mois ; la poursuite d'études n'est pas comptée</td>
+</tr>
+<tr class="odd">
+<td>Répondants comptés comme insérés</td>
+<td>144</td>
+<td>126</td>
+</tr>
+<tr class="even">
+<td><strong>Taux d'insertion affiché (insérés / répondants)</strong></td>
+<td><strong>90 %</strong></td>
+<td><strong>70 %</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Les constats du service de la formation</strong></p>
+<ul>
+<li><strong>Des apprentis comptés deux fois</strong> : 30 apprentis figurent à la fois dans le logiciel C et dans le logiciel D (parcours commencé sur un campus et achevé sur l'autre, ou enseignements suivis sur les deux) ; additionnés, les deux campus comptent 700 apprentis en dernière année pour 670 personnes.</li>
+<li><strong>Des résultats non saisis</strong> : 40 résultats à Arvelonne et 20 à Tréfanges manquent dans les logiciels, parce que les relevés sont arrivés après la saisie ou que l'apprenti a été réorienté en cours d'année.</li>
+<li><strong>Des dates de sortie aberrantes</strong> : dans le logiciel D, 25 dates de sortie sont antérieures à la date d'entrée ou fixées au 1er janvier 1900, et d'autres sont vides ; or la date d'envoi de l'enquête à six mois est calculée à partir de la date de sortie.</li>
+<li><strong>Deux définitions de l'« insertion »</strong> : chaque campus a la sienne (tableau C), et chacun a son propre questionnaire.</li>
+</ul>
+<p>L'école, de son côté, affiche un taux d'insertion à six mois de 95 % pour ses 350 diplômés de 2028, calculé sur les 150 diplômés qui ont mis à jour leur profil dans le réseau des anciens élèves.</p>
+<p>Aucun calcul statistique et aucune requête ne sont attendus ; aucune règle de l'apprentissage et aucune obligation de publication ne sont à analyser.</p>
+<h3 id="annexe-23--les-fichiers-de-la-chambre-inventaire-de-la-dsi-et-faits-récents-mai-2029">ANNEXE 2.3 – Les fichiers de la chambre (inventaire de la DSI et faits récents, mai 2029)</h3>
+<p><strong>A. L'inventaire de trois fichiers</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Fichier</th>
+<th>Contenu</th>
+<th>Tenue</th>
+<th>Usages actuels</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Base des entreprises</td>
+<td>28 000 fiches dans le logiciel A et 20 000 dans le logiciel B, dont environ 6 000 entreprises présentes dans les deux ; 60 000 contacts de dirigeants et de salariés (nom, fonction, téléphone, courriel) ; historique des accompagnements depuis 2012 (dispositifs, étapes, résultats, notes des conseillers)</td>
+<td>logiciels A et B, enrichis au fil des rendez-vous par les 38 conseillers</td>
+<td>accompagnement des entreprises, invitations aux ateliers, lettre d'information, études du tissu économique présentées aux élus</td>
+</tr>
+<tr class="even">
+<td>Fichier des exposants et des visiteurs du parc des expositions</td>
+<td>5 000 exposants des trois dernières années (entreprise, contact, surface louée, manifestations) ; 200 000 visiteurs identifiés lors de l'achat d'un billet en ligne (nom, courriel, code postal, manifestations visitées), dont 80 000 ont accepté de recevoir les informations du parc</td>
+<td>logiciel de gestion des manifestations et de la billetterie</td>
+<td>relance des exposants, annonce des manifestations aux visiteurs qui l'ont accepté, chiffres de fréquentation remis aux organisateurs de manifestations</td>
+</tr>
+<tr class="odd">
+<td>Réseau des anciens élèves de l'école</td>
+<td>9 000 diplômés depuis 1995 : parcours, employeur, fonction, coordonnées</td>
+<td>base tenue par le service des relations avec les entreprises de l'école, sur un serveur du campus d'Arvelonne</td>
+<td>recherche d'intervenants, de parrains et d'entreprises d'accueil pour les étudiants ; suivi de l'insertion des diplômés</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Les faits récents</strong></p>
+<ul>
+<li><strong>Une lettre d'information qui revient</strong> : en mars 2029, la lettre d'information envoyée aux 60 000 contacts de dirigeants et de salariés est revenue en erreur ou est parvenue à une personne partie de l'entreprise, ou à une entreprise fermée ou cédée, pour environ 30 % des contacts.</li>
+<li><strong>Un carnet d'adresses parti avec son conseiller</strong> : un conseiller de Tréfanges a rejoint en 2028 un cabinet de conseil du territoire. Il gardait dans son téléphone personnel environ 500 contacts de dirigeants qu'il n'avait jamais saisis dans le logiciel B, et les notes de ses rendez-vous s'arrêtent en 2026. Plusieurs entreprises qu'il suivait l'appellent désormais à son cabinet.</li>
+<li><strong>Une seule sauvegarde</strong> : la base du réseau des anciens élèves n'a qu'une copie de sauvegarde, sur un disque externe rangé dans le bureau du service, à côté du serveur ; elle n'a jamais été relue. Les cinq membres du service peuvent exporter toute la base.</li>
+<li><strong>Une offre d'achat</strong> : un organisateur de salons professionnels, qui organise dans d'autres villes des salons concurrents de deux manifestations accueillies par le parc, propose d'acheter le fichier des 200 000 visiteurs, « à un prix à convenir », pour leur annoncer ses propres salons.</li>
+<li><strong>Deux avis</strong> : M. Julien MARSANGIER, directeur du parc des expositions et du centre des congrès : « Ce fichier dort dans la billetterie ; le vendre nous rapporterait quelque chose. » Mme Corinne VALMESSAC : « Je veux savoir ce que valent nos fichiers, ce qui les menace et comment les protéger. »</li>
+</ul>
+<p>Aucune analyse juridique, aucune base légale à qualifier, aucune évaluation financière des fichiers, aucune écriture et aucune règle comptable ne sont attendues.</p>
+<h3 id="annexe-24--les-coûts-du-système-dinformation-note-de-mme-florence-solmerand-responsable-administrative-et-financière-mai-2029">ANNEXE 2.4 – Les coûts du système d'information (note de Mme Florence SOLMERAND, responsable administrative et financière, mai 2029)</h3>
+<p><strong>A. Les dépenses du système d'information de 2028 par nature et par activité (en milliers d'euros)</strong></p>
+<p>La DSI a réparti chaque dépense entre les activités selon les applications qu'elles utilisent et leurs postes de travail. Les fonctions support comprennent notamment le progiciel de gestion commun, la messagerie et les postes des services support.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Nature</th>
+<th>Formation</th>
+<th>Appui aux entreprises</th>
+<th>Parc des expositions et centre des congrès</th>
+<th>Fonctions support</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Personnel de la DSI (22 personnes)</td>
+<td>500</td>
+<td>350</td>
+<td>130</td>
+<td>420</td>
+<td>1 400</td>
+</tr>
+<tr class="even">
+<td>Infogérance (hébergement, centre de services, postes de travail)</td>
+<td>400</td>
+<td>250</td>
+<td>100</td>
+<td>150</td>
+<td>900</td>
+</tr>
+<tr class="odd">
+<td>Licences et abonnements</td>
+<td>400</td>
+<td>250</td>
+<td>80</td>
+<td>70</td>
+<td>800</td>
+</tr>
+<tr class="even">
+<td>Matériels</td>
+<td>150</td>
+<td>50</td>
+<td>30</td>
+<td>70</td>
+<td>300</td>
+</tr>
+<tr class="odd">
+<td>Télécommunications</td>
+<td>50</td>
+<td>50</td>
+<td>20</td>
+<td>80</td>
+<td>200</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>1 500</strong></td>
+<td><strong>950</strong></td>
+<td><strong>360</strong></td>
+<td><strong>790</strong></td>
+<td><strong>3 600</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Les dépenses rapportées à l'activité (2028, déjà calculées) et les repères d'un panel</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Activité</th>
+<th>Dépenses du SI (k€)</th>
+<th>Unité d'œuvre</th>
+<th>Volume 2028</th>
+<th>Dépense du SI par unité</th>
+<th>Repère du panel</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Formation</td>
+<td>1 500</td>
+<td>étudiant ou apprenti</td>
+<td>2 500</td>
+<td>600 €</td>
+<td>400 à 500 €</td>
+</tr>
+<tr class="even">
+<td>Appui aux entreprises</td>
+<td>950</td>
+<td>entreprise accompagnée</td>
+<td>9 500</td>
+<td>100 €</td>
+<td>60 à 80 €</td>
+</tr>
+<tr class="odd">
+<td>Parc des expositions et centre des congrès</td>
+<td>360</td>
+<td>manifestation</td>
+<td>120</td>
+<td>3 000 €</td>
+<td>2 500 à 3 500 €</td>
+</tr>
+<tr class="even">
+<td>Fonctions support</td>
+<td>790</td>
+<td>—</td>
+<td>—</td>
+<td>environ 22 % des dépenses du SI</td>
+<td>15 à 20 %</td>
+</tr>
+<tr class="odd">
+<td><strong>Ensemble</strong></td>
+<td><strong>3 600</strong></td>
+<td>ressources de la chambre</td>
+<td>64 M€</td>
+<td>environ 5,6 % des ressources</td>
+<td>4 à 5 %</td>
+</tr>
+</tbody>
+</table>
+<p>Les 6 000 stagiaires de formation continue, qui suivent des formations courtes, ne sont pas comptés dans l'unité d'œuvre de la formation. Le panel réunit dix chambres de taille comparable ; ses repères sont des valeurs fictives, à usage pédagogique, données telles quelles. Il ne tient compte ni des services en ligne propres à chaque chambre ni du nombre de campus.</p>
+<p><strong>C. Les doublons hérités de la fusion (compris dans le tableau A, en milliers d'euros)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Doublon</th>
+<th>Ancienne chambre d'Arvelonne</th>
+<th>Ancienne chambre de Tréfanges</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Licences et maintenance des logiciels de relation avec les entreprises A et B</td>
+<td>120</td>
+<td>80</td>
+<td>200</td>
+</tr>
+<tr class="even">
+<td>Licences et maintenance des logiciels de gestion de la formation C et D</td>
+<td>180</td>
+<td>120</td>
+<td>300</td>
+</tr>
+<tr class="odd">
+<td>Hébergement dans deux salles, facturé séparément par l'ESN infogérante</td>
+<td>180</td>
+<td>120</td>
+<td>300</td>
+</tr>
+</tbody>
+</table>
+<p>Selon la DSI, un seul logiciel ou un seul hébergement par fonction coûterait chaque année à peu près autant que le plus coûteux des deux actuels.</p>
+<p><strong>D. Autres constats</strong></p>
+<ul>
+<li><strong>Des abonnements en ordre dispersé</strong> : les directions ont souscrit, sans passer par la DSI, trois outils d'enquête en ligne, deux outils d'envoi de lettres d'information et deux outils de visioconférence, pour 90 k€ par an au total (compris dans les licences et abonnements) ; un seul outil par usage, souscrit pour toute la chambre, coûterait environ 40 k€ par an selon la DSI.</li>
+<li><strong>Des postes renouvelés tous les trois ans</strong> : les achats de postes de travail atteignent 240 k€ par an (compris dans les matériels) ; un renouvellement tous les cinq ans les ramènerait à environ 150 k€ par an, selon la DSI.</li>
+</ul>
+<p>Les montants sont des sommes rondes ; seules des additions simples sont attendues. Aucune règle comptable, aucune analyse d'écarts, aucune refacturation aux directions et aucun calcul de coûts complets des prestations ne sont attendus ; aucune procédure de choix d'un prestataire n'est à organiser.</p>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom et statut</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Qualité des données</td>
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>norme qui décrit les caractéristiques de la qualité des données, dont l'exactitude, la complétude, la cohérence, l'actualité et l'accessibilité</td>
+</tr>
+<tr class="even">
+<td>Gestion des données</td>
+<td>DAMA-DMBOK (DAMA International), 2e édition (2017), révisée en 2024 : référentiel de bonnes pratiques</td>
+<td>il organise la gestion des données en onze domaines de connaissance autour de la gouvernance des données, dont la qualité, les données de référence, la sécurité, les métadonnées, l'entrepôt et l'informatique décisionnelle ; il distingue le propriétaire d'un ensemble de données, responsable métier, et son intendant, qui en suit la qualité au quotidien</td>
+</tr>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des dirigeants et des salariés des entreprises, des apprentis, des étudiants et des anciens élèves, des exposants et des visiteurs, des collaborateurs et des vacataires sont protégées ; elles sont collectées pour des finalités déterminées, limitées à ce qui est nécessaire, exactes et tenues à jour, conservées le temps nécessaire à la finalité et protégées par des mesures de sécurité adaptées</td>
+</tr>
+<tr class="even">
+<td>Monétisation des données</td>
+<td>autorité de contrôle française, « Monétisation des données personnelles : combien valent nos données ? », 17 novembre 2025</td>
+<td>céder un droit de propriété sur ses données personnelles n'est pas possible dans le cadre légal actuel, et l'on ne renonce pas à ses droits sur ses données ; selon un sondage qu'elle présente, 35 % des personnes refusent de vendre leurs données, quel qu'en soit le prix</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Le futur logiciel unique de relation avec les entreprises doit reposer sur un modèle des données de l'accompagnement que les conseillers des deux sites valideront ; le bureau veut des résultats du CFA et de l'école fiables, alors que chaque campus calcule les siens à sa façon ; les fichiers de la chambre sont convoités et mal protégés ; les dépenses du SI dépassent les repères d'un panel de chambres, et les doublons de la fusion y pèsent encore. Mme Corinne VALMESSAC vous demande de modéliser, de traiter et de valoriser les données et d'analyser les coûts du SI. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – Le modèle des données de l'accompagnement des entreprises (4 points)</strong></p>
+<p>Après avoir distingué le modèle conceptuel et le modèle logique des données, établissez, à partir des règles de gestion de l'annexe 2.1, le modèle conceptuel des données de l'accompagnement des entreprises, puis traduisez-le en modèle logique (relationnel) en explicitant les règles de passage appliquées. Aucune requête et aucun modèle physique ne sont attendus.</p>
+<p><strong>2.2 – Les indicateurs de résultats du CFA et de l'école (4,5 points)</strong></p>
+<p>Après avoir présenté les étapes d'une chaîne de traitement des données, décrivez, à partir de l'annexe 2.2, celle qui produira chaque année le taux de réussite aux examens et le taux d'insertion à six mois : les sources à collecter, quatre défauts des données avec leur effet sur les taux et leur traitement, les définitions communes et la structuration des données, l'analyse et la restitution adaptées à chacun des trois publics. Proposez enfin un indicateur de la qualité de ces données, précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucun calcul statistique et aucune requête ne sont attendus.</p>
+<p><strong>2.3 – Les fichiers de la chambre, un patrimoine à protéger (2,5 points)</strong></p>
+<p>Après avoir présenté les notions de valeur d'usage, de valeur d'échange et de risque attachées aux actifs numériques, appréciez, à partir de l'annexe 2.3, la valeur et les risques (perte, fuite, obsolescence) des trois fichiers de la chambre. Indiquez la réponse à faire à l'organisateur de salons, puis proposez trois mesures de protection de ce patrimoine. Aucune analyse juridique, aucune évaluation financière des fichiers et aucune règle comptable ne sont attendues.</p>
+<p><strong>2.4 – Les coûts du système d'information par activité (2 points)</strong></p>
+<p>Après avoir présenté les leviers d'une analyse fine des coûts du SI, analysez, à partir de l'annexe 2.4, les dépenses du SI par activité rapportées à leur unité d'œuvre et le poids des doublons hérités de la fusion. Proposez ensuite trois leviers d'optimisation, chiffrés par des additions simples, et un indicateur de suivi des coûts du SI, précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucune règle comptable, aucune analyse d'écarts, aucune refacturation et aucun calcul de coûts complets ne sont attendus.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

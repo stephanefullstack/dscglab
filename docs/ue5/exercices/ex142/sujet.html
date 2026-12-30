@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCG UE 5 : Orienter, piloter et organiser le système d'information de la chambre, CCI Arvelonne-Tréfanges</title>
+<meta name="description" content="Sujet d'entraînement DSCG UE 5, session 2027, avec corrigé et barème. Orienter, piloter et organiser le système d'information de la chambre : CCI Arvelonne-Tréfanges : schéma directeur du SI après la fusion, tableau de bord du SI à quatre axes pour les élus, architecture héritée et cible avec…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex142/sujet.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Orienter, piloter et organiser le système d'information de la chambre</h1><p class="cas">CCI Arvelonne-Tréfanges : schéma directeur du SI après la fusion, tableau de bord du SI à quatre axes pour les élus, architecture héritée et cible avec assistant d'orientation et capteurs de fréquentation, gouvernance du contrat d'infogérance et plan de sortie, critères d'acceptation de la recette du logiciel unique de formation, gestion des connaissances des conseillers d'entreprise</p><p><strong>DOSSIER 1 – ORIENTER, PILOTER ET ORGANISER LE SYSTÈME D'INFORMATION DE LA CHAMBRE (13 points)</strong></p>
+<p>Durée conseillée : 58 min (13 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 48, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en juin 2029. La CCI Arvelonne-Tréfanges est une chambre de commerce et d'industrie territoriale, établissement public dont l'assemblée générale réunit 40 chefs d'entreprise élus. Elle est née le 1er janvier 2022 de la fusion de deux chambres voisines, celle d'Arvelonne, une ville moyenne du nord-ouest de la France où se trouve son siège, et celle de Tréfanges, où elle conserve un campus et une antenne. Son territoire compte 46 000 entreprises du commerce, de l'industrie et des services. La chambre exerce trois métiers : l'appui aux entreprises (création et transmission, développement international et délivrance des documents pour l'export, transitions écologique et numérique), avec 9 500 entreprises accompagnées en 2028 ; la formation, avec une école de commerce et de gestion de 1 100 étudiants, un centre de formation d'apprentis (CFA) de 1 400 apprentis et 6 000 stagiaires de formation continue par an ; la gestion du parc des expositions et du centre des congrès d'Arvelonne, qui accueillent 120 manifestations et 350 000 visiteurs par an. En 2028, ses ressources ont atteint 64 M€, dont 34 M€ pour la formation, 12 M€ pour le parc des expositions et le centre des congrès, 7 M€ de prestations aux entreprises, 9 M€ de ressource fiscale affectée et 2 M€ d'autres produits. La chambre emploie 480 collaborateurs permanents (160 dans la formation, 120 dans l'appui aux entreprises, dont 38 conseillers d'entreprise, 70 au parc des expositions et au centre des congrès, 130 dans les fonctions support) et fait appel à 260 intervenants vacataires. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le projet de mandature « Entreprendre 2031 », adopté par l'assemblée générale en 2027, fixe quatre objectifs : offrir aux entreprises un guichet unique sur tout le territoire ; former aux métiers que recherchent les entreprises locales ; accompagner la transition écologique et numérique des PME ; maîtriser les coûts et sécuriser les services après la fusion. La direction des systèmes d'information, de 22 personnes, gère un système d'information encore marqué par la fusion : deux logiciels de gestion de la relation avec les entreprises, un par ancienne chambre ; deux logiciels de gestion de la formation (inscriptions, plannings, contrats d'apprentissage, facturation), dont le remplacement par un logiciel unique est en cours ; un portail Internet unique depuis 2024, avec des services en ligne (inscriptions, demandes de documents pour l'export) ; une plateforme de formation à distance ; un logiciel de gestion des manifestations et de la billetterie du parc des expositions ; un progiciel de gestion commun depuis 2023 pour la comptabilité, les achats et la paie. L'hébergement, le centre de services et la gestion des postes de travail sont confiés à une entreprise de services du numérique (ESN) par un contrat d'infogérance. Les dépenses du système d'information se sont élevées à environ 3,6 M€ en 2028.</p>
+<p>Vous êtes le directeur (la directrice) de la performance et du numérique de la chambre, recruté(e) en septembre 2028 après dix ans dans un cabinet d'audit et de conseil, et rattaché(e) à la directrice générale, Mme Corinne VALMESSAC. Le président, M. Gérald TRAMBERT, dirigeant d'une PME de mécanique de précision, est élu par l'assemblée générale ; le directeur des systèmes d'information, M. Kévin ORDALIER, vous est rattaché. La directrice générale vous confie trois travaux : orienter, piloter et organiser le système d'information de la chambre (dossier 1) ; modéliser, traiter et valoriser les données et analyser les coûts du SI (dossier 2) ; évaluer, sécuriser et rendre durable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-la-cci-arvelonne-tréfanges-et-chiffres-clés">ANNEXE 1.1 – Présentation de la CCI Arvelonne-Tréfanges et chiffres clés</h3>
+<p>La CCI Arvelonne-Tréfanges est une chambre de commerce et d'industrie territoriale, établissement public né le 1er janvier 2022 de la fusion de la chambre d'Arvelonne et de celle de Tréfanges, deux chambres voisines. Son siège est à Arvelonne, ville moyenne du nord-ouest de la France ; elle conserve un campus et une antenne à Tréfanges, ville du même territoire. Son assemblée générale réunit 40 chefs d'entreprise élus ; elle a élu président M. Gérald TRAMBERT, dirigeant d'une PME de mécanique de précision. La directrice générale, Mme Corinne VALMESSAC, dirige les services de la chambre. Le directeur (la directrice) de la performance et du numérique, recruté(e) en septembre 2028, lui est rattaché(e) ; M. Kévin ORDALIER, directeur des systèmes d'information, est rattaché au directeur (à la directrice) de la performance et du numérique. Mme Laurence BRAQUENEL dirige l'appui aux entreprises, M. Olivier PELTRIAUX la formation, et M. Julien MARSANGIER le parc des expositions et le centre des congrès. L'exercice correspond à l'année civile : l'exercice 2028 est le dernier exercice clos.</p>
+<p><strong>La chambre en quelques chiffres (2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Territoire</td>
+<td>46 000 entreprises du commerce, de l'industrie et des services</td>
+</tr>
+<tr class="even">
+<td>Appui aux entreprises</td>
+<td>création et transmission, développement international et délivrance des documents pour l'export, transitions écologique et numérique ; 9 500 entreprises accompagnées ; 38 conseillers d'entreprise, répartis entre Arvelonne et Tréfanges</td>
+</tr>
+<tr class="odd">
+<td>Formation</td>
+<td>école de commerce et de gestion : 1 100 étudiants ; centre de formation d'apprentis (CFA) : 1 400 apprentis ; formation continue : 6 000 stagiaires par an ; deux campus, à Arvelonne et à Tréfanges</td>
+</tr>
+<tr class="even">
+<td>Parc des expositions et centre des congrès d'Arvelonne</td>
+<td>120 manifestations et 350 000 visiteurs par an</td>
+</tr>
+<tr class="odd">
+<td>Ressources</td>
+<td>64 M€ : formation 34 M€ ; parc des expositions et centre des congrès 12 M€ ; prestations aux entreprises 7 M€ ; ressource fiscale affectée 9 M€ ; autres produits 2 M€</td>
+</tr>
+<tr class="even">
+<td>Collaborateurs permanents</td>
+<td>480 : formation 160 ; appui aux entreprises 120, dont 38 conseillers d'entreprise ; parc des expositions et centre des congrès 70 ; fonctions support 130, dont les 22 personnes de la direction des systèmes d'information (DSI)</td>
+</tr>
+<tr class="odd">
+<td>Intervenants vacataires</td>
+<td>260</td>
+</tr>
+<tr class="even">
+<td>Dépenses du système d'information</td>
+<td>environ 3,6 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li><strong>Relation avec les entreprises</strong> : le logiciel A, hérité de l'ancienne chambre d'Arvelonne, et le logiciel B, hérité de l'ancienne chambre de Tréfanges, chacun avec son propre fichier des entreprises.</li>
+<li><strong>Gestion de la formation</strong> (inscriptions, plannings, contrats d'apprentissage, facturation) : le logiciel C au campus d'Arvelonne et le logiciel D au campus de Tréfanges ; leur remplacement par un logiciel unique de gestion de la formation est en cours.</li>
+<li><strong>Autres applications</strong> : un portail Internet unique depuis 2024, avec des services en ligne (inscriptions, demandes de documents pour l'export) ; une plateforme de formation à distance ; un logiciel de gestion des manifestations et de la billetterie du parc des expositions ; un progiciel de gestion commun depuis 2023 pour la comptabilité, les achats et la paie.</li>
+<li><strong>Exploitation</strong> : l'hébergement, le centre de services et la gestion des postes de travail sont confiés à une entreprise de services du numérique, l'ESN infogérante, par un contrat d'infogérance.</li>
+</ul>
+<p><strong>Le projet de mandature « Entreprendre 2031 » (adopté par l'assemblée générale en 2027)</strong></p>
+<ol type="1">
+<li>Offrir aux entreprises un guichet unique sur tout le territoire.</li>
+<li>Former aux métiers que recherchent les entreprises locales.</li>
+<li>Accompagner la transition écologique et numérique des PME.</li>
+<li>Maîtriser les coûts et sécuriser les services après la fusion.</li>
+</ol>
+<h3 id="annexe-12--le-système-dinformation-trois-ans-après-la-fusion-note-de-m-kévin-ordalier-et-demandes-des-directions-mai-2029">ANNEXE 1.2 – Le système d'information trois ans après la fusion (note de M. Kévin ORDALIER et demandes des directions, mai 2029)</h3>
+<p><strong>A. Constats de la DSI</strong></p>
+<ul>
+<li><strong>Des fonctions en double</strong> : deux logiciels de relation avec les entreprises (A et B), deux logiciels de gestion de la formation (C et D), et deux hébergements, hérités des deux anciennes chambres, que l'ESN infogérante exploite séparément.</li>
+<li><strong>Deux fichiers des entreprises</strong> : 28 000 fiches d'entreprises dans le logiciel A, 20 000 dans le logiciel B ; environ 6 000 entreprises figurent dans les deux, souvent avec des coordonnées ou des dirigeants différents ; personne n'est chargé de les tenir à jour.</li>
+<li><strong>Un portail qui renvoie vers deux outils</strong> : une demande d'accompagnement déposée sur le portail est envoyée par courriel au site compétent selon le code postal de l'entreprise, puis ressaisie dans le logiciel A ou dans le logiciel B ; une inscription à une formation est ressaisie dans le logiciel C ou dans le logiciel D.</li>
+<li><strong>Une DSI absorbée par l'exploitation</strong> : en 2028, environ 70 % du temps des 22 personnes de la DSI est allé à l'exploitation, au support et à la maintenance des applications en double, 20 % aux projets et 10 % au pilotage.</li>
+<li><strong>Aucune vision d'ensemble</strong> : le dernier schéma directeur, celui de l'ancienne chambre d'Arvelonne, couvrait les années 2017 à 2020 ; depuis la fusion, chaque direction lance ses projets au fil des budgets, et le comité de direction n'a jamais arbitré entre eux.</li>
+<li><strong>Une capacité limitée</strong> : avec son effectif actuel, la DSI peut mener au plus deux grands projets en même temps, et un seul projet moyen à côté. Un grand projet mobilise une équipe pendant douze mois environ, un projet moyen pendant six mois environ.</li>
+</ul>
+<p><strong>B. Les neuf projets demandés</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>N°</th>
+<th>Projet</th>
+<th>Demandé par</th>
+<th>Taille</th>
+<th>Prérequis</th>
+<th>Échéance ou état</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P1</td>
+<td>Logiciel unique de gestion de la formation, qui remplace les logiciels C et D</td>
+<td>direction de la formation</td>
+<td>grand</td>
+<td>—</td>
+<td>lancé en 2028 ; bascule prévue en juillet 2029, stabilisation jusqu'à la fin de 2029 (annexe 1.6)</td>
+</tr>
+<tr class="even">
+<td>P2</td>
+<td>Référentiel unique des entreprises : un seul fichier des entreprises et de leurs dirigeants, partagé par toutes les applications</td>
+<td>DSI</td>
+<td>grand</td>
+<td>—</td>
+<td>« dès que possible »</td>
+</tr>
+<tr class="odd">
+<td>P3</td>
+<td>Logiciel unique de relation avec les entreprises, qui remplace les logiciels A et B</td>
+<td>direction de l'appui aux entreprises</td>
+<td>grand</td>
+<td>P2 et P8 terminés</td>
+<td>demandé pour 2029</td>
+</tr>
+<tr class="even">
+<td>P4</td>
+<td>Assistant conversationnel d'orientation des porteurs de projet sur le portail (annexe 1.4)</td>
+<td>direction de l'appui aux entreprises</td>
+<td>moyen</td>
+<td>P3 terminé</td>
+<td>demandé pour 2029</td>
+</tr>
+<tr class="odd">
+<td>P5</td>
+<td>Nouveau logiciel de gestion des manifestations et de la billetterie</td>
+<td>direction du parc des expositions</td>
+<td>grand</td>
+<td>—</td>
+<td>l'éditeur du logiciel actuel cessera de le maintenir à la fin de 2032</td>
+</tr>
+<tr class="even">
+<td>P6</td>
+<td>Plateforme de données de durabilité proposée aux PME du territoire</td>
+<td>direction de l'appui aux entreprises</td>
+<td>moyen</td>
+<td>P2 terminé</td>
+<td>demandé pour 2030</td>
+</tr>
+<tr class="odd">
+<td>P7</td>
+<td>Capteurs de fréquentation dans les halls du parc des expositions (annexe 1.4)</td>
+<td>direction du parc des expositions</td>
+<td>moyen</td>
+<td>P8 terminé</td>
+<td>demandé pour 2029</td>
+</tr>
+<tr class="even">
+<td>P8</td>
+<td>Plateforme d'échanges entre les applications</td>
+<td>DSI</td>
+<td>moyen</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>P9</td>
+<td>Préparation de l'échéance du contrat d'infogérance : renouvellement ou changement de prestataire, reprise de l'hébergement (annexe 1.5)</td>
+<td>DSI</td>
+<td>grand</td>
+<td>—</td>
+<td>contrat échu le 31 décembre 2030</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Ce qu'ils en disent</strong></p>
+<ul>
+<li><strong>Mme Laurence BRAQUENEL, directrice de l'appui aux entreprises</strong> : « Nos entreprises ne comprennent pas pourquoi l'antenne de Tréfanges ignore ce qu'elles ont fait avec Arvelonne. Le logiciel unique de relation et l'assistant d'orientation, c'est maintenant. »</li>
+<li><strong>M. Julien MARSANGIER, directeur du parc des expositions et du centre des congrès</strong> : « Les capteurs, c'est un petit projet : on peut le faire tout de suite. »</li>
+<li><strong>M. Kévin ORDALIER</strong> : « Chaque direction croit que son projet passe en premier. Nous n'avons ni l'effectif ni les fondations pour tout faire en même temps. »</li>
+<li><strong>Mme Corinne VALMESSAC</strong> : « Je veux un document que le bureau puisse adopter à l'automne : où nous allons, dans quel ordre et pourquoi. »</li>
+</ul>
+<p>Aucun chiffrage du projet n'est fourni ni attendu, et aucun calcul de rentabilité n'est demandé.</p>
+<h3 id="annexe-13--le-reporting-de-la-dsi-et-les-attentes-des-élus-extrait-du-reporting-mensuel-de-mai-2029-et-propos-recueillis-mai-et-juin-2029">ANNEXE 1.3 – Le reporting de la DSI et les attentes des élus (extrait du reporting mensuel de mai 2029 et propos recueillis, mai et juin 2029)</h3>
+<p><strong>A. Le reporting mensuel de la DSI</strong></p>
+<p>Chaque mois, la DSI remet au comité de direction (la directrice générale et six directeurs) un document de 30 pages qui présente 25 indicateurs techniques, établis pour la plupart à partir des rapports de l'ESN infogérante. Il ne comporte ni cible ni commentaire. Le bureau de la chambre (le président et sept élus) ne l'a jamais reçu.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur (extrait)</th>
+<th>Avril 2029</th>
+<th>Mai 2029</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Disponibilité des serveurs</td>
+<td>99,8 %</td>
+<td>99,9 %</td>
+</tr>
+<tr class="even">
+<td>Tickets ouverts au centre de services</td>
+<td>410</td>
+<td>430</td>
+</tr>
+<tr class="odd">
+<td>Tickets clos</td>
+<td>400</td>
+<td>425</td>
+</tr>
+<tr class="even">
+<td>Espace disque occupé</td>
+<td>73 %</td>
+<td>74 %</td>
+</tr>
+<tr class="odd">
+<td>Sauvegardes réussies</td>
+<td>99 %</td>
+<td>98 %</td>
+</tr>
+<tr class="even">
+<td>Courriels indésirables bloqués</td>
+<td>58 000</td>
+<td>61 000</td>
+</tr>
+<tr class="odd">
+<td>… et 19 autres indicateurs du même type</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Ce qu'attendent les élus et la directrice générale</strong></p>
+<ul>
+<li><strong>M. Patrick SORGUEIL, trésorier</strong> : « On me dit que le système d'information coûte environ 3,6 M€. Je veux savoir chaque trimestre ce que nous gardons des doublons de la fusion et quand ils disparaîtront. »</li>
+<li><strong>Mme Nadia DORVANCHE, vice-présidente chargée de la formation</strong> : « Un apprenti qui attend son planning, une entreprise qui attend sa facture : voilà ce que je veux voir, pas l'espace disque. »</li>
+<li><strong>M. Yann VERDALLOU, élu référent pour les transitions</strong> : « Nous demandons aux PME de faire durer leurs équipements et de rendre leurs sites accessibles à tous. Montrons que nous le faisons nous-mêmes. »</li>
+<li><strong>Mme Corinne VALMESSAC</strong> : « Je veux savoir si nos projets avancent comme prévu, et si nos collaborateurs et nos vacataires savent se protéger. »</li>
+</ul>
+<p><strong>C. Ce que la DSI sait mesurer (juin 2029)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Attente</th>
+<th>Mesure disponible</th>
+<th>Source actuelle</th>
+<th>Valeur 2028</th>
+<th>Cible proposée par la directrice générale</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coûts et doublons (trésorier)</td>
+<td>fonctions assurées par deux applications ou par deux hébergements</td>
+<td>inventaire des applications de la DSI</td>
+<td>3 (relation avec les entreprises, gestion de la formation, hébergement)</td>
+<td>aucune fin 2031</td>
+</tr>
+<tr class="even">
+<td>Coûts (trésorier)</td>
+<td>dépenses du SI rapportées aux ressources de la chambre</td>
+<td>suivi budgétaire de la DSI</td>
+<td>environ 5,6 %</td>
+<td>5 % au plus en 2032</td>
+</tr>
+<tr class="odd">
+<td>Services aux apprenants et aux entreprises (vice-présidente)</td>
+<td>apprenants satisfaits des services en ligne (inscription, planning, documents)</td>
+<td>enquête annuelle de la formation (environ 2 000 réponses)</td>
+<td>60 %</td>
+<td>80 % en 2031</td>
+</tr>
+<tr class="even">
+<td>Services aux apprenants et aux entreprises (vice-présidente)</td>
+<td>délai moyen de traitement d'une inscription déposée sur le portail</td>
+<td>relevé manuel des campus</td>
+<td>8 jours ouvrés</td>
+<td>2 jours ouvrés en 2031</td>
+</tr>
+<tr class="odd">
+<td>Empreinte du SI (élu référent)</td>
+<td>équipements numériques réformés remis en réemploi</td>
+<td>bordereaux de reprise des équipements</td>
+<td>40 sur 400, soit 10 %</td>
+<td>50 % en 2031</td>
+</tr>
+<tr class="even">
+<td>Accessibilité (élu référent)</td>
+<td>services en ligne du portail conformes aux règles d'accessibilité retenues par la chambre</td>
+<td>revue de la DSI</td>
+<td>3 sur 12</td>
+<td>12 sur 12 en 2031</td>
+</tr>
+<tr class="odd">
+<td>Projets (directrice générale)</td>
+<td>jalons des projets du SI tenus à la date prévue</td>
+<td>comptes rendus des comités de projet</td>
+<td>4 sur 10, soit 40 %</td>
+<td>80 % en 2030</td>
+</tr>
+<tr class="even">
+<td>Sécurité (directrice générale)</td>
+<td>collaborateurs et vacataires ayant suivi dans l'année la sensibilisation à la sécurité</td>
+<td>registre des formations</td>
+<td>30 %</td>
+<td>90 % en 2030</td>
+</tr>
+</tbody>
+</table>
+<p>Aucun calcul d'émissions, aucun chiffre d'empreinte et aucune analyse des coûts par activité ne sont demandés ; aucune règle de gouvernance des établissements publics n'est à analyser.</p>
+<h3 id="annexe-14--larchitecture-héritée-et-deux-projets-note-de-m-kévin-ordalier-mai-2029">ANNEXE 1.4 – L'architecture héritée et deux projets (note de M. Kévin ORDALIER, mai 2029)</h3>
+<p><strong>A. Les applications et leurs échanges</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Application</th>
+<th>Utilisée par</th>
+<th>Données des entreprises et des personnes</th>
+<th>Échanges avec les autres applications</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Logiciel A (relation avec les entreprises, ancienne chambre d'Arvelonne)</td>
+<td>conseillers d'Arvelonne</td>
+<td>28 000 fiches d'entreprises et leurs accompagnements</td>
+<td>demandes du portail reçues par courriel et ressaisies ; prestations facturées ressaisies dans le progiciel commun</td>
+</tr>
+<tr class="even">
+<td>Logiciel B (relation avec les entreprises, ancienne chambre de Tréfanges)</td>
+<td>conseillers de Tréfanges</td>
+<td>20 000 fiches d'entreprises et leurs accompagnements</td>
+<td>idem</td>
+</tr>
+<tr class="odd">
+<td>Logiciels C et D (gestion de la formation, un par campus)</td>
+<td>services de la formation des deux campus</td>
+<td>apprenants, entreprises d'accueil des apprentis, contrats d'apprentissage</td>
+<td>inscriptions du portail ressaisies ; factures transmises chaque mois au progiciel commun par fichier ; listes d'apprenants envoyées à la plateforme de formation à distance</td>
+</tr>
+<tr class="even">
+<td>Logiciel unique de gestion de la formation (en recette)</td>
+<td>remplacera les logiciels C et D</td>
+<td>apprenants, entreprises, contrats</td>
+<td>liaisons avec le portail, le progiciel commun et la plateforme de formation à distance prévues « après la bascule »</td>
+</tr>
+<tr class="odd">
+<td>Portail Internet (2024)</td>
+<td>entreprises, porteurs de projet, apprenants</td>
+<td>formulaires en ligne</td>
+<td>aucun lien automatique : les demandes partent par courriel</td>
+</tr>
+<tr class="even">
+<td>Service en ligne des documents pour l'export</td>
+<td>entreprises exportatrices, agents de la chambre</td>
+<td>fichier propre des entreprises exportatrices</td>
+<td>aucun lien avec les logiciels A et B</td>
+</tr>
+<tr class="odd">
+<td>Logiciel de gestion des manifestations et de la billetterie</td>
+<td>équipes du parc des expositions</td>
+<td>exposants et visiteurs</td>
+<td>ventes transmises chaque mois au progiciel commun par fichier ; exposants extraits par tableur pour la prospection des conseillers</td>
+</tr>
+<tr class="even">
+<td>Plateforme de formation à distance</td>
+<td>apprenants, formateurs</td>
+<td>comptes des apprenants</td>
+<td>comptes créés à la main à partir des listes des campus</td>
+</tr>
+<tr class="odd">
+<td>Progiciel de gestion commun (2023)</td>
+<td>fonctions support</td>
+<td>clients et fournisseurs</td>
+<td>fichiers mensuels et ressaisies</td>
+</tr>
+<tr class="even">
+<td>Tableurs</td>
+<td>toutes les directions</td>
+<td>extractions des autres applications</td>
+<td>le rapport d'activité trimestriel aux élus est construit à partir de quatre extractions rapprochées à la main</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Constats</strong></p>
+<ul>
+<li>Aucune cartographie du système d'information n'a été établie depuis la fusion ; le tableau ci-dessus est le premier inventaire commun.</li>
+<li>Une même entreprise peut figurer dans quatre fichiers ou plus (logiciel A ou B, parfois les deux, service des documents pour l'export, billetterie, progiciel commun, et logiciel C ou D si elle accueille des apprentis), sous des noms et des coordonnées différents.</li>
+<li>Chaque liaison est construite au cas par cas entre deux applications, par fichier, par courriel ou par tableur ; les ressaisies occupent environ quatre personnes à temps plein dans les directions.</li>
+</ul>
+<p><strong>C. Deux projets portés par les directions</strong></p>
+<ol type="1">
+<li><strong>Un assistant conversationnel d'IA générative sur le portail</strong>, demandé par Mme Laurence BRAQUENEL et proposé par un fournisseur spécialisé, sous forme d'abonnement, hébergé hors de la chambre : il répondrait aux questions des porteurs de projet (création, reprise, export, aides) et les orienterait vers le bon dispositif et le bon conseiller. Il s'appuierait sur les fiches pratiques des conseillers. Lors d'un essai sur 50 questions réelles, il en a bien orienté 35 ; pour les autres, il a renvoyé vers un dispositif que la chambre ne propose plus depuis la fusion, ou donné deux réponses différentes à la même question posée autrement. Le fournisseur propose que l'assistant recueille le nom, le téléphone et le projet du visiteur, et les envoie « par courriel au site compétent ».</li>
+<li><strong>Des capteurs de fréquentation dans les halls du parc des expositions</strong>, demandés par M. Julien MARSANGIER : des capteurs de comptage, aux entrées et dans les six halls, qui ne filment pas et n'identifient personne ; ils donneraient l'occupation de chaque hall en temps réel, pour respecter les jauges de sécurité, et les chiffres de fréquentation remis aux organisateurs de manifestations. Le fournisseur propose de conserver les données sur sa propre plateforme en ligne, accessible par abonnement, sans lien avec la billetterie ; les capteurs seraient reliés au réseau du parc.</li>
+</ol>
+<p>Aucun schéma technique, aucun modèle de données et aucun détail technique des échanges ne sont fournis ni attendus ; aucun produit n'est à choisir.</p>
+<h3 id="annexe-15--le-contrat-dinfogérance-extraits-du-contrat-et-du-reporting-de-lesn-infogérante-constats-de-m-kévin-ordalier-mai-2029">ANNEXE 1.5 – Le contrat d'infogérance (extraits du contrat et du reporting de l'ESN infogérante, constats de M. Kévin ORDALIER, mai 2029)</h3>
+<p><strong>A. Extraits du contrat, signé en 2025</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Élément</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Durée</td>
+<td>cinq ans, du 1er janvier 2026 au 31 décembre 2030</td>
+</tr>
+<tr class="even">
+<td>Périmètre</td>
+<td>hébergement des applications dans les deux salles héritées des anciennes chambres ; centre de services (support des collaborateurs et des intervenants vacataires) ; gestion des postes de travail</td>
+</tr>
+<tr class="odd">
+<td>Disponibilité</td>
+<td>99,5 % par mois pour les applications hébergées</td>
+</tr>
+<tr class="even">
+<td>Reporting</td>
+<td>rapport mensuel établi par l'ESN à partir de son outil de suivi des incidents</td>
+</tr>
+<tr class="odd">
+<td>Pénalités</td>
+<td>dues si le taux mensuel de respect des engagements, mesuré dans le rapport, est inférieur à 95 %</td>
+</tr>
+<tr class="even">
+<td>Suivi</td>
+<td>comité de suivi trimestriel</td>
+</tr>
+<tr class="odd">
+<td>Audit</td>
+<td>« La chambre peut faire auditer la prestation une fois par an, par un auditeur de son choix, avec un préavis d'un mois. »</td>
+</tr>
+<tr class="even">
+<td>Fin du contrat</td>
+<td>« L'ESN apportera son concours à la réversibilité dans des conditions à définir d'un commun accord. »</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Priorité</th>
+<th>Définition</th>
+<th>Délai de prise en charge</th>
+<th>Délai de résolution</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>service essentiel interrompu (portail, gestion de la formation, billetterie un jour de manifestation, messagerie)</td>
+<td>30 minutes</td>
+<td>4 heures ouvrées</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>service dégradé ou utilisateur bloqué</td>
+<td>2 heures ouvrées</td>
+<td>1 jour ouvré</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>gêne sans blocage, demande courante</td>
+<td>1 jour ouvré</td>
+<td>5 jours ouvrés</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Le reporting de l'ESN pour 2028</strong></p>
+<p>Le rapport annuel de l'ESN affiche un taux de respect des délais de résolution de <strong>97 %</strong>. Les incidents classés « en attente du client » sont exclus du calcul. Le technicien de l'ESN les classe ainsi, par exemple, quand l'utilisateur ne répond pas ou que son poste n'est pas accessible ; aucune durée maximale de ce classement n'est fixée. Le rapport ne dit pas si les incidents exclus ont été résolus dans le délai.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Priorité</th>
+<th>Incidents</th>
+<th>dont classés « en attente du client », exclus du calcul</th>
+<th>Incidents retenus par l'ESN</th>
+<th>dont résolus dans le délai</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>100</td>
+<td>40</td>
+<td>60</td>
+<td>54</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>900</td>
+<td>220</td>
+<td>680</td>
+<td>650</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>4 000</td>
+<td>740</td>
+<td>3 260</td>
+<td>3 176</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>5 000</strong></td>
+<td><strong>1 000</strong></td>
+<td><strong>4 000</strong></td>
+<td><strong>3 880, soit 97 % des incidents retenus</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Constats</strong></p>
+<ul>
+<li>Le comité de suivi ne s'est réuni qu'une fois, en mars 2026.</li>
+<li>Le rapport est établi par l'ESN seule ; la chambre n'a aucun accès à l'outil de suivi des incidents.</li>
+<li>Aucune pénalité n'a jamais été due : le taux affiché est toujours resté au-dessus de 95 %.</li>
+<li>La clause d'audit n'a jamais été utilisée.</li>
+<li>La chambre ne détient ni inventaire à jour de ce que l'ESN héberge (applications, données, sauvegardes), ni documentation d'exploitation ; les comptes d'administration des serveurs sont détenus par l'ESN seule.</li>
+<li>Les directions se plaignent : « le portail est tombé deux fois pendant les inscriptions de mai ».</li>
+<li>L'échéance du 31 décembre 2030 est à dix-huit mois ; la chambre devra décider avant la fin de 2029 de renouveler le contrat ou de changer de prestataire (projet P9, annexe 1.2).</li>
+</ul>
+<p>Aucune analyse juridique du contrat n'est attendue, aucune procédure de choix d'un prestataire n'est à organiser, et les coûts de l'infogérance ne sont pas à analyser.</p>
+<h3 id="annexe-16--la-recette-du-logiciel-unique-de-gestion-de-la-formation-compte-rendu-de-la-revue-de-projet-du-14-juin-2029">ANNEXE 1.6 – La recette du logiciel unique de gestion de la formation (compte rendu de la revue de projet du 14 juin 2029)</h3>
+<p><strong>A. Le projet</strong></p>
+<p>Le logiciel unique de gestion de la formation, un progiciel en ligne d'un éditeur spécialisé, remplacera les logiciels C et D des deux campus. La bascule est prévue en juillet 2029, pour que la rentrée de septembre (enregistrement de 1 400 contrats d'apprentissage, inscriptions de l'école et de la formation continue, premières factures) se fasse sur le nouveau logiciel. Le plan qualité du projet, validé en 2028, prévoit une recette fonctionnelle par huit utilisateurs clés, quatre par campus, conclue par un procès-verbal ; il ne fixe aucun critère d'acceptation chiffré. Les contrats de maintenance des logiciels C et D peuvent être prolongés jusqu'au 31 décembre 2029.</p>
+<p><strong>B. Le plan de tests de l'éditeur</strong></p>
+<p>Chaque fonction a été testée isolément, sur des données fictives : créer un apprenant, un contrat, une séance de planning, une facture. Aucun scénario ne suit un dossier de l'inscription à la facture, aucun test ne porte sur les volumes de la rentrée, et les liaisons avec les autres applications n'ont pas été testées.</p>
+<p><strong>C. Les anomalies ouvertes au 14 juin 2029</strong></p>
+<p>Gravité : <strong>bloquante</strong> (l'opération ne peut pas être réalisée, sans solution de contournement) ; <strong>majeure</strong> (un contournement existe, mais il est lourd) ; <strong>mineure</strong> (gêne sans conséquence sur l'opération).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Bloquantes</th>
+<th>Majeures</th>
+<th>Mineures</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Inscriptions et dossiers des apprenants</td>
+<td>0</td>
+<td>4</td>
+<td>16</td>
+<td>20</td>
+</tr>
+<tr class="even">
+<td>Plannings</td>
+<td>0</td>
+<td>6</td>
+<td>14</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td>Contrats d'apprentissage</td>
+<td>2</td>
+<td>6</td>
+<td>2</td>
+<td>10</td>
+</tr>
+<tr class="even">
+<td>Facturation aux entreprises et aux financeurs</td>
+<td>3</td>
+<td>8</td>
+<td>4</td>
+<td>15</td>
+</tr>
+<tr class="odd">
+<td>Reprise des données</td>
+<td>1</td>
+<td>6</td>
+<td>8</td>
+<td>15</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>6</strong></td>
+<td><strong>30</strong></td>
+<td><strong>44</strong></td>
+<td><strong>80</strong></td>
+</tr>
+</tbody>
+</table>
+<p>70 autres anomalies ont été corrigées depuis le début de la recette, en avril 2029.</p>
+<p><strong>D. Ce qui n'a pas été testé</strong></p>
+<ul>
+<li>L'enregistrement des contrats d'apprentissage de la rentrée : 50 contrats ont été saisis en recette, pour 1 400 attendus en septembre.</li>
+<li>La facturation aux financeurs des contrats d'apprentissage et aux entreprises de la formation continue : aucun cycle complet, jusqu'à la transmission des factures au progiciel commun.</li>
+<li>La reprise des historiques des deux campus : seul un échantillon du campus d'Arvelonne a été repris ; les données du logiciel D, à Tréfanges, n'ont pas encore été extraites.</li>
+<li>Les liaisons avec le portail, le progiciel commun et la plateforme de formation à distance.</li>
+</ul>
+<p><strong>E. Participants et positions</strong></p>
+<ul>
+<li>Deux des huit utilisateurs clés prévus ont participé à la recette, tous deux du campus d'Arvelonne ; les autres étaient pris par les examens et les jurys de mai et de juin.</li>
+<li><strong>L'éditeur</strong> : « Les anomalies bloquantes seront corrigées avant le 30 juin ; les majeures, après la bascule. »</li>
+<li><strong>M. Olivier PELTRIAUX, directeur de la formation</strong> : « Nous basculons en juillet coûte que coûte : je ne veux pas d'une rentrée de plus sur deux logiciels. »</li>
+<li><strong>M. Kévin ORDALIER</strong> : « Si la facturation ne fonctionne pas en septembre, ce sont les ressources de la formation qui s'arrêtent. »</li>
+</ul>
+<p>Aucun chiffrage du projet n'est fourni ni attendu, aucune règle de l'apprentissage ou de son financement n'est à analyser, et la méthode de projet n'est pas à choisir.</p>
+<h3 id="annexe-17--les-savoirs-des-conseillers-dentreprise-note-de-mme-laurence-braquenel-directrice-de-lappui-aux-entreprises-mai-2029">ANNEXE 1.7 – Les savoirs des conseillers d'entreprise (note de Mme Laurence BRAQUENEL, directrice de l'appui aux entreprises, mai 2029)</h3>
+<p><strong>A. Constats</strong></p>
+<ul>
+<li><strong>Une même question, des réponses différentes</strong> : en 2028, une enquête par visites mystère a posé la même question, sur la reprise d'un commerce, à six conseillers, trois par site ; elle a obtenu quatre réponses différentes, dont deux renvoyaient à un dispositif supprimé.</li>
+<li><strong>L'export dans deux têtes</strong> : la connaissance des démarches de l'export et des documents pour l'export est concentrée sur deux conseillers d'Arvelonne ; les conseillers de Tréfanges leur transmettent toutes les questions ; l'un des deux part à la retraite en 2030.</li>
+<li><strong>Des départs annoncés</strong> : huit des 38 conseillers partiront à la retraite d'ici 2031, dont les plus anciens des deux sites.</li>
+<li><strong>Des fiches dispersées</strong> : environ 600 fiches pratiques (dispositifs, démarches, modèles de courrier) sont réparties entre les dossiers partagés des deux anciennes chambres et les courriels des conseillers ; personne ne sait lesquelles sont à jour, et les deux sites ont souvent chacun leur fiche sur le même sujet.</li>
+<li><strong>Des nouveaux formés « sur le tas »</strong> : les six conseillers recrutés depuis 2027 ont appris en suivant un collègue pendant quelques semaines.</li>
+<li><strong>Aucun temps pour capitaliser</strong> : les objectifs des conseillers portent sur le nombre d'entreprises accompagnées ; rédiger une fiche ou répondre à un collègue « ne compte pas ».</li>
+</ul>
+<p><strong>B. Témoignages</strong></p>
+<ul>
+<li><strong>Un conseiller chargé de l'export, à Arvelonne</strong> : « Mes collègues de Tréfanges me posent les mêmes questions plusieurs fois par semaine. Ce que je sais n'est écrit nulle part. »</li>
+<li><strong>Une conseillère recrutée en 2028, à Tréfanges</strong> : « Je cherche d'abord dans mes courriels, puis j'appelle Arvelonne. Je ne sais jamais si la fiche que je trouve est encore valable. »</li>
+<li><strong>Mme Laurence BRAQUENEL</strong> : « Le guichet unique d'« Entreprendre 2031 », c'est d'abord la même réponse, juste, partout. »</li>
+</ul>
+<p>La gestion des compétences n'est pas à traiter, et aucun choix d'un produit n'est attendu.</p>
+<h3 id="annexe-18--repères-au-31122026">ANNEXE 1.8 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom et statut</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Schéma directeur du système d'information</td>
+<td>notion de cours</td>
+<td>document qui planifie, sur trois à cinq ans et à partir de la stratégie de l'organisation, l'évolution de son système d'information : diagnostic de l'existant, orientations, cible, portefeuille de projets ordonnancé, moyens en ordre de grandeur, pilotage et révision annuelle ; le plan d'un projet organise seulement les tâches, les délais et les ressources de ce projet</td>
+</tr>
+<tr class="even">
+<td>Tableau de bord du système d'information</td>
+<td>IT Balanced Scorecard (Van Grembergen, 2001), modèle théorique</td>
+<td>le tableau de bord équilibré appliqué au système d'information le juge sous plusieurs angles à la fois (contribution à l'organisation, utilisateurs, fonctionnement, préparation de l'avenir) ; les dimensions environnementale, sociale et de gouvernance y sont intégrées et reliées aux autres axes ; chaque indicateur a une formule, une source, une fréquence et une cible</td>
+</tr>
+<tr class="odd">
+<td>Gouvernance du système d'information</td>
+<td>COBIT 2019 (ISACA), référentiel de gouvernance et de management</td>
+<td>la direction évalue les besoins, oriente les choix et surveille les résultats ; le management planifie, construit, exécute et surveille les activités</td>
+</tr>
+<tr class="even">
+<td>Gestion des services et relation avec un prestataire</td>
+<td>ITIL 4 (PeopleCert), référentiel de bonnes pratiques de gestion des services ; notion de cours</td>
+<td>engagements de niveau de service mesurables, avec une méthode de mesure connue des deux parties ; instances de suivi ; clause d'audit ; réversibilité : capacité du client à reprendre ses données et ses services, en interne ou chez un autre prestataire, sans rupture ; le client reste responsable de ce qu'il confie</td>
+</tr>
+<tr class="odd">
+<td>Urbanisation du système d'information</td>
+<td>notion de cours</td>
+<td>découpage du système d'information en zones, quartiers et îlots peu dépendants les uns des autres, qui échangent par une zone d'échange commune ; chaque fonction n'est assurée qu'une fois et chaque donnée de référence a un seul propriétaire ; c'est une démarche au service de la stratégie, et non un inventaire technique</td>
+</tr>
+<tr class="even">
+<td>Plan qualité et plan de tests</td>
+<td>notion de cours</td>
+<td>le plan qualité, validé par le client, fixe l'organisation, les responsabilités, les tests, la recette, le traitement des anomalies et les critères d'acceptation ; le plan de tests enchaîne tests unitaires, tests d'intégration, recette fonctionnelle par les utilisateurs et recette technique (volumes, performances, exploitation) ; la revue de projet est un point de contrôle formel qui décide de la suite</td>
+</tr>
+<tr class="odd">
+<td>Gestion des connaissances</td>
+<td>notion de cours</td>
+<td>les connaissances tacites tiennent aux personnes, les connaissances explicites sont formalisées ; une stratégie de gestion des connaissances combine outils, processus et culture, avec des rôles, des règles de validation et de mise à jour, des indicateurs et des leviers d'appropriation ; elle est distincte de la gestion des compétences</td>
+</tr>
+<tr class="even">
+<td>IA générative</td>
+<td>notion de cours ; règlement (UE) 2024/1689 sur l'intelligence artificielle (AI Act), en vigueur, application échelonnée</td>
+<td>modèle qui produit des contenus nouveaux, plausibles mais non garantis exacts ; depuis le 2 février 2025, les organisations qui utilisent un système d'IA assurent un niveau suffisant de maîtrise de l'IA de leur personnel ; depuis le 2 août 2026, des obligations de transparence s'appliquent (information des personnes qui interagissent avec un système d'IA)</td>
+</tr>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des dirigeants et des salariés des entreprises, des porteurs de projet, des apprenants, des exposants et des visiteurs, des collaborateurs et des vacataires sont protégées</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Trois ans après la fusion, le système d'information de la CCI Arvelonne-Tréfanges garde ses doublons, et neuf projets se disputent une DSI absorbée par l'exploitation ; les élus ne reçoivent aucun reporting, et celui du comité de direction n'aligne que des indicateurs techniques ; l'architecture héritée multiplie les ressaisies, au moment où les directions veulent un assistant d'IA générative et des capteurs ; l'ESN infogérante se contrôle elle-même à dix-huit mois de l'échéance de son contrat ; le logiciel unique de gestion de la formation doit basculer avant la rentrée ; les savoirs des conseillers d'entreprise restent dans quelques têtes. Mme Corinne VALMESSAC vous demande d'orienter, de piloter et d'organiser le système d'information de la chambre. Vous mobiliserez pour cela les annexes 1.1 à 1.8 ainsi que vos connaissances professionnelles.</p>
+<p><strong>1.1 – Le schéma directeur du système d'information 2029-2032 (3 points)</strong></p>
+<p>Après avoir présenté la démarche et le contenu d'un schéma directeur du système d'information, en le distinguant du plan d'un projet, élaborez, à partir de l'annexe 1.2, le schéma directeur de la chambre pour 2029-2032 : quatre constats du diagnostic, une vision cible, trois axes rattachés chacun à un objectif d'« Entreprendre 2031 », et une feuille de route en trois étapes qui place les neuf projets en respectant leurs prérequis et la capacité de la DSI. Aucun chiffrage du projet ni aucun calcul de rentabilité ne sont demandés.</p>
+<p><strong>1.2 – Le tableau de bord du système d'information pour le bureau et le comité de direction (2,5 points)</strong></p>
+<p>Après avoir présenté les principes d'un tableau de bord du système d'information à quatre axes qui intègre les dimensions environnementale, sociale et de gouvernance, relevez, à partir de l'annexe 1.3, trois défauts du reporting actuel de la DSI. Proposez ensuite le tableau de bord destiné au bureau et au comité de direction : ses quatre axes, dont un axe de durabilité, et un indicateur par axe, avec sa valeur de 2028 et sa cible ; précisez deux de ces indicateurs, dont celui de l'axe de durabilité, par leur formule, leur source, leur fréquence, leur cible et leur axe. Aucun calcul d'émissions et aucune analyse des coûts par activité ne sont demandés.</p>
+<p><strong>1.3 – L'architecture héritée et l'architecture cible (2 points)</strong></p>
+<p>Après avoir présenté les principes d'évaluation d'une architecture et ceux de l'urbanisation, évaluez, à partir de l'annexe 1.4, l'architecture héritée de la fusion en relevant trois faiblesses. Proposez ensuite une architecture cible urbanisée, qui comprend un référentiel unique des entreprises et une plateforme d'échanges, et situez-y l'assistant d'orientation et les capteurs de fréquentation, en posant une condition d'intégration pour chacun. Aucun schéma technique, aucun modèle de données et aucun détail technique des échanges ne sont demandés.</p>
+<p><strong>1.4 – La gouvernance du contrat d'infogérance (2 points)</strong></p>
+<p>Après avoir présenté les leviers de gouvernance de la relation avec un prestataire, analysez, à partir de l'annexe 1.5, le reporting de l'ESN infogérante, en recalculant son taux de respect des délais de résolution avec les incidents exclus. Proposez ensuite les instances de suivi, trois indicateurs de suivi, dont un précisé par sa formule, sa source, sa fréquence, sa cible et son axe, l'usage que la chambre doit faire de la clause d'audit, et le contenu du plan de sortie à préparer à dix-huit mois de l'échéance. Aucune analyse juridique du contrat n'est attendue et aucune procédure de choix d'un prestataire n'est à organiser.</p>
+<p><strong>1.5 – La recette du logiciel unique de gestion de la formation (1,5 point)</strong></p>
+<p>Après avoir présenté le rôle du plan qualité et du plan de tests d'un projet (recette fonctionnelle et technique, critères d'acceptation, revue de projet), proposez, à partir de l'annexe 1.6, trois critères d'acceptation de la mise en production et trois tests manquants, puis prenez position, de façon argumentée, sur la bascule prévue en juillet 2029. Aucun chiffrage du projet n'est demandé.</p>
+<p><strong>1.6 – Les connaissances des conseillers d'entreprise (2 points)</strong></p>
+<p>Après avoir présenté les composantes d'une stratégie de gestion des connaissances soutenue par le système d'information, proposez, à partir de l'annexe 1.7, celle de la direction de l'appui aux entreprises : deux objectifs reliés à « Entreprendre 2031 », sa gouvernance (rôles), un indicateur de pilotage précisé par sa formule, sa source, sa fréquence, sa cible et son axe, et trois leviers d'appropriation. La gestion des compétences n'est pas à traiter et aucun choix d'un produit n'est attendu.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

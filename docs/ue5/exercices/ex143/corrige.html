@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Modéliser, traiter et valoriser les données et analyser les coûts du SI, CCI Arvelonne-Tréfanges</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Modéliser, traiter et valoriser les données et analyser les coûts du SI : CCI Arvelonne-Tréfanges : MCD et MLD de l'accompagnement des entreprises, chaîne de traitement des indicateurs de résultats du CFA et de l'école, valeur et risques des…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex143/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>59 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Modéliser, traiter et valoriser les données et analyser les coûts du SI</h1><p class="cas">CCI Arvelonne-Tréfanges : MCD et MLD de l'accompagnement des entreprises, chaîne de traitement des indicateurs de résultats du CFA et de l'école, valeur et risques des fichiers de la chambre, coûts du SI par activité et doublons de la fusion</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1, vocabulaire ; § 2 à 4, modèle conceptuel, cardinalités, règles de passage ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité des données ; § 8.6, valeur des données et approche critique de la monétisation ; § 10, pièges), F08 décisionnel et visualisation (§ 1, chaîne de traitement ; § 2, méthodes d'analyse ; § 3, tableau de bord et indicateurs), F09 performance du SI (§ 2, contrôle de gestion appliqué aux SI ; § 4, indicateurs à cinq champs ; § 7, pièges), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié les 25 et 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Le modèle des données de l'accompagnement des entreprises</td>
+<td><code>2.1.b</code> Modélisation des données (modèles conceptuels, logiques et physiques)</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.2 Les indicateurs de résultats du CFA et de l'école</td>
+<td><code>2.2.b</code> Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution</td>
+<td>4,5</td>
+</tr>
+<tr class="odd">
+<td>2.3 Les fichiers de la chambre, un patrimoine à protéger</td>
+<td><code>2.3.f</code> Notions de valeur, de patrimoine immatériel et de risque lié aux actifs numériques</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.4 Les coûts du système d'information par activité</td>
+<td><code>3.1.a</code> Mettre en œuvre des dispositifs de pilotage de la performance SI, en intégrant une analyse fine des coûts, des indicateurs et des leviers d'optimisation via des tableaux de bord</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Modéliser, traiter et valoriser les données et analyser les coûts du SI</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (modèle conceptuel et modèle logique, règles de passage, chaîne de traitement des données, dimensions de la qualité des données, valeur d'usage, valeur d'échange et risques des actifs numériques, leviers d'une analyse fine des coûts du SI, indicateur à cinq champs) environ 3 points (les items 2.1-1, 2.2-1, 2.3-1 et 2.4-1, la moitié de l'item 2.1-4, et le quart des items 2.2-6 et 2.4-4) ; analyse des annexes et recommandations environ 10 points, soit environ 77 %. Durée conseillée : 13 points × 4,5 minutes = 58,5 minutes, arrondies à 59 minutes.</p>
+<hr />
+<h3 id="21--le-modèle-des-données-de-laccompagnement-des-entreprises-4-points">2.1 – Le modèle des données de l'accompagnement des entreprises (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.b</code> « Modélisation des données (modèles conceptuels, logiques et physiques) », modèle conceptuel et modèle relationnel faits à la main à partir de sept règles de gestion écrites (quatre entités, trois associations hiérarchiques dont une à cardinalité minimale nulle, deux associations plusieurs à plusieurs porteuses de données). Limites : aucune requête ; modèle physique seulement nommé ; aucune normalisation au-delà de la troisième forme normale ; aucune association ternaire ; ni secteur, ni domaine, ni site en entités ; le choix du futur logiciel unique de relation et son architecture ne sont pas en cause (dossier 1).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (logiciels A et B qui enregistrent l'accompagnement différemment ; règles de gestion RG1 à RG7 ; consignes : secteurs, domaines et sites en attributs, participants non identifiés, nombres et durées non conservés) ; annexe 1.1 (38 conseillers répartis entre Arvelonne et Tréfanges, 9 500 entreprises accompagnées, logiciels A et B, objectif 1 d'« Entreprendre 2031 » : un guichet unique sur tout le territoire).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Modèle conceptuel et modèle logique distingués : le premier représente les objets de gestion, leurs propriétés et leurs liens avec des cardinalités, indépendamment de toute technique ; le second les traduit en tables reliées par des clés ; intérêt du modèle conceptuel pour faire valider les règles par les conseillers des deux sites avant le choix du logiciel</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Quatre entités avec leur identifiant et des attributs élémentaires tirés de RG1 à RG7 ; secteur, domaine et site en attributs ; aucun attribut calculé ; participants non modélisés en entité</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Cinq associations et leurs cardinalités lues dans les deux sens : être responsable (Dispositif 1,1 – Conseiller 0,n), être référent (Entreprise 0,1 – Conseiller 0,n), relever (Atelier 1,1 – Dispositif 0,n) ; suivre (Entreprise 0,n – Dispositif 0,n) porteuse de la date d'entrée, de l'étape et du résultat ; s'inscrire (Entreprise 0,n – Atelier 0,n) porteuse du nombre de participants (0,5 pour les trois associations hiérarchiques, 0,5 pour les deux associations porteuses)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Règles de passage explicitées et appliquées ; modèle relationnel de six tables : clés primaires, clés étrangères (#), dont la clé facultative du référent dans Entreprise et la clé obligatoire du responsable dans Dispositif ; tables Accompagnement et Inscription à clé composée portant les attributs de leur association</td>
+<td>1,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Modèle conceptuel et modèle logique</strong> (0,5 pt) (F07 § 1). Le <strong>modèle conceptuel des données</strong> (MCD) représente les objets de gestion (entités), leurs propriétés (attributs, dont un identifiant) et leurs liens (associations), avec des <strong>cardinalités</strong> qui traduisent les règles de gestion, sans rien dire de la technique ni du logiciel. Le <strong>modèle logique</strong> (relationnel) traduit ce modèle en <strong>tables</strong> reliées par des <strong>clés primaires</strong> et des <strong>clés étrangères</strong>, selon des règles de passage, sans dépendre d'un système de gestion de bases de données ; le modèle physique (types, index) viendrait ensuite. Le modèle conceptuel est le bon niveau pour l'objectif de Mme BRAQUENEL : faire valider par les conseillers d'Arvelonne et de Tréfanges une seule façon d'enregistrer l'accompagnement, avant tout choix du logiciel unique, alors que le logiciel A raisonne par dossier et le logiciel B par contact.</p>
+<p><strong>Les entités</strong> (1 pt) (F07 § 2). Les identifiants sont soulignés :</p>
+<ul>
+<li><strong>Entreprise</strong> (<u>siren</u>, raison_sociale, secteur, effectif) (RG1) ;</li>
+<li><strong>Conseiller</strong> (<u>matricule</u>, nom_conseiller, site) (RG2) ;</li>
+<li><strong>Dispositif</strong> (<u>code_dispositif</u>, intitule, domaine) (RG3) ;</li>
+<li><strong>Atelier</strong> (<u>num_atelier</u>, date_atelier, theme, lieu) (RG6).</li>
+</ul>
+<p>Le secteur, le domaine et le site sont des attributs, puisqu'ils ne portent pas de propriétés propres (consigne de l'annexe 2.1). Les participants ne sont pas une entité : ils ne sont pas identifiés, seul leur nombre est enregistré. Le nombre d'entreprises suivies par un conseiller, le nombre total de participants d'un atelier et la durée d'un accompagnement ne sont pas stockés : ils se déduisent des données enregistrées.</p>
+<p><strong>Les associations et leurs cardinalités</strong> (1 pt) (F07 § 2 et 3) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Association</th>
+<th>Entités et cardinalités</th>
+<th>Lecture (règle de gestion)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>être responsable</td>
+<td>Dispositif <strong>1,1</strong> — Conseiller <strong>0,n</strong></td>
+<td>un dispositif a un seul conseiller responsable ; un conseiller est responsable de plusieurs dispositifs ou d'aucun (RG3)</td>
+</tr>
+<tr class="even">
+<td>être référent</td>
+<td>Entreprise <strong>0,1</strong> — Conseiller <strong>0,n</strong></td>
+<td>une entreprise accompagnée a un seul référent, une entreprise jamais accompagnée n'en a pas ; un conseiller est le référent de plusieurs entreprises ou d'aucune (RG5)</td>
+</tr>
+<tr class="odd">
+<td>relever</td>
+<td>Atelier <strong>1,1</strong> — Dispositif <strong>0,n</strong></td>
+<td>un atelier relève d'un seul dispositif ; un dispositif peut ne proposer aucun atelier (RG6)</td>
+</tr>
+<tr class="even">
+<td>suivre (date_entree, etape, resultat)</td>
+<td>Entreprise <strong>0,n</strong> — Dispositif <strong>0,n</strong></td>
+<td>une entreprise suit zéro, un ou plusieurs dispositifs ; un dispositif est suivi par plusieurs entreprises, ou par aucune s'il vient d'être ouvert (RG1, RG4)</td>
+</tr>
+<tr class="odd">
+<td>s'inscrire (nb_participants)</td>
+<td>Entreprise <strong>0,n</strong> — Atelier <strong>0,n</strong></td>
+<td>une entreprise s'inscrit à zéro, un ou plusieurs ateliers ; un atelier peut n'avoir reçu aucune inscription (RG7)</td>
+</tr>
+</tbody>
+</table>
+<p>Trois choix font la qualité du modèle :</p>
+<ul>
+<li><strong>la date d'entrée, l'étape et le résultat sont portés par l'association suivre</strong> : ils n'existent que pour un couple (entreprise, dispositif). Placés dans l'entreprise, ils seraient écrasés au deuxième dispositif ; placés dans le dispositif, ils seraient les mêmes pour toutes les entreprises ;</li>
+<li><strong>le nombre de participants est porté par l'association s'inscrire</strong> : il dépend à la fois de l'entreprise et de l'atelier ;</li>
+<li><strong>le conseiller référent et le conseiller responsable sont deux associations distinctes</strong> vers la même entité Conseiller : le premier est l'interlocuteur de l'entreprise quel que soit le dispositif (RG5), le second répond du dispositif (RG3). Rattacher l'accompagnement à l'entreprise et à son référent, et non au contact du dirigeant comme dans le logiciel B, évite qu'un changement de dirigeant fasse perdre l'historique.</li>
+</ul>
+<p><strong>Le modèle relationnel</strong> (1,5 pt) s'obtient par les règles de passage (F07 § 4) :</p>
+<ol type="1">
+<li>chaque entité devient une table ; son identifiant devient la clé primaire et ses attributs deviennent des colonnes ;</li>
+<li>pour une association binaire dont une patte a une cardinalité maximale 1 (contrainte d'intégrité fonctionnelle), l'identifiant de l'entité de l'autre côté migre comme <strong>clé étrangère</strong> dans la table de l'entité du côté 1 : #matricule dans Dispositif (obligatoire, cardinalité 1,1), #code_dispositif dans Atelier (obligatoire), #matricule dans Entreprise (<strong>facultative</strong>, cardinalité 0,1 : elle reste vide pour une entreprise jamais accompagnée) ;</li>
+<li>pour une association dont les deux pattes ont une cardinalité maximale n, une <strong>table</strong> est créée ; sa clé primaire est composée des identifiants des deux entités, qui sont aussi des clés étrangères, et elle porte les attributs de l'association : tables Accompagnement et Inscription.</li>
+</ol>
+<ul>
+<li>Conseiller (<u>matricule</u>, nom_conseiller, site)</li>
+<li>Entreprise (<u>siren</u>, raison_sociale, secteur, effectif, #matricule)</li>
+<li>Dispositif (<u>code_dispositif</u>, intitule, domaine, #matricule)</li>
+<li>Atelier (<u>num_atelier</u>, date_atelier, theme, lieu, #code_dispositif)</li>
+<li>Accompagnement (<u>#siren, #code_dispositif</u>, date_entree, etape, resultat)</li>
+<li>Inscription (<u>#siren, #num_atelier</u>, nb_participants)</li>
+</ul>
+<p>Dans Entreprise, #matricule désigne le conseiller référent ; dans Dispositif, le conseiller responsable : la même clé étrangère vers Conseiller porte deux sens différents, que le dictionnaire de données doit préciser. La clé composée de la table Accompagnement interdit d'enregistrer deux fois le même dispositif pour une entreprise (RG4), celle de la table Inscription deux inscriptions d'une entreprise au même atelier (RG7) ; le résultat reste vide tant que l'accompagnement n'est pas clos. Le modèle physique (types des colonnes, index sur les clés étrangères) se déduirait du modèle relationnel ; il n'est pas demandé.</p>
+<p>Le modèle ne garantit pas à lui seul certaines règles, qui se contrôlent à l'enregistrement (valorisé dans l'item 4 s'il est signalé, sans être exigé) : l'étape prend l'une des quatre valeurs prévues ; un résultat n'est saisi qu'à l'étape « clôture » ; seule une entreprise accompagnée a un référent ; l'historique des référents n'est pas conservé (RG5), ce qui empêche de savoir qui suivait une entreprise à une date passée.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Entité « Accompagnement » identifiée par un numéro propre, reliée à l'entreprise (1,1 – 0,n) et au dispositif (1,1 – 0,n), si ses attributs sont la date d'entrée, l'étape et le résultat et si le candidat signale la contrainte d'unicité du couple (entreprise, dispositif) de RG4 ; le modèle compte alors cinq entités (pénalité légère si la contrainte est omise).</li>
+<li>Être référent noté 1,1 du côté de l'entreprise, si le candidat pose l'hypothèse que le fichier ne contient que des entreprises accompagnées ; contraire à RG1 et RG5 (pénalité légère).</li>
+<li>Associations nommées autrement (« avoir pour référent », « animer », « participer »), si les cardinalités et les attributs sont justes.</li>
+<li>Notation Merise ou « pattes de corbeau », si elle est lisible (<code>JUR-T10</code>).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Modèle conceptuel et modèle relationnel confondus</em> (<code>ET-23</code>) — clés étrangères dans le modèle conceptuel, ou modèle relationnel non dérivé du modèle conceptuel.</li>
+<li><em>Date d'entrée, étape ou résultat placés dans l'entreprise ou dans le dispositif</em> — ils dépendent du couple (RG4).</li>
+<li><em>Nombre de participants placé dans l'atelier</em> — c'est alors un total à calculer, contraire à la consigne ; il dépend du couple entreprise – atelier (RG7).</li>
+<li><em>Responsable et référent confondus en une seule association</em> — RG3 et RG5 décrivent deux rôles différents.</li>
+<li><em>Secteur, domaine ou site modélisés en entités ; participants identifiés</em> — contraire à la consigne de l'annexe 2.1.</li>
+<li><em>Association ternaire entre l'entreprise, le dispositif et le conseiller</em> — RG4 et RG5 décrivent deux associations binaires ; le référent ne dépend pas du dispositif.</li>
+<li><em>Tables Accompagnement ou Inscription oubliées</em> — une association plusieurs à plusieurs ne se traduit pas par une clé étrangère.</li>
+<li><em>Requête écrite</em> (<code>JUR-T07</code>) — aucune requête n'est demandée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle conceptuel, cardinalités, règles de passage, modèle relationnel</td>
+<td>définitions et méthode</td>
+<td>F07 § 1 à 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Association porteuse de données ; attributs calculés non stockés</td>
+<td>méthode</td>
+<td>F07 § 2 et 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--les-indicateurs-de-résultats-du-cfa-et-de-lécole-45-points">2.2 – Les indicateurs de résultats du CFA et de l'école (4,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.b</code> « Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution », chaîne appliquée à deux indicateurs de résultats d'un CFA et d'une école, nettoyage décrit et non exécuté (doublons, valeurs manquantes, valeurs aberrantes, définitions divergentes), définitions communes écrites, restitution à trois publics, indicateur de qualité des données. Limites : aucun calcul statistique, aucune requête, aucun produit du marché ; aucune règle de l'apprentissage ni obligation de publication à analyser ; ni reprise des historiques dans le logiciel unique de gestion de la formation, ni recette (dossier 1).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (demande du bureau : deux indicateurs annuels pour le bureau, le portail et les entreprises d'accueil ; portail qui affiche les chiffres du seul campus d'Arvelonne ; sources : logiciels C et D, enquête en ligne à six mois, fichiers des campus et de l'école ; 400 et 300 apprentis en dernière année, 40 et 20 résultats non saisis, 324 et 240 admis, deux règles de calcul, 90 % et 80 % ; 160 et 180 réponses, soit 40 % et 60 %, deux définitions de l'insertion, 90 % et 70 % ; 30 apprentis dans les deux logiciels, 700 pour 670 personnes ; 25 dates de sortie aberrantes ; école : 95 % calculés sur 150 diplômés sur 350) ; annexe 2.5 (ISO/IEC 25012, DAMA-DMBOK, RGPD) ; annexe 1.1 (CFA de 1 400 apprentis, école de 1 100 étudiants, deux campus, logiciels C et D, objectif 2 d'« Entreprendre 2031 » : former aux métiers que recherchent les entreprises locales).</p>
+<p><strong>Barème indicatif (4,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Chaîne de traitement présentée comme une démarche : cinq étapes (collecte, nettoyage, structuration, analyse, restitution), règles écrites et responsables à chaque étape</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Collecte appliquée au cas : logiciels C et D, relevés des résultats, enquête à six mois, fichier des diplômés de l'école ; même date d'extraction, mêmes règles, données nécessaires seulement</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Nettoyage : quatre défauts de l'annexe 2.2, chacun avec son effet sur les taux et son traitement (0,5 par défaut)</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Définitions communes écrites (population, réussite, insertion, date de la situation) et structuration (identifiant unique de l'apprenant, référentiel commun des formations, questionnaire commun, base commune historisée, propriétaire de l'indicateur)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Analyse (par campus, par formation, dans le temps, avec le taux de réponse) et restitution adaptée au bureau, au portail et aux entreprises d'accueil</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Un indicateur de qualité des données, avec sa formule, sa source, sa fréquence, sa cible et son axe, relié à un défaut de l'annexe</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La chaîne de traitement</strong> (0,5 pt) (F08 § 1). La <strong>chaîne de traitement des données</strong> est la démarche qui transforme des données dispersées en une information fiable pour décider : <strong>collecte</strong> des données sources, <strong>nettoyage</strong> (doublons, valeurs manquantes, valeurs aberrantes, formats et définitions incohérents), <strong>structuration</strong> (rapprochement sous des identifiants communs et chargement dans une base organisée pour l'analyse), <strong>analyse</strong>, <strong>restitution</strong> aux décideurs. Ce n'est pas un outil : chaque étape a des règles écrites et un responsable. Ici, M. PELTRIAUX est le <strong>propriétaire</strong> des deux indicateurs (il en fixe la définition), les services de la formation des deux campus et le service des relations avec les entreprises de l'école en sont les <strong>intendants</strong> (saisie, contrôles, corrections), la DSI organise les extractions et la base commune (DAMA-DMBOK, annexe 2.5).</p>
+<p><strong>La collecte</strong> (0,5 pt). Extraire, à la même date et selon les mêmes règles, dans les <strong>logiciels C et D</strong> les apprentis inscrits en dernière année (identité, formation, campus, dates d'entrée et de sortie, résultat) ; reprendre les <strong>relevés de résultats</strong> reçus pour compléter les résultats manquants ; recueillir les réponses à une <strong>enquête à six mois commune</strong> aux deux campus et à l'école ; reprendre le <strong>fichier des diplômés de l'école</strong> pour l'ensemble des 350 diplômés, et non pour les seuls 150 qui ont mis leur profil à jour. Seules les données utiles aux deux indicateurs sont reprises, conformément au principe de minimisation du RGPD (annexe 2.5, en principe) ; les apprentis et les anciens élèves sont informés de l'usage de l'enquête.</p>
+<p><strong>Le nettoyage : quatre défauts</strong> (2 pts) (F08 § 1 ; F07 § 8.3 ; ISO/IEC 25012, annexe 2.5) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Défaut (annexe 2.2)</th>
+<th>Dimension de qualité</th>
+<th>Effet sur les taux</th>
+<th>Traitement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Apprentis comptés deux fois</strong> : 30 apprentis dans les logiciels C et D, 700 inscrits additionnés pour 670 personnes</td>
+<td>unicité</td>
+<td>le total de la chambre est gonflé ; un même apprenti peut être « admis » sur un campus et sans résultat sur l'autre, et recevoir deux questionnaires</td>
+<td>rapprocher les fiches (nom, prénom, date de naissance, formation), les <strong>fusionner</strong> sous un identifiant unique de l'apprenant et rattacher chacun au campus de sa dernière année ; corriger à la source, avec le logiciel unique de gestion de la formation en cours de mise en place</td>
+</tr>
+<tr class="even">
+<td><strong>Résultats non saisis</strong> : 40 à Arvelonne, 20 à Tréfanges</td>
+<td>complétude</td>
+<td>deux biais opposés : Arvelonne retire les résultats manquants du calcul, ce qui <strong>gonfle</strong> son taux (90 % des résultats saisis, mais 81 % des inscrits, et 91 % au plus si tous les manquants étaient admis) ; Tréfanges les compte comme des échecs, ce qui <strong>minore</strong> le sien (80 %)</td>
+<td>compléter les résultats à partir des relevés avant tout calcul, avec une date limite de saisie et un contrôle de complétude ; sortir de la population, en les signalant, les apprentis réorientés en cours d'année ; ne publier un taux qu'avec tous les résultats connus</td>
+</tr>
+<tr class="odd">
+<td><strong>Dates de sortie aberrantes</strong> : 25 dates dans le logiciel D antérieures à l'entrée ou au 1er janvier 1900, d'autres vides</td>
+<td>exactitude, complétude</td>
+<td>l'enquête part trop tôt, trop tard ou jamais : la situation n'est plus mesurée « à six mois », et des sortants échappent à l'enquête</td>
+<td>contrôles de vraisemblance (sortie après l'entrée, pendant l'année de la session), correction à partir des dossiers de l'apprenti, date de sortie obligatoire ; mise à l'écart tracée des fiches non corrigées dans un journal des rejets</td>
+</tr>
+<tr class="even">
+<td><strong>Deux définitions de l'« insertion »</strong> : emploi de toute durée ou poursuite d'études à Arvelonne, emploi d'au moins six mois à Tréfanges ; deux questionnaires</td>
+<td>cohérence</td>
+<td>90 % et 70 % ne mesurent pas la même chose : l'écart ne dit rien de la qualité des deux campus ; une mission de quelques jours compte comme une insertion à Arvelonne</td>
+<td>une <strong>définition commune écrite</strong> et un <strong>questionnaire commun</strong> ; publier séparément la part en emploi et la part en poursuite d'études</td>
+</tr>
+<tr class="odd">
+<td><em>Faible taux de réponse et population partielle</em> (40 % des anciens apprentis d'Arvelonne ; 150 diplômés sur 350 pour l'école)</td>
+<td>représentativité</td>
+<td>les répondants, et plus encore les diplômés qui mettent leur profil à jour, sont souvent ceux qui ont trouvé un emploi : le taux est <strong>flatteur</strong> (95 % pour l'école)</td>
+<td>relances, enquête commune à toute la promotion, publication du taux de réponse avec chaque taux d'insertion</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Définitions communes et structuration</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>définitions écrites</strong> dans une fiche de chaque indicateur, validée par M. PELTRIAUX et connue des deux campus et de l'école : population (apprentis et étudiants inscrits en dernière année d'une formation menant à un examen, chaque personne comptée une seule fois, réorientés suivis à part) ; <strong>taux de réussite</strong> = admis / inscrits en dernière année, une fois tous les résultats saisis ; <strong>taux d'insertion à six mois</strong> = sortants en emploi ou en poursuite d'études à la date de l'enquête, six mois après une date de sortie fiable / sortants ayant répondu, avec le taux de réponse et la répartition entre emploi et poursuite d'études ;</li>
+<li><strong>structuration</strong> : identifiant unique de l'apprenant (table de correspondance entre les logiciels C et D tant qu'ils coexistent), <strong>référentiel commun des formations</strong> pour que le même diplôme porte le même code dans les deux campus, <strong>base commune des résultats</strong> alimentée par les extractions et l'enquête, historisée chaque année pour suivre les évolutions, documentée dans un dictionnaire de données.</li>
+</ul>
+<p><strong>Analyse et restitution aux trois publics</strong> (0,5 pt) (F08 § 2 et 3). L'<strong>analyse descriptive</strong> présente les deux taux par campus, par formation et sur plusieurs années ; l'analyse exploratoire repère les formations dont l'insertion est faible ou qui débouchent rarement sur les entreprises du territoire. Les effectifs par formation sont petits : un écart de quelques points d'une année à l'autre ne suffit pas à conclure ; comparer deux campus suppose des formations comparables.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Public</th>
+<th>Ce qui lui est restitué</th>
+<th>Forme</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Bureau de la chambre</strong></td>
+<td>les deux taux de la chambre et de chaque campus et de l'école, leur évolution sur trois ans, le taux de réponse, les formations en difficulté et l'action décidée, rapportés à l'objectif 2 d'« Entreprendre 2031 »</td>
+<td>tableau annuel d'une page, commenté, présenté par le directeur de la formation</td>
+</tr>
+<tr class="even">
+<td><strong>Portail (futurs apprentis et étudiants)</strong></td>
+<td>pour chaque formation, les deux taux de la dernière promotion, la définition en clair, l'année, le nombre de répondants ; les mêmes chiffres pour les deux campus, et non les meilleurs</td>
+<td>page publique simple et accessible, mise à jour une fois par an</td>
+</tr>
+<tr class="odd">
+<td><strong>Entreprises qui accueillent des apprentis</strong></td>
+<td>par métier et par formation, la réussite et l'insertion, la part des anciens apprentis restés dans leur entreprise d'accueil ou dans une entreprise du territoire (question à ajouter au questionnaire commun)</td>
+<td>note annuelle remise par les conseillers et les chargés de relations avec les entreprises</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Un indicateur de qualité des données</strong> (0,5 pt) parmi (F07 § 8.3 ; F09 § 4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Taux de complétude des résultats aux examens</td>
+<td>apprentis et étudiants inscrits en dernière année dont le résultat est saisi / apprentis et étudiants inscrits en dernière année, chaque personne comptée une seule fois</td>
+<td>logiciels de gestion de la formation des deux campus (puis logiciel unique), rapprochés des relevés de résultats</td>
+<td>mensuelle de juillet à octobre, puis annuelle à la clôture de la campagne le 31 octobre</td>
+<td>100 % au 31 octobre 2029 (90 % à Arvelonne, soit 360 sur 400, et environ 93 % à Tréfanges, soit 280 sur 300, pour 2028)</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td>Taux de réponse à l'enquête d'insertion à six mois</td>
+<td>anciens apprentis et diplômés ayant répondu au questionnaire commun / sortants à interroger, par campus et par formation</td>
+<td>outil d'enquête commun et liste des sortants issue des logiciels de gestion de la formation</td>
+<td>annuelle, avec un point à la clôture de chaque vague</td>
+<td>au moins 60 % partout pour les sortants de 2029 (40 % à Arvelonne et 60 % à Tréfanges en 2028 ; moins de la moitié des diplômés de l'école suivis)</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Étapes nommées autrement (extraction, transformation et chargement ; entrepôt ou magasin de données de la formation), si les cinq fonctions de la chaîne y figurent.</li>
+<li>Taux de réussite rapporté aux candidats présentés à l'examen plutôt qu'aux inscrits, ou taux d'insertion limité à l'emploi, si la définition est écrite, commune et appliquée à tous.</li>
+<li>Faible taux de réponse ou population partielle de l'école retenu comme l'un des quatre défauts, s'il est relié à son effet et traité.</li>
+<li>Autre indicateur de qualité complet et relié au cas (taux d'apprentis en double, part des dates de sortie invalides : cible 0 %).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Chaîne de traitement réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>) — « il suffit d'un outil de tableaux de bord ».</li>
+<li><em>Comparer les campus sur les taux affichés</em> — 90 % contre 80 % et 90 % contre 70 % viennent surtout des règles de calcul ; lire l'écart comme une différence de qualité de la formation confond la mesure et la réalité (<code>ET-26</code>).</li>
+<li><em>Défauts cités sans effet sur les taux ni traitement</em> (<code>JUR-T01</code>, <code>JUR-T03</code>).</li>
+<li><em>Doublons supprimés au lieu d'être fusionnés</em> — on perd une partie du parcours de l'apprenti.</li>
+<li><em>Calculer le taux sur les seuls résultats saisis ou les seuls répondants sans le dire</em> — c'est l'erreur qui produit les chiffres flatteurs du portail.</li>
+<li><em>Une seule restitution pour les trois publics</em> — le bureau pilote, le portail informe, les entreprises recrutent.</li>
+<li><em>Calcul statistique, requête ou analyse des règles de l'apprentissage</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaîne de traitement des données : collecte, nettoyage, structuration, analyse, restitution</td>
+<td>étapes, règles, responsables</td>
+<td>F08 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>exactitude, complétude, cohérence ; indicateurs de qualité</td>
+<td><code>iso_iec_25012</code> ; F07 § 8.3 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>DAMA-DMBOK, 2e édition (2017), révisée en 2024</td>
+<td>qualité des données, propriétaire et intendant</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.1 et 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>minimisation des données des apprentis et des anciens élèves, en principe</td>
+<td><code>rgpd</code> ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Analyse descriptive et exploratoire ; indicateur à cinq champs</td>
+<td>restitution aux trois publics</td>
+<td>F08 § 2 et 3 ; F09 § 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--les-fichiers-de-la-chambre-un-patrimoine-à-protéger-25-points">2.3 – Les fichiers de la chambre, un patrimoine à protéger (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.f</code> « Notions de valeur, de patrimoine immatériel et de risque lié aux actifs numériques », données comme actif immatériel, valeur d'usage et valeur d'échange, risques de perte, de fuite et d'obsolescence, réponse à une offre d'achat d'un fichier, mesures de protection générales. Limites : aucune analyse juridique, aucune base légale à qualifier, aucune qualification des parties, aucune évaluation financière des fichiers, aucune règle comptable ; ni stratégie de gestion des connaissances des conseillers (dossier 1), ni politique de sécurité ni dispositif de détection des fuites (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (base des entreprises : 28 000 et 20 000 fiches, 6 000 en double, 60 000 contacts, historique depuis 2012, 30 % de contacts périmés en mars 2029 ; fichier du parc : 5 000 exposants, 200 000 visiteurs identifiés dont 80 000 ont accepté les informations du parc ; réseau de 9 000 anciens élèves depuis 1995, une seule sauvegarde au même endroit, jamais relue, export ouvert à cinq personnes ; conseiller parti avec 500 contacts jamais saisis ; offre d'un organisateur de salons concurrents ; avis de M. MARSANGIER et de Mme VALMESSAC) ; annexe 2.5 (RGPD, monétisation, DAMA-DMBOK) ; annexe 1.1 (« Entreprendre 2031 », parc des expositions de 120 manifestations et 12 M€ de ressources).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Notions présentées : donnée comme actif immatériel ; valeur d'usage (ce que la donnée permet à la chambre de faire) ; valeur d'échange (ce qu'un tiers en donnerait), limitée pour les données personnelles ; risques des actifs numériques (perte, fuite, obsolescence) ; valeur qui dépend de la qualité et qui se périme</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Valeur et risques appréciés pour les trois fichiers à partir des faits de l'annexe 2.3 (1 pour les trois, 0,5 pour deux)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Réponse à l'organisateur de salons : refus de céder le fichier, justifié par la nature des données (repères de l'annexe 2.5, en principe) et par l'intérêt du parc (concurrence avec deux manifestations accueillies) ; valorisation indirecte possible sans transmettre le fichier</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Trois mesures de protection appliquées au cas (inventaire et responsables, qualité et mise à jour ; maîtrise des accès, des exports et des contacts des conseillers ; sauvegardes hors du site et restaurations testées)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Valeur et risque des actifs numériques</strong> (0,5 pt) (F07 § 8.6). Les données sont un <strong>actif immatériel</strong> : sans forme physique, accumulées dans le temps, elles procurent un avantage durable et forment un <strong>patrimoine</strong> qui s'inventorie, se confie à des responsables, s'entretient et se protège. Leur <strong>valeur d'usage</strong> est ce qu'elles permettent à la chambre de faire (accompagner, vendre ses services, piloter) ; leur <strong>valeur d'échange</strong> est ce qu'un tiers serait prêt à donner pour les obtenir. Pour des données personnelles, la valeur d'échange est limitée : elles ne sont pas une marchandise et ne s'emploient que pour des finalités déterminées (annexe 2.5). Cette valeur est <strong>contextuelle et périssable</strong> : elle dépend de la qualité et de l'actualité des données. Les <strong>risques</strong> propres à ces actifs sont la <strong>perte</strong> (destruction, absence de sauvegarde, départ d'une personne), la <strong>fuite</strong> (copie, export, cession non maîtrisée) et l'<strong>obsolescence</strong> (données périmées qui ne servent plus et trompent). L'approche reste de gestion : aucune évaluation financière ni règle comptable.</p>
+<p><strong>Valeur et risques des trois fichiers</strong> (1 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Fichier</th>
+<th>Valeur d'usage</th>
+<th>Valeur d'échange, rareté</th>
+<th>Risques (annexe 2.3)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Base des entreprises</strong> (42 000 entreprises, 60 000 contacts, historique depuis 2012)</td>
+<td>la plus forte : c'est la matière du guichet unique d'« Entreprendre 2031 » (connaître l'entreprise et ce qu'elle a déjà fait, quel que soit le site), des invitations aux ateliers et des études présentées aux élus</td>
+<td>rare : nul autre n'a l'historique des accompagnements ; elle intéresse des cabinets de conseil, comme le montre le départ du conseiller ; mais elle porte des données personnelles de dirigeants et sert une mission de la chambre : elle ne se vend pas</td>
+<td><strong>obsolescence</strong> : environ 30 % des contacts, soit près de 18 000, sont périmés ; <strong>perte</strong> : 500 contacts jamais saisis et des notes arrêtées en 2026 ; <strong>fuite</strong> : ces contacts sont partis avec le conseiller vers un cabinet concurrent ; 6 000 entreprises en double, avec des informations divergentes</td>
+</tr>
+<tr class="even">
+<td><strong>Fichier des exposants et des visiteurs</strong> (5 000 exposants, 200 000 visiteurs)</td>
+<td>commercialiser le parc auprès des organisateurs (fréquentation, profils des visiteurs), relancer les exposants, annoncer les manifestations aux 80 000 visiteurs qui l'ont accepté</td>
+<td>apparente : un organisateur propose de l'acheter ; mais les données ont été collectées pour la billetterie, et 120 000 visiteurs n'ont même pas accepté les informations du parc ; cédé, il servirait un concurrent des manifestations accueillies</td>
+<td><strong>fuite</strong> par cession ou export ; perte de confiance des visiteurs et des organisateurs clients du parc ; <strong>obsolescence</strong> des courriels ; perte de l'avantage que le fichier donne au parc</td>
+</tr>
+<tr class="odd">
+<td><strong>Réseau des anciens élèves</strong> (9 000 diplômés depuis 1995)</td>
+<td>trouver intervenants, parrains et entreprises d'accueil, suivre l'insertion des diplômés (question 2.2), faire vivre la réputation de l'école</td>
+<td>faible en échange, mais <strong>irremplaçable</strong> : trente ans de liens qu'aucun tiers ne peut reconstituer ni fournir</td>
+<td><strong>perte</strong> : une seule sauvegarde, rangée à côté du serveur et jamais relue : un sinistre ou une panne détruirait l'original et la copie ; <strong>fuite</strong> : cinq personnes peuvent tout exporter ; <strong>obsolescence</strong> : profils rarement mis à jour (150 diplômés de 2028 sur 350)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>La réponse à l'organisateur de salons</strong> (0,5 pt). La chambre <strong>refuse de céder le fichier des visiteurs</strong> :</p>
+<ul>
+<li><strong>les données personnelles ne sont pas une marchandise</strong> : les visiteurs les ont confiées pour acheter un billet et, pour 80 000 d'entre eux seulement, pour recevoir les informations du parc. Les remettre à un organisateur pour qu'il annonce ses propres salons servirait une autre finalité, que les visiteurs n'ont pas choisie (RGPD, en principe, annexe 2.5). L'autorité de contrôle rappelle en outre qu'on ne renonce pas à ses droits sur ses données : la chambre ne peut pas en disposer comme d'un bien qui lui appartiendrait (sans analyse juridique) ;</li>
+<li><strong>la vente desservirait le parc</strong> : l'acheteur organise des salons concurrents de deux manifestations accueillies à Arvelonne ; les organisateurs clients du parc, qui font ses ressources, verraient leur public démarché par un concurrent, et les visiteurs perdraient confiance ;</li>
+<li><strong>une valorisation indirecte reste possible</strong> sans transmettre le fichier : chiffres de fréquentation agrégés dans l'offre du parc aux organisateurs, annonce par la chambre elle-même des manifestations accueillies aux visiteurs qui l'ont accepté. La décision revient à la direction générale, avec l'avis de la personne chargée de la protection des données, et non au directeur du parc seul.</li>
+</ul>
+<p><strong>Trois mesures de protection du patrimoine</strong> (0,5 pt) (F07 § 8.1 et 8.6 ; DAMA-DMBOK, annexe 2.5) :</p>
+<ol type="1">
+<li><strong>Inventorier, classer et confier chaque fichier à un propriétaire</strong> (la directrice de l'appui aux entreprises pour la base des entreprises, le directeur du parc pour le fichier des visiteurs, l'école pour le réseau des anciens élèves) et à un intendant chargé de sa <strong>qualité</strong> : traitement des retours de la lettre d'information, mise à jour ou suppression des contacts périmés, fusion des 6 000 entreprises en double, durées de conservation (contre l'obsolescence).</li>
+<li><strong>Garder les contacts et les échanges dans les outils de la chambre et maîtriser les accès</strong> : tout contact professionnel est saisi dans le logiciel de relation, sur un téléphone professionnel ; droits limités à la fonction ; exports massifs soumis à autorisation et tracés ; accès retirés et contacts restitués au départ d'une personne (contre la perte et la fuite).</li>
+<li><strong>Sauvegarder hors du site et tester la restauration</strong> : plusieurs copies régulières, dont une hors du bureau et du campus, et une restauration relue au moins une fois par an, en commençant par le réseau des anciens élèves (contre la perte).</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>« Capital informationnel » ou « actif informationnel » à la place de patrimoine immatériel, s'il est défini.</li>
+<li>Valeur appréciée selon d'autres critères (valeur stratégique, coût de reconstitution, rareté), s'ils sont appliqués aux trois fichiers.</li>
+<li>Réponse à l'organisateur qui propose seulement des statistiques anonymes et agrégées de fréquentation, si le refus de céder le fichier est clair et justifié.</li>
+<li>Comité ou responsable des données de la chambre proposé comme mesure, s'il est relié à l'inventaire et aux propriétaires.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Évaluation financière des fichiers ou inscription au bilan</em> — hors programme de l'UE 5.</li>
+<li><em>Fichier des visiteurs présenté comme une propriété de la chambre, libre de vente</em> (F07 § 10) — ce sont des données personnelles, protégées par le RGPD.</li>
+<li><em>Affirmer qu'aucun fichier de données personnelles ne peut jamais être transmis</em> — ce n'est pas la question posée ; le refus repose ici sur la finalité, la confiance des visiteurs et l'intérêt du parc.</li>
+<li><em>Accepter la vente parce que « le fichier dort »</em> — c'est ignorer la valeur d'usage pour le parc et la concurrence de l'acheteur.</li>
+<li><em>Analyse juridique de la cession ou du départ du conseiller</em> — non demandée.</li>
+<li><em>Mesures réduites à des outils techniques de sécurité</em> (F07 § 8.6) — la protection d'un patrimoine commence par l'inventaire, les responsables, la qualité et les règles d'accès.</li>
+<li><em>Valeur affirmée sans application aux trois fichiers</em> (<code>JUR-T01</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Donnée comme actif, valeur d'usage et valeur d'échange, risques</td>
+<td>patrimoine immatériel, inventaire, propriétaire</td>
+<td>F07 § 8.6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Autorité de contrôle française, « Monétisation des données personnelles : combien valent nos données ? » (17/11/2025)</td>
+<td>on ne renonce pas à ses droits sur ses données personnelles ; une personne ne peut pas en céder la propriété</td>
+<td><code>cnil_monetisation_2025</code> ; F07 § 8.6 ; annexe 2.5</td>
+<td>publié</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>finalités déterminées, exactitude, conservation limitée et sécurité, en principe</td>
+<td><code>rgpd</code> ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révisée en 2024</td>
+<td>gouvernance des données, propriétaire et intendant, qualité</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.1 et 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--les-coûts-du-système-dinformation-par-activité-2-points">2.4 – Les coûts du système d'information par activité (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.a</code> « Mettre en œuvre des dispositifs de pilotage de la performance SI, en intégrant une analyse fine des coûts, des indicateurs et des leviers d'optimisation via des tableaux de bord », lecture d'une répartition des dépenses du SI par nature et par activité, dépenses rapportées à une unité d'œuvre et comparées à un panel, poids des doublons, leviers chiffrés par additions, indicateur de suivi. Limites : additions simples sur des sommes rondes ; aucune règle comptable, aucune analyse d'écarts, aucune refacturation, aucun coût complet de prestations, aucun coût total de possession ; ni tableau de bord du SI à quatre axes, ni pilotage du contrat d'infogérance (dossier 1).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (dépenses de 2028 : 3 600 k€, personnel 1 400, infogérance 900, licences et abonnements 800, matériels 300, télécommunications 200 ; formation 1 500, appui 950, parc 360, support 790 ; 600 € par étudiant ou apprenti contre 400 à 500 €, 100 € par entreprise accompagnée contre 60 à 80 €, 3 000 € par manifestation contre 2 500 à 3 500 €, support environ 22 % contre 15 à 20 %, environ 5,6 % des ressources contre 4 à 5 % ; doublons 120 + 80, 180 + 120, 180 + 120 ; abonnements 90 k€ contre 40 k€ ; postes 240 k€ contre 150 k€) ; annexe 1.1 (ressources de 64 M€, 2 500 étudiants et apprentis, 9 500 entreprises accompagnées, 120 manifestations, objectif 4 d'« Entreprendre 2031 » : maîtriser les coûts après la fusion).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Leviers d'une analyse fine des coûts du SI présentés : structure par nature, répartition par activité selon ce qu'elle consomme, rapport à une unité d'œuvre, comparaison à des repères, repérage des doublons et des coûts cachés, part des dépenses engagées ou pilotables</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Analyse appliquée : formation et appui au-dessus du panel, parc dans la fourchette, support et ratio global au-dessus ; doublons 200 + 300 + 300 = 800 k€, environ 22 % des dépenses, un cinquième des dépenses de la formation et de l'appui ; prudences de lecture (clé de répartition, unité d'œuvre, comparabilité)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Trois leviers chiffrés par additions : convergence 80 + 120 + 120 = 320 k€ ; abonnements 90 − 40 = 50 k€ ; postes 240 − 150 = 90 k€ ; total 460 k€ (0,5 pour au moins deux leviers justes et chiffrés, dont celui des doublons)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Un indicateur de suivi des coûts du SI, avec sa formule, sa source, sa fréquence, sa cible et son axe, relié à un constat de l'annexe</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les leviers d'une analyse fine des coûts du SI</strong> (0,5 pt) (F09 § 2). Une analyse fine rend lisible une dépense souvent jugée élevée et opaque, et la relie à l'activité : elle présente la <strong>structure par nature</strong> (personnel, prestations externes, licences, matériels, télécommunications) et distingue les dépenses <strong>engagées</strong> à court terme de celles qui se pilotent ; elle <strong>répartit</strong> les dépenses entre les activités selon ce qu'elles consomment (applications utilisées, postes) ; elle les <strong>rapporte à une unité d'œuvre</strong> propre à chaque activité (apprenant, entreprise accompagnée, manifestation) pour les rendre comparables dans le temps et avec des <strong>repères</strong> extérieurs ; elle repère les <strong>doublons</strong> et les <strong>coûts cachés</strong> (ressaisies, outils souscrits hors de la DSI). Elle éclaire une décision ; elle ne juge pas à elle seule la performance d'une direction.</p>
+<p><strong>L'analyse de l'annexe 2.4</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>un niveau global au-dessus des repères</strong> : environ 5,6 % des ressources contre 4 à 5 % pour le panel ; un ratio mesure un effort, pas une performance, mais l'écart rejoint l'objectif 4 d'« Entreprendre 2031 » ;</li>
+<li><strong>une structure rigide à court terme</strong> : le personnel de la DSI (1 400 k€) et l'infogérance (900 k€) font 2 300 k€, près des deux tiers des dépenses ; les marges de court terme sont dans les licences et abonnements, les matériels et les télécommunications ;</li>
+<li><strong>par activité</strong> : la <strong>formation</strong> (600 € par étudiant ou apprenti contre 400 à 500 €) et l'<strong>appui aux entreprises</strong> (100 € par entreprise accompagnée contre 60 à 80 €) sont au-dessus du panel ; le <strong>parc</strong> (3 000 € par manifestation, pour 2 500 à 3 500 €) est dans la fourchette et n'est pas prioritaire ; les <strong>fonctions support</strong> pèsent environ 22 % contre 15 à 20 % ;</li>
+<li><strong>les doublons de la fusion expliquent une large part de l'écart</strong> : 200 + 300 + 300 = <strong>800 k€</strong>, environ 22 % des dépenses du SI ; les licences en double pèsent 300 k€ sur les 1 500 k€ de la formation, soit un cinquième, et 200 k€ sur les 950 k€ de l'appui, soit environ un cinquième aussi : ce sont précisément les deux activités au-dessus du panel. Seule une partie disparaîtra avec un seul outil par fonction (levier 1) ;</li>
+<li><strong>des prudences de lecture</strong> : la répartition par activité repose sur une clé choisie par la DSI ; l'unité d'œuvre de la formation ignore les 6 000 stagiaires de formation continue, ce qui gonfle le coût par apprenant ; le panel ne tient compte ni des services en ligne propres à chaque chambre ni des deux campus.</li>
+</ul>
+<p><strong>Trois leviers d'optimisation chiffrés</strong> (0,5 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Levier</th>
+<th>Calcul (annexe 2.4)</th>
+<th>Économie annuelle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ne garder qu'un logiciel par fonction et un seul hébergement (le moins coûteux de chaque paire disparaît)</td>
+<td>80 + 120 + 120</td>
+<td><strong>320 k€</strong>, à terme, une fois les migrations faites</td>
+</tr>
+<tr class="even">
+<td>Un seul outil par usage pour les enquêtes, les lettres d'information et la visioconférence, souscrit par la DSI pour toute la chambre</td>
+<td>90 − 40</td>
+<td><strong>50 k€</strong></td>
+</tr>
+<tr class="odd">
+<td>Renouveler les postes de travail tous les cinq ans au lieu de trois</td>
+<td>240 − 150</td>
+<td><strong>90 k€</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td>320 + 50 + 90</td>
+<td><strong>460 k€</strong>, soit des dépenses ramenées à environ 3 140 k€ (environ 4,9 % des ressources, dans la fourchette du panel)</td>
+</tr>
+</tbody>
+</table>
+<p>Les deux derniers leviers jouent dès 2030 ; le premier suppose que les logiciels uniques soient en place, ce qui en fait un gain de moyen terme. Allonger la durée d'usage des postes réduit aussi l'empreinte du SI.</p>
+<p><strong>Un indicateur de suivi des coûts du SI</strong> (0,5 pt) parmi (F09 § 4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dépenses du SI par étudiant ou apprenti</td>
+<td>dépenses du SI réparties sur la formation / nombre d'étudiants et d'apprentis, comparé au repère du panel</td>
+<td>suivi des dépenses du SI par nature et par activité tenu par la DSI et le service financier ; effectifs des logiciels de gestion de la formation</td>
+<td>semestrielle, en cumul sur douze mois</td>
+<td>500 € au plus en 2031, haut de la fourchette du panel (600 € en 2028)</td>
+<td>financier</td>
+</tr>
+<tr class="even">
+<td>Dépenses annuelles consacrées aux doublons hérités de la fusion</td>
+<td>somme des licences, de la maintenance et de l'hébergement des applications et des salles en double</td>
+<td>inventaire des applications de la DSI ; factures des éditeurs et de l'ESN infogérante</td>
+<td>semestrielle</td>
+<td>0 k€ à la fin de 2031 (800 k€ en 2028)</td>
+<td>financier</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre levier chiffré à partir de l'annexe (seul le logiciel de relation ou seul l'hébergement regroupé, par exemple), s'il est justifié.</li>
+<li>Économie des doublons estimée autrement (la totalité d'un des deux outils), si l'hypothèse est écrite ; la lecture de l'annexe donne 320 k€.</li>
+<li>Autre indicateur complet et relié au cas (dépenses du SI par entreprise accompagnée, part des dépenses du SI dans les ressources).</li>
+<li>Analyse de la structure en dépenses de fonctionnement courant et de projets, si elle est reliée au cas.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Coût par unité d'œuvre lu comme une performance des directions</em> — il dépend de la clé de répartition, de l'unité choisie et des doublons hérités.</li>
+<li><em>Ratio élevé présenté comme la preuve d'un SI inefficace</em> — il mesure un effort ; il faut en chercher les causes.</li>
+<li><em>Additionner l'économie de la totalité des 800 k€ de doublons</em> — un logiciel et un hébergement par fonction restent nécessaires.</li>
+<li><em>Analyse d'écarts budgétaires, refacturation aux directions ou coût complet des prestations</em> — hors du champ de la question (UE 3).</li>
+<li><em>Indicateur sans source ni cible</em> (<code>ET-18</code>) ; <em>indicateurs de coûts dans une logique fermée</em> (<code>JUR-A03</code>).</li>
+<li><em>Hors sujet vers le pilotage du contrat d'infogérance ou le tableau de bord du SI</em> — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contrôle de gestion appliqué au SI : structure des dépenses, répartition par activité, coûts cachés, ratio de cadrage</td>
+<td>lecture et analyse</td>
+<td>F09 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Indicateur à cinq champs (formule, source, fréquence, cible, axe)</td>
+<td>indicateur de suivi des coûts</td>
+<td>F09 § 4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

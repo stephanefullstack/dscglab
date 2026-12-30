@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Évaluer, sécuriser et rendre durable le système d'information, CCI Arvelonne-Tréfanges</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Évaluer, sécuriser et rendre durable le système d'information : CCI Arvelonne-Tréfanges : évaluation de la délivrance des documents pour l'export selon quatre critères, repères sur MiCA pour des commerçants et des PME, détection augmentée par…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex144/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 3</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Évaluer, sécuriser et rendre durable le système d'information</h1><p class="cas">CCI Arvelonne-Tréfanges : évaluation de la délivrance des documents pour l'export selon quatre critères, repères sur MiCA pour des commerçants et des PME, détection augmentée par l'IA après des usurpations d'identité, politique de sécurité commune étendue aux publics externes, exigences d'une plateforme de données de durabilité pour les PME fournisseurs de grands groupes</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F10 audit et fiabilisation (§ 1.1, audit du SI et critères de performance et de conformité ; § 3.1 et § 3.2, habilitations, séparation des tâches et piste d'audit fiable), F11 blockchain et cryptoactifs (§ 1, clés et conservation ; § 3.1, ce que MiCA régit ; § 3.2, ce qu'il ne régit pas ; § 3.4, ISO 22739) et <code>commun/fiches/sapin2_lcbft_mica.md</code> (§ 3.2 à § 3.4, catégories de jetons, livre blanc, prestataires agréés, passeport, fin de la période transitoire), F12 sécurité et résilience (§ 1, CID et traçabilité, politique de sécurité, acteurs ; § 2, ISO/IEC 27001:2022, ISO/IEC 27002:2022 et EBIOS Risk Manager ; § 3, gestion des identités et double authentification ; § 4, sauvegardes et restauration ; § 5, hameçonnage et usurpation), F13 intelligence artificielle (§ 1, apprentissage automatique et IA générative ; § 2, détection et analyse comportementale ; § 3, biais, dépendance, confidentialité ; § 4, gouvernance de l'IA ; § 5, AI Act et calendrier après le règlement (UE) 2026/1744), F14 numérique responsable (§ 2, rôle de la DSI dans la collecte et la traçabilité des données de durabilité) et <code>commun/fiches/CSRD_ESRS_omnibus.md</code> (§ 1, double matérialité et chaîne de valeur ; § 2, architecture des ESRS et norme volontaire ; § 5, formulation retenue pour les groupes clients), F15 RGPD opérationnel (§ 2, registre des traitements ; § 3, analyse d'impact ; § 4, protection des données dès la conception ; § 5, prestataires qui traitent des données pour le compte de la chambre), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition. Les réponses attendues sont volontairement complètes et dépassent ce qu'une copie peut écrire en 1 h 03 : chaque item est acquis dès que son contenu essentiel est présent et appliqué au cas. À la question 3.2 notamment (1,5 point, environ 7 minutes), une copie peut traiter chaque question des commerçants et des PME en deux ou trois lignes.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3.1 La délivrance des documents pour l'export</td>
+<td><code>3.2.c</code> Critères de performance et de conformité : fiabilité, efficacité, sécurité, conformité RGPD, etc.</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>3.2 Les cryptoactifs expliqués aux commerçants et aux PME</td>
+<td><code>3.3.d</code> Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), NEP, normes ISO</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>3.3 L'intelligence artificielle au service de la détection</td>
+<td><code>4.1.f</code> Apports potentiels de l'intelligence artificielle dans la détection et la prévention des risques</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>3.4 La politique de sécurité commune de la chambre</td>
+<td><code>4.2.b</code> Élaboration d'une politique de cybersécurité fondée sur l'analyse des risques</td>
+<td>3,5</td>
+</tr>
+<tr class="odd">
+<td>3.5 La plateforme de données de durabilité des PME</td>
+<td><code>4.3.b</code> Cadres réglementaires : CSRD (Corporate Sustainability Reporting Directive), ESRS (European Sustainability Reporting Standards)</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 3 – Évaluer, sécuriser et rendre durable le système d'information</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (critères de performance et de conformité, cadre de MiCA et d'ISO 22739, apports et limites de l'IA de détection, démarche d'élaboration d'une politique de sécurité, exigences sur les données de durabilité et rôle de la DSI) environ 2,5 points (le premier item de chaque question) ; analyse des annexes et recommandations environ 11,5 points, soit environ 82 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<hr />
+<h3 id="31--la-délivrance-des-documents-pour-lexport-2-points">3.1 – La délivrance des documents pour l'export (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.2 – Auditer, contrôler et évaluer la performance et la conformité des systèmes d'information : <code>3.2.c</code> « Critères de performance et de conformité : fiabilité, efficacité, sécurité, conformité RGPD, etc. » (critères définis, constat tiré de l'annexe, recommandation ; conformité au RGPD : registre, durée de conservation, prestataires ; piste d'audit fiable des traitements, en principe). Limites : ni démarche complète d'une mission, ni facteurs de succès d'un audit ; aucune norme d'audit ; aucun audit légal ; aucun droit douanier ni aucune règle sur l'origine des marchandises.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.1 (processus, volumes et délais de 2028, constats de la revue de Mme CARVENNEC), annexe 3.6 (RGPD) et annexe 1.1 (portail et service en ligne des documents pour l'export, deux sites, premier et quatrième objectifs d'« Entreprendre 2031 »).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Critères présentés : l'évaluation rapproche des constats d'un critère fixé à l'avance ; critères de performance (efficacité : atteinte de l'objectif dans les délais ; efficience ; fiabilité : données et traitements exacts, complets, vérifiables) et de conformité (sécurité : confidentialité, intégrité, disponibilité, traçabilité ; conformité au RGPD : registre, durée de conservation, prestataires encadrés) ; la recommandation traite la cause de l'écart</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Fiabilité et efficacité appliquées : contrôles approfondis sans trace et pratiques divergentes entre sites, trois documents délivrés sur des factures falsifiées → sélection et résultat du contrôle enregistrés dans le service, règle commune ; délai de trois jours à Tréfanges contre un à Arvelonne pour une même charge de 4 000 demandes par agent, engagement d'un jour non tenu, attente liée au poste et à la carte de signature uniques → signature personnelle par agent, file de traitement commune aux deux sites</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Sécurité et conformité au RGPD appliquées : comptes partagés dans 480 entreprises sur 1 200, demande déposée par un ancien salarié, carte de signature partagée → comptes nominatifs gérés par un référent de chaque entreprise, double authentification, carte personnelle ; 900 000 fichiers depuis 2015 sans durée, contrat d'archivage de 2019 muet, registre non mis à jour → durée fixée et purge, contrat écrit avec la société d'archivage, registre unique complété</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Piste d'audit fiable : reconstituer pour chaque document le chemin de la demande à la délivrance (déposant nominatif, horodatage de chaque étape, pièces non modifiables après dépôt, agent qui contrôle et résultat du contrôle, agent qui signe, numéro du document relié à la demande, journaux protégés et conservés pendant une durée définie), qui permettrait de dire si les trois demandes falsifiées avaient été contrôlées</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p>Les items 2 et 3 rémunèrent chacun deux critères appliqués : constat de l'annexe et recommandation. Un seul critère traité, ou des critères sans constat ou sans recommandation, valent au plus la moitié de l'item.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les critères de performance et de conformité</em> (item 1)</p>
+<p>L'audit du système d'information est un examen indépendant et méthodique qui apprécie un processus ou un système au regard d'un <strong>référentiel</strong> ; évaluer, c'est rapprocher des <strong>constats</strong>, fondés sur des faits vérifiables, d'un <strong>critère</strong> fixé à l'avance ; l'écart fonde l'appréciation, et la <strong>recommandation</strong> traite la cause de l'écart (F10 § 1.1) :</p>
+<ul>
+<li>critères de <strong>performance</strong> : l'<strong>efficacité</strong> (le processus atteint son objectif, ici délivrer un document juste dans le délai annoncé d'un jour ouvré), l'<strong>efficience</strong> (au prix de moyens raisonnables) et la <strong>fiabilité</strong> (données et traitements exacts, complets et vérifiables : un document délivré à la bonne entreprise, sur des pièces authentiques et contrôlées) ;</li>
+<li>critères de <strong>conformité</strong> : la <strong>sécurité</strong> (confidentialité, intégrité, disponibilité et traçabilité des données et des opérations), la <strong>conformité au RGPD</strong> (traitement inscrit au registre, données limitées au nécessaire, durée de conservation définie, prestataires encadrés par un contrat écrit : annexe 3.6), ainsi que la conformité aux procédures internes.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Constat tiré de l'annexe 3.1</th>
+<th>Recommandation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Fiabilité</strong> (item 2)</td>
+<td><strong>insuffisante</strong> : la procédure prévoit un contrôle approfondi d'une demande sur dix, soit environ 2 400 par an, mais <strong>aucune trace</strong> ne dit lesquelles ni avec quel résultat ; Arvelonne choisit « au hasard », Tréfanges contrôle « toutes celles des nouveaux clients » : deux pratiques pour une même procédure ; <strong>trois documents</strong> ont été délivrés sur la base de <strong>factures falsifiées</strong>, sans que l'on puisse dire s'ils avaient été contrôlés</td>
+<td><strong>contrôle approfondi tracé dans le service en ligne</strong> : demandes à contrôler désignées par le système (tirage aléatoire complété de critères de risque : nouvelle entreprise, montant inhabituel), résultat enregistré (agent, date, pièces demandées, décision) ; règle unique pour les deux sites ; revue mensuelle des contrôles par un responsable</td>
+</tr>
+<tr class="even">
+<td><strong>Efficacité</strong> (item 2)</td>
+<td><strong>insuffisante à Tréfanges</strong> : délai moyen de <strong>3 jours ouvrés</strong>, contre <strong>1 jour</strong> à Arvelonne et un engagement affiché d'<strong>un jour</strong>, alors que la charge est la même (<strong>4 000 demandes par agent</strong> sur chaque site : 16 000 pour 4, 8 000 pour 2) ; la cause est organisationnelle : un seul poste et la carte de signature de la responsable, absente ou occupée, font attendre les documents</td>
+<td><strong>carte de signature personnelle</strong> pour chaque agent ; <strong>file de traitement commune</strong> aux deux sites, qui permet à tout agent de traiter toute demande, en cohérence avec le guichet unique d'« Entreprendre 2031 » ; suivi mensuel du délai par site au regard de l'engagement d'un jour</td>
+</tr>
+<tr class="odd">
+<td><strong>Sécurité</strong> (item 3)</td>
+<td><strong>insuffisante</strong> : dans <strong>480 des 1 200 entreprises</strong> (40 %), jusqu'à huit salariés partagent un identifiant : on ignore qui dépose, et un <strong>ancien salarié</strong> a déposé une demande trois mois après son départ ; à Tréfanges, deux agents signent avec la <strong>carte d'une autre personne</strong> : la signature n'identifie plus le signataire (traçabilité, intégrité, authenticité des documents délivrés)</td>
+<td><strong>comptes nominatifs</strong> pour chaque salarié habilité, rattachés au compte de l'entreprise et gérés par un <strong>référent désigné par l'entreprise</strong>, qui ajoute et retire ses utilisateurs ; <strong>double authentification</strong> au dépôt ; <strong>une carte de signature par agent</strong>, jamais prêtée</td>
+</tr>
+<tr class="even">
+<td><strong>Conformité au RGPD</strong> (item 3)</td>
+<td><strong>non conforme</strong> : environ <strong>900 000 fichiers</strong> conservés depuis <strong>2015</strong> sans durée fixée, avec les noms et coordonnées de dirigeants, de salariés et de clients étrangers ; les archives de Tréfanges sont confiées à une société d'archivage par un <strong>contrat de 2019</strong> qui ne dit rien de la sécurité, de la confidentialité, du lieu de stockage, de la restitution ni de la suppression ; <strong>registres</strong> des anciennes chambres non fusionnés ni mis à jour, <strong>service en ligne absent</strong></td>
+<td><strong>durée de conservation</strong> fixée avec la direction de l'appui aux entreprises selon le besoin réel, puis <strong>purge</strong> de l'existant ; <strong>contrat écrit</strong> avec la société d'archivage (sécurité, confidentialité, lieu de stockage, restitution ou suppression en fin de contrat) ; <strong>registre unique</strong> de la chambre, complété du service en ligne (finalité, données, personnes concernées, destinataires, durée, mesures de sécurité) (F15 § 2 et § 5)</td>
+</tr>
+</tbody>
+</table>
+<p><em>La piste d'audit fiable</em> (item 4)</p>
+<p>Une <strong>piste d'audit fiable</strong> permet de reconstituer, pour chaque document délivré, le chemin complet de la demande au document, et inversement (F10 § 3.2). Elle exigerait ici :</p>
+<ul>
+<li>l'<strong>identité nominative</strong> du salarié qui dépose la demande ;</li>
+<li>l'<strong>horodatage</strong> de chaque étape (dépôt, contrôle, signature, téléchargement) ;</li>
+<li>des <strong>pièces non modifiables</strong> après le dépôt, toute pièce ajoutée étant versionnée ;</li>
+<li>l'<strong>agent qui contrôle</strong>, la nature du contrôle (simple ou approfondi) et son <strong>résultat</strong> ;</li>
+<li>l'<strong>agent qui signe</strong>, avec sa propre carte ;</li>
+<li>un <strong>numéro unique</strong> du document relié à la demande ;</li>
+<li>des <strong>journaux</strong> protégés contre la modification et conservés pendant une durée définie.</li>
+</ul>
+<p>Avec elle, la chambre pourrait répondre à la question qu'elle ne peut trancher aujourd'hui : les trois demandes appuyées sur des factures falsifiées avaient-elles été contrôlées, et par qui ?</p>
+<p>Les critères se renforcent : les comptes partagés sont à la fois une faiblesse de sécurité et la raison pour laquelle aucune piste d'audit n'est possible ; la carte de signature unique nuit à la fois à la sécurité et à l'efficacité. Je commencerais par les comptes nominatifs et la traçabilité du contrôle, qui fondent la confiance dans les documents de la chambre, puis par le registre et la durée de conservation.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Critères présentés autrement (efficacité, efficience, fiabilité, sécurité, conformité), si chacun est défini et appliqué ; efficience mentionnée sans être exigée.</li>
+<li>Constats rattachés à un autre critère s'ils sont justifiés : la carte de signature unique classée en efficacité, les factures falsifiées en sécurité.</li>
+<li>Recommandations présentées en plan d'action avec un responsable et une échéance, ou rattachées à ISO/IEC 27001:2022 (mesures relatives aux accès et aux fournisseurs), si chacune répond à un constat.</li>
+<li>Durée de conservation proposée par le candidat (par exemple quelques années après la délivrance), si elle est justifiée par le besoin et présentée comme une hypothèse.</li>
+<li>Délai de Tréfanges expliqué aussi par le contrôle approfondi de toutes les demandes des nouveaux clients, si la recommandation en tient compte (règle de sélection commune aux deux sites).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Critères récités sans application</em> aux documents pour l'export, ou recommandation sans constat de l'annexe (<code>JUR-T01</code>, <code>ET-39</code>).</li>
+<li><em>Démarche complète d'une mission d'audit</em> ou facteurs de succès à la place de l'évaluation demandée (<code>JUR-T07</code>).</li>
+<li><em>Évaluation confondue avec l'audit légal des comptes</em> (<code>ET-34</code>).</li>
+<li><em>Dérive vers le droit douanier</em> (règles d'origine, contrôle des marchandises) ou vers le droit des données personnelles (bases légales, droits des personnes, pouvoirs de l'autorité de contrôle), qui ne sont pas demandés.</li>
+<li><em>Piste d'audit réduite à « garder des journaux »</em>, sans identité nominative ni lien entre la demande et le document.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Audit du SI, critères de performance et de conformité</td>
+<td>critère, constat, appréciation, recommandation ; efficacité, efficience, fiabilité, sécurité, conformité</td>
+<td>F10 § 1.1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Habilitations et piste d'audit fiable</td>
+<td>comptes nominatifs, traçabilité des contrôles, chemin de la pièce au résultat</td>
+<td>F10 § 3.1 et § 3.2 ; F12 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>registre des traitements, durée de conservation, minimisation, prestataire encadré par un contrat écrit</td>
+<td><code>rgpd</code> ; F15 § 2 et § 5</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="32--les-cryptoactifs-expliqués-aux-commerçants-et-aux-pme-15-point">3.2 – Les cryptoactifs expliqués aux commerçants et aux PME (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.3 – Appréhender les usages et les enjeux des technologies de la blockchain et des cryptoactifs : <code>3.3.d</code> « Cadres réglementaires émergents : règlement MiCA (Markets in Crypto-Assets), NEP, normes ISO » (catégories de jetons et émetteurs, offre au public et livre blanc, prestataires agréés, passeport, fin des enregistrements nationaux ; ISO 22739, norme de vocabulaire). Limites : aucune analyse juridique ; aucune fiscalité ; aucune écriture ; aucun développement de chaîne de blocs.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.2 (trois questions, deux prestataires, projet de fiche de M. DORLANGE), annexe 3.6 (MiCA, ISO 22739:2024) et annexe 1.1 (appui aux entreprises, transition numérique des PME, troisième objectif d'« Entreprendre 2031 »).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Cadre présenté en principe : MiCA, règlement européen applicable depuis le 30 décembre 2024 (jetons stables depuis le 30 juin 2024), qui encadre l'offre au public, l'émission des jetons stables (jetons de monnaie électronique émis par des établissements de crédit ou de monnaie électronique) et les prestataires agréés ; cadre récent et évolutif, qui appelle une veille ; il ne traite pas de la fiscalité ; ISO 22739:2024, norme de vocabulaire, ni d'exigences ni certifiable</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Réponses aux trois questions : boutique (le prestataire qui échange les cryptoactifs contre des euros doit être agréé ou régulé ; risques : prestataire non autorisé, délai d'un jour, volatilité si le commerçant gardait des cryptoactifs) ; PME (jetons de monnaie électronique dont l'émetteur doit être un établissement de crédit ou de monnaie électronique, émetteur inconnu, intermédiaire à vérifier, virement bancaire à défaut) ; jeune entreprise (offre au public de 2 M€, au-delà des exemptions : livre blanc rédigé, notifié et publié par la société ; des jetons donnant des droits financiers relèveraient d'un autre régime) ; deux réponses justes et justifiées valent 0,25</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Prestataires et fiche : prestataire 1, enregistrement national sans agrément, ne peut plus exercer en France depuis le 2 juillet 2026 ; prestataire 2, agréé dans un autre État membre, peut exercer en France grâce à la validité de l'agrément dans toute l'Union, à vérifier sur la liste officielle ; fiche corrigée : ISO 22739 n'est ni certifiable ni une garantie, le bon critère est l'agrément MiCA vérifié</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Le cadre réglementaire émergent, en principe</em> (item 1)</p>
+<ul>
+<li>Le <strong>règlement MiCA</strong> (règlement (UE) 2023/1114, applicable depuis le 30 décembre 2024, et depuis le 30 juin 2024 pour les jetons stables) est le premier cadre européen d'ensemble des cryptoactifs. Il encadre trois choses (annexe 3.6 ; F11 § 3.1) :
+<ul>
+<li>l'<strong>offre au public</strong> de cryptoactifs, qui suppose en principe un document d'information, le <strong>livre blanc</strong> ;</li>
+<li>l'<strong>émission des jetons stables</strong> : les <strong>jetons de monnaie électronique</strong>, qui se réfèrent à une seule monnaie officielle, ne peuvent être émis que par un <strong>établissement de crédit</strong> ou un <strong>établissement de monnaie électronique</strong> ;</li>
+<li>les <strong>prestataires de services sur cryptoactifs</strong> (conservation, échange contre des euros, transfert…), qui doivent être <strong>agréés</strong>, l'agrément obtenu dans un État membre valant dans toute l'Union ; depuis le <strong>2 juillet 2026</strong>, seuls les prestataires agréés peuvent exercer en France.</li>
+</ul></li>
+<li>Le règlement <strong>ne traite pas</strong> de la fiscalité (F11 § 3.2), et il exclut les cryptoactifs qui sont des instruments financiers. Il protège contre les acteurs non autorisés, sans supprimer le risque de l'émetteur ni celui du prestataire.</li>
+<li>La norme <strong>ISO 22739:2024</strong> fixe le <strong>vocabulaire</strong> des chaînes de blocs et des registres distribués (bloc, nœud, consensus, portefeuille, jeton) : elle aide à rédiger une fiche claire, mais ce n'est <strong>ni une norme d'exigences ni une norme certifiable</strong> (F11 § 3.4).</li>
+<li>Ce cadre est <strong>émergent</strong> : récent et appelé à évoluer, il impose à la chambre une <strong>veille</strong> datée de ce qu'elle dit aux entreprises.</li>
+</ul>
+<p><em>Les trois questions</em> (item 2)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Réponse en principe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Boutique de cycles</strong></td>
+<td>Le prestataire reçoit les cryptoactifs, les <strong>échange contre des euros</strong> et les <strong>transfère</strong> : ce sont des services sur cryptoactifs, réservés aux prestataires <strong>agréés</strong> selon MiCA ou aux établissements déjà régulés qui l'ont notifié. Le commerçant, qui ne reçoit que des euros, n'a pas en principe d'agrément à demander, sans analyse juridique plus poussée. Ses risques : un <strong>prestataire non autorisé</strong> ; un <strong>délai d'un jour</strong> pendant lequel il dépend de la solidité du prestataire ; la <strong>commission de 1,5 %</strong> ; et la <strong>volatilité</strong> s'il gardait des cryptoactifs, ce qu'il doit éviter. Conseil : vérifier l'agrément sur la liste officielle et lire les conditions du contrat avant de s'engager</td>
+</tr>
+<tr class="even">
+<td><strong>PME importatrice</strong></td>
+<td>Des jetons adossés à l'euro sont en principe des <strong>jetons de monnaie électronique</strong> : seuls un établissement de crédit ou un établissement de monnaie électronique peuvent les émettre. « Aussi sûrs que des euros » ne vaut que si l'<strong>émetteur</strong> est autorisé et solide : or l'intermédiaire <strong>ne dit pas qui les émet</strong>, ce qui doit alerter. L'intermédiaire qui détient ou transfère les jetons pour la PME doit lui-même être <strong>agréé</strong>. Conseil : ne rien accepter tant que l'émetteur et l'intermédiaire ne sont pas identifiés et autorisés ; à défaut, s'en tenir au <strong>virement bancaire</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Jeune entreprise</strong></td>
+<td>Des jetons qui donnent accès à la future plateforme à prix réduit sont d'<strong>autres cryptoactifs</strong> au sens de MiCA (ni jetons de monnaie électronique, ni jetons se référant à des actifs). Une <strong>offre au public de 2 M€</strong> partout en France dépasse le seuil d'exemption d'un million d'euros sur douze mois et ne vise ni moins de 150 personnes par État membre ni les seuls investisseurs qualifiés. La société, personne morale, doit donc <strong>rédiger, notifier et publier un livre blanc</strong>. Si les jetons donnaient droit à une part des bénéfices ou du capital, ce seraient des <strong>instruments financiers</strong>, exclus de MiCA et soumis à d'autres règles. Conseil : se faire accompagner et s'informer auprès de l'autorité compétente avant toute offre ; la chambre informe et oriente, sans analyse juridique</td>
+</tr>
+</tbody>
+</table>
+<p><em>Les deux prestataires et la fiche de l'atelier</em> (item 3)</p>
+<ul>
+<li><strong>Prestataire 1</strong> : un <strong>enregistrement national de 2021</strong>, sans agrément depuis, ne suffit plus. Depuis le <strong>2 juillet 2026</strong>, seuls les prestataires agréés selon MiCA peuvent exercer en France : il <strong>n'est pas autorisé</strong>, et les commerçants doivent le refuser.</li>
+<li><strong>Prestataire 2</strong> : un <strong>agrément obtenu en 2025</strong> auprès de l'autorité d'un autre État membre <strong>vaut dans toute l'Union</strong> : il peut proposer ses services en France, à condition que l'agrément soit <strong>vérifié sur la liste officielle</strong> des prestataires agréés et couvre les services proposés.</li>
+<li><strong>Fiche de M. DORLANGE</strong> : la phrase est fausse. ISO 22739 est un <strong>vocabulaire</strong> ; on ne peut s'y « conformer » au sens d'exigences, aucun organisme ne la contrôle, et elle ne garantit rien de la sécurité d'une plateforme. Version corrigée : « Vérifiez que votre prestataire est agréé selon le règlement MiCA, ou qu'il est un établissement déjà régulé qui a notifié ce service, sur la liste officielle des prestataires agréés. Sans cela, ne signez pas. »</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Conseil de refus pur et simple à la boutique ou à la PME, s'il est justifié par l'incertitude sur le prestataire, l'émetteur et l'absence de besoin.</li>
+<li>Mention de la vigilance sur l'origine des fonds d'un paiement inhabituel, sans analyse juridique.</li>
+<li>Mention de la conservation des clés : perdre la clé privée, c'est perdre les jetons (F11 § 1), pour déconseiller à la boutique ou à la PME de détenir elles-mêmes des jetons.</li>
+<li>Pour la jeune entreprise, copie qui pose l'hypothèse explicite d'une offre faite à plus de 150 personnes : réponse complète ; copie qui discute cette exemption : non pénalisée.</li>
+<li>Pour la jeune entreprise, rappel qu'un projet non encore ouvert fait porter un risque aux acheteurs de jetons, sans analyse juridique.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Attribuer au règlement sur les cryptoactifs des questions qu'il ne traite pas</em>, comme la fiscalité, ou le présenter comme une garantie de valeur (<code>ET-35</code>).</li>
+<li><em>ISO 22739 présentée comme une norme certifiable</em> ou comme une garantie de sécurité : c'est un vocabulaire.</li>
+<li><em>Enregistrement national présenté comme suffisant</em> après le 2 juillet 2026, ou agrément d'un autre État membre jugé sans valeur en France.</li>
+<li><em>Jetons adossés à l'euro présentés comme sans risque</em> parce qu'« un jeton vaut un euro », sans examen de l'émetteur (<code>ET-19</code>).</li>
+<li><em>Analyse juridique développée</em> des jetons ou détail technique de la chaîne de blocs — non attendus (<code>JUR-T07</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MiCA</td>
+<td>offre au public et livre blanc, exemptions, jetons de monnaie électronique et émetteurs autorisés, prestataires agréés, notification des établissements régulés, validité de l'agrément dans l'Union, fin des enregistrements nationaux au 2 juillet 2026, exclusion des instruments financiers</td>
+<td><code>mica</code> ; F11 § 3.1 et § 3.2 ; fiche commune § 3.2 à § 3.4</td>
+<td>applicable depuis le 30/12/2024</td>
+</tr>
+<tr class="even">
+<td>ISO 22739:2024</td>
+<td>vocabulaire des chaînes de blocs et des registres distribués, ni norme d'exigences ni norme certifiable</td>
+<td><code>iso_22739_2024</code> ; F11 § 3.4</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Clés et conservation</td>
+<td>perte de la clé privée = perte des jetons</td>
+<td>F11 § 1</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="33--lintelligence-artificielle-au-service-de-la-détection-35-points">3.3 – L'intelligence artificielle au service de la détection (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.1 – Identifier, analyser et gérer les risques liés aux systèmes d'information : <code>4.1.f</code> « Apports potentiels de l'intelligence artificielle dans la détection et la prévention des risques » (filtrage, analyse comportementale, corrélation des journaux ; limites : fausses alertes, menaces manquées, données, opacité, dépendance ; conditions de mise en œuvre). Limites : aucun développement d'algorithme ; aucun test technique de sécurité ; aucune qualification pénale ; aucun classement juridique d'un outil au regard de l'AI Act ; aucune analyse des coûts.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.3 (incidents de janvier et de février 2029, proposition de l'ESN infogérante, résultats du pilote, positions), annexe 3.6 (AI Act, RGPD) et annexe 1.1 (ESN infogérante, 480 collaborateurs et 260 vacataires, plateforme de formation à distance, quatrième objectif d'« Entreprendre 2031 »).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Apports et limites de l'IA présentés : apprentissage automatique qui classe les courriels à partir d'exemples, apprend le comportement habituel des comptes pour en signaler les écarts et relie des événements de plusieurs journaux ; il produit un score ou une alerte, une probabilité et non une certitude ; détection plus rapide et plus large, prévention quand l'alerte précède le dommage ; limites : fausses alertes et menaces manquées, dépendance aux données, opacité, dépendance au fournisseur, attaquants qui utilisent aussi l'IA générative</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Deux apports tirés du pilote, chiffrés : trois comptes compromis détectés et suspendus en moins d'une heure, contre 36 heures et 4 000 courriels piégés en février ; 36 000 courriels malveillants bloqués, dont 2 000 qui imitaient la chambre ; incident reconstitué en deux heures au lieu de trois jours</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Trois limites chiffrées ou argumentées : 90 % de fausses alertes (1 350 sur 1 500, environ 500 alertes par mois, deux jours par semaine d'un ingénieur) et 300 courriels légitimes bloqués, dont 40 demandes de documents, que le blocage automatique aurait supprimés ; menace manquée sur un compte de vacataire hors du pilote (400 apprenants) ; faux courriels envoyés aux entreprises invisibles pour le service (vague d'avril, 60 appels) ; données copiées chez un sous-traitant sans localisation ni durée, modèle entraîné pour tous les clients, rien de restitué ; deux limites justifiées valent 0,5</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Supervision humaine et données : aucune suppression ni blocage sans examen, sauf suspension conservatoire d'un compte au score le plus élevé revue aussitôt par une personne ; destinataires des alertes, procédure et astreinte définis ; seuils ajustés pour réduire les fausses alertes ; périmètre étendu aux vacataires et aux comptes de la plateforme de formation à distance ; données limitées, localisation et durée fixées, aucune réutilisation sans accord</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Réversibilité et cadres en principe : restitution des journaux, de l'historique des alertes et des règles propres à la chambre en fin de contrat ; RGPD (données des collaborateurs, des vacataires et des correspondants : registre, finalité limitée à la sécurité, information des personnes, contrat écrit avec l'ESN et accord sur son sous-traitant, analyse d'impact avant déploiement) ; AI Act (maîtrise de l'IA du personnel qui examine les alertes, documentation demandée à l'ESN, usage limité à la sécurité sans évaluation des personnes, classement non établi)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Recommandation motivée, en réponse à l'ESN et au DSI : adopter le service comme aide à la détection, sans blocage automatique, aux conditions posées ; compléter par des mesures sans IA (double authentification pour tous, sensibilisation, information des entreprises sur les faux courriels)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les apports et les limites de l'IA dans la détection</em> (item 1)</p>
+<p>Les services de détection reposent sur l'<strong>apprentissage automatique</strong> : un modèle apprend à partir de données, sans que toutes les règles soient écrites à la main (F13 § 1 et § 2). Il intervient de trois façons :</p>
+<ul>
+<li>le <strong>filtrage des courriels</strong> : le modèle a appris à <strong>classer</strong> les messages à partir d'exemples de courriels malveillants et légitimes ;</li>
+<li>l'<strong>analyse comportementale</strong> : il apprend le <strong>comportement habituel</strong> de chaque compte (horaires, lieux, volumes) et signale les <strong>écarts</strong> ;</li>
+<li>la <strong>corrélation des journaux</strong> : il relie des événements isolés de plusieurs sources (messagerie, portail, postes), ce qui accélère la détection et la reconstitution d'un incident.</li>
+</ul>
+<p>Il produit un <strong>score</strong> ou une <strong>alerte</strong>, c'est-à-dire une probabilité, et non une certitude. Il sert à la <strong>détection</strong> et à la <strong>prévention</strong> quand l'alerte précède le dommage, par exemple en suspendant un compte avant qu'il n'envoie des milliers de courriels.</p>
+<p>Ses <strong>limites</strong> tiennent à sa nature statistique :</p>
+<ul>
+<li>des <strong>fausses alertes</strong> et des <strong>menaces manquées</strong> ;</li>
+<li>une dépendance à la <strong>qualité et à la complétude des données</strong> qu'on lui fournit ;</li>
+<li>une <strong>explicabilité</strong> limitée et une <strong>dépendance</strong> au fournisseur du modèle ;</li>
+<li>une <strong>course aux armements</strong> : les attaquants utilisent aussi l'<strong>IA générative</strong> pour rédiger des courriels frauduleux crédibles (F13 § 2 et § 3).</li>
+</ul>
+<p>L'IA n'est pas infaillible : elle oriente l'examen humain, elle ne le remplace pas.</p>
+<p><em>Deux apports au vu du pilote</em> (item 2)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Apport</th>
+<th>Ce que montre le pilote</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Une détection rapide des comptes compromis</strong></td>
+<td>trois comptes compromis ont été <strong>détectés et suspendus en moins d'une heure</strong> chacun ; en février, le compte du conseiller de Tréfanges avait envoyé environ <strong>4 000 courriels piégés</strong> et l'incident n'avait été découvert qu'<strong>environ 36 heures</strong> plus tard, par les appels des entreprises</td>
+</tr>
+<tr class="even">
+<td><strong>Un filtrage efficace sur les imitations de la chambre et une enquête plus rapide</strong></td>
+<td><strong>2 000</strong> courriels qui imitaient la chambre bloqués avant d'atteindre les collaborateurs, parmi <strong>36 000 courriels malveillants</strong> sur 1 200 000 reçus ; un incident est <strong>reconstitué en deux heures</strong> grâce aux journaux corrélés, contre <strong>trois jours</strong> en février, avec des journaux que personne ne consultait en dehors des incidents</td>
+</tr>
+</tbody>
+</table>
+<p><em>Trois limites</em> (item 3)</p>
+<ol type="1">
+<li><strong>Des fausses alertes en masse et des courriels légitimes bloqués</strong> : <strong>1 350 alertes sur 1 500</strong> sont fausses, soit <strong>90 %</strong> et neuf fausses alertes pour une vraie menace. Elles représentent environ <strong>500 alertes par mois</strong> et <strong>deux jours par semaine</strong> d'un ingénieur, alors que personne n'est chargé de la sécurité à plein temps. <strong>300 courriels légitimes</strong> ont été bloqués, dont <strong>40 demandes de documents pour l'export</strong>. Avec le <strong>blocage automatique et la suppression</strong> que propose l'ESN, ces demandes auraient été perdues et des conseillers en déplacement privés de leur compte.</li>
+<li><strong>Un périmètre et des données incomplets</strong> : le service ne voit que ce qu'on lui donne. Les comptes des <strong>260 vacataires</strong> et ceux de la plateforme de formation à distance étaient hors du pilote ; la <strong>seule menace manquée</strong> est justement le compte d'un vacataire dont la mission était terminée, qui a servi à télécharger les coordonnées de <strong>400 apprenants</strong>, découvert par hasard <strong>trois semaines</strong> plus tard. L'IA ne corrige pas une mauvaise gestion des comptes.</li>
+<li><strong>L'usurpation de l'identité de la chambre auprès des entreprises lui échappe</strong> : le service n'analyse que les courriels <strong>reçus par la chambre</strong>. Or les faux courriels de janvier (290 € réclamés, 180 appels, au moins 30 entreprises qui ont payé) et la vague d'<strong>avril</strong> (<strong>60 appels</strong>) sont envoyés <strong>aux entreprises</strong>. Le premier risque pour la confiance des entreprises n'est donc pas traité.</li>
+</ol>
+<p>D'autres limites sont acceptées :</p>
+<ul>
+<li>les <strong>données</strong> copiées chez un sous-traitant de l'ESN, <strong>sans localisation ni durée de conservation</strong> ;</li>
+<li>un modèle <strong>entraîné sur les données de tous les clients</strong> de l'ESN ;</li>
+<li><strong>rien n'est restitué</strong> en fin de contrat, ce qui crée une dépendance forte ;</li>
+<li>un <strong>score</strong> de 0 à 100 qui ne suffit pas, seul, à justifier une décision ;</li>
+<li>la promesse de l'ESN (« l'intelligence artificielle s'en charge ») qui présente l'IA comme infaillible.</li>
+</ul>
+<p><em>Quatre conditions de mise en œuvre</em> (items 4 et 5)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Condition</th>
+<th>Contenu appliqué au cas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Supervision humaine</strong> (item 4)</td>
+<td>aucune <strong>suppression</strong> de courriel ni aucun <strong>blocage</strong> sans examen : les courriels douteux sont mis en <strong>quarantaine</strong>, récupérables ; une <strong>suspension conservatoire</strong> d'un compte n'est admise que pour les scores les plus élevés, revue aussitôt par une personne désignée, avec une procédure de rétablissement rapide ; un <strong>circuit des alertes</strong> écrit (premier tri par le centre de surveillance de l'ESN, examen des alertes graves par un référent de la chambre, astreinte la nuit et le week-end, pendant lesquels ont eu lieu les incidents) ; <strong>seuils ajustés</strong> au vu du pilote pour réduire la part des fausses alertes</td>
+</tr>
+<tr class="even">
+<td><strong>Données</strong> (item 4)</td>
+<td><strong>périmètre étendu</strong> aux vacataires, aux comptes de la plateforme de formation à distance et au portail ; <strong>données limitées</strong> au nécessaire (les éléments de connexion et l'en-tête des courriels plutôt que leur contenu quand ils suffisent) ; <strong>localisation</strong> connue et <strong>durée de conservation</strong> fixée par écrit ; <strong>aucune réutilisation</strong> des données de la chambre pour entraîner le modèle des autres clients sans son accord</td>
+</tr>
+<tr class="odd">
+<td><strong>Réversibilité</strong> (item 5)</td>
+<td><strong>restitution</strong>, en fin de contrat, des journaux, de l'historique des alertes et des règles propres à la chambre, dans un format exploitable, puis suppression des copies ; durée d'engagement et conditions de sortie connues avant la signature, sans analyse juridique</td>
+</tr>
+<tr class="even">
+<td><strong>RGPD et AI Act, en principe</strong> (item 5)</td>
+<td><strong>RGPD</strong> : les journaux et les courriels contiennent des données personnelles des collaborateurs, des vacataires et des correspondants des entreprises ; le traitement est inscrit au <strong>registre</strong>, limité à la <strong>finalité</strong> de sécurité, les personnes en sont <strong>informées</strong> ; un <strong>contrat écrit</strong> encadre l'ESN, et la chambre donne son accord écrit sur le sous-traitant de l'ESN ; une <strong>analyse d'impact</strong> est conduite avant le déploiement, car il s'agit d'une surveillance systématique, innovante et à grande échelle (annexe 3.6 ; F15 § 3 et § 5). <strong>AI Act</strong> : approche par les risques ; la chambre, qui <strong>utilise</strong> le système, assure depuis le 2 février 2025 la <strong>maîtrise de l'IA</strong> des personnes qui examinent les alertes ; elle demande à l'ESN la <strong>documentation</strong> du service, sans établir elle-même son classement ; elle <strong>limite l'usage à la sécurité</strong> et s'interdit d'en tirer une évaluation des collaborateurs ou des vacataires, l'emploi et la gestion des personnes au travail figurant parmi les domaines à haut risque, dont les obligations ont été reportées au 2 décembre 2027 (F13 § 5)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Recommandation</em> (item 6)</p>
+<p>Je recommande d'adopter le service comme une <strong>aide à la détection, non comme un décideur</strong>, et de répondre à l'ESN que l'intelligence artificielle ne « s'en charge » pas : avec 90 % de fausses alertes, un blocage automatique aurait supprimé 40 demandes d'entreprises et suspendu des comptes légitimes.</p>
+<ul>
+<li><strong>Avant la signature</strong> : refus du blocage automatique et de la suppression ; conditions écrites sur les données, la localisation, la durée, la non-réutilisation et la restitution ; périmètre étendu aux vacataires et à la plateforme de formation à distance ; analyse d'impact.</li>
+<li><strong>Organisation</strong> : premier tri des alertes par l'ESN et référent désigné à la chambre, pour que la DSI ne consacre plus deux jours par semaine aux alertes, comme le redoute M. ORDALIER ; seuils revus après trois mois.</li>
+<li><strong>Mesures sans IA, immédiates</strong> : <strong>double authentification</strong> pour tous les comptes (20 % aujourd'hui), qui aurait neutralisé le mot de passe volé en février ; <strong>sensibilisation</strong> des collaborateurs et des vacataires ; fermeture des comptes des vacataires à la fin de leur mission ; contre l'usurpation, <strong>information des entreprises</strong> (alerte sur le portail, rappel que la chambre ne réclame jamais de paiement par un lien) et protection, en principe, de l'adresse d'expédition de la chambre contre l'imitation, avec un canal de signalement des faux courriels.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Corrélation des journaux rapprochée d'un service de supervision de la sécurité, ou analyse comportementale désignée par son sigle anglais, en principe, sans détail technique.</li>
+<li>Autres apports chiffrés : courriels imitant la chambre bloqués avant d'atteindre les collaborateurs, journaux enfin exploités.</li>
+<li>Recommandation de ne pas souscrire tant que les conditions sur les données et la réversibilité ne sont pas acceptées, si les mesures sans IA sont posées.</li>
+<li>Mention de la gouvernance de l'IA (inventaire des usages, référent, charte), sans développement.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>IA présentée comme infaillible</em>, ou blocage automatique accepté sans contrôle humain (<code>ET-19</code>).</li>
+<li><em>IA de détection confondue avec l'IA générative</em> (<code>ET-09</code>), alors que l'IA générative sert ici aux fraudeurs.</li>
+<li><em>Apports et limites récités sans les chiffres du pilote</em> (90 % de fausses alertes, 40 demandes bloquées, menace manquée, 36 heures contre moins d'une heure) (<code>JUR-T01</code>, <code>JUR-T03</code>).</li>
+<li><em>Limite de périmètre oubliée</em> : croire que l'outil protège les entreprises contre les faux courriels envoyés en dehors de la chambre.</li>
+<li><em>Classement détaillé du service au regard de l'AI Act</em> ou calendrier daté faux ; dérive vers la qualification pénale de l'usurpation ou vers le droit du travail — hors programme.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>IA de détection</td>
+<td>apprentissage automatique, classement, analyse comportementale, corrélation, score, fausses alertes, biais, dépendance, distinction avec l'IA générative, validation humaine</td>
+<td>F13 § 1 à § 4 ; F12 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>AI Act</td>
+<td>approche par les risques, maîtrise de l'IA, documentation, domaines à haut risque dont l'emploi, contrôle humain</td>
+<td><code>ai_act</code> ; <code>omnibus_numerique_ia</code> ; F13 § 5</td>
+<td>en vigueur, application échelonnée ; haut risque de l'annexe III au 02/12/2027</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>registre, finalité, minimisation, information, contrat avec les prestataires et accord sur leurs sous-traitants, analyse d'impact</td>
+<td><code>rgpd</code> ; F15 § 2, § 3 et § 5</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="34--la-politique-de-sécurité-commune-de-la-chambre-35-points">3.4 – La politique de sécurité commune de la chambre (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.2 – Concevoir, mettre en œuvre et contrôler une politique de sécurité des systèmes d'information : <code>4.2.b</code> « Élaboration d'une politique de cybersécurité fondée sur l'analyse des risques » (démarche ; CID et traçabilité ; objectifs, périmètre, principes, organisation, mesures ; charte et sensibilisation ; mesures suivies par des indicateurs d'efficacité). Limites : aucune mise en œuvre technique ; aucun test technique de sécurité ; aucun paramétrage d'équipement ; aucune démarche de certification ; aucun atelier détaillé d'EBIOS Risk Manager ; aucun assujettissement à un cadre.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.4 (documents hérités, publics non couverts, organisation, analyse des risques de novembre 2028, positions), annexe 3.6 (ISO/IEC 27001:2022, ISO/IEC 27002:2022, EBIOS Risk Manager, RGPD) et annexe 1.1 (deux sites, trois métiers, applications, ESN infogérante, publics, quatrième objectif d'« Entreprendre 2031 »).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Démarche présentée : politique de sécurité du SI = document approuvé par la direction qui fixe objectifs (confidentialité, intégrité, disponibilité, traçabilité), périmètre, principes, organisation, règles et contrôle, décliné en charte et en procédures ; fondée sur l'analyse des risques : cadrage, appréciation des risques (scénarios, vraisemblance, gravité), choix et hiérarchisation des mesures, acceptation des risques résiduels par la direction, validation, diffusion, suivi et revue ; ni charte seule, ni liste d'outils</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Objectifs et périmètre appliqués : disponibilité (formation, billetterie les jours de manifestation, portail), intégrité et authenticité des documents pour l'export, confidentialité des données des entreprises, des apprenants et des exposants, traçabilité ; une politique unique pour les deux sites et les trois métiers, toutes les applications, réseaux et données, et tous les publics : collaborateurs, vacataires, étudiants, apprentis, stagiaires, exposants et congressistes, entreprises utilisatrices des services en ligne, prestataires</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Principes et organisation : approche par les risques, comptes nominatifs et moindre privilège, cycle de vie des comptes, cloisonnement des publics, sauvegardes protégées, exigences écrites pour les prestataires, gestion des incidents, sensibilisation, sécurité dès la conception ; directrice générale qui signe et accepte les risques résiduels, bureau informé, responsable de la sécurité à désigner et indépendant de l'exploitation, DSI, personne chargée de la protection des données distincte, directions métiers, ESN engagée par écrit, utilisateurs</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Quatre mesures rattachées aux risques et assorties chacune d'un indicateur d'efficacité (par exemple : double authentification et sensibilisation pour R1 ; sauvegardes isolées et restauration essayée pour R2 ; comptes nominatifs des entreprises et carte de signature personnelle pour R3 ; fermeture des comptes en fin de mission ou séparation des réseaux des publics pour R5 ou R4) ; trois mesures justifiées valent 0,5</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Un indicateur précisé par sa formule, sa source, sa fréquence, sa cible et son axe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Charte et sensibilisation adaptées aux publics externes : charte unique déclinée en versions courtes (vacataires à chaque mission, apprenants à la première connexion, conditions d'usage du réseau sans fil pour les exposants et congressistes), sensibilisation adaptée à chaque public, information des entreprises sur les faux courriels ; cible de sensibilisation au lieu de 30 %</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La démarche</em> (item 1)</p>
+<p>La <strong>politique de sécurité du système d'information</strong> est le document de référence, <strong>approuvé par la direction</strong>, qui fixe :</p>
+<ul>
+<li>les <strong>objectifs</strong> de sécurité : confidentialité, intégrité, disponibilité et traçabilité de l'information ;</li>
+<li>le <strong>périmètre</strong>, les <strong>principes</strong> et l'<strong>organisation</strong> ;</li>
+<li>les <strong>règles</strong> et le <strong>dispositif de contrôle</strong>.</li>
+</ul>
+<p>Elle se décline en <strong>charte</strong> pour les utilisateurs et en <strong>procédures</strong> (F12 § 1). Elle est <strong>fondée sur l'analyse des risques</strong> quand elle suit une démarche en cinq temps :</p>
+<ol type="1">
+<li><strong>cadrer</strong> : missions, données et services essentiels de la chambre, publics, prestataires ;</li>
+<li><strong>apprécier les risques</strong> : scénarios notés en vraisemblance et en gravité, comme l'analyse de novembre 2028 inspirée de la méthode EBIOS Risk Manager ;</li>
+<li><strong>traiter</strong> les risques : choisir des mesures proportionnées et hiérarchisées, en s'aidant du catalogue de 93 mesures d'ISO/IEC 27002:2022 ;</li>
+<li><strong>faire accepter</strong> les risques résiduels par la direction, puis valider et diffuser la politique ;</li>
+<li>la <strong>suivre</strong> par des indicateurs et la <strong>réviser</strong>, dans la logique d'amélioration continue d'ISO/IEC 27001:2022 (annexe 3.6), sans démarche de certification.</li>
+</ol>
+<p>Ce n'est ni une <strong>charte</strong> seule, comme celle de Tréfanges, ni une <strong>liste d'outils</strong> à acheter, comme le craint M. ORDALIER, ni un document technique figé, comme celui d'Arvelonne de 2017.</p>
+<p><em>Objectifs et périmètre</em> (item 2)</p>
+<ul>
+<li><strong>Objectifs</strong>, au service du quatrième objectif d'« Entreprendre 2031 » (sécuriser les services après la fusion) :
+<ul>
+<li><strong>disponibilité</strong> de la gestion de la formation, de la billetterie les jours de manifestation et du portail ;</li>
+<li><strong>intégrité</strong> et authenticité des documents pour l'export signés par la chambre et des factures ;</li>
+<li><strong>confidentialité</strong> des données des entreprises, des apprenants, des exposants et des visiteurs ;</li>
+<li><strong>traçabilité</strong> de qui dépose, qui signe, qui accède.</li>
+</ul></li>
+<li><strong>Périmètre</strong> : <strong>une seule politique</strong>, qui remplace les deux documents hérités. Elle couvre :
+<ul>
+<li>les deux sites et les trois métiers ;</li>
+<li>toutes les applications (relation avec les entreprises, gestion de la formation, portail et service des documents pour l'export, plateforme de formation à distance, billetterie, progiciel commun), les réseaux, sans fil compris, les postes et les données ;</li>
+<li><strong>tous les publics</strong> : 480 collaborateurs permanents, <strong>260 vacataires</strong>, <strong>1 100 étudiants, 1 400 apprentis et 6 000 stagiaires</strong> par an, <strong>exposants et congressistes</strong> des 120 manifestations, entreprises utilisatrices des services en ligne ;</li>
+<li>les <strong>prestataires</strong> : l'ESN infogérante, les éditeurs, la société d'archivage.</li>
+</ul></li>
+</ul>
+<p><em>Principes et organisation</em> (item 3)</p>
+<p><strong>Principes</strong> :</p>
+<ul>
+<li>approche par les risques ;</li>
+<li><strong>comptes nominatifs</strong> et <strong>moindre privilège</strong>, sans compte ni carte partagés ;</li>
+<li><strong>cycle de vie des comptes</strong> : ouverture et fermeture liées à l'arrivée et au départ, y compris pour les vacataires et les stagiaires ;</li>
+<li><strong>cloisonnement</strong> des publics : les visiteurs ne partagent pas le réseau des équipes, en principe ;</li>
+<li><strong>sauvegardes protégées</strong> et restauration éprouvée ;</li>
+<li><strong>exigences de sécurité écrites</strong> pour chaque prestataire ;</li>
+<li><strong>signalement et gestion des incidents</strong> selon une procédure commune ;</li>
+<li><strong>sensibilisation</strong> de tous les publics ;</li>
+<li>sécurité et protection des données dès la conception des projets (F15 § 4).</li>
+</ul>
+<p><strong>Organisation</strong> :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Acteur</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Directrice générale, Mme VALMESSAC</td>
+<td>signe la politique, la présente au bureau, arbitre les moyens et accepte les risques résiduels</td>
+</tr>
+<tr class="even">
+<td>Bureau</td>
+<td>est informé chaque année de l'état de la sécurité</td>
+</tr>
+<tr class="odd">
+<td>Directeur (directrice) de la performance et du numérique</td>
+<td>porte la politique et en suit les indicateurs</td>
+</tr>
+<tr class="even">
+<td>Responsable de la sécurité du SI, <strong>à désigner</strong></td>
+<td>pilote l'analyse des risques, les incidents et la sensibilisation ; rattaché(e) au directeur (à la directrice) de la performance et du numérique, et indépendant(e) de l'exploitation confiée à l'ESN ; poste à temps plein ou partagé, mais réel, au lieu de 20 % d'un ingénieur</td>
+</tr>
+<tr class="odd">
+<td>DSI, M. ORDALIER</td>
+<td>applique la politique dans les projets, les accès et les relations avec l'ESN</td>
+</tr>
+<tr class="even">
+<td>Personne chargée de la protection des données, Mme TESSERVAL</td>
+<td>veille aux données personnelles (registre, analyses d'impact) ; rôle distinct de celui du responsable de la sécurité</td>
+</tr>
+<tr class="odd">
+<td>Directions métiers (appui aux entreprises, formation, parc)</td>
+<td>propriétaires de leurs applications et responsables des comptes de leurs publics</td>
+</tr>
+<tr class="even">
+<td>ESN infogérante</td>
+<td>applique les exigences de sécurité de la chambre, écrites, et rend compte</td>
+</tr>
+<tr class="odd">
+<td>Utilisateurs</td>
+<td>respectent la charte et signalent tout incident</td>
+</tr>
+</tbody>
+</table>
+<p><em>Quatre mesures et leurs indicateurs d'efficacité</em> (items 4 et 5)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque (niveau)</th>
+<th>Mesure</th>
+<th>Indicateur d'efficacité</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R1 – Prise de contrôle de comptes par hameçonnage (élevé)</td>
+<td><strong>double authentification</strong> pour tous les comptes de messagerie et du portail, collaborateurs et vacataires compris ; sensibilisation annuelle à l'hameçonnage</td>
+<td>part des comptes protégés par double authentification (20 % en 2028)</td>
+</tr>
+<tr class="even">
+<td>R2 – Rançongiciel sur les applications hébergées (élevé)</td>
+<td><strong>sauvegardes isolées</strong> du réseau des salles d'hébergement, dont une copie hors ligne ; <strong>exercice de restauration</strong> des applications critiques chaque semestre, avec l'ESN</td>
+<td>part des exercices de restauration réussis dans le délai fixé (aucun exercice depuis 2021)</td>
+</tr>
+<tr class="odd">
+<td>R3 – Accès frauduleux au service des documents pour l'export (élevé)</td>
+<td><strong>comptes nominatifs</strong> des salariés des entreprises, gérés par un référent de chaque entreprise, avec double authentification ; <strong>carte de signature personnelle</strong> pour chaque agent</td>
+<td>part des demandes déposées par un compte nominatif (480 entreprises sur 1 200 partagent un identifiant)</td>
+</tr>
+<tr class="even">
+<td>R5 – Comptes non fermés sur la plateforme de formation à distance (moyen)</td>
+<td><strong>fermeture automatique</strong> des comptes à la fin de chaque mission ou formation, à partir des listes des directions ; revue trimestrielle des comptes ouverts</td>
+<td>nombre de comptes d'anciens vacataires et stagiaires encore actifs (900 en 2028)</td>
+</tr>
+</tbody>
+</table>
+<p>Une copie qui choisit <strong>R4</strong> à la place de R5 est acceptée : réseau sans fil des visiteurs <strong>séparé</strong> de celui des équipes du parc, codes d'accès propres à chaque manifestation, en principe ; indicateur : part des manifestations dont les exposants et congressistes disposent d'un accès séparé.</p>
+<p>L'indicateur détaillé attendu (item 5) peut être l'un des quatre suivants :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Part des comptes protégés par double authentification</td>
+<td>nombre de comptes de messagerie et du portail, collaborateurs et vacataires compris, protégés par double authentification / nombre total de ces comptes × 100</td>
+<td>inventaire des comptes tenu par la DSI avec l'ESN infogérante</td>
+<td>mensuelle</td>
+<td>100 % à la fin de 2029, contre 20 % en 2028</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td>Part des exercices de restauration réussis</td>
+<td>nombre d'exercices de restauration d'une application critique réussis dans le délai fixé / nombre d'exercices prévus × 100</td>
+<td>comptes rendus des exercices conduits par la DSI et l'ESN infogérante</td>
+<td>semestrielle</td>
+<td>100 % dès 2030</td>
+<td>processus</td>
+</tr>
+<tr class="odd">
+<td>Part des demandes de documents pour l'export déposées par un compte nominatif</td>
+<td>nombre de demandes déposées par un compte nominatif protégé par double authentification / nombre total de demandes déposées × 100</td>
+<td>journal du service en ligne des documents pour l'export</td>
+<td>trimestrielle</td>
+<td>100 % à la fin de 2030</td>
+<td>client</td>
+</tr>
+<tr class="even">
+<td>Nombre de comptes d'anciens vacataires et stagiaires encore actifs</td>
+<td>nombre de comptes de la plateforme de formation à distance encore ouverts plus de 30 jours après la fin de la mission ou de la formation</td>
+<td>revue trimestrielle des comptes par la DSI et la direction de la formation</td>
+<td>trimestrielle</td>
+<td>0 à la fin de 2029, contre 900 en 2028</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p><em>Charte et sensibilisation adaptées aux publics externes</em> (item 6)</p>
+<ul>
+<li><strong>Une charte unique</strong>, déclinée en versions courtes selon les publics :
+<ul>
+<li>pour les <strong>collaborateurs</strong>, la charte complète, signée à l'arrivée ;</li>
+<li>pour les <strong>vacataires</strong>, une version courte acceptée avant l'ouverture du compte, à chaque mission (usage de la messagerie et de la plateforme, données des apprenants, fin de l'accès en fin de mission) ;</li>
+<li>pour les <strong>étudiants, apprentis et stagiaires</strong>, des règles d'usage acceptées à la première connexion à la plateforme et rappelées dans le livret d'accueil ;</li>
+<li>pour les <strong>exposants et congressistes</strong>, des <strong>conditions d'usage du réseau sans fil</strong> acceptées à la connexion, avec un accès propre à chaque manifestation, au lieu d'un mot de passe unique affiché dans les halls.</li>
+</ul></li>
+<li><strong>Une sensibilisation adaptée</strong> :
+<ul>
+<li>pour les collaborateurs et les vacataires, un module court et annuel (hameçonnage, mots de passe, signalement), obligatoire avant toute ouverture de compte de vacataire, avec une cible de <strong>90 %</strong> au lieu de <strong>30 %</strong> ;</li>
+<li>pour les apprenants, une séance d'accueil ;</li>
+<li>pour les exposants, des messages dans les halls ;</li>
+<li>pour les <strong>entreprises</strong>, une information régulière : la chambre ne réclame jamais de paiement par un lien, et voici comment reconnaître et signaler un faux courriel.</li>
+</ul></li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Politique présentée selon une autre trame, si les objectifs, le périmètre avec les publics, les principes, l'organisation, les quatre mesures et la charte y figurent.</li>
+<li>Autres mesures justifiées et rattachées à un risque : procédure commune de gestion des incidents, exigences de sécurité écrites pour l'ESN, seconde liaison pour Tréfanges (R6), si le choix d'un risque faible est justifié.</li>
+<li>Responsable de la sécurité rattaché à la directrice générale, ou mutualisé avec d'autres organisations, s'il reste indépendant de l'exploitation.</li>
+<li>Indicateurs différents, s'ils mesurent l'efficacité de la mesure et non sa seule réalisation : nombre de comptes compromis par hameçonnage dans l'année, délai moyen de fermeture d'un compte après la fin d'une mission.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Politique de sécurité réduite à une charte ou à une liste d'outils techniques</em> (<code>ET-27</code>, <code>ET-01</code>).</li>
+<li><em>Périmètre limité aux collaborateurs permanents</em>, publics externes oubliés alors qu'ils sont au cœur du risque (<code>JUR-T08</code>).</li>
+<li><em>Confusion entre norme, guide, méthode et solution</em> : ISO/IEC 27001 est une norme d'exigences, ISO/IEC 27002 un guide de mesures, EBIOS Risk Manager une méthode (<code>JUR-S06</code>).</li>
+<li><em>Objectifs CID oubliés</em> ou réduits à la confidentialité (<code>JUR-S01</code>).</li>
+<li><em>Responsable de la sécurité confié à l'ESN</em> ou confondu avec la personne chargée de la protection des données (<code>ET-15</code>, <code>ET-29</code>).</li>
+<li><em>Mesures techniques détaillées</em> (paramétrage, architecture, test technique de sécurité) ou <em>démarche de certification</em> — hors programme (<code>JUR-T12</code>).</li>
+<li><em>Indicateur de réalisation</em> (« politique rédigée ») à la place d'un indicateur d'efficacité, ou indicateur incomplet (<code>ET-18</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Politique de sécurité du SI</td>
+<td>CID et traçabilité, objectifs, périmètre, principes, organisation, charte ; acteurs et responsable de la sécurité</td>
+<td>F12 § 1</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ISO/IEC 27001:2022</td>
+<td>appréciation et traitement des risques, engagement de la direction, amélioration continue, en principe, sans certification</td>
+<td><code>iso_27001_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 27002:2022</td>
+<td>guide de mise en œuvre des 93 mesures, en quatre thèmes</td>
+<td><code>iso_27002_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>EBIOS Risk Manager</td>
+<td>méthode d'appréciation des risques numériques, écosystème, citée sans ateliers détaillés</td>
+<td><code>ebios_rm_1_5</code> ; F12 § 2</td>
+<td>en vigueur (version 1.5, 2024)</td>
+</tr>
+<tr class="odd">
+<td>Identités, sauvegardes, indicateurs d'efficacité</td>
+<td>double authentification, cycle de vie des comptes, restauration éprouvée, indicateurs associés aux mesures</td>
+<td>F12 § 3 et § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>protection des données dès la conception, rôle de la personne chargée de la protection des données</td>
+<td><code>rgpd</code> ; F15 § 1 et § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="35--la-plateforme-de-données-de-durabilité-des-pme-35-points">3.5 – La plateforme de données de durabilité des PME (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.3 – Intégrer les enjeux de durabilité et de sobriété numérique dans le management des SI : <code>4.3.b</code> « Cadres réglementaires : CSRD (Corporate Sustainability Reporting Directive), ESRS (European Sustainability Reporting Standards) » (exigences de collecte, de traçabilité et de fiabilité des données de durabilité ; rôle du SI et de la DSI ; statut des groupes clients fourni par l'énoncé ; norme volontaire et plafond d'information dans la chaîne de valeur). Limites : aucun calcul d'émissions ; aucun code d'exigence ni aucun point de données des ESRS ; aucun assujettissement à déterminer ; aucune vérification de l'état de durabilité ; aucun chiffrage du projet.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.5 (demande des groupes P, Q et R, enquête auprès de 200 PME, témoignages, projet de la direction de l'appui aux entreprises), annexe 3.6 (CSRD, ESRS, VSME, RGPD) et annexe 1.1 (46 000 entreprises du territoire, appui aux entreprises, troisième objectif d'« Entreprendre 2031 »).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Exigences présentées : l'état de durabilité des groupes, fondé sur la double matérialité et couvrant la chaîne de valeur, s'appuie sur des données de leurs fournisseurs qui doivent être complètes, exactes, comparables (définitions, période, périmètre), traçables jusqu'à leur source et vérifiables ; le SI les collecte à la source, sur des définitions communes, les contrôle, les horodate et les conserve ; la DSI est architecte de la collecte et garante de la qualité et de la traçabilité, la responsabilité des données restant au métier</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Données et preuves : grille commune unique, définitions, unités, période, périmètre, méthode (mesure ou estimation), saisie unique réutilisée pour les trois groupes ; justificatif rattaché à chaque donnée chiffrée, estimation signalée avec sa méthode, durée de conservation fixée</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Contrôles et traçabilité : contrôles automatiques à la saisie (complétude, unités, vraisemblance, écart avec l'année précédente à justifier, justificatif manquant) ; la chambre contrôle la présence et la cohérence, elle ne « garantit » pas les chiffres et ne vérifie pas d'état de durabilité, la PME restant responsable ; auteur, date et version de chaque donnée, correction par nouvelle version motivée, groupes qui l'ont consultée avertis, journal des consultations</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Accès des groupes clients : accès décidé par la PME, groupe par groupe et donnée par donnée, révocable ; un groupe ne voit que ses fournisseurs qui l'ont autorisé, aucun concurrent n'accède aux données d'une PME ; comptes nominatifs et double authentification ; RGPD pour les comptes des utilisateurs ; aucun autre usage des données par la chambre sans accord</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Place de la norme volontaire VSME : base de la grille commune, langage reconnu par les groupes, application volontaire par des PME hors du champ de la directive ; plafond d'information : les groupes ne peuvent exiger de PME de 1 000 salariés au plus d'autres informations que celles de la norme, d'où la réponse au chaudronnier (les questions au-delà sont facultatives) ; ni ESRS, ni état de durabilité de la chambre ou des PME</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe) qui portent sur la plateforme ; 0,5 par indicateur complet</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Une exigence générique, sans lien avec un constat de l'annexe 3.5, vaut au plus la moitié de l'item de son domaine ; un indicateur auquel manque l'un des cinq éléments ne compte pas.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Exigences de collecte, de traçabilité et de fiabilité, et rôle du SI et de la DSI</em> (item 1)</p>
+<p>Les groupes P, Q et R publient un <strong>état de durabilité</strong> conforme aux ESRS, fondé sur la <strong>double matérialité</strong> et couvrant leur <strong>chaîne de valeur</strong> (annexe 3.6 ; fiche commune § 1). Ils ont donc besoin de données de leurs fournisseurs qui soient :</p>
+<ul>
+<li><strong>complètes</strong> et <strong>exactes</strong> ;</li>
+<li><strong>comparables</strong> : même définition, même période, même périmètre ;</li>
+<li><strong>traçables</strong> jusqu'à leur source (qui, quand, à partir de quel justificatif, mesurée ou estimée) ;</li>
+<li><strong>vérifiables</strong>, puisque leur état de durabilité fait l'objet d'une vérification.</li>
+</ul>
+<p>Le <strong>système d'information</strong> collecte les données <strong>à la source</strong> plutôt que par ressaisie, sur un <strong>référentiel de définitions</strong> commun ; il les <strong>contrôle</strong>, les <strong>horodate</strong>, garde leurs <strong>versions</strong> et leurs justificatifs, et en <strong>protège l'accès</strong>. La <strong>DSI</strong> est l'<strong>architecte de la collecte</strong> et la <strong>garante de la qualité et de la traçabilité</strong> des données (F14 § 2) : ici, la DSI de la chambre conçoit ou fait concevoir la plateforme. La <strong>responsabilité des données</strong> reste au métier : la direction de l'appui aux entreprises porte le projet, et chaque PME répond de ses propres chiffres. La situation actuelle est l'inverse de ces exigences : <strong>80 %</strong> des PME répondent sur <strong>tableur</strong>, <strong>60 %</strong> des données sont des <strong>estimations sans justificatif</strong>, <strong>35 %</strong> des PME ont donné des chiffres différents à deux groupes.</p>
+<p><em>Les exigences de la plateforme</em> (items 2 à 4)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Exigence</th>
+<th>Constat de l'annexe 3.5 auquel elle répond</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Données</strong> (item 2)</td>
+<td><strong>une grille commune unique</strong>, fondée sur la norme volontaire VSME, avec pour chaque donnée sa <strong>définition</strong>, son <strong>unité</strong>, sa <strong>période</strong> (l'exercice), son <strong>périmètre</strong> et sa <strong>méthode</strong> (mesurée ou estimée) ; <strong>saisie une seule fois par an</strong>, puis réutilisée pour les trois groupes grâce à une table de correspondance avec leurs questionnaires</td>
+<td>trois questionnaires (120, 80 et 150 questions) aux définitions et aux dates différentes ; consommation d'énergie de 2028 différente dans les trois questionnaires ; 6 jours par an et par PME</td>
+</tr>
+<tr class="even">
+<td><strong>Preuves</strong> (item 2)</td>
+<td><strong>justificatif rattaché</strong> à chaque donnée chiffrée (factures d'énergie, registres, attestations) ; à défaut, <strong>estimation signalée</strong> comme telle avec sa méthode ; justificatifs conservés pendant une durée fixée</td>
+<td>60 % des données estimées sans justificatif ; 15 PME refusées par le groupe Q ; « une estimation sans justificatif ne nous sert à rien »</td>
+</tr>
+<tr class="odd">
+<td><strong>Contrôles</strong> (item 3)</td>
+<td><strong>contrôles automatiques à la saisie</strong> : complétude, unités, plages de vraisemblance, cohérence entre données, écart important avec l'année précédente à commenter, alerte si le justificatif manque ; la chambre contrôle la <strong>présence</strong> et la <strong>cohérence</strong>, mais ne « garantit » pas les chiffres : la PME en reste responsable, et la vérification de l'état de durabilité reste l'affaire des groupes et de leur vérificateur, qui peuvent consulter les justificatifs autorisés</td>
+<td>chiffres différents d'un client à l'autre (35 % des PME) ; souhait des groupes que la chambre « garantisse » les chiffres</td>
+</tr>
+<tr class="even">
+<td><strong>Traçabilité</strong> (item 3)</td>
+<td>pour chaque donnée, <strong>auteur, date et version</strong> ; toute correction crée une <strong>nouvelle version motivée</strong>, sans effacer l'ancienne ; les groupes qui avaient consulté la donnée sont <strong>avertis</strong> ; <strong>journal des consultations</strong></td>
+<td>question ouverte : « que faire quand une PME corrige une donnée déjà consultée » ; besoin du groupe P de « montrer d'où viennent les chiffres »</td>
+</tr>
+<tr class="odd">
+<td><strong>Accès des groupes clients</strong> (item 4)</td>
+<td><strong>la PME décide</strong> quels groupes accèdent, à quelles données, pour quelle durée, et peut <strong>retirer</strong> son accord ; un groupe ne voit que les fournisseurs qui l'y ont autorisé ; <strong>aucun concurrent</strong> n'accède aux données d'une PME ; comptes nominatifs avec double authentification ; données des utilisateurs protégées par le RGPD (finalité, durée, sécurité) ; <strong>aucun autre usage</strong> des données par la chambre (par exemple des études du tissu économique) sans l'accord des PME</td>
+<td>crainte du chaudronnier que ses concurrents voient ses chiffres ; données qui appartiennent à la PME</td>
+</tr>
+</tbody>
+</table>
+<p><em>La place de la norme volontaire VSME</em> (item 5)</p>
+<ul>
+<li>La <strong>norme volontaire VSME</strong> est la <strong>base de la grille commune</strong> : c'est un langage reconnu, que des PME qui ne sont pas tenues de publier un état de durabilité peuvent appliquer volontairement pour répondre à leurs clients (annexe 3.6). La plateforme aide les PME à la renseigner ; elle n'en fait pas un état de durabilité au sens de la directive.</li>
+<li>Le <strong>plafond d'information dans la chaîne de valeur</strong> donne aux PME un argument : les groupes, qui publient un état de durabilité, ne peuvent exiger d'une entreprise de leur chaîne de valeur de <strong>1 000 salariés au plus</strong> d'autres informations que celles prévues par la norme volontaire, et l'entreprise ainsi protégée peut refuser de communiquer davantage. Réponse au chaudronnier de <strong>120 salariés</strong> : il <strong>n'est pas tenu</strong> de répondre aux questions du groupe R qui vont au-delà de la norme volontaire au titre de son état de durabilité ; la plateforme lui fournit l'ensemble prévu par la norme, et il reste libre de transmettre davantage.</li>
+<li>La norme volontaire n'est <strong>pas les ESRS</strong>, que seuls les groupes appliquent ; la chambre <strong>ne publie aucun état de durabilité</strong>, et aucun assujettissement n'est à déterminer.</li>
+</ul>
+<p><em>Deux indicateurs de suivi de la plateforme</em> (item 6)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Part des données de la grille appuyées par un justificatif</td>
+<td>nombre de données chiffrées saisies avec un justificatif déposé / nombre total de données chiffrées saisies × 100</td>
+<td>journal des saisies de la plateforme</td>
+<td>annuelle, à la clôture de chaque campagne de saisie</td>
+<td>80 % en 2031, contre au plus 40 % selon l'enquête de 2029</td>
+<td>gouvernance</td>
+</tr>
+<tr class="even">
+<td>Part des questionnaires des groupes remplis à partir de la plateforme</td>
+<td>nombre de questionnaires des groupes P, Q et R reçus par les PME inscrites et remplis à partir des données de la plateforme / nombre total de questionnaires de ces groupes reçus par les PME inscrites × 100</td>
+<td>journal des accès des groupes à la plateforme et déclaration annuelle des PME inscrites</td>
+<td>annuelle</td>
+<td>90 % en 2031</td>
+<td>client</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres exigences justifiées par l'annexe : assistance aux PME pour la première saisie, modèles de justificatifs, export dans le format de chaque groupe.</li>
+<li>Autres indicateurs complets : temps moyen consacré par une PME inscrite aux questionnaires de ses clients (6 jours en 2029, cible de 2 jours en 2031, axe client) ; part des PME inscrites dont les données transmises à deux groupes sont identiques (cible 100 %, axe gouvernance) ; nombre de PME inscrites (300 en 2030, 800 en 2031).</li>
+<li>Axe environnement ou social retenu pour un indicateur, s'il est justifié par l'objet des données.</li>
+<li>Plafond présenté sans le chiffre de 1 000 salariés, si son principe est juste.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Assujettissement de la chambre ou des PME calculé</em>, ou chambre présentée comme publiant un état de durabilité, contre la position « ne pas faire calculer l'assujettissement » (fiche commune CSRD § 5).</li>
+<li><em>Codes d'exigences ou points de données des ESRS</em> cités, ou calcul d'émissions proposé — non attendus.</li>
+<li><em>Rôle de la chambre confondu avec celui du vérificateur</em> de l'état de durabilité : elle contrôle la cohérence, elle ne « garantit » ni ne vérifie (<code>ET-17</code>).</li>
+<li><em>Norme volontaire VSME confondue avec les ESRS</em>, ou présentée comme obligatoire pour les PME.</li>
+<li><em>Exigences génériques</em> sans lien avec les constats de l'annexe, ou accès des groupes ouvert sans l'accord de la PME (<code>JUR-T01</code>).</li>
+<li><em>Indicateur incomplet</em> (sans formule, source, fréquence, cible ou axe) ou portant sur le SI de la chambre plutôt que sur la plateforme (<code>ET-18</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CSRD</td>
+<td>état de durabilité des groupes clients, double matérialité, chaîne de valeur ; champ fourni par l'énoncé, assujettissement non déterminé</td>
+<td><code>csrd</code> ; <code>csrd_omnibus</code> ; fiche commune § 1, § 3 et § 5</td>
+<td>en vigueur ; directive (UE) 2026/470 non transposée en France au 31/12/2026</td>
+</tr>
+<tr class="even">
+<td>ESRS révisées</td>
+<td>normes transversales et thématiques, sans codes d'exigences</td>
+<td><code>esrs_2026</code> ; fiche commune § 2 et § 5</td>
+<td>exercices ouverts à compter du 01/01/2027, option pour 2026</td>
+</tr>
+<tr class="odd">
+<td>Norme volontaire VSME</td>
+<td>norme volontaire pour les entreprises non tenues de publier, plafond d'information dans la chaîne de valeur</td>
+<td><code>vsme</code> ; fiche commune § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Données de durabilité et SI</td>
+<td>DSI architecte de la collecte et garante de la qualité et de la traçabilité</td>
+<td>F14 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>comptes des utilisateurs de la plateforme : finalité, durée, sécurité</td>
+<td><code>rgpd</code> ; F15 § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
