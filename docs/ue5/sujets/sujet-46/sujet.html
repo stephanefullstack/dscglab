@@ -1,0 +1,1316 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCG UE 5 : sujet complet n° 46, BRUMELOR</title>
+<meta name="description" content="Sujet d'entraînement DSCG UE 5, session 2027, avec corrigé et barème. Sujet complet n° 46 : Aligner, évaluer et faire évoluer le système d'information (BRUMELOR) ; Ouvrir, analyser et héberger les données des jeux (BRUMELOR) ; Auditer, fiabiliser et sécuriser le système d'information et en mesurer…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/sujets/sujet-46/sujet.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Sujet complet</p><p>3 heures</p><p>40 points</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Sujet d'entraînement n° 46</h1><p class="cas">dossier 1, BRUMELOR : alignement par le modèle SAM sur le passage au jeu entretenu dans la durée, maturité contrastée de la production et de la gestion, processus de localisation et IA générative, négociation d'un contrat de tests externalisés, méthodes pour deux projets opposés, outils de gestion des connaissances intégrés à l'outillage de production ; dossier 2, BRUMELOR : interface publique ouverte aux créateurs de modifications et formats ouverts, chaîne de valeur des données de jeu et visualisations, mégadonnées, nuage et souveraineté, coût total de possession des serveurs de jeu ; dossier 3, BRUMELOR : méthodologie d'audit de la chaîne de publication des mises à jour, horodatage des créations et paiement en jetons de monnaie électronique, fiabilisation des revenus des boutiques et des indicateurs, identités, accès et continuité, mesure de l'impact environnemental.</p><p>Durée de l'épreuve : 3 heures – Coefficient : 1</p>
+<p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026.</p>
+<p><strong>Document et matériel autorisés</strong> : Aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Le sujet se présente sous la forme de 3 dossiers indépendants :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dossier</th>
+<th>Intitulé</th>
+<th style="text-align: right;">Points</th>
+<th>Durée conseillée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DOSSIER 1</td>
+<td>ALIGNER, ÉVALUER ET FAIRE ÉVOLUER LE SYSTÈME D'INFORMATION</td>
+<td style="text-align: right;">13 points</td>
+<td>58 min</td>
+</tr>
+<tr class="even">
+<td>DOSSIER 2</td>
+<td>OUVRIR, ANALYSER ET HÉBERGER LES DONNÉES DES JEUX</td>
+<td style="text-align: right;">12 points</td>
+<td>54 min</td>
+</tr>
+<tr class="odd">
+<td>DOSSIER 3</td>
+<td>AUDITER, FIABILISER ET SÉCURISER LE SYSTÈME D'INFORMATION ET EN MESURER L'EMPREINTE</td>
+<td style="text-align: right;">15 points</td>
+<td>1 h 08</td>
+</tr>
+</tbody>
+</table>
+<p>Le sujet comporte 19 annexes, dont 1 communes aux dossiers.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dossier</th>
+<th>Annexe</th>
+<th>Intitulé</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tous les dossiers</td>
+<td>Annexe 1.1</td>
+<td>Présentation de BRUMELOR et chiffres clés</td>
+</tr>
+<tr class="even">
+<td>DOSSIER 1</td>
+<td>Annexe 1.2</td>
+<td>« Du jeu vendu au jeu entretenu » (extrait du plan « Cap 2032 » et constats rassemblés par la direction des opérations, février 2029)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.3</td>
+<td>Deux SI, deux niveaux de pratique (constats rassemblés par la direction des opérations auprès des deux équipes, février 2029)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 1.4</td>
+<td>La localisation des textes des jeux (description du processus par M. Théo VARNELLIER, responsable de la localisation, et proposition de M. Hugo MERSANDIER, février 2029)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.5</td>
+<td>Le contrat de tests avec QUALDRAN Tests (note de Mme Clémence AUBRIVAL, responsable de la production, et extrait des conditions actuelles, mars 2029)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 1.6</td>
+<td>Deux projets à lancer en 2029 (fiches des projets, mars 2029)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 1.7</td>
+<td>Ce que l'on oublie d'un jeu à l'autre (constats et témoignages recueillis par la direction des opérations, février 2029)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 1.8</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+<tr class="odd">
+<td>DOSSIER 2</td>
+<td>Annexe 2.1</td>
+<td>« Ouvrir le jeu aux créateurs » (demandes de la communauté et note de M. Hugo MERSANDIER, directeur technique, février 2029)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.2</td>
+<td>« Faut-il garder le mode multijoueur ? » (question de la présidente, données disponibles et tableau de bord du marketing, mars 2029)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 2.3</td>
+<td>Les données des jeux et leur hébergement (note de Mme Inès PALOVRAN, responsable des systèmes d'information de gestion, mars 2029)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 2.4</td>
+<td>Les serveurs du jeu multijoueur (comparaison préparée par l'équipe de M. Hugo MERSANDIER et coûts relevés par la direction des opérations, mars 2029)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 2.5</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+<tr class="even">
+<td>DOSSIER 3</td>
+<td>Annexe 3.1</td>
+<td>La chaîne de publication des mises à jour (procédure de 2026, entretien avec M. Loïc FERNAGUET, responsable des publications, incidents de 2028 et demande de la présidente, février 2029)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 3.2</td>
+<td>Deux propositions d'ORMÉLIDE (faits rassemblés par la direction des opérations, note de la société et questions du comité de direction, février 2029)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 3.3</td>
+<td>Des revenus aux tableaux de bord (note de M. Damien CHAVERLOT, directeur administratif et financier, février 2029)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 3.4</td>
+<td>La fuite d'une version de travail d'<em>Ombrelune</em> (chronologie et état des accès établis par M. Hugo MERSANDIER, février 2029)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Annexe 3.5</td>
+<td>L'empreinte environnementale du studio (premier bilan de Mme Nadia ROUSSEMIN, office manager, données rassemblées par la direction des opérations et demande de la présidente, février 2029)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Annexe 3.6</td>
+<td>Repères (au 31/12/2026)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en mars 2029. BRUMELOR est un studio indépendant de jeux vidéo qui conçoit, édite et exploite lui-même ses jeux pour ordinateurs et consoles. Société par actions simplifiée fondée en 2011, dont le siège et le studio principal sont à Velmondière, une ville moyenne de l'ouest de la France, il dispose d'un second studio dans une grande ville du sud de la France. Son capital est détenu à 56 % par ses quatre fondateurs, à 14 % par des salariés et à 30 % par un éditeur international de jeux vidéo. Il exploite trois jeux : un jeu de gestion de cités médiévales sorti en 2022 et son extension sortie en 2024, vendus une fois, et un jeu de stratégie en ligne sorti en 2025, dont les parties multijoueurs passent par les serveurs du studio et qui propose un abonnement ; un quatrième jeu est en production pour une sortie en 2030. Les jeux comptent 1,8 million de joueurs actifs par mois et six millions de comptes de joueurs, réservés aux personnes majeures. En 2028, le chiffre d'affaires a atteint 52 M€, dont 39 M€ de ventes de jeux et 13 M€ de contenus additionnels et d'abonnements ; 88 % des ventes passent par quatre boutiques numériques et magasins de consoles, qui prélèvent une commission, et 12 % par la boutique en ligne du studio. BRUMELOR emploie 310 salariés, dont 240 à Velmondière, et fait appel à une soixantaine d'indépendants (traducteurs, testeurs, musiciens). Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « Cap 2032 », adopté par les associés en 2028, fixe quatre objectifs : passer du jeu vendu une fois au jeu entretenu dans la durée, avec des contenus réguliers et des abonnements ; sortir le quatrième jeu en 2030 sur ordinateurs et consoles, en douze langues ; ouvrir les jeux aux créations des joueurs ; sécuriser les créations du studio et réduire son empreinte environnementale. Le système d'information de BRUMELOR comprend deux ensembles. L'outillage de production, géré par l'équipe des outils et de l'infrastructure de production du directeur technique (quatorze personnes), réunit le moteur de jeu, le dépôt du code et des ressources graphiques, la gestion des tâches, une ferme de calcul et les serveurs du jeu multijoueur, loués chez un fournisseur d'informatique en nuage. Le SI de gestion, géré par un service de neuf personnes, réunit un progiciel de comptabilité et d'achats, un logiciel de paie, la boutique en ligne, le service d'assistance aux joueurs, les comptes des joueurs et des outils d'analyse des données de jeu. Les dépenses du système d'information se sont élevées à environ 6 M€ en 2028.</p>
+<p>Vous êtes le directeur (la directrice) des opérations de BRUMELOR, recruté(e) en septembre 2028 après dix ans chez un éditeur de logiciels de gestion, et rattaché(e) à la présidente, Mme Lucie TARVENOT, cofondatrice et directrice de la création. Le directeur technique, M. Hugo MERSANDIER, cofondateur, dirige l'équipe des outils et de l'infrastructure de production ; la responsable des systèmes d'information de gestion, Mme Inès PALOVRAN, est rattachée à la direction administrative et financière. La présidente vous confie trois travaux : aligner, évaluer et faire évoluer le système d'information (dossier 1) ; ouvrir, analyser et héberger les données des jeux (dossier 2) ; auditer, fiabiliser et sécuriser le système d'information et en mesurer l'empreinte (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-brumelor-et-chiffres-clés">ANNEXE 1.1 – Présentation de BRUMELOR et chiffres clés</h3>
+<p>BRUMELOR est un studio indépendant de jeux vidéo, société par actions simplifiée fondée en 2011, qui conçoit, édite et exploite lui-même ses jeux pour ordinateurs et consoles. Son siège et son studio principal sont à Velmondière, une ville moyenne de l'ouest de la France ; il dispose d'un second studio dans une grande ville du sud de la France. Son capital est détenu à 56 % par ses quatre fondateurs, à 14 % par des salariés et à 30 % par un éditeur international de jeux vidéo. Mme Lucie TARVENOT, cofondatrice et directrice de la création, en est la présidente ; M. Hugo MERSANDIER, cofondateur, en est le directeur technique ; Mme Inès PALOVRAN, responsable des systèmes d'information de gestion, est rattachée à la direction administrative et financière. L'exercice correspond à l'année civile : l'exercice 2028 est le dernier exercice clos.</p>
+<p><strong>Les jeux</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Jeu</th>
+<th>Genre</th>
+<th>Sortie</th>
+<th>Modèle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>Castelmire</em></td>
+<td>gestion de cités médiévales</td>
+<td>2022</td>
+<td>vendu une fois</td>
+</tr>
+<tr class="even">
+<td><em>Castelmire – Les Marches d'hiver</em></td>
+<td>extension de <em>Castelmire</em></td>
+<td>2024</td>
+<td>vendue une fois</td>
+</tr>
+<tr class="odd">
+<td><em>Thalvorn</em></td>
+<td>stratégie en ligne ; parties multijoueurs sur les serveurs du studio</td>
+<td>2025</td>
+<td>propose un abonnement</td>
+</tr>
+<tr class="even">
+<td><em>Ombrelune</em></td>
+<td>quatrième jeu, en production</td>
+<td>prévue en 2030</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>BRUMELOR en quelques chiffres (2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Joueurs actifs</td>
+<td>1,8 million par mois</td>
+</tr>
+<tr class="even">
+<td>Comptes de joueurs</td>
+<td>six millions, réservés aux personnes majeures</td>
+</tr>
+<tr class="odd">
+<td>Chiffre d'affaires</td>
+<td>52 M€</td>
+</tr>
+<tr class="even">
+<td>Répartition du chiffre d'affaires</td>
+<td>ventes de jeux 39 M€ ; contenus additionnels et abonnements 13 M€</td>
+</tr>
+<tr class="odd">
+<td>Canaux de vente</td>
+<td>88 % par quatre boutiques numériques et magasins de consoles, qui prélèvent une commission ; 12 % par la boutique en ligne du studio</td>
+</tr>
+<tr class="even">
+<td>Salariés</td>
+<td>310, dont 240 à Velmondière et 70 au second studio</td>
+</tr>
+<tr class="odd">
+<td>Indépendants (traducteurs, testeurs, musiciens)</td>
+<td>une soixantaine</td>
+</tr>
+<tr class="even">
+<td>Équipe des outils et de l'infrastructure de production</td>
+<td>14 personnes</td>
+</tr>
+<tr class="odd">
+<td>Service des systèmes d'information de gestion</td>
+<td>9 personnes</td>
+</tr>
+<tr class="even">
+<td>Dépenses du système d'information</td>
+<td>environ 6 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>L'outillage de production, géré par l'équipe des outils et de l'infrastructure de production du directeur technique : le moteur de jeu ; le dépôt du code et des ressources graphiques ; la gestion des tâches ; une ferme de calcul ; les serveurs du jeu multijoueur, loués chez un fournisseur d'informatique en nuage.</li>
+<li>Le SI de gestion, géré par le service de Mme PALOVRAN : un progiciel de comptabilité et d'achats ; un logiciel de paie ; la boutique en ligne ; le service d'assistance aux joueurs ; les comptes des joueurs ; des outils d'analyse des données de jeu.</li>
+</ul>
+<p><strong>Le plan « Cap 2032 » (2028)</strong></p>
+<ol type="1">
+<li>Passer du jeu vendu une fois au jeu entretenu dans la durée, avec des contenus réguliers et des abonnements.</li>
+<li>Sortir le quatrième jeu en 2030 sur ordinateurs et consoles, en douze langues.</li>
+<li>Ouvrir les jeux aux créations des joueurs.</li>
+<li>Sécuriser les créations du studio et réduire son empreinte environnementale.</li>
+</ol>
+<hr />
+<h2 id="dossier-1--aligner-évaluer-et-faire-évoluer-le-système-dinformation-13-points">DOSSIER 1 – ALIGNER, ÉVALUER ET FAIRE ÉVOLUER LE SYSTÈME D'INFORMATION (13 points)</h2>
+<h3 id="annexe-12---du-jeu-vendu-au-jeu-entretenu--extrait-du-plan--cap-2032--et-constats-rassemblés-par-la-direction-des-opérations-février-2029">ANNEXE 1.2 – « Du jeu vendu au jeu entretenu » (extrait du plan « Cap 2032 » et constats rassemblés par la direction des opérations, février 2029)</h3>
+<p><strong>A. Ce que change le jeu entretenu dans la durée (extrait de « Cap 2032 »)</strong></p>
+<p>« Nos joueurs ne doivent plus acheter un jeu puis l'oublier : ils doivent y revenir. À partir de 2030, chacun de nos jeux recevra une mise à jour de contenu toutes les six semaines (nouvelles cartes, quêtes, unités, événements). L'abonnement, aujourd'hui limité à <em>Thalvorn</em>, sera proposé pour tous nos jeux, y compris <em>Ombrelune</em> ; nous visons 400 000 abonnés en 2032, contre 120 000 à la fin de 2028. L'assistance aux joueurs répondra tous les jours de l'année. Les données de jeu seront suivies chaque jour pour décider des contenus à produire. »</p>
+<p>Le plan a été rédigé en 2028 par la présidente, le directeur administratif et financier et la directrice du marketing, puis adopté par les associés.</p>
+<p><strong>B. Constats sur le système d'information</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Thème</th>
+<th>Constat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Préparation du plan</td>
+<td>Ni M. MERSANDIER, ni Mme PALOVRAN n'ont participé à la rédaction de « Cap 2032 ». M. MERSANDIER, associé, a voté le plan : « J'ai découvert le rythme de six semaines en lisant le document. Aujourd'hui, nous publions quatre mises à jour de contenu par an, tous jeux confondus. » Aucune instance ne réunit la direction, la production et la gestion pour décider des projets du système d'information : chaque service adresse ses demandes directement à l'une ou l'autre équipe.</td>
+</tr>
+<tr class="even">
+<td>Outils d'analyse des données de jeu</td>
+<td>En 2027, l'équipe du marketing a souscrit seule, sans en parler au service de Mme PALOVRAN, un abonnement à des outils d'analyse en ligne, alimentés par les événements envoyés par les jeux. Ces outils ne sont reliés ni aux comptes des joueurs ni à leurs achats : personne ne sait si les abonnés de <em>Thalvorn</em> jouent plus ou moins que les autres joueurs. En janvier 2029, le marketing a demandé l'achat d'un second outil, « plus puissant ».</td>
+</tr>
+<tr class="odd">
+<td>Boutique en ligne</td>
+<td>Choisie en 2021 pour vendre des jeux et des contenus à l'unité, elle ne sait pas gérer un paiement qui se renouvelle chaque mois. Les abonnements à <em>Thalvorn</em> ne sont donc vendus que par les boutiques numériques et les magasins de consoles. Mme PALOVRAN : « Personne ne m'a demandé si la boutique pouvait vendre des abonnements. »</td>
+</tr>
+<tr class="even">
+<td>Assistance aux joueurs</td>
+<td>14 conseillers, du lundi au vendredi de 9 h à 18 h, renforcés par des intérimaires pendant les semaines de sortie d'un jeu. En 2028 : environ 90 000 demandes, dont 35 % sur l'abonnement ou les achats ; délai moyen de première réponse de deux jours en temps normal et de six jours pendant les semaines de sortie. L'outil de gestion des demandes n'est pas relié aux comptes des joueurs : le conseiller recherche le compte à la main.</td>
+</tr>
+<tr class="odd">
+<td>Comptes des joueurs</td>
+<td>Les comptes, créés à la première connexion à un jeu, contiennent le pseudonyme, l'adresse électronique, le pays et les achats faits sur la boutique en ligne ; les achats faits sur les boutiques numériques et les magasins de consoles n'y figurent pas.</td>
+</tr>
+</tbody>
+</table>
+<p>Aucun calcul de rentabilité, aucune analyse stratégique générale du secteur et aucun produit du marché ne sont attendus.</p>
+<h3 id="annexe-13--deux-si-deux-niveaux-de-pratique-constats-rassemblés-par-la-direction-des-opérations-auprès-des-deux-équipes-février-2029">ANNEXE 1.3 – Deux SI, deux niveaux de pratique (constats rassemblés par la direction des opérations auprès des deux équipes, février 2029)</h3>
+<p><strong>A. Constats</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Outillage de production (équipe de M. MERSANDIER)</th>
+<th>SI de gestion (service de Mme PALOVRAN)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gestion des changements</td>
+<td>Chaque nuit, les modifications du code déposées dans la journée sont intégrées automatiquement et le jeu est reconstruit ; une version qui ne se construit pas est signalée le matin. Toute modification du code est relue par un second développeur avant d'être acceptée. Depuis 2026, une procédure écrite de mise à jour des jeux (étapes, validation par le directeur technique, retour à la version précédente en cas d'échec) est appliquée par les deux studios. Aucun résultat de ces pratiques n'est mesuré.</td>
+<td>Les mises à jour du progiciel de comptabilité et d'achats sont installées à la date proposée par son éditeur, sans essai préalable ; Mme PALOVRAN prévient les utilisateurs par courriel quelques jours avant. Les modifications du paramétrage du progiciel et du logiciel de paie sont faites par le membre du service qui reçoit la demande, sans trace écrite.</td>
+</tr>
+<tr class="even">
+<td>Gestion des incidents</td>
+<td>Un tableau de suivi des défauts, commun aux deux studios : chaque défaut est enregistré, classé selon une échelle de gravité écrite (bloquant, majeur, mineur), attribué à un développeur et suivi jusqu'à sa correction. Aucun délai de correction n'est fixé ni mesuré.</td>
+<td>Les pannes et les demandes arrivent par courriel, par téléphone ou de vive voix ; aucune n'est enregistrée. En 2028, la paie de mars a été calculée deux fois à la suite d'une panne dont personne n'a recherché la cause.</td>
+</tr>
+<tr class="odd">
+<td>Gestion des accès</td>
+<td>Les droits sur le dépôt du code sont accordés par l'équipe de M. MERSANDIER, sur demande d'un chef de projet, selon trois profils (lecture, écriture, administration) ; la règle n'est pas écrite ; les droits accordés ne sont jamais revus.</td>
+<td>Les droits sur le progiciel, le logiciel de paie et la boutique en ligne sont accordés au cas par cas, sur simple courriel d'un responsable ; il n'existe ni profil ni liste des droits accordés.</td>
+</tr>
+<tr class="even">
+<td>Autres constats</td>
+<td>—</td>
+<td>Les relevés des ventes des quatre boutiques numériques et magasins de consoles sont ressaisis chaque mois dans des tableurs. Le progiciel est sauvegardé chaque nuit, mais aucune restauration n'a jamais été essayée.</td>
+</tr>
+</tbody>
+</table>
+<p>BRUMELOR n'a jamais évalué la maturité de ses pratiques. Aucune démarche de certification n'est envisagée.</p>
+<p><strong>B. Deux référentiels (résumé établi par la direction des opérations)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référentiel</th>
+<th>Ce qu'il évalue</th>
+<th>Échelle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CMMI</td>
+<td>la maturité des pratiques d'une organisation</td>
+<td>cinq niveaux : 1 initial (pratiques improvisées, qui dépendent des personnes) ; 2 géré (pratiques planifiées et suivies, mais propres à une équipe ou à un projet) ; 3 défini (pratiques écrites, communes à l'organisation et appliquées par tous) ; 4 géré quantitativement (pratiques pilotées par des mesures et des objectifs chiffrés) ; 5 en optimisation (pratiques améliorées en continu à partir des mesures)</td>
+</tr>
+<tr class="even">
+<td>COBIT 2019</td>
+<td>la capacité de chaque processus de gouvernance et de management de l'informatique (40 objectifs répartis en cinq domaines) à atteindre son but</td>
+<td>niveaux de capacité de 0 (processus absent ou incomplet) à 5</td>
+</tr>
+</tbody>
+</table>
+<h3 id="annexe-14--la-localisation-des-textes-des-jeux-description-du-processus-par-m-théo-varnellier-responsable-de-la-localisation-et-proposition-de-m-hugo-mersandier-février-2029">ANNEXE 1.4 – La localisation des textes des jeux (description du processus par M. Théo VARNELLIER, responsable de la localisation, et proposition de M. Hugo MERSANDIER, février 2029)</h3>
+<p><strong>A. Le processus actuel</strong></p>
+<p>Les textes des jeux (dialogues, quêtes, menus, descriptions des objets) sont écrits en français ; un jeu en compte environ 180 000 lignes. Ils sont traduits en onze langues par 25 traducteurs indépendants, pour une diffusion en douze langues.</p>
+<table>
+<thead>
+<tr class="header">
+<th>N°</th>
+<th>Étape</th>
+<th>Acteur</th>
+<th>Support</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Écriture des textes dans le moteur de jeu</td>
+<td>scénaristes et concepteurs</td>
+<td>moteur de jeu</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Export des textes à traduire, un tableur par langue</td>
+<td>équipe de la localisation (quatre personnes)</td>
+<td>tableurs</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Envoi des tableurs aux traducteurs</td>
+<td>équipe de la localisation</td>
+<td>courriel</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Traduction, sans voir le jeu ni l'écran où le texte s'affichera ; questions sur le contexte posées par courriel</td>
+<td>traducteurs indépendants</td>
+<td>tableurs, courriel</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Retour des tableurs traduits</td>
+<td>traducteurs indépendants</td>
+<td>courriel</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Réintégration des traductions dans le moteur de jeu, ligne à ligne</td>
+<td>deux personnes de l'équipe de la localisation</td>
+<td>copier-coller</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Vérification à l'écran</td>
+<td>testeurs (annexe 1.5)</td>
+<td>jeu en cours de test</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Ce qui s'est passé pour la mise à jour de <em>Thalvorn</em> de novembre 2028 (environ 6 000 lignes nouvelles ou modifiées)</strong></p>
+<ul>
+<li>Huit semaines se sont écoulées entre l'export des textes et la fin de leur réintégration.</li>
+<li>Trois traducteurs ont rendu leur tableur avec plus de deux semaines de retard.</li>
+<li>900 lignes ont été traduites à partir d'une version ancienne du texte français, modifié après l'export.</li>
+<li>Les testeurs ont signalé 1 400 textes coupés à l'écran, parce que la traduction était plus longue que l'espace prévu.</li>
+<li>250 corrections du texte français, faites pendant les tests, n'ont pas été reportées dans au moins une des onze autres langues.</li>
+</ul>
+<p>M. VARNELLIER : « Avec une mise à jour toutes les six semaines et <em>Ombrelune</em> en douze langues, nous n'y arriverons pas avec des tableurs et des courriels. »</p>
+<p><strong>C. La proposition de M. Hugo MERSANDIER</strong></p>
+<p>« Un grand modèle d'IA générative, accessible en ligne chez un fournisseur, pourrait produire une pré-traduction de chaque ligne, que nos traducteurs relisent et corrigent au lieu de tout traduire. Le même type d'outil pourrait générer des images de travail pour les décors d'<em>Ombrelune</em> : nos artistes exploreraient des ambiances en quelques heures au lieu de plusieurs jours de croquis, avant de dessiner eux-mêmes les décors définitifs. »</p>
+<p><strong>D. Les premiers essais (janvier 2029)</strong></p>
+<ul>
+<li>Pré-traduction de 2 000 lignes de <em>Thalvorn</em> en anglais et en allemand, relue par quatre traducteurs : temps de travail réduit d'environ un tiers sur les menus et les descriptions d'objets ; aucun gain sur les dialogues, presque entièrement repris (humour, ton propre à chaque personnage) ; plusieurs noms propres inventés pour le jeu traduits à tort comme des mots courants ; une réplique mentionnait une quête qui n'existe pas dans le jeu.</li>
+<li>Images de travail : deux artistes ont obtenu une quarantaine d'images d'ambiance en une journée ; plusieurs reprenaient des éléments très proches du style de jeux connus.</li>
+<li>Pour ces essais, des textes et des descriptions d'<em>Ombrelune</em>, jeu non encore annoncé, ont été saisis dans le service en ligne du fournisseur.</li>
+</ul>
+<p>Mme TARVENOT : « Nos décors sont notre signature. Je ne veux pas d'un jeu qui ressemble à tous les autres. »</p>
+<p>Aucune analyse juridique des droits sur les textes, les traductions ou les images, aucun détail technique des échanges et aucun produit du marché ne sont attendus.</p>
+<h3 id="annexe-15--le-contrat-de-tests-avec-qualdran-tests-note-de-mme-clémence-aubrival-responsable-de-la-production-et-extrait-des-conditions-actuelles-mars-2029">ANNEXE 1.5 – Le contrat de tests avec QUALDRAN Tests (note de Mme Clémence AUBRIVAL, responsable de la production, et extrait des conditions actuelles, mars 2029)</h3>
+<p><strong>A. Extrait des conditions actuelles</strong></p>
+<p>QUALDRAN Tests est l'entreprise de services du numérique (ESN), spécialisée dans les tests de jeux vidéo, qui teste les jeux de BRUMELOR depuis 2019.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rubrique</th>
+<th>Conditions actuelles</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Objet</td>
+<td>campagnes de tests des jeux et de leurs mises à jour avant leur publication : une trentaine de testeurs mobilisés pour chaque campagne</td>
+</tr>
+<tr class="even">
+<td>Durée</td>
+<td>trois ans, du 1er juillet 2026 au 30 juin 2029 ; les parties examinent le renouvellement au plus tard deux mois avant le terme, soit le 30 avril 2029</td>
+</tr>
+<tr class="odd">
+<td>Prix</td>
+<td>350 € par jour de testeur, facturé au nombre de jours réalisés, sans engagement de volume</td>
+</tr>
+<tr class="even">
+<td>Rapports</td>
+<td>un rapport des défauts constatés est remis à la fin de chaque campagne, sans délai fixé</td>
+</tr>
+<tr class="odd">
+<td>Confidentialité</td>
+<td>une clause générale de confidentialité ; aucune règle particulière pour les versions non publiées</td>
+</tr>
+<tr class="even">
+<td>Niveaux de service, pénalités</td>
+<td>aucun</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Note de Mme Clémence AUBRIVAL</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée (2028)</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Campagnes de tests</td>
+<td>6</td>
+</tr>
+<tr class="even">
+<td>Jours de testeur facturés</td>
+<td>1 800</td>
+</tr>
+<tr class="odd">
+<td>Montant facturé</td>
+<td>630 k€</td>
+</tr>
+<tr class="even">
+<td>Testeurs nouveaux sur le jeu, en moyenne, sur les trente d'une campagne</td>
+<td>18</td>
+</tr>
+<tr class="odd">
+<td>Délai moyen de remise du rapport après la fin d'une campagne</td>
+<td>6 jours</td>
+</tr>
+<tr class="even">
+<td>Défauts majeurs signalés par les joueurs après la publication d'une mise à jour (blocage d'une quête, sauvegarde perdue, arrêt du jeu au lancement)</td>
+<td>12</td>
+</tr>
+<tr class="odd">
+<td>Part de BRUMELOR dans le chiffre d'affaires de QUALDRAN Tests</td>
+<td>environ 25 %</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>En novembre 2028, des images d'<em>Ombrelune</em>, jeu non encore annoncé, ont été diffusées sur un forum de joueurs ; QUALDRAN Tests a reconnu qu'elles provenaient d'un de ses testeurs.</li>
+<li>Avec « Cap 2032 » et <em>Ombrelune</em>, nous prévoyons environ 2 000 jours de testeur en 2029, puis environ 2 400 jours par an à partir de 2030 : les mises à jour toutes les six semaines seront testées par des campagnes plus courtes, limitées aux contenus nouveaux, et nos développeurs automatiseront une partie des tests.</li>
+<li>Le directeur commercial de QUALDRAN Tests demande, pour renouveler le contrat, un prix de 400 € par jour et un engagement de BRUMELOR sur 2 000 jours par an pendant trois ans.</li>
+<li>Deux autres ESN ont fait une offre : la première propose 330 € par jour et une équipe de 20 testeurs dédiés, mais n'a jamais testé de jeu sur consoles ; la seconde propose 410 € par jour, une salle de tests sécurisée dans ses locaux et des rapports quotidiens, avec un engagement de trois ans.</li>
+<li>Une nouvelle ESN aurait besoin d'environ trois mois pour connaître nos jeux et nos outils. La prochaine campagne, celle de la mise à jour de <em>Thalvorn</em> de l'été, commence le 1er juillet 2029.</li>
+<li>Ce que je veux obtenir : une équipe stable, avec un noyau d'au moins 20 testeurs qui connaissent nos jeux ; des rapports remis dans les 48 heures qui suivent la fin d'une campagne ; une confidentialité renforcée pour les versions non publiées ; des pénalités si ces engagements ne sont pas tenus.</li>
+<li>La direction administrative et financière n'acceptera pas un prix supérieur à 370 € par jour.</li>
+</ul>
+<p>Aucune procédure de choix d'un prestataire n'est à organiser et aucune analyse juridique au-delà du principe n'est attendue.</p>
+<h3 id="annexe-16--deux-projets-à-lancer-en-2029-fiches-des-projets-mars-2029">ANNEXE 1.6 – Deux projets à lancer en 2029 (fiches des projets, mars 2029)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Rubrique</th>
+<th>Projet A – Nouveau progiciel de gestion</th>
+<th>Projet B – Portail des comptes des joueurs</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Objet</td>
+<td>remplacer le progiciel de comptabilité et d'achats et le logiciel de paie par un progiciel de gestion intégré, déjà choisi</td>
+<td>offrir à chaque joueur un espace en ligne pour gérer son abonnement (souscription, changement de formule, résiliation), consulter l'historique de ses achats, suivre ses demandes d'assistance et régler ses préférences (langue, notifications)</td>
+</tr>
+<tr class="even">
+<td>Sponsor</td>
+<td>directeur administratif et financier</td>
+<td>Mme Lucie TARVENOT, présidente</td>
+</tr>
+<tr class="odd">
+<td>Date</td>
+<td>bascule fixée au 1er janvier 2030 : l'éditeur de l'ancien progiciel cesse de le maintenir le 31 décembre 2029</td>
+<td>aucune date imposée ; une première version est souhaitée avant la sortie d'<em>Ombrelune</em> en 2030</td>
+</tr>
+<tr class="even">
+<td>Besoins</td>
+<td>connus et stables : les processus comptables, d'achats et de paie ne changent pas ; ils ont été décrits en 2028 avec les utilisateurs</td>
+<td>encore incertains : ils évolueront avec les retours des joueurs ; le marketing et l'assistance aux joueurs n'ont pas les mêmes priorités</td>
+</tr>
+<tr class="odd">
+<td>Contraintes</td>
+<td>la paie des 310 salariés doit être juste dès janvier 2030 ; les règles de paie et les déclarations à produire chaque mois sont connues et ne changent pas avec le progiciel ; les cumuls de l'année 2029 doivent être repris</td>
+<td>relier le portail aux comptes des joueurs, à la boutique en ligne et à l'outil de gestion des demandes d'assistance ; les données des joueurs sont des données personnelles</td>
+</tr>
+<tr class="even">
+<td>Équipe</td>
+<td>trois membres du service de Mme PALOVRAN ; l'intégrateur du progiciel, au forfait ; six utilisateurs clés de la comptabilité, des achats et de la paie, disponibles deux jours par semaine</td>
+<td>quatre développeurs (deux du service de Mme PALOVRAN, deux de l'équipe de M. MERSANDIER) ; la responsable de l'assistance aux joueurs, disponible deux jours par semaine ; 500 joueurs volontaires pour essayer les nouvelles fonctions</td>
+</tr>
+</tbody>
+</table>
+<p>Aucun chiffrage des projets et aucun produit du marché ne sont attendus.</p>
+<h3 id="annexe-17--ce-que-lon-oublie-dun-jeu-à-lautre-constats-et-témoignages-recueillis-par-la-direction-des-opérations-février-2029">ANNEXE 1.7 – Ce que l'on oublie d'un jeu à l'autre (constats et témoignages recueillis par la direction des opérations, février 2029)</h3>
+<p><strong>A. Constats</strong></p>
+<ul>
+<li>À la fin de chaque projet (jeu, extension, mise à jour majeure de contenu, adaptation d'un jeu aux consoles), l'équipe rédige un bilan (ce qui a fonctionné, ce qui a échoué, ce qu'il faudrait refaire). Quatorze bilans ont été retrouvés depuis 2019, dans cinq espaces de stockage différents ; aucun n'a été relu au lancement du projet suivant.</li>
+<li>Pour <em>Castelmire</em> (2022) comme pour <em>Thalvorn</em> (2025), les textes ont été arrêtés trop tard pour être traduits à temps : les versions dans quatre langues sont sorties deux mois après les autres.</li>
+<li>En 2028, l'équipe de Velmondière a passé trois mois à développer un outil qui mesure les performances des jeux sur consoles ; le second studio en utilisait un, qu'il avait mis au point en 2026.</li>
+<li>Trois développeurs expérimentés ont quitté BRUMELOR en 2028 ; l'un d'eux était le seul à connaître l'outil d'export des textes vers les tableurs.</li>
+<li>Outils existants : un wiki technique d'environ 900 pages, tenu par l'équipe de M. MERSANDIER (documentation du moteur et des outils de production) ; une gestion électronique des documents (GED) des contrats (indépendants, boutiques, prestataires), réservée à la direction administrative et financière ; un forum interne ouvert en 2023, dont le dernier message date de 2025 ; un intranet d'actualités (annonces, vie des deux studios), tenu par la communication interne.</li>
+</ul>
+<p><strong>B. Témoignages</strong></p>
+<ul>
+<li><strong>M. Hugo MERSANDIER</strong> : « Le wiki est notre mémoire technique, mais personne n'y écrit à la fin d'un projet : on passe au jeu suivant. Et la gestion des tâches ou le dépôt du code ne renvoient jamais vers ses pages. »</li>
+<li><strong>Mme Maëlle QUENTRIC, productrice au second studio</strong> : « Nous découvrons ce que fait Velmondière en lisant l'intranet d'actualités. Nos questions techniques passent par la messagerie instantanée, et les réponses s'y perdent. »</li>
+<li><strong>M. Théo VARNELLIER</strong> : « J'avais écrit dans le bilan de <em>Castelmire</em> qu'il fallait arrêter les textes trois mois avant la sortie. Personne ne l'a lu avant de planifier <em>Thalvorn</em>. »</li>
+<li><strong>Mme Inès PALOVRAN</strong> : « La GED des contrats est bien tenue, mais ce que nous avons appris en négociant avec nos prestataires n'est écrit nulle part. »</li>
+</ul>
+<p>Aucun produit du marché n'est à choisir et la gestion des compétences n'est pas à traiter.</p>
+<h3 id="annexe-18--repères-au-31122026">ANNEXE 1.8 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom et statut</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alignement stratégique</td>
+<td>modèle d'alignement stratégique (SAM) de Henderson et Venkatraman (1993), modèle théorique</td>
+<td>l'alignement est la mise en cohérence permanente de la stratégie de l'organisation et de son système d'information ; le modèle croise deux axes : l'ajustement stratégique (entre les choix tournés vers l'extérieur et l'organisation interne) et l'intégration fonctionnelle (entre le domaine des métiers et celui des technologies de l'information) ; il en résulte quatre domaines : stratégie de l'organisation, stratégie des technologies de l'information, organisation et processus métiers, infrastructure et processus du SI ; les perspectives d'alignement décrivent le chemin suivi entre trois domaines : exécution de la stratégie (la stratégie de l'organisation fixe l'organisation, que l'infrastructure du SI soutient), transformation technologique (la stratégie de l'organisation appelle une stratégie des technologies de l'information, qui fixe l'infrastructure du SI), potentiel concurrentiel (une technologie ouvre une stratégie nouvelle), niveau de service (le SI vise à mieux servir les métiers)</td>
+</tr>
+<tr class="even">
+<td>Maturité</td>
+<td>CMMI V3.0 (CMMI Institute, ISACA) ; COBIT 2019 (ISACA), référentiel de gouvernance et de management de l'informatique, en vigueur</td>
+<td>évaluer la maturité, c'est situer chaque domaine, preuves à l'appui, sur une échelle de niveaux décrits, puis fixer une cible et les étapes pour l'atteindre ; un niveau n'est atteint que si toutes ses exigences sont satisfaites ; ni CMMI ni COBIT 2019 ne sont des normes</td>
+</tr>
+<tr class="odd">
+<td>Processus et architecture du SI</td>
+<td>notions de cours</td>
+<td>un processus est un enchaînement d'activités, déclenché par un événement, qui produit un résultat ; l'architecture du SI organise les applications et leurs échanges : une donnée de référence a un seul propriétaire, elle est saisie une seule fois et circule par des échanges automatiques plutôt que par des ressaisies</td>
+</tr>
+<tr class="even">
+<td>Intelligence artificielle</td>
+<td>notions de cours ; règlement (UE) 2024/1689 sur l'intelligence artificielle (AI Act), modifié par le règlement (UE) 2026/1744 du 8 juillet 2026 : en vigueur, application échelonnée</td>
+<td>l'apprentissage automatique produit des prédictions ou des classements à partir d'un modèle entraîné sur des exemples ; un grand modèle d'IA générative, entraîné sur de très grands volumes de textes ou d'images, produit un contenu nouveau en enchaînant les éléments les plus probables : ce contenu est plausible, non garanti exact ; depuis le 2 février 2025, les organisations qui utilisent un système d'IA doivent assurer à leur personnel un niveau suffisant de maîtrise de l'IA ; depuis le 2 août 2026, des obligations de transparence s'appliquent, dont le marquage des contenus générés</td>
+</tr>
+<tr class="odd">
+<td>Relation avec une ESN et négociation</td>
+<td>notions de cours (principes)</td>
+<td>niveaux de service mesurables (délais, qualité), pénalités, confidentialité, réversibilité ; préparer une négociation : objectifs hiérarchisés et points non négociables, marge de chaque objectif (position idéale, position acceptable, point de rupture), concessions et contreparties, risques, solution de repli en cas d'échec</td>
+</tr>
+<tr class="even">
+<td>Méthodes de projet</td>
+<td>notions de cours ; The Scrum Guide (novembre 2020)</td>
+<td>cycle en V : phases successives (besoin, spécifications, conception, réalisation) et tests en miroir, jusqu'à la recette ; agile : livraisons courtes et fréquentes, priorités revues avec les utilisateurs ; Scrum : Product Owner, Scrum Master, Developers, sprints d'un mois au plus, revue de sprint, rétrospective ; approche hybride : cadrage et socle en V, parties évolutives en itérations ; jalons : points de décision datés</td>
+</tr>
+<tr class="odd">
+<td>Gestion des connaissances</td>
+<td>notions de cours</td>
+<td>connaissances tacites (savoir-faire des personnes) et explicites (formalisées) ; un dispositif de gestion des connaissances combine outils, processus et culture du partage ; outils : gestion électronique des documents (GED : classement, métadonnées, versions, droits d'accès), wiki (pages rédigées et mises à jour à plusieurs), forum (questions et réponses), intranet (portail d'information interne), intégrés au travail quotidien et aux autres applications</td>
+</tr>
+<tr class="even">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des joueurs (pseudonyme, adresse électronique, pays, achats, données de jeu rattachées au compte), des salariés et des indépendants sont protégées ; seules les données nécessaires à la finalité poursuivie sont collectées</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>« Cap 2032 » a été adopté sans les responsables du système d'information ; la production et la gestion n'ont pas le même niveau de pratique, sans que personne l'ait mesuré ; la localisation des textes ne suivra pas le rythme d'une mise à jour toutes les six semaines, et le directeur technique propose d'y recourir à l'IA générative ; le contrat de tests arrive à son terme après une fuite d'images d'<em>Ombrelune</em> ; deux projets doivent être lancés ; et les leçons de chaque jeu se perdent avant le suivant. Mme TARVENOT vous demande d'aligner, d'évaluer et de faire évoluer le système d'information. Vous mobiliserez pour cela les annexes 1.1 à 1.8 ainsi que vos connaissances professionnelles.</p>
+<p><strong>1.1 – L'alignement du système d'information sur « Cap 2032 » (3,5 points)</strong></p>
+<p>Présentez le modèle d'alignement stratégique de Henderson et Venkatraman (deux axes, quatre domaines, perspectives d'alignement). Analysez ensuite, à partir de l'annexe 1.2, trois signes de désalignement entre « Cap 2032 » et le système d'information, en situant chacun dans le modèle. Identifiez la perspective d'alignement que BRUMELOR devrait suivre, puis proposez trois actions d'alignement. Aucun calcul de rentabilité et aucune analyse stratégique générale du secteur ne sont attendus.</p>
+<p><strong>1.2 – La maturité des pratiques de la production et de la gestion (2,5 points)</strong></p>
+<p>Présentez l'intérêt d'une évaluation de la maturité et comparez les deux référentiels de l'annexe 1.3. Attribuez ensuite, à partir de cette annexe, un niveau argumenté par des preuves aux trois domaines (gestion des changements, gestion des incidents, gestion des accès), pour l'outillage de production et pour le SI de gestion, puis fixez une cible à deux ans pour chacun de ces six couples. Aucune démarche de certification n'est attendue.</p>
+<p><strong>1.3 – La localisation des textes (1,5 point)</strong></p>
+<p>Décrivez, à partir de l'annexe 1.4, le processus actuel de localisation des textes et trois de ses dysfonctionnements, puis montrez comment l'architecture du système d'information (référentiel unique des textes, liaison avec le moteur de jeu, portail des traducteurs) peut le rationaliser. Aucun détail technique des échanges n'est attendu.</p>
+<p><strong>1.4 – L'IA générative dans la production (1 point)</strong></p>
+<p>Expliquez le fonctionnement d'un grand modèle d'IA générative, puis appréciez, à partir de l'annexe 1.4, les deux usages proposés par M. MERSANDIER : leurs apports, deux limites et une condition de mise en œuvre. Aucune analyse juridique des droits n'est attendue.</p>
+<p><strong>1.5 – Le renouvellement du contrat avec QUALDRAN Tests (1,5 point)</strong></p>
+<p>Préparez, à partir de l'annexe 1.5, la négociation du renouvellement du contrat de tests : objectifs de BRUMELOR et points non négociables, marges et concessions possibles, trois risques de la négociation et solution de repli en cas d'échec.</p>
+<p><strong>1.6 – Les méthodes des deux projets (1,5 point)</strong></p>
+<p>Présentez le cycle en V, les méthodes agiles et l'approche hybride, puis choisissez et justifiez, à partir de l'annexe 1.6, une méthode pour chacun des deux projets, en précisant pour chacun deux jalons ou rituels. Aucun chiffrage des projets n'est attendu.</p>
+<p><strong>1.7 – Les outils de gestion des connaissances au service des bilans de projet et des deux studios (1,5 point)</strong></p>
+<p>Proposez, à partir de l'annexe 1.7, l'intégration du wiki, de la GED, du forum et de l'intranet dans l'outillage de production et dans le SI de gestion, pour capitaliser les bilans de fin de projet et relier les deux studios : précisez le rôle de chaque outil et ses liens avec la gestion des tâches et le dépôt du code, puis deux conditions d'appropriation de ce dispositif. La gestion des compétences n'est pas à traiter.</p>
+<hr />
+<h2 id="dossier-2--ouvrir-analyser-et-héberger-les-données-des-jeux-12-points">DOSSIER 2 – OUVRIR, ANALYSER ET HÉBERGER LES DONNÉES DES JEUX (12 points)</h2>
+<h3 id="annexe-21---ouvrir-le-jeu-aux-créateurs--demandes-de-la-communauté-et-note-de-m-hugo-mersandier-directeur-technique-février-2029">ANNEXE 2.1 – « Ouvrir le jeu aux créateurs » (demandes de la communauté et note de M. Hugo MERSANDIER, directeur technique, février 2029)</h3>
+<p><strong>A. Ce que font aujourd'hui les créateurs</strong></p>
+<p>Environ 3 000 créateurs de modifications publient des cartes, des scénarios et des unités pour <em>Castelmire</em> et <em>Thalvorn</em> ; une quinzaine de sites communautaires tiennent des guides, des encyclopédies des unités et des classements. Faute d'accès prévu par le studio, ils récupèrent les données en lisant directement les fichiers installés avec le jeu, ou en relevant automatiquement les pages du classement de <em>Thalvorn</em> publié sur le site du studio.</p>
+<ul>
+<li>Les fichiers du jeu sont enregistrés dans des formats internes propres au moteur de jeu, non documentés, qui changent d'une mise à jour à l'autre. Après la mise à jour de <em>Thalvorn</em> de novembre 2028, environ 60 % des modifications ne fonctionnaient plus, et les sites ont affiché pendant trois semaines des caractéristiques d'unités fausses.</li>
+<li>Les relevés automatiques du classement atteignent 50 000 consultations par heure les soirs de tournoi ; le site du studio a été ralenti à deux reprises en 2028.</li>
+<li>En janvier 2029, un site a publié la liste des 1 000 meilleurs joueurs de <em>Thalvorn</em>, avec leur pseudonyme, leur pays et l'historique de leurs parties, reconstitués à partir des pages du classement.</li>
+</ul>
+<p><strong>B. Les demandes de la communauté (synthèse des messages du forum officiel, janvier 2029)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Demande</th>
+<th>Origine</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modifier les cartes, les règles et les unités pour créer des scénarios</td>
+<td>créateurs de modifications de <em>Castelmire</em> et de <em>Thalvorn</em></td>
+</tr>
+<tr class="even">
+<td>Disposer des caractéristiques des unités, des bâtiments et des objets dans un format lisible et stable, à chaque mise à jour</td>
+<td>créateurs et sites communautaires</td>
+</tr>
+<tr class="odd">
+<td>Publier des statistiques des parties classées de <em>Thalvorn</em> (taux de victoire par faction et par unité, durée des parties)</td>
+<td>sites de guides et de classements</td>
+</tr>
+<tr class="even">
+<td>Suivre les parties classées en cours, avec la position des unités des deux joueurs</td>
+<td>deux sites qui diffusent des parties commentées</td>
+</tr>
+<tr class="odd">
+<td>Afficher une fiche par joueur : historique de ses parties, pays, temps de jeu</td>
+<td>un site de classements</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Une unité de <em>Thalvorn</em> décrite sous deux formes (extrait fourni par l'équipe de M. MERSANDIER, à lire)</strong></p>
+<p>Forme XML :</p>
+<pre><code>&lt;unite id=&quot;arbaletrier_lourd&quot; version_jeu=&quot;3.2&quot;&gt;
+  &lt;nom langue=&quot;fr&quot;&gt;Arbalétrier lourd&lt;/nom&gt;
+  &lt;faction&gt;Ordre du Lichen&lt;/faction&gt;
+  &lt;cout or=&quot;120&quot; bois=&quot;40&quot;/&gt;
+  &lt;points_de_vie&gt;180&lt;/points_de_vie&gt;
+  &lt;portee&gt;6&lt;/portee&gt;
+&lt;/unite&gt;</code></pre>
+<p>Forme JSON :</p>
+<pre><code>{
+  &quot;id&quot;: &quot;arbaletrier_lourd&quot;,
+  &quot;version_jeu&quot;: &quot;3.2&quot;,
+  &quot;nom&quot;: {&quot;fr&quot;: &quot;Arbalétrier lourd&quot;},
+  &quot;faction&quot;: &quot;Ordre du Lichen&quot;,
+  &quot;cout&quot;: {&quot;or&quot;: 120, &quot;bois&quot;: 40},
+  &quot;points_de_vie&quot;: 180,
+  &quot;portee&quot;: 6
+}</code></pre>
+<p><strong>D. La note de M. Hugo MERSANDIER</strong></p>
+<p>« Les créateurs ouvrent déjà nos jeux à leurs créations, mais sans nous et avec des données souvent fausses. Je propose d'ouvrir une interface de programmation publique et gratuite, réservée aux créateurs inscrits sur un portail du studio. Nos formats internes changent à chaque mise à jour : l'interface doit être stable et séparée des fichiers du jeu. L'outil d'export de nos cartes produit déjà du XML ; les créateurs, qui travaillent surtout avec des outils du web, nous réclament du JSON. Je peux y consacrer deux personnes de mon équipe pendant six mois, pas davantage, car <em>Ombrelune</em> mobilise tout le monde. Trois risques m'inquiètent : la charge sur nos serveurs, la triche dans les parties classées et les données personnelles des joueurs. »</p>
+<p>Aucune requête, aucun schéma XML ou JSON à écrire, aucun détail technique des échanges et aucun produit du marché ne sont attendus.</p>
+<h3 id="annexe-22---faut-il-garder-le-mode-multijoueur---question-de-la-présidente-données-disponibles-et-tableau-de-bord-du-marketing-mars-2029">ANNEXE 2.2 – « Faut-il garder le mode multijoueur ? » (question de la présidente, données disponibles et tableau de bord du marketing, mars 2029)</h3>
+<p><strong>A. La question de Mme Lucie TARVENOT</strong></p>
+<p>« Le mode multijoueur de <em>Thalvorn</em> attire de moins en moins de joueurs et ses serveurs nous coûtent de plus en plus cher. Faut-il le garder tel quel, le réduire ou le fermer pour reporter nos efforts sur <em>Ombrelune</em> ? Je veux une réponse argumentée, fondée sur nos données, pour le comité de direction de juin 2029. »</p>
+<p><strong>B. Quelques chiffres de <em>Thalvorn</em>, rassemblés par les équipes</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>2026</th>
+<th>2027</th>
+<th>2028</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Joueurs actifs de <em>Thalvorn</em>, en moyenne par mois</td>
+<td>700 000</td>
+<td>650 000</td>
+<td>600 000</td>
+</tr>
+<tr class="even">
+<td>Part de ces joueurs ayant joué au moins une partie multijoueur dans le mois</td>
+<td>45 %</td>
+<td>38 %</td>
+<td>30 %</td>
+</tr>
+<tr class="odd">
+<td>Parties multijoueurs, en moyenne par mois</td>
+<td>9 millions</td>
+<td>7 millions</td>
+<td>5 millions</td>
+</tr>
+<tr class="even">
+<td>Temps d'attente moyen avant une partie classée</td>
+<td>1 minute</td>
+<td>2 minutes</td>
+<td>4 minutes</td>
+</tr>
+<tr class="odd">
+<td>Part des parties multijoueurs abandonnées avant la fin</td>
+<td>10 %</td>
+<td>14 %</td>
+<td>20 %</td>
+</tr>
+<tr class="even">
+<td>Abonnés de <em>Thalvorn</em> en fin d'année</td>
+<td>90 000</td>
+<td>110 000</td>
+<td>120 000</td>
+</tr>
+<tr class="odd">
+<td>Facture du fournisseur d'informatique en nuage pour les serveurs du jeu multijoueur, sur l'année</td>
+<td>750 k€</td>
+<td>900 k€</td>
+<td>1 050 k€</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>M. Hugo MERSANDIER</strong> : « La facture a augmenté parce que le fournisseur a relevé ses prix en 2027 et en 2028, et parce que nous avons ouvert en 2027 des serveurs dans deux régions du monde supplémentaires, qui fonctionnent même quand peu de joueurs sont connectés. »</li>
+<li><strong>La directrice du marketing</strong> : « Les joueurs du mode multijoueur dépensent en moyenne deux fois plus en contenus additionnels que les autres. Fermer ce mode ferait fuir nos meilleurs clients. »</li>
+</ul>
+<p><strong>C. Les données disponibles (inventaire dressé par l'analyste des données)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Contenu</th>
+<th>Défauts connus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Événements de jeu envoyés par les jeux installés chez les joueurs</td>
+<td>début et fin de chaque partie, mode (solo, multijoueur libre, multijoueur classé), durée, abandon, faction jouée, identifiant du compte</td>
+<td>un même événement est parfois envoyé deux fois quand la connexion se coupe ; l'heure enregistrée est celle de l'appareil du joueur, sans fuseau horaire</td>
+</tr>
+<tr class="even">
+<td>Journaux des serveurs du jeu multijoueur</td>
+<td>parties en cours, temps d'attente avant une partie, occupation de chaque serveur, par région du monde</td>
+<td>conservés trente jours seulement</td>
+</tr>
+<tr class="odd">
+<td>Comptes des joueurs</td>
+<td>pseudonyme, adresse électronique, pays, date de création, achats faits sur la boutique en ligne</td>
+<td>environ 40 000 comptes créés par les testeurs et les développeurs, mêlés aux comptes des joueurs, sans marque distinctive</td>
+</tr>
+<tr class="even">
+<td>Achats et abonnements</td>
+<td>relevés mensuels des quatre boutiques numériques et magasins de consoles, et ventes de la boutique en ligne</td>
+<td>les relevés des boutiques ne portent pas l'identifiant du compte BRUMELOR ; environ 60 % des joueurs ont relié leur compte de boutique à leur compte BRUMELOR</td>
+</tr>
+<tr class="odd">
+<td>Tickets d'assistance</td>
+<td>demandes des joueurs, catégorie choisie par le joueur, texte libre</td>
+<td>environ 6 000 tickets en 2028 sur l'attente ou les déconnexions en multijoueur, souvent classés « autre »</td>
+</tr>
+<tr class="even">
+<td>Avis publiés sur les boutiques</td>
+<td>note de 1 à 5 et commentaire, par langue</td>
+<td>les avis ne distinguent pas le jeu en solo du jeu en multijoueur</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Le tableau de bord actuel de l'équipe du marketing</strong></p>
+<ul>
+<li>Quarante indicateurs sur six pages, mis à jour chaque semaine par l'analyste des données à partir de cinq exports retraités dans un tableur.</li>
+<li>Exemples : nombre total de comptes créés depuis 2025 ; téléchargements de la bande-annonce d'<em>Ombrelune</em> ; abonnés aux comptes du studio sur les réseaux sociaux ; note moyenne des avis, toutes langues et tous jeux confondus ; nombre de parties jouées, solo et multijoueur ensemble.</li>
+<li>Aucun indicateur ne porte sur le coût des serveurs, le temps d'attente ou les abandons ; aucun n'a de cible ni de définition écrite.</li>
+<li>D'après l'analyste, seule la première page est lue.</li>
+</ul>
+<p>BRUMELOR compte un analyste des données, rattaché au service de Mme PALOVRAN, et aucun spécialiste de la visualisation. Aucun calcul statistique, aucune requête et aucun produit du marché ne sont attendus.</p>
+<h3 id="annexe-23--les-données-des-jeux-et-leur-hébergement-note-de-mme-inès-palovran-responsable-des-systèmes-dinformation-de-gestion-mars-2029">ANNEXE 2.3 – Les données des jeux et leur hébergement (note de Mme Inès PALOVRAN, responsable des systèmes d'information de gestion, mars 2029)</h3>
+<p>« <strong>Ce que nous collectons.</strong> Les jeux envoient en continu des événements de télémétrie : en moyenne 1,5 To par jour, et jusqu'à 4 To par jour pendant la semaine qui suit la sortie d'une mise à jour. Environ 2 000 To sont conservés depuis la sortie de <em>Thalvorn</em>, sans règle de suppression. S'y ajoutent les journaux des serveurs du jeu, les textes des tickets d'assistance et les avis publiés sur les boutiques, rédigés dans une dizaine de langues. Les données sont traitées chaque nuit : la production découvre le lendemain qu'une nouvelle unité déséquilibre les parties, alors qu'elle voudrait le savoir dans l'heure qui suit une mise à jour.</p>
+<p><strong>Où nous les hébergeons.</strong> Les comptes des six millions de joueurs et la télémétrie, rattachée à chaque compte par son identifiant, sont hébergés chez le fournisseur d'informatique en nuage qui loue aussi nos serveurs de jeu. Il nous fournit le stockage, des bases de données et des outils d'analyse, facturés à l'usage. Les centres de données qu'il utilise pour BRUMELOR sont situés dans l'Union européenne, mais sa maison mère est établie hors de l'Union, dans un pays dont le droit permet aux autorités d'exiger d'une entreprise du pays l'accès aux données qu'elle héberge, y compris à l'étranger. Récupérer nos données chez lui nous coûterait cher en transferts sortants, et nos traitements utilisent plusieurs de ses services propres.</p>
+<p><strong>Deux options.</strong></p>
+<ul>
+<li>Option 1 : tout laisser chez le fournisseur actuel.</li>
+<li>Option 2 : migrer les comptes des joueurs vers un hébergeur européen dont l'offre est qualifiée SecNumCloud, et garder chez le fournisseur actuel une télémétrie anonymisée, qui ne porterait plus l'identifiant du compte. Migration : environ 150 k€ et deux personnes de mon service pendant six mois ; hébergement des comptes : environ 40 k€ de plus par an ; l'hébergeur européen propose moins d'outils d'analyse.</li>
+</ul>
+<p><strong>La demande de l'éditeur actionnaire.</strong> L'éditeur international qui détient 30 % du capital, établi hors de l'Union européenne et qui publie lui-même des jeux de stratégie, demande à recevoir chaque jour une copie de toutes les données brutes de nos jeux, comptes des joueurs compris, "pour les croiser avec celles de ses propres jeux et mieux conseiller BRUMELOR". Je ne sais pas quoi lui répondre. »</p>
+<p>Aucune analyse juridique et aucun produit du marché ne sont attendus.</p>
+<h3 id="annexe-24--les-serveurs-du-jeu-multijoueur-comparaison-préparée-par-léquipe-de-m-hugo-mersandier-et-coûts-relevés-par-la-direction-des-opérations-mars-2029">ANNEXE 2.4 – Les serveurs du jeu multijoueur (comparaison préparée par l'équipe de M. Hugo MERSANDIER et coûts relevés par la direction des opérations, mars 2029)</h3>
+<p><strong>A. La comparaison de l'équipe du directeur technique, pour trois ans (2030 à 2032)</strong></p>
+<p>Les montants sont en milliers d'euros (k€) sur trois ans, au niveau des prix et de la fréquentation de 2028. <em>Ombrelune</em> n'est pas compris dans la comparaison.</p>
+<ul>
+<li><strong>Option A – rester dans le nuage, à la demande</strong> (situation actuelle) : les serveurs du jeu sont des machines louées à l'heure chez le fournisseur d'informatique en nuage, ajoutées ou retirées selon le nombre de joueurs connectés. Consommation des machines : <strong>2 700</strong> (900 par an).</li>
+<li><strong>Option B – louer des serveurs dédiés à un hébergeur</strong> : des serveurs physiques réservés à BRUMELOR, loués au mois avec un engagement ferme de trois ans. Location : <strong>1 350</strong> (450 par an) ; mise en place (installation, migration des serveurs du jeu, essais) : <strong>300</strong> la première année.</li>
+</ul>
+<p>Conclusion de l'équipe : « L'option B coûte 1 650 k€ contre 2 700 k€ : 1 050 k€ d'économies en trois ans. Avec 450 k€ d'économies par an, la mise en place est remboursée en huit mois : c'est un retour sur investissement en huit mois. »</p>
+<p><strong>B. Les coûts que la comparaison n'a pas retenus (relevés auprès de l'équipe et de la direction administrative et financière, en k€ sur trois ans)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Coût</th>
+<th>Option A</th>
+<th>Option B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Transferts sortants (données envoyées aux joueurs pendant les parties)</td>
+<td>450 (150 par an), facturés par le fournisseur en plus de la consommation</td>
+<td>150 (50 par an), facturés au-delà du volume compris dans la location</td>
+</tr>
+<tr class="even">
+<td>Capacité d'appoint pour les pics de lancement (semaines de sortie d'une mise à jour)</td>
+<td>comprise dans la consommation</td>
+<td>450 (150 par an) : serveurs loués à la demande en complément, les serveurs dédiés étant prévus pour la fréquentation habituelle</td>
+</tr>
+<tr class="odd">
+<td>Outil de supervision des serveurs</td>
+<td>compris dans l'offre du fournisseur</td>
+<td>90 (30 par an) : part des serveurs du jeu dans l'outil partagé avec la ferme de calcul</td>
+</tr>
+<tr class="even">
+<td>Astreintes des nuits et des week-ends</td>
+<td>30 (10 par an)</td>
+<td>180 (60 par an) : pannes matérielles à traiter avec l'hébergeur</td>
+</tr>
+<tr class="odd">
+<td>Temps de l'équipe des outils et de l'infrastructure de production</td>
+<td>120 (40 par an) : l'équivalent d'une demi-personne</td>
+<td>480 (160 par an) : l'équivalent de deux personnes (mises à jour des systèmes, capacité, pannes)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>À prix et à régions inchangés, chaque baisse de 10 % du nombre de parties multijoueurs réduirait la consommation de l'option A d'environ 70 k€ par an ; la location de l'option B ne baisse pas pendant les trois ans de l'engagement.</li>
+<li>Mme TARVENOT doit dire en juin 2029 si le mode multijoueur de <em>Thalvorn</em> est gardé, réduit ou fermé (annexe 2.2).</li>
+</ul>
+<p>Aucun calcul actualisé, aucune écriture, aucune règle comptable et aucune analyse d'écarts ne sont attendus ; aucune procédure de choix d'un prestataire n'est à organiser.</p>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les comptes des joueurs (pseudonyme, adresse électronique, pays, achats) et les données de jeu rattachées à un compte sont des données personnelles : elles sont collectées pour des finalités déterminées, limitées à ce qui est nécessaire, conservées pendant une durée limitée et protégées ; l'organisation qui les confie à un prestataire en reste responsable ; leur transfert hors de l'Union européenne n'est possible que dans les conditions prévues par le règlement ; des données réellement anonymisées, qu'on ne peut plus rattacher à une personne, ne sont plus des données personnelles, alors que des données pseudonymisées (identifiant remplacé par un code) le restent ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="even">
+<td>Changement de fournisseur en nuage</td>
+<td>règlement (UE) 2023/2854 du 13 décembre 2023 concernant des règles harmonisées portant sur l'équité de l'accès aux données et de l'utilisation des données (Data Act), applicable depuis le 12 septembre 2025</td>
+<td>il facilite notamment le changement de fournisseur de services d'informatique en nuage et la récupération de ses données par le client ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="odd">
+<td>Informatique en nuage de confiance</td>
+<td>référentiel du cloud de confiance du Cigref, V1 (27 mai 2021), V2 disponible</td>
+<td>trois piliers : la sécurité, l'immunité aux lois extra-européennes et la maîtrise de la dépendance ; toute exigence opérationnelle doit aussi pouvoir être exigée par contrat ; ce n'est ni un label ni une norme</td>
+</tr>
+<tr class="even">
+<td>Qualification d'une offre en nuage</td>
+<td>SecNumCloud, référentiel d'exigences applicables aux prestataires de services d'informatique en nuage, version 3.2 (8 mars 2022), ANSSI</td>
+<td>référentiel qui permet à l'ANSSI de qualifier une offre d'informatique en nuage précise ; une offre qualifiée doit notamment être protégée contre l'application de lois extra-européennes ; ce n'est ni un produit ni une norme</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire-1">Travail à faire</h3>
+<p>Les créateurs de modifications récupèrent les données des jeux sans accès prévu par le studio ; la présidente se demande s'il faut garder le mode multijoueur de <em>Thalvorn</em> ; les données des jeux grossissent chaque jour chez un fournisseur d'informatique en nuage soumis à un droit étranger, et l'éditeur actionnaire demande à y accéder ; enfin, le directeur technique propose de changer de mode d'hébergement des serveurs du jeu. Mme TARVENOT vous demande d'ouvrir, d'analyser et d'héberger les données des jeux. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – Une interface publique pour les créateurs (4 points)</strong></p>
+<p>Présentez les notions d'interopérabilité, d'interface de programmation et de format ouvert, puis comparez les formats XML et JSON en vous appuyant sur l'extrait de l'annexe 2.1. Proposez ensuite, à partir de cette annexe, l'interface publique que BRUMELOR ouvrirait aux créateurs : les données exposées et celles qui ne le seront pas, le format retenu et sa justification, la gestion des versions, la documentation et trois règles d'usage. Présentez enfin deux risques de cette ouverture et la parade à chacun. Aucune requête, aucun schéma XML ou JSON à écrire et aucun détail technique des échanges ne sont attendus.</p>
+<p><strong>2.2 – Les données au service de la décision sur le mode multijoueur (4 points)</strong></p>
+<p>Présentez les étapes de la chaîne de valeur des données. Appliquez-la ensuite, à partir de l'annexe 2.2, à la question de la présidente : question reformulée, données retenues et données écartées, trois traitements de nettoyage et analyses à mener, en appréciant l'affirmation de la directrice du marketing. Concevez deux visualisations destinées au comité de direction (type de graphique, données représentées, message). Relevez enfin trois défauts du tableau de bord actuel du marketing et proposez l'indicateur qui devrait ouvrir le tableau de bord de la décision (formule, source, fréquence, cible et axe). Aucun calcul statistique et aucune requête ne sont attendus.</p>
+<p><strong>2.3 – Les mégadonnées des jeux, l'informatique en nuage et la souveraineté (2 points)</strong></p>
+<p>Présentez les caractéristiques des mégadonnées, en les illustrant par les données des jeux de BRUMELOR, ainsi que les enjeux de l'informatique en nuage et de la souveraineté numérique. Comparez ensuite, à partir des annexes 2.3 et 2.5, les deux options d'hébergement au regard de trois critères et recommandez l'une d'elles, puis indiquez la réponse que vous proposez de faire à la demande de l'éditeur actionnaire. Aucune analyse juridique n'est attendue.</p>
+<p><strong>2.4 – Le coût des serveurs du jeu multijoueur (2 points)</strong></p>
+<p>Définissez le coût total de possession et distinguez les coûts directs, indirects et cachés. Complétez ensuite, à partir de l'annexe 2.4, la comparaison des deux options sur trois ans, en classant chaque coût dans l'une de ces trois catégories. Appréciez enfin le « retour sur investissement en huit mois » annoncé par l'équipe du directeur technique et indiquez l'option que vous recommandez. Les totaux s'obtiennent par additions ; aucun calcul actualisé n'est attendu.</p>
+<hr />
+<h2 id="dossier-3--auditer-fiabiliser-et-sécuriser-le-système-dinformation-et-en-mesurer-lempreinte-15-points">DOSSIER 3 – AUDITER, FIABILISER ET SÉCURISER LE SYSTÈME D'INFORMATION ET EN MESURER L'EMPREINTE (15 points)</h2>
+<h3 id="annexe-31--la-chaîne-de-publication-des-mises-à-jour-procédure-de-2026-entretien-avec-m-loïc-fernaguet-responsable-des-publications-incidents-de-2028-et-demande-de-la-présidente-février-2029">ANNEXE 3.1 – La chaîne de publication des mises à jour (procédure de 2026, entretien avec M. Loïc FERNAGUET, responsable des publications, incidents de 2028 et demande de la présidente, février 2029)</h3>
+<p><strong>A. La procédure écrite de 2026</strong></p>
+<p>Depuis 2026, une procédure écrite encadre la publication des mises à jour des jeux (contenus nouveaux et correctifs) par les deux studios. En 2028, BRUMELOR a publié 26 mises à jour, tous jeux confondus : 4 mises à jour de contenu et 22 correctifs.</p>
+<table>
+<thead>
+<tr class="header">
+<th>N°</th>
+<th>Étape</th>
+<th>Acteur prévu</th>
+<th>Outil</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Validation du code : chaque modification est relue par un second développeur avant d'être acceptée</td>
+<td>développeurs</td>
+<td>dépôt du code</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Compilation de la version candidate, pour les ordinateurs et pour chaque console</td>
+<td>responsable des publications</td>
+<td>ferme de calcul</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Tests internes de la version candidate</td>
+<td>testeurs salariés</td>
+<td>tableau de suivi des défauts</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Tests externalisés : campagne de l'ESN de tests, puis rapport des défauts</td>
+<td>ESN de tests</td>
+<td>espace d'échange de fichiers</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Approbation : signature de la fiche de publication, si aucun défaut bloquant n'est ouvert</td>
+<td>directeur technique</td>
+<td>fiche de publication (tableur)</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Envoi aux quatre boutiques numériques et magasins de consoles ; contrôle de conformité de la version par chaque fabricant de console (cinq à dix jours)</td>
+<td>responsable des publications</td>
+<td>portails des boutiques et des fabricants</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Mise en ligne sur les serveurs du jeu multijoueur (<em>Thalvorn</em>), à la date d'activation fixée</td>
+<td>responsable des publications</td>
+<td>console d'administration du fournisseur d'informatique en nuage</td>
+</tr>
+</tbody>
+</table>
+<p>La procédure prévoit aussi le « retour à la version précédente en cas d'échec », sans en décrire les modalités.</p>
+<p><strong>B. Ce que dit M. Loïc FERNAGUET, responsable des publications</strong></p>
+<ul>
+<li>« Pour les correctifs urgents, je compile, j'approuve et je publie moi-même : M. MERSANDIER m'a demandé de ne pas l'attendre quand des joueurs sont bloqués. Rien n'écrit ce qu'est un correctif urgent. En 2028, 15 des 22 correctifs sont passés ainsi, sans sa signature. »</li>
+<li>« Les tests externalisés durent deux semaines ; pour un correctif urgent, nous nous contentons des tests internes, parfois d'une demi-journée. »</li>
+<li>« J'ai les droits d'administration sur les portails des quatre boutiques et sur la console d'administration des serveurs du jeu ; deux développeurs les ont aussi, pour me remplacer pendant mes congés. »</li>
+<li>« La fiche de publication est un tableur : 9 des 26 publications de 2028 n'en ont pas. Je ne garde que la dernière version compilée de chaque jeu, faute de place sur la ferme de calcul. »</li>
+<li>« Nous ne savons pas toujours quelles modifications contient un correctif : la liste n'est tenue que pour les mises à jour de contenu. »</li>
+</ul>
+<p><strong>C. Trois incidents de 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Incident</th>
+<th>Conséquences</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Vendredi 22 septembre 2028, 21 h</td>
+<td>correctif de <em>Thalvorn</em> compilé, approuvé et publié par M. FERNAGUET, sans tests externalisés</td>
+<td>classement des parties classées remis à zéro pour 40 000 joueurs ; deux jours pour le rétablir ; environ 3 000 demandes d'assistance</td>
+</tr>
+<tr class="even">
+<td>Mardi 17 octobre 2028</td>
+<td>version de test de <em>Castelmire</em>, qui contient les commandes de triche réservées aux testeurs, envoyée par erreur sur le portail d'une boutique numérique à la place de la version candidate</td>
+<td>version en ligne pendant six heures, téléchargée par environ 12 000 joueurs ; vidéos des commandes de triche publiées par des joueurs</td>
+</tr>
+<tr class="odd">
+<td>Jeudi 7 décembre 2028</td>
+<td>correctif de <em>Castelmire – Les Marches d'hiver</em> qui provoque l'arrêt du jeu au lancement sur certains ordinateurs</td>
+<td>retour à la version précédente impossible, celle-ci n'ayant pas été conservée ; quatre jours pour produire un nouveau correctif ; environ 1 500 avis négatifs sur les boutiques</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. La demande de Mme Lucie TARVENOT, présidente</strong></p>
+<p>« À partir de 2030, chacun de nos jeux recevra une mise à jour de contenu toutes les six semaines : nous ne pouvons plus publier comme en 2028. Je vous demande de conduire un audit interne de la chaîne de publication des mises à jour, avec l'aide d'un cabinet spécialisé dans l'audit des systèmes d'information, et de présenter vos conclusions au comité de direction du lundi 4 juin 2029. Je veux savoir où sont les risques et quels contrôles nous devons mettre en place. »</p>
+<p>Le cabinet propose d'apprécier chaque risque par sa probabilité (faible, moyenne ou forte) et par son impact (limité, important ou grave). Un risque est jugé <strong>majeur</strong> si sa probabilité est forte et son impact au moins important, ou si son impact est grave et sa probabilité au moins moyenne ; les autres risques sont jugés modérés.</p>
+<p>Aucune norme d'audit, aucun audit légal et aucune écriture ne sont attendus ; le contrat de l'ESN de tests n'est pas à traiter dans ce dossier.</p>
+<h3 id="annexe-32--deux-propositions-dormélide-faits-rassemblés-par-la-direction-des-opérations-note-de-la-société-et-questions-du-comité-de-direction-février-2029">ANNEXE 3.2 – Deux propositions d'ORMÉLIDE (faits rassemblés par la direction des opérations, note de la société et questions du comité de direction, février 2029)</h3>
+<p>ORMÉLIDE est une jeune entreprise de services fondés sur les registres distribués, rencontrée par M. Hugo MERSANDIER lors d'un salon professionnel.</p>
+<p><strong>A. Les faits</strong></p>
+<ul>
+<li>En 2028, un jeu publié par un autre studio reprenait un thème musical très proche de celui de <em>Castelmire</em>. Pour dater sa création, BRUMELOR n'a pu présenter que la date du fichier dans le dépôt du code, qu'un administrateur peut modifier, et des courriels échangés avec le musicien indépendant qui l'avait composé.</li>
+<li>Environ 40 000 créations graphiques et musicales (croquis, modèles en trois dimensions, décors, morceaux de musique) sont déposées chaque année dans le dépôt du code et des ressources graphiques.</li>
+<li>En 2028, BRUMELOR a payé par virement international 25 traducteurs et testeurs indépendants établis hors de la zone euro : environ 1 200 virements, pour environ 900 k€. Les frais bancaires et de change supportés par BRUMELOR ont atteint environ 36 k€ ; chaque virement met trois à cinq jours ouvrés à arriver, et plusieurs indépendants se plaignent des frais que leur propre banque leur prélève.</li>
+</ul>
+<p><strong>B. Extrait de la note d'ORMÉLIDE</strong></p>
+<p>« <strong>Proposition 1 – Horodater vos créations.</strong> Chaque fois qu'une création est déposée dans votre dépôt, notre service calcule son empreinte numérique, une courte suite de caractères qui change si le fichier change d'un seul point, et l'inscrit sur une blockchain publique à preuve d'enjeu, avec le nom du fichier, le nom du projet et l'heure. Le fichier lui-même ne quitte jamais votre dépôt. Vous disposez ainsi d'une preuve infalsifiable de l'antériorité de vos créations, consultable par tous. Abonnement : 20 k€ par an.</p>
+<p><strong>Proposition 2 – Payer vos indépendants en jetons.</strong> Vous nous versez des euros ; nous les convertissons en jetons de monnaie électronique adossés à l'euro, émis par un établissement de monnaie électronique partenaire, et nous les transférons en quelques minutes dans le portefeuille numérique de chaque indépendant, qui les conserve ou les échange contre sa monnaie locale sur la plate-forme de son choix. Nos frais : 0,4 % des montants versés, soit des frais divisés par dix. Notre demande d'agrément comme prestataire de services sur crypto-actifs est en cours d'examen.</p>
+<p>Nos services emploient le vocabulaire de la norme ISO 22739 : c'est la garantie de leur sérieux. »</p>
+<p><strong>C. Les questions du comité de direction</strong></p>
+<ul>
+<li>M. Damien CHAVERLOT, directeur administratif et financier : « Une blockchain, n'est-ce pas une base de données partagée comme une autre ? Et nos indépendants y gagneront-ils vraiment ? »</li>
+<li>Mme Lucie TARVENOT : « Une preuve infalsifiable, c'est exactement ce qu'il nous faut pour les décors d'<em>Ombrelune</em>. »</li>
+<li>M. Hugo MERSANDIER : « Le registre est public : tout le monde pourra lire ce que nous y inscrivons. »</li>
+</ul>
+<p>Aucun développement, aucune écriture, aucune fiscalité et aucune analyse juridique de la valeur probante d'un horodatage ou des droits sur les créations ne sont attendus.</p>
+<h3 id="annexe-33--des-revenus-aux-tableaux-de-bord-note-de-m-damien-chaverlot-directeur-administratif-et-financier-février-2029">ANNEXE 3.3 – Des revenus aux tableaux de bord (note de M. Damien CHAVERLOT, directeur administratif et financier, février 2029)</h3>
+<p><strong>A. Les canaux de vente en 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Canal</th>
+<th>Part des ventes</th>
+<th>Relevé reçu chaque mois</th>
+<th>Devises</th>
+<th>Commissions et remboursements</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Boutique numérique A (ordinateurs)</td>
+<td>40 %</td>
+<td>fichier dans le format propre de la boutique</td>
+<td>dollar américain</td>
+<td>montants nets : commission et remboursements déjà déduits</td>
+</tr>
+<tr class="even">
+<td>Boutique numérique B (ordinateurs)</td>
+<td>18 %</td>
+<td>relevé en PDF</td>
+<td>euro</td>
+<td>montants bruts ; commission sur une ligne à part ; remboursements portés sur le relevé du mois suivant</td>
+</tr>
+<tr class="odd">
+<td>Magasin de consoles C</td>
+<td>20 %</td>
+<td>export du portail du fabricant</td>
+<td>six devises</td>
+<td>montants bruts ; commission et remboursements dans un second fichier</td>
+</tr>
+<tr class="even">
+<td>Magasin de consoles D</td>
+<td>10 %</td>
+<td>fichier dans le format propre du fabricant</td>
+<td>trois devises</td>
+<td>montants nets de commission ; remboursements mêlés aux ventes</td>
+</tr>
+<tr class="odd">
+<td>Boutique en ligne du studio</td>
+<td>12 %</td>
+<td>ventes enregistrées par la boutique ; paiements encaissés par un prestataire de paiement, qui reverse les fonds chaque semaine</td>
+<td>euro</td>
+<td>frais du prestataire déduits de ses versements</td>
+</tr>
+</tbody>
+</table>
+<p>Les boutiques et les magasins de consoles versent les revenus d'un mois 30 à 45 jours après sa fin. Les abonnements à <em>Thalvorn</em> sont vendus par les boutiques et les magasins de consoles : ils figurent dans leurs relevés, mêlés aux ventes de jeux et de contenus additionnels.</p>
+<p><strong>B. Ce que je constate</strong></p>
+<ul>
+<li>Chaque mois, une comptable ressaisit les quatre relevés dans un tableur (plus de 3 000 lignes : un jeu, un pays, une devise et un type de vente par ligne), convertit les devises au taux du jour de la ressaisie, regroupe les lignes, puis saisit les totaux dans le progiciel de comptabilité et d'achats. Il lui faut trois jours par mois. Quatre personnes ont modifié ce tableur en 2028, sans aucune trace des modifications.</li>
+<li>À la clôture de 2028, les ventes enregistrées pour les quatre boutiques et magasins de consoles différaient de 420 k€ des versements reçus. Trois semaines de recherches en ont expliqué 260 k€ : un relevé du magasin de consoles D saisi deux fois, des remboursements du magasin C enregistrés comme des ventes, des devises converties à des taux différents d'un mois à l'autre. 160 k€ restent inexpliqués.</li>
+<li>La boutique en ligne affiche 6,24 M€ de ventes en 2028 ; le prestataire de paiement a versé 6,10 M€. Personne n'a jamais rapproché les commandes de la boutique des encaissements du prestataire : la différence de 140 k€ mêle sans doute ses frais, des remboursements et des paiements refusés.</li>
+<li>Le tableau des revenus présenté chaque mois au comité de direction est tiré du tableur, avant les corrections de la comptabilité : ses totaux ne sont jamais ceux du progiciel.</li>
+</ul>
+<p><strong>C. Combien de joueurs actifs ?</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Document</th>
+<th>Joueurs actifs par mois (moyenne de 2028)</th>
+<th>Mode de calcul</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tableau de bord du marketing</td>
+<td>2,4 millions</td>
+<td>comptes connectés au moins une fois dans le mois, au site, à la boutique ou à un jeu, y compris les comptes créés par les testeurs et les développeurs</td>
+</tr>
+<tr class="even">
+<td>Rapport de la production</td>
+<td>1,3 million</td>
+<td>comptes ayant joué au moins une heure dans le mois</td>
+</tr>
+<tr class="odd">
+<td>Rapport annuel aux associés</td>
+<td>1,8 million</td>
+<td>comptes ayant lancé au moins un jeu dans le mois, calculés par l'analyste des données dans un tableur, à partir des événements envoyés par les jeux</td>
+</tr>
+</tbody>
+</table>
+<p>« Les associés et l'éditeur actionnaire nous demandent pourquoi le chiffre change d'un document à l'autre. Aucun document n'en donne la définition. »</p>
+<p>Aucune règle comptable, aucune écriture, aucun audit légal et aucune analyse d'écarts ne sont attendus ; aucun calcul n'est à faire au-delà de la lecture des montants.</p>
+<h3 id="annexe-34--la-fuite-dune-version-de-travail-dombrelune-chronologie-et-état-des-accès-établis-par-m-hugo-mersandier-février-2029">ANNEXE 3.4 – La fuite d'une version de travail d'<em>Ombrelune</em> (chronologie et état des accès établis par M. Hugo MERSANDIER, février 2029)</h3>
+<p><strong>A. Chronologie de l'incident</strong></p>
+<ul>
+<li><strong>Jeudi 28 décembre 2028, 3 h du matin</strong> : une version de travail jouable d'<em>Ombrelune</em> (environ deux heures de jeu) est téléchargée depuis le dépôt du code, avec le compte d'un musicien indépendant dont la mission s'est terminée en septembre 2028. Personne ne le remarque.</li>
+<li><strong>Samedi 13 janvier 2029</strong> : la version est diffusée sur un forum de joueurs et téléchargée environ 200 000 fois en deux jours ; un écho dans la presse spécialisée affirme que le jeu « ne sera jamais prêt pour 2030 ».</li>
+<li><strong>Lundi 15 janvier 2029</strong> : l'équipe retrouve le compte en cause et le désactive. Le musicien affirme n'avoir rien téléchargé ; il utilisait le même mot de passe sur d'autres sites. Les journaux de connexion du dépôt, conservés trente jours, ne permettent pas de savoir ce qui a été téléchargé avec ce compte avant le 16 décembre 2028.</li>
+</ul>
+<p><strong>B. L'état des accès en janvier 2029</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Ressource</th>
+<th>Comptes</th>
+<th>Constats</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dépôt du code et des ressources graphiques</td>
+<td>250 comptes de salariés ; 85 comptes d'indépendants et de salariés de prestataires (ESN de tests, studio de capture de mouvements)</td>
+<td>30 des 85 comptes externes appartiennent à des personnes sans mission en cours ; 52 comptes externes ont le profil « écriture », qui donne accès à tout le dépôt, <em>Ombrelune</em> compris ; 12 comptes d'administration, dont 3 appartiennent à des salariés partis</td>
+</tr>
+<tr class="even">
+<td>Consoles de développement</td>
+<td>40 consoles prêtées par les fabricants</td>
+<td>trois comptes partagés sur les portails des fabricants de consoles, utilisés par une cinquantaine de personnes ; mots de passe notés dans le wiki technique</td>
+</tr>
+<tr class="odd">
+<td>Messagerie et gestion des tâches</td>
+<td>380 comptes</td>
+<td>9 des 21 salariés partis en 2028 ont encore un compte actif ; les départs sont signalés à l'équipe de M. MERSANDIER par courriel, quand on y pense</td>
+</tr>
+<tr class="even">
+<td>Accès à distance</td>
+<td>tous les comptes</td>
+<td>les indépendants se connectent depuis leurs propres ordinateurs, de n'importe où, avec un identifiant et un mot de passe ; aucune authentification forte n'est demandée, pour aucun compte</td>
+</tr>
+</tbody>
+</table>
+<p>Les droits sur le dépôt sont accordés selon trois profils (lecture, écriture, administration), à la demande d'un chef de projet ; aucune règle n'est écrite et les droits ne sont jamais revus. BRUMELOR n'a ni responsable de la sécurité, ni politique de sécurité écrite.</p>
+<p><strong>C. La continuité de la production et des jeux</strong></p>
+<ul>
+<li>Le dépôt du code et des ressources graphiques (environ 120 To) est sauvegardé chaque nuit chez le fournisseur d'informatique en nuage qui loue les serveurs du jeu, dans le même centre de données. Aucune restauration n'a jamais été essayée ; M. MERSANDIER estime qu'une restauration complète prendrait « plusieurs jours ». Sans le dépôt, les 180 personnes qui produisent <em>Ombrelune</em> ne peuvent plus travailler.</li>
+<li><strong>Mardi 21 novembre 2028</strong>, mise à jour de contenu de <em>Thalvorn</em> : la base des parties classées n'a pas redémarré après la mise à jour ; l'équipe l'a reconstruite à partir de la sauvegarde de la nuit précédente. Les serveurs du jeu sont restés indisponibles 14 heures, les résultats des parties classées jouées pendant les neuf heures qui ont précédé la mise à jour ont été perdus, et environ 2 500 demandes d'assistance ont suivi.</li>
+<li>Les abonnés de <em>Thalvorn</em> paient chaque mois l'accès au jeu en ligne. Aucune durée maximale d'interruption ni aucune perte de données admissible n'ont été fixées ; il n'existe aucun plan de continuité ni de reprise.</li>
+</ul>
+<p>Aucune qualification pénale de la fuite, aucun test technique de sécurité, aucun paramétrage d'équipement, aucune démarche de certification et aucun produit du marché ne sont attendus ; le choix de l'hébergeur n'est pas à traiter dans ce dossier.</p>
+<h3 id="annexe-35--lempreinte-environnementale-du-studio-premier-bilan-de-mme-nadia-roussemin-office-manager-données-rassemblées-par-la-direction-des-opérations-et-demande-de-la-présidente-février-2029">ANNEXE 3.5 – L'empreinte environnementale du studio (premier bilan de Mme Nadia ROUSSEMIN, office manager, données rassemblées par la direction des opérations et demande de la présidente, février 2029)</h3>
+<p><strong>A. Le premier bilan</strong></p>
+<p>« En 2028, nos bureaux de Velmondière ont consommé 900 MWh d'électricité et 400 MWh de gaz pour le chauffage, d'après nos factures. Selon le calculateur gratuit de notre fournisseur d'énergie, cela représente environ 100 tonnes équivalent CO2, soit à peine un tiers de tonne par salarié. Notre studio est sobre. »</p>
+<p><strong>B. Les données disponibles</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Élément</th>
+<th>Données de 2028</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Postes de création</td>
+<td>300 ordinateurs puissants (cartes graphiques haut de gamme), chacun avec deux écrans, renouvelés tous les trois ans « pour suivre le moteur de jeu » ; 100 ordinateurs retirés en 2028, donnés ou stockés sans suivi ; 40 consoles de développement</td>
+</tr>
+<tr class="even">
+<td>Second studio</td>
+<td>70 salariés dans des bureaux loués ; aucune donnée collectée</td>
+</tr>
+<tr class="odd">
+<td>Ferme de calcul</td>
+<td>120 serveurs dans une salle du sous-sol des bureaux de Velmondière, sur le même compteur ; elle reconstruit chaque nuit les jeux pour toutes les plateformes et fonctionne jour et nuit</td>
+</tr>
+<tr class="even">
+<td>Serveurs du jeu et stockage des données</td>
+<td>loués chez le fournisseur d'informatique en nuage, dans trois régions du monde ; le fournisseur propose dans sa console d'administration un calculateur des émissions de ses services, que personne n'a consulté</td>
+</tr>
+<tr class="odd">
+<td>Téléchargements</td>
+<td>environ 15 000 To téléchargés par les joueurs (jeux, extension, mises à jour) ; une mise à jour oblige à retélécharger des fichiers entiers, même pour une petite modification</td>
+</tr>
+<tr class="even">
+<td>Usage chez les joueurs</td>
+<td>1,8 million de joueurs actifs par mois ; temps de jeu moyen d'environ 20 heures par mois ; jeux conçus pour des ordinateurs et des consoles récents</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Les outils envisagés</strong></p>
+<ul>
+<li>le calculateur d'émissions du fournisseur d'informatique en nuage, pour les serveurs du jeu et le stockage des données ;</li>
+<li>l'analyse du cycle de vie d'un poste de création, proposée par un bureau d'études ;</li>
+<li>le RGESN, pour la conception des jeux, des mises à jour et du site ;</li>
+<li>la méthode Bilan Carbone ou le GHG Protocol, pour un bilan d'ensemble.</li>
+</ul>
+<p><strong>D. La demande de Mme Lucie TARVENOT</strong></p>
+<p>« "Cap 2032" nous engage à réduire notre empreinte environnementale. Avant de fixer un objectif, je veux une mesure sérieuse de l'empreinte de notre système d'information et deux indicateurs suivis chaque année par le comité de direction. »</p>
+<p>Aucun calcul d'émissions, aucun facteur d'émission et aucun chiffre d'étude nationale ne sont attendus ; aucun assujettissement à un cadre de durabilité n'est à déterminer ; le coût et l'hébergement des serveurs du jeu ne sont pas à traiter dans ce dossier.</p>
+<h3 id="annexe-36--repères-au-31122026">ANNEXE 3.6 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance du SI</td>
+<td>COBIT 2019 (ISACA), en vigueur</td>
+<td>référentiel de gouvernance et de management de l'information et des technologies, organisé en 40 objectifs répartis en cinq domaines ; utilisable comme grille d'audit ; ce n'est ni une norme ni un logiciel</td>
+</tr>
+<tr class="even">
+<td>Contrôle interne</td>
+<td>COSO, <em>Internal Control — Integrated Framework</em> (2013), en vigueur</td>
+<td>cadre de contrôle interne en cinq composantes (environnement de contrôle, évaluation des risques, activités de contrôle, information et communication, pilotage) et dix-sept principes ; les activités de contrôle comprennent des contrôles généraux sur la technologie</td>
+</tr>
+<tr class="odd">
+<td>Vocabulaire des registres distribués</td>
+<td>ISO 22739:2024, <em>Chaînes de blocs et technologies de registres distribués — Vocabulaire</em> (2e édition), en vigueur</td>
+<td>norme de terminologie (bloc, nœud, consensus, jeton, contrat intelligent…) ; elle ne fixe aucune exigence et ne donne lieu à aucune certification</td>
+</tr>
+<tr class="even">
+<td>Crypto-actifs</td>
+<td>règlement (UE) 2023/1114 du 31 mai 2023 sur les marchés de crypto-actifs (MiCA), applicable depuis le 30/12/2024 et, pour ses dispositions sur les jetons de monnaie électronique, depuis le 30/06/2024</td>
+<td>il encadre l'offre au public de crypto-actifs, l'émission des jetons dits stables et l'agrément des prestataires de services sur crypto-actifs (conservation, échange…) ; un jeton de monnaie électronique vise à garder une valeur stable en se référant à une seule monnaie officielle et ne peut être émis que par un établissement de crédit ou un établissement de monnaie électronique</td>
+</tr>
+<tr class="odd">
+<td>Services de confiance</td>
+<td>règlement (UE) 2024/1183 du 11 avril 2024 modifiant le règlement (UE) n° 910/2014 (eIDAS 2), en vigueur</td>
+<td>cadre européen de l'identité numérique et des services de confiance, dont la signature électronique, l'horodatage électronique et les registres électroniques ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="even">
+<td>Sécurité de l'information</td>
+<td>ISO/IEC 27001:2022, <em>Sécurité de l'information, cybersécurité et protection de la vie privée — Systèmes de management de la sécurité de l'information — Exigences</em>, en vigueur</td>
+<td>norme d'exigences d'un système de management de la sécurité de l'information, fondé sur l'appréciation et le traitement des risques ; son annexe A énumère 93 mesures, dont le contrôle des accès et la gestion des identités ; son application est volontaire</td>
+</tr>
+<tr class="odd">
+<td>Continuité d'activité</td>
+<td>ISO 22301:2019, <em>Sécurité et résilience — Systèmes de management de la continuité d'activité — Exigences</em>, en vigueur</td>
+<td>norme d'exigences d'un système de management de la continuité d'activité : analyse des impacts sur l'activité, stratégies de continuité, plans, exercices et amélioration ; son application est volontaire</td>
+</tr>
+<tr class="even">
+<td>Écoconception</td>
+<td>Référentiel général d'écoconception de services numériques (RGESN), version 2 (2024), Arcep, Arcom et ADEME, en vigueur depuis le 17/05/2024</td>
+<td>critères d'écoconception des services numériques, regroupés par thèmes (stratégie, spécifications, architecture, contenus, hébergement…), dont la compatibilité des services avec des équipements anciens</td>
+</tr>
+<tr class="odd">
+<td>Mesure des émissions</td>
+<td>GHG Protocol, <em>Corporate Accounting and Reporting Standard</em> (WRI et WBCSD) ; méthode Bilan Carbone</td>
+<td>cadres de comptabilité des émissions de gaz à effet de serre en trois périmètres : émissions directes (scope 1), émissions liées à l'énergie achetée (scope 2), autres émissions indirectes, dont la fabrication des équipements achetés, les services achetés et l'utilisation des produits vendus (scope 3)</td>
+</tr>
+<tr class="even">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données des joueurs (pseudonyme, adresse électronique, pays, achats, données de jeu rattachées au compte), des salariés et des indépendants (identité, accès, coordonnées de paiement) sont des données personnelles : collectées pour des finalités déterminées, limitées à ce qui est nécessaire, conservées pendant une durée limitée et protégées par des mesures de sécurité appropriées ; aucune analyse juridique n'est attendue</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire-2">Travail à faire</h3>
+<p>La publication des mises à jour a provoqué trois incidents en 2028 ; une jeune entreprise propose d'horodater les créations du studio sur un registre distribué et de payer les indépendants en jetons ; les revenus des boutiques et le nombre de joueurs actifs changent d'un document à l'autre ; une version de travail d'<em>Ombrelune</em> a fuité, et ni le dépôt du code ni les serveurs du jeu ne sont couverts par un plan de continuité ; enfin, le premier bilan de l'empreinte du studio se limite aux bureaux de Velmondière. Mme TARVENOT vous demande d'auditer, de fiabiliser et de sécuriser le système d'information et d'en mesurer l'empreinte. Vous mobiliserez pour cela les annexes 1.1 et 3.1 à 3.6 ainsi que vos connaissances professionnelles.</p>
+<p><strong>3.1 – L'audit de la chaîne de publication des mises à jour (2 points)</strong></p>
+<p>Présentez les étapes d'une méthodologie d'audit du système d'information, de la cartographie des processus à l'évaluation des risques et des contrôles internes. Appliquez-la ensuite, à partir des annexes 3.1 et 3.6, à la chaîne de publication des mises à jour : établissez une cartographie sommaire du processus, évaluez trois risques selon l'échelle proposée par le cabinet, puis proposez trois contrôles internes, dont un contrôle de séparation des tâches. Aucun constat n'est à rédiger ; aucune norme d'audit, aucun audit légal et aucune écriture ne sont attendus.</p>
+<p><strong>3.2 – L'horodatage des créations et le paiement en jetons (1,5 point)</strong></p>
+<p>Évaluez, à partir des annexes 3.2 et 3.6, les deux propositions d'ORMÉLIDE, en présentant pour chacune une opportunité et deux risques. Situez-les ensuite au regard du règlement MiCA, du règlement eIDAS 2 et de la norme ISO 22739, puis formulez votre recommandation. Aucun développement, aucune fiscalité et aucune analyse juridique de la valeur probante ne sont attendus.</p>
+<p><strong>3.3 – La fiabilité des revenus et des indicateurs (4 points)</strong></p>
+<p>Présentez les enjeux de la fiabilité d'un système d'information comptable et décisionnel (exhaustivité, exactitude, traçabilité, rapprochements, définitions communes). Relevez ensuite, à partir de l'annexe 3.3, quatre failles de la chaîne qui va des relevés des boutiques et des encaissements jusqu'au progiciel de comptabilité et aux tableaux de bord, puis proposez quatre mesures de fiabilisation, chacune rattachée à une faille. Proposez enfin un indicateur de suivi de la fiabilité de cette chaîne, précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucune règle comptable, aucune écriture et aucun audit légal ne sont attendus.</p>
+<p><strong>3.4 – Les accès et la continuité de la production et des jeux (4 points)</strong></p>
+<p>Présentez la gestion des identités et des accès, puis distinguez le plan de continuité d'activité du plan de reprise d'activité. Proposez ensuite, à partir des annexes 3.4 et 3.6, un dispositif de gestion des accès des salariés, des indépendants et des prestataires (cycle de vie des comptes, moindre privilège, revues, authentification forte, fin des comptes partagés), puis les principes d'un plan de continuité et de reprise pour le dépôt du code et pour les serveurs du jeu (durée maximale d'interruption admissible, perte de données maximale admissible, sauvegardes, exercices). Proposez enfin un indicateur de suivi, précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucune qualification pénale, aucun test technique de sécurité, aucun paramétrage d'équipement et aucune démarche de certification ne sont attendus.</p>
+<p><strong>3.5 – La mesure de l'empreinte environnementale du système d'information (3,5 points)</strong></p>
+<p>Présentez les outils et les indicateurs de mesure de l'impact environnemental d'un système d'information (périmètres, analyse du cycle de vie, calculateurs, référentiels). Critiquez ensuite, à partir de l'annexe 3.5, le premier bilan de Mme ROUSSEMIN en relevant trois limites, puis proposez une démarche de mesure couvrant quatre postes (postes de création, ferme de calcul, serveurs du jeu, téléchargements et usage chez les joueurs), en précisant l'apport et la limite des outils envisagés. Proposez enfin deux indicateurs, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucun calcul d'émissions n'est attendu.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

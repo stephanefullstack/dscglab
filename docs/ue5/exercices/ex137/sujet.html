@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCG UE 5 : Ouvrir, analyser et héberger les données des jeux, BRUMELOR</title>
+<meta name="description" content="Sujet d'entraînement DSCG UE 5, session 2027, avec corrigé et barème. Ouvrir, analyser et héberger les données des jeux : BRUMELOR : interface publique ouverte aux créateurs de modifications et formats ouverts, chaîne de valeur des données de jeu et visualisations, mégadonnées, nuage et…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex137/sujet.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Ouvrir, analyser et héberger les données des jeux</h1><p class="cas">BRUMELOR : interface publique ouverte aux créateurs de modifications et formats ouverts, chaîne de valeur des données de jeu et visualisations, mégadonnées, nuage et souveraineté, coût total de possession des serveurs de jeu</p><p><strong>DOSSIER 2 – OUVRIR, ANALYSER ET HÉBERGER LES DONNÉES DES JEUX (12 points)</strong></p>
+<p>Durée conseillée : 54 min (12 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 46, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en mars 2029. BRUMELOR est un studio indépendant de jeux vidéo qui conçoit, édite et exploite lui-même ses jeux pour ordinateurs et consoles. Société par actions simplifiée fondée en 2011, dont le siège et le studio principal sont à Velmondière, une ville moyenne de l'ouest de la France, il dispose d'un second studio dans une grande ville du sud de la France. Son capital est détenu à 56 % par ses quatre fondateurs, à 14 % par des salariés et à 30 % par un éditeur international de jeux vidéo. Il exploite trois jeux : un jeu de gestion de cités médiévales sorti en 2022 et son extension sortie en 2024, vendus une fois, et un jeu de stratégie en ligne sorti en 2025, dont les parties multijoueurs passent par les serveurs du studio et qui propose un abonnement ; un quatrième jeu est en production pour une sortie en 2030. Les jeux comptent 1,8 million de joueurs actifs par mois et six millions de comptes de joueurs, réservés aux personnes majeures. En 2028, le chiffre d'affaires a atteint 52 M€, dont 39 M€ de ventes de jeux et 13 M€ de contenus additionnels et d'abonnements ; 88 % des ventes passent par quatre boutiques numériques et magasins de consoles, qui prélèvent une commission, et 12 % par la boutique en ligne du studio. BRUMELOR emploie 310 salariés, dont 240 à Velmondière, et fait appel à une soixantaine d'indépendants (traducteurs, testeurs, musiciens). Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « Cap 2032 », adopté par les associés en 2028, fixe quatre objectifs : passer du jeu vendu une fois au jeu entretenu dans la durée, avec des contenus réguliers et des abonnements ; sortir le quatrième jeu en 2030 sur ordinateurs et consoles, en douze langues ; ouvrir les jeux aux créations des joueurs ; sécuriser les créations du studio et réduire son empreinte environnementale. Le système d'information de BRUMELOR comprend deux ensembles. L'outillage de production, géré par l'équipe des outils et de l'infrastructure de production du directeur technique (quatorze personnes), réunit le moteur de jeu, le dépôt du code et des ressources graphiques, la gestion des tâches, une ferme de calcul et les serveurs du jeu multijoueur, loués chez un fournisseur d'informatique en nuage. Le SI de gestion, géré par un service de neuf personnes, réunit un progiciel de comptabilité et d'achats, un logiciel de paie, la boutique en ligne, le service d'assistance aux joueurs, les comptes des joueurs et des outils d'analyse des données de jeu. Les dépenses du système d'information se sont élevées à environ 6 M€ en 2028.</p>
+<p>Vous êtes le directeur (la directrice) des opérations de BRUMELOR, recruté(e) en septembre 2028 après dix ans chez un éditeur de logiciels de gestion, et rattaché(e) à la présidente, Mme Lucie TARVENOT, cofondatrice et directrice de la création. Le directeur technique, M. Hugo MERSANDIER, cofondateur, dirige l'équipe des outils et de l'infrastructure de production ; la responsable des systèmes d'information de gestion, Mme Inès PALOVRAN, est rattachée à la direction administrative et financière. La présidente vous confie trois travaux : aligner, évaluer et faire évoluer le système d'information (dossier 1) ; ouvrir, analyser et héberger les données des jeux (dossier 2) ; auditer, fiabiliser et sécuriser le système d'information et en mesurer l'empreinte (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-brumelor-et-chiffres-clés">ANNEXE 1.1 – Présentation de BRUMELOR et chiffres clés</h3>
+<p>BRUMELOR est un studio indépendant de jeux vidéo, société par actions simplifiée fondée en 2011, qui conçoit, édite et exploite lui-même ses jeux pour ordinateurs et consoles. Son siège et son studio principal sont à Velmondière, une ville moyenne de l'ouest de la France ; il dispose d'un second studio dans une grande ville du sud de la France. Son capital est détenu à 56 % par ses quatre fondateurs, à 14 % par des salariés et à 30 % par un éditeur international de jeux vidéo. Mme Lucie TARVENOT, cofondatrice et directrice de la création, en est la présidente ; M. Hugo MERSANDIER, cofondateur, en est le directeur technique ; Mme Inès PALOVRAN, responsable des systèmes d'information de gestion, est rattachée à la direction administrative et financière. L'exercice correspond à l'année civile : l'exercice 2028 est le dernier exercice clos.</p>
+<p><strong>Les jeux</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Jeu</th>
+<th>Genre</th>
+<th>Sortie</th>
+<th>Modèle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>Castelmire</em></td>
+<td>gestion de cités médiévales</td>
+<td>2022</td>
+<td>vendu une fois</td>
+</tr>
+<tr class="even">
+<td><em>Castelmire – Les Marches d'hiver</em></td>
+<td>extension de <em>Castelmire</em></td>
+<td>2024</td>
+<td>vendue une fois</td>
+</tr>
+<tr class="odd">
+<td><em>Thalvorn</em></td>
+<td>stratégie en ligne ; parties multijoueurs sur les serveurs du studio</td>
+<td>2025</td>
+<td>propose un abonnement</td>
+</tr>
+<tr class="even">
+<td><em>Ombrelune</em></td>
+<td>quatrième jeu, en production</td>
+<td>prévue en 2030</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>BRUMELOR en quelques chiffres (2028)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Joueurs actifs</td>
+<td>1,8 million par mois</td>
+</tr>
+<tr class="even">
+<td>Comptes de joueurs</td>
+<td>six millions, réservés aux personnes majeures</td>
+</tr>
+<tr class="odd">
+<td>Chiffre d'affaires</td>
+<td>52 M€</td>
+</tr>
+<tr class="even">
+<td>Répartition du chiffre d'affaires</td>
+<td>ventes de jeux 39 M€ ; contenus additionnels et abonnements 13 M€</td>
+</tr>
+<tr class="odd">
+<td>Canaux de vente</td>
+<td>88 % par quatre boutiques numériques et magasins de consoles, qui prélèvent une commission ; 12 % par la boutique en ligne du studio</td>
+</tr>
+<tr class="even">
+<td>Salariés</td>
+<td>310, dont 240 à Velmondière et 70 au second studio</td>
+</tr>
+<tr class="odd">
+<td>Indépendants (traducteurs, testeurs, musiciens)</td>
+<td>une soixantaine</td>
+</tr>
+<tr class="even">
+<td>Équipe des outils et de l'infrastructure de production</td>
+<td>14 personnes</td>
+</tr>
+<tr class="odd">
+<td>Service des systèmes d'information de gestion</td>
+<td>9 personnes</td>
+</tr>
+<tr class="even">
+<td>Dépenses du système d'information</td>
+<td>environ 6 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>L'outillage de production, géré par l'équipe des outils et de l'infrastructure de production du directeur technique : le moteur de jeu ; le dépôt du code et des ressources graphiques ; la gestion des tâches ; une ferme de calcul ; les serveurs du jeu multijoueur, loués chez un fournisseur d'informatique en nuage.</li>
+<li>Le SI de gestion, géré par le service de Mme PALOVRAN : un progiciel de comptabilité et d'achats ; un logiciel de paie ; la boutique en ligne ; le service d'assistance aux joueurs ; les comptes des joueurs ; des outils d'analyse des données de jeu.</li>
+</ul>
+<p><strong>Le plan « Cap 2032 » (2028)</strong></p>
+<ol type="1">
+<li>Passer du jeu vendu une fois au jeu entretenu dans la durée, avec des contenus réguliers et des abonnements.</li>
+<li>Sortir le quatrième jeu en 2030 sur ordinateurs et consoles, en douze langues.</li>
+<li>Ouvrir les jeux aux créations des joueurs.</li>
+<li>Sécuriser les créations du studio et réduire son empreinte environnementale.</li>
+</ol>
+<h3 id="annexe-21---ouvrir-le-jeu-aux-créateurs--demandes-de-la-communauté-et-note-de-m-hugo-mersandier-directeur-technique-février-2029">ANNEXE 2.1 – « Ouvrir le jeu aux créateurs » (demandes de la communauté et note de M. Hugo MERSANDIER, directeur technique, février 2029)</h3>
+<p><strong>A. Ce que font aujourd'hui les créateurs</strong></p>
+<p>Environ 3 000 créateurs de modifications publient des cartes, des scénarios et des unités pour <em>Castelmire</em> et <em>Thalvorn</em> ; une quinzaine de sites communautaires tiennent des guides, des encyclopédies des unités et des classements. Faute d'accès prévu par le studio, ils récupèrent les données en lisant directement les fichiers installés avec le jeu, ou en relevant automatiquement les pages du classement de <em>Thalvorn</em> publié sur le site du studio.</p>
+<ul>
+<li>Les fichiers du jeu sont enregistrés dans des formats internes propres au moteur de jeu, non documentés, qui changent d'une mise à jour à l'autre. Après la mise à jour de <em>Thalvorn</em> de novembre 2028, environ 60 % des modifications ne fonctionnaient plus, et les sites ont affiché pendant trois semaines des caractéristiques d'unités fausses.</li>
+<li>Les relevés automatiques du classement atteignent 50 000 consultations par heure les soirs de tournoi ; le site du studio a été ralenti à deux reprises en 2028.</li>
+<li>En janvier 2029, un site a publié la liste des 1 000 meilleurs joueurs de <em>Thalvorn</em>, avec leur pseudonyme, leur pays et l'historique de leurs parties, reconstitués à partir des pages du classement.</li>
+</ul>
+<p><strong>B. Les demandes de la communauté (synthèse des messages du forum officiel, janvier 2029)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Demande</th>
+<th>Origine</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modifier les cartes, les règles et les unités pour créer des scénarios</td>
+<td>créateurs de modifications de <em>Castelmire</em> et de <em>Thalvorn</em></td>
+</tr>
+<tr class="even">
+<td>Disposer des caractéristiques des unités, des bâtiments et des objets dans un format lisible et stable, à chaque mise à jour</td>
+<td>créateurs et sites communautaires</td>
+</tr>
+<tr class="odd">
+<td>Publier des statistiques des parties classées de <em>Thalvorn</em> (taux de victoire par faction et par unité, durée des parties)</td>
+<td>sites de guides et de classements</td>
+</tr>
+<tr class="even">
+<td>Suivre les parties classées en cours, avec la position des unités des deux joueurs</td>
+<td>deux sites qui diffusent des parties commentées</td>
+</tr>
+<tr class="odd">
+<td>Afficher une fiche par joueur : historique de ses parties, pays, temps de jeu</td>
+<td>un site de classements</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Une unité de <em>Thalvorn</em> décrite sous deux formes (extrait fourni par l'équipe de M. MERSANDIER, à lire)</strong></p>
+<p>Forme XML :</p>
+<pre><code>&lt;unite id=&quot;arbaletrier_lourd&quot; version_jeu=&quot;3.2&quot;&gt;
+  &lt;nom langue=&quot;fr&quot;&gt;Arbalétrier lourd&lt;/nom&gt;
+  &lt;faction&gt;Ordre du Lichen&lt;/faction&gt;
+  &lt;cout or=&quot;120&quot; bois=&quot;40&quot;/&gt;
+  &lt;points_de_vie&gt;180&lt;/points_de_vie&gt;
+  &lt;portee&gt;6&lt;/portee&gt;
+&lt;/unite&gt;</code></pre>
+<p>Forme JSON :</p>
+<pre><code>{
+  &quot;id&quot;: &quot;arbaletrier_lourd&quot;,
+  &quot;version_jeu&quot;: &quot;3.2&quot;,
+  &quot;nom&quot;: {&quot;fr&quot;: &quot;Arbalétrier lourd&quot;},
+  &quot;faction&quot;: &quot;Ordre du Lichen&quot;,
+  &quot;cout&quot;: {&quot;or&quot;: 120, &quot;bois&quot;: 40},
+  &quot;points_de_vie&quot;: 180,
+  &quot;portee&quot;: 6
+}</code></pre>
+<p><strong>D. La note de M. Hugo MERSANDIER</strong></p>
+<p>« Les créateurs ouvrent déjà nos jeux à leurs créations, mais sans nous et avec des données souvent fausses. Je propose d'ouvrir une interface de programmation publique et gratuite, réservée aux créateurs inscrits sur un portail du studio. Nos formats internes changent à chaque mise à jour : l'interface doit être stable et séparée des fichiers du jeu. L'outil d'export de nos cartes produit déjà du XML ; les créateurs, qui travaillent surtout avec des outils du web, nous réclament du JSON. Je peux y consacrer deux personnes de mon équipe pendant six mois, pas davantage, car <em>Ombrelune</em> mobilise tout le monde. Trois risques m'inquiètent : la charge sur nos serveurs, la triche dans les parties classées et les données personnelles des joueurs. »</p>
+<p>Aucune requête, aucun schéma XML ou JSON à écrire, aucun détail technique des échanges et aucun produit du marché ne sont attendus.</p>
+<h3 id="annexe-22---faut-il-garder-le-mode-multijoueur---question-de-la-présidente-données-disponibles-et-tableau-de-bord-du-marketing-mars-2029">ANNEXE 2.2 – « Faut-il garder le mode multijoueur ? » (question de la présidente, données disponibles et tableau de bord du marketing, mars 2029)</h3>
+<p><strong>A. La question de Mme Lucie TARVENOT</strong></p>
+<p>« Le mode multijoueur de <em>Thalvorn</em> attire de moins en moins de joueurs et ses serveurs nous coûtent de plus en plus cher. Faut-il le garder tel quel, le réduire ou le fermer pour reporter nos efforts sur <em>Ombrelune</em> ? Je veux une réponse argumentée, fondée sur nos données, pour le comité de direction de juin 2029. »</p>
+<p><strong>B. Quelques chiffres de <em>Thalvorn</em>, rassemblés par les équipes</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>2026</th>
+<th>2027</th>
+<th>2028</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Joueurs actifs de <em>Thalvorn</em>, en moyenne par mois</td>
+<td>700 000</td>
+<td>650 000</td>
+<td>600 000</td>
+</tr>
+<tr class="even">
+<td>Part de ces joueurs ayant joué au moins une partie multijoueur dans le mois</td>
+<td>45 %</td>
+<td>38 %</td>
+<td>30 %</td>
+</tr>
+<tr class="odd">
+<td>Parties multijoueurs, en moyenne par mois</td>
+<td>9 millions</td>
+<td>7 millions</td>
+<td>5 millions</td>
+</tr>
+<tr class="even">
+<td>Temps d'attente moyen avant une partie classée</td>
+<td>1 minute</td>
+<td>2 minutes</td>
+<td>4 minutes</td>
+</tr>
+<tr class="odd">
+<td>Part des parties multijoueurs abandonnées avant la fin</td>
+<td>10 %</td>
+<td>14 %</td>
+<td>20 %</td>
+</tr>
+<tr class="even">
+<td>Abonnés de <em>Thalvorn</em> en fin d'année</td>
+<td>90 000</td>
+<td>110 000</td>
+<td>120 000</td>
+</tr>
+<tr class="odd">
+<td>Facture du fournisseur d'informatique en nuage pour les serveurs du jeu multijoueur, sur l'année</td>
+<td>750 k€</td>
+<td>900 k€</td>
+<td>1 050 k€</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>M. Hugo MERSANDIER</strong> : « La facture a augmenté parce que le fournisseur a relevé ses prix en 2027 et en 2028, et parce que nous avons ouvert en 2027 des serveurs dans deux régions du monde supplémentaires, qui fonctionnent même quand peu de joueurs sont connectés. »</li>
+<li><strong>La directrice du marketing</strong> : « Les joueurs du mode multijoueur dépensent en moyenne deux fois plus en contenus additionnels que les autres. Fermer ce mode ferait fuir nos meilleurs clients. »</li>
+</ul>
+<p><strong>C. Les données disponibles (inventaire dressé par l'analyste des données)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Contenu</th>
+<th>Défauts connus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Événements de jeu envoyés par les jeux installés chez les joueurs</td>
+<td>début et fin de chaque partie, mode (solo, multijoueur libre, multijoueur classé), durée, abandon, faction jouée, identifiant du compte</td>
+<td>un même événement est parfois envoyé deux fois quand la connexion se coupe ; l'heure enregistrée est celle de l'appareil du joueur, sans fuseau horaire</td>
+</tr>
+<tr class="even">
+<td>Journaux des serveurs du jeu multijoueur</td>
+<td>parties en cours, temps d'attente avant une partie, occupation de chaque serveur, par région du monde</td>
+<td>conservés trente jours seulement</td>
+</tr>
+<tr class="odd">
+<td>Comptes des joueurs</td>
+<td>pseudonyme, adresse électronique, pays, date de création, achats faits sur la boutique en ligne</td>
+<td>environ 40 000 comptes créés par les testeurs et les développeurs, mêlés aux comptes des joueurs, sans marque distinctive</td>
+</tr>
+<tr class="even">
+<td>Achats et abonnements</td>
+<td>relevés mensuels des quatre boutiques numériques et magasins de consoles, et ventes de la boutique en ligne</td>
+<td>les relevés des boutiques ne portent pas l'identifiant du compte BRUMELOR ; environ 60 % des joueurs ont relié leur compte de boutique à leur compte BRUMELOR</td>
+</tr>
+<tr class="odd">
+<td>Tickets d'assistance</td>
+<td>demandes des joueurs, catégorie choisie par le joueur, texte libre</td>
+<td>environ 6 000 tickets en 2028 sur l'attente ou les déconnexions en multijoueur, souvent classés « autre »</td>
+</tr>
+<tr class="even">
+<td>Avis publiés sur les boutiques</td>
+<td>note de 1 à 5 et commentaire, par langue</td>
+<td>les avis ne distinguent pas le jeu en solo du jeu en multijoueur</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Le tableau de bord actuel de l'équipe du marketing</strong></p>
+<ul>
+<li>Quarante indicateurs sur six pages, mis à jour chaque semaine par l'analyste des données à partir de cinq exports retraités dans un tableur.</li>
+<li>Exemples : nombre total de comptes créés depuis 2025 ; téléchargements de la bande-annonce d'<em>Ombrelune</em> ; abonnés aux comptes du studio sur les réseaux sociaux ; note moyenne des avis, toutes langues et tous jeux confondus ; nombre de parties jouées, solo et multijoueur ensemble.</li>
+<li>Aucun indicateur ne porte sur le coût des serveurs, le temps d'attente ou les abandons ; aucun n'a de cible ni de définition écrite.</li>
+<li>D'après l'analyste, seule la première page est lue.</li>
+</ul>
+<p>BRUMELOR compte un analyste des données, rattaché au service de Mme PALOVRAN, et aucun spécialiste de la visualisation. Aucun calcul statistique, aucune requête et aucun produit du marché ne sont attendus.</p>
+<h3 id="annexe-23--les-données-des-jeux-et-leur-hébergement-note-de-mme-inès-palovran-responsable-des-systèmes-dinformation-de-gestion-mars-2029">ANNEXE 2.3 – Les données des jeux et leur hébergement (note de Mme Inès PALOVRAN, responsable des systèmes d'information de gestion, mars 2029)</h3>
+<p>« <strong>Ce que nous collectons.</strong> Les jeux envoient en continu des événements de télémétrie : en moyenne 1,5 To par jour, et jusqu'à 4 To par jour pendant la semaine qui suit la sortie d'une mise à jour. Environ 2 000 To sont conservés depuis la sortie de <em>Thalvorn</em>, sans règle de suppression. S'y ajoutent les journaux des serveurs du jeu, les textes des tickets d'assistance et les avis publiés sur les boutiques, rédigés dans une dizaine de langues. Les données sont traitées chaque nuit : la production découvre le lendemain qu'une nouvelle unité déséquilibre les parties, alors qu'elle voudrait le savoir dans l'heure qui suit une mise à jour.</p>
+<p><strong>Où nous les hébergeons.</strong> Les comptes des six millions de joueurs et la télémétrie, rattachée à chaque compte par son identifiant, sont hébergés chez le fournisseur d'informatique en nuage qui loue aussi nos serveurs de jeu. Il nous fournit le stockage, des bases de données et des outils d'analyse, facturés à l'usage. Les centres de données qu'il utilise pour BRUMELOR sont situés dans l'Union européenne, mais sa maison mère est établie hors de l'Union, dans un pays dont le droit permet aux autorités d'exiger d'une entreprise du pays l'accès aux données qu'elle héberge, y compris à l'étranger. Récupérer nos données chez lui nous coûterait cher en transferts sortants, et nos traitements utilisent plusieurs de ses services propres.</p>
+<p><strong>Deux options.</strong></p>
+<ul>
+<li>Option 1 : tout laisser chez le fournisseur actuel.</li>
+<li>Option 2 : migrer les comptes des joueurs vers un hébergeur européen dont l'offre est qualifiée SecNumCloud, et garder chez le fournisseur actuel une télémétrie anonymisée, qui ne porterait plus l'identifiant du compte. Migration : environ 150 k€ et deux personnes de mon service pendant six mois ; hébergement des comptes : environ 40 k€ de plus par an ; l'hébergeur européen propose moins d'outils d'analyse.</li>
+</ul>
+<p><strong>La demande de l'éditeur actionnaire.</strong> L'éditeur international qui détient 30 % du capital, établi hors de l'Union européenne et qui publie lui-même des jeux de stratégie, demande à recevoir chaque jour une copie de toutes les données brutes de nos jeux, comptes des joueurs compris, "pour les croiser avec celles de ses propres jeux et mieux conseiller BRUMELOR". Je ne sais pas quoi lui répondre. »</p>
+<p>Aucune analyse juridique et aucun produit du marché ne sont attendus.</p>
+<h3 id="annexe-24--les-serveurs-du-jeu-multijoueur-comparaison-préparée-par-léquipe-de-m-hugo-mersandier-et-coûts-relevés-par-la-direction-des-opérations-mars-2029">ANNEXE 2.4 – Les serveurs du jeu multijoueur (comparaison préparée par l'équipe de M. Hugo MERSANDIER et coûts relevés par la direction des opérations, mars 2029)</h3>
+<p><strong>A. La comparaison de l'équipe du directeur technique, pour trois ans (2030 à 2032)</strong></p>
+<p>Les montants sont en milliers d'euros (k€) sur trois ans, au niveau des prix et de la fréquentation de 2028. <em>Ombrelune</em> n'est pas compris dans la comparaison.</p>
+<ul>
+<li><strong>Option A – rester dans le nuage, à la demande</strong> (situation actuelle) : les serveurs du jeu sont des machines louées à l'heure chez le fournisseur d'informatique en nuage, ajoutées ou retirées selon le nombre de joueurs connectés. Consommation des machines : <strong>2 700</strong> (900 par an).</li>
+<li><strong>Option B – louer des serveurs dédiés à un hébergeur</strong> : des serveurs physiques réservés à BRUMELOR, loués au mois avec un engagement ferme de trois ans. Location : <strong>1 350</strong> (450 par an) ; mise en place (installation, migration des serveurs du jeu, essais) : <strong>300</strong> la première année.</li>
+</ul>
+<p>Conclusion de l'équipe : « L'option B coûte 1 650 k€ contre 2 700 k€ : 1 050 k€ d'économies en trois ans. Avec 450 k€ d'économies par an, la mise en place est remboursée en huit mois : c'est un retour sur investissement en huit mois. »</p>
+<p><strong>B. Les coûts que la comparaison n'a pas retenus (relevés auprès de l'équipe et de la direction administrative et financière, en k€ sur trois ans)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Coût</th>
+<th>Option A</th>
+<th>Option B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Transferts sortants (données envoyées aux joueurs pendant les parties)</td>
+<td>450 (150 par an), facturés par le fournisseur en plus de la consommation</td>
+<td>150 (50 par an), facturés au-delà du volume compris dans la location</td>
+</tr>
+<tr class="even">
+<td>Capacité d'appoint pour les pics de lancement (semaines de sortie d'une mise à jour)</td>
+<td>comprise dans la consommation</td>
+<td>450 (150 par an) : serveurs loués à la demande en complément, les serveurs dédiés étant prévus pour la fréquentation habituelle</td>
+</tr>
+<tr class="odd">
+<td>Outil de supervision des serveurs</td>
+<td>compris dans l'offre du fournisseur</td>
+<td>90 (30 par an) : part des serveurs du jeu dans l'outil partagé avec la ferme de calcul</td>
+</tr>
+<tr class="even">
+<td>Astreintes des nuits et des week-ends</td>
+<td>30 (10 par an)</td>
+<td>180 (60 par an) : pannes matérielles à traiter avec l'hébergeur</td>
+</tr>
+<tr class="odd">
+<td>Temps de l'équipe des outils et de l'infrastructure de production</td>
+<td>120 (40 par an) : l'équivalent d'une demi-personne</td>
+<td>480 (160 par an) : l'équivalent de deux personnes (mises à jour des systèmes, capacité, pannes)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>À prix et à régions inchangés, chaque baisse de 10 % du nombre de parties multijoueurs réduirait la consommation de l'option A d'environ 70 k€ par an ; la location de l'option B ne baisse pas pendant les trois ans de l'engagement.</li>
+<li>Mme TARVENOT doit dire en juin 2029 si le mode multijoueur de <em>Thalvorn</em> est gardé, réduit ou fermé (annexe 2.2).</li>
+</ul>
+<p>Aucun calcul actualisé, aucune écriture, aucune règle comptable et aucune analyse d'écarts ne sont attendus ; aucune procédure de choix d'un prestataire n'est à organiser.</p>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les comptes des joueurs (pseudonyme, adresse électronique, pays, achats) et les données de jeu rattachées à un compte sont des données personnelles : elles sont collectées pour des finalités déterminées, limitées à ce qui est nécessaire, conservées pendant une durée limitée et protégées ; l'organisation qui les confie à un prestataire en reste responsable ; leur transfert hors de l'Union européenne n'est possible que dans les conditions prévues par le règlement ; des données réellement anonymisées, qu'on ne peut plus rattacher à une personne, ne sont plus des données personnelles, alors que des données pseudonymisées (identifiant remplacé par un code) le restent ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="even">
+<td>Changement de fournisseur en nuage</td>
+<td>règlement (UE) 2023/2854 du 13 décembre 2023 concernant des règles harmonisées portant sur l'équité de l'accès aux données et de l'utilisation des données (Data Act), applicable depuis le 12 septembre 2025</td>
+<td>il facilite notamment le changement de fournisseur de services d'informatique en nuage et la récupération de ses données par le client ; aucune analyse juridique n'est attendue</td>
+</tr>
+<tr class="odd">
+<td>Informatique en nuage de confiance</td>
+<td>référentiel du cloud de confiance du Cigref, V1 (27 mai 2021), V2 disponible</td>
+<td>trois piliers : la sécurité, l'immunité aux lois extra-européennes et la maîtrise de la dépendance ; toute exigence opérationnelle doit aussi pouvoir être exigée par contrat ; ce n'est ni un label ni une norme</td>
+</tr>
+<tr class="even">
+<td>Qualification d'une offre en nuage</td>
+<td>SecNumCloud, référentiel d'exigences applicables aux prestataires de services d'informatique en nuage, version 3.2 (8 mars 2022), ANSSI</td>
+<td>référentiel qui permet à l'ANSSI de qualifier une offre d'informatique en nuage précise ; une offre qualifiée doit notamment être protégée contre l'application de lois extra-européennes ; ce n'est ni un produit ni une norme</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Les créateurs de modifications récupèrent les données des jeux sans accès prévu par le studio ; la présidente se demande s'il faut garder le mode multijoueur de <em>Thalvorn</em> ; les données des jeux grossissent chaque jour chez un fournisseur d'informatique en nuage soumis à un droit étranger, et l'éditeur actionnaire demande à y accéder ; enfin, le directeur technique propose de changer de mode d'hébergement des serveurs du jeu. Mme TARVENOT vous demande d'ouvrir, d'analyser et d'héberger les données des jeux. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – Une interface publique pour les créateurs (4 points)</strong></p>
+<p>Présentez les notions d'interopérabilité, d'interface de programmation et de format ouvert, puis comparez les formats XML et JSON en vous appuyant sur l'extrait de l'annexe 2.1. Proposez ensuite, à partir de cette annexe, l'interface publique que BRUMELOR ouvrirait aux créateurs : les données exposées et celles qui ne le seront pas, le format retenu et sa justification, la gestion des versions, la documentation et trois règles d'usage. Présentez enfin deux risques de cette ouverture et la parade à chacun. Aucune requête, aucun schéma XML ou JSON à écrire et aucun détail technique des échanges ne sont attendus.</p>
+<p><strong>2.2 – Les données au service de la décision sur le mode multijoueur (4 points)</strong></p>
+<p>Présentez les étapes de la chaîne de valeur des données. Appliquez-la ensuite, à partir de l'annexe 2.2, à la question de la présidente : question reformulée, données retenues et données écartées, trois traitements de nettoyage et analyses à mener, en appréciant l'affirmation de la directrice du marketing. Concevez deux visualisations destinées au comité de direction (type de graphique, données représentées, message). Relevez enfin trois défauts du tableau de bord actuel du marketing et proposez l'indicateur qui devrait ouvrir le tableau de bord de la décision (formule, source, fréquence, cible et axe). Aucun calcul statistique et aucune requête ne sont attendus.</p>
+<p><strong>2.3 – Les mégadonnées des jeux, l'informatique en nuage et la souveraineté (2 points)</strong></p>
+<p>Présentez les caractéristiques des mégadonnées, en les illustrant par les données des jeux de BRUMELOR, ainsi que les enjeux de l'informatique en nuage et de la souveraineté numérique. Comparez ensuite, à partir des annexes 2.3 et 2.5, les deux options d'hébergement au regard de trois critères et recommandez l'une d'elles, puis indiquez la réponse que vous proposez de faire à la demande de l'éditeur actionnaire. Aucune analyse juridique n'est attendue.</p>
+<p><strong>2.4 – Le coût des serveurs du jeu multijoueur (2 points)</strong></p>
+<p>Définissez le coût total de possession et distinguez les coûts directs, indirects et cachés. Complétez ensuite, à partir de l'annexe 2.4, la comparaison des deux options sur trois ans, en classant chaque coût dans l'une de ces trois catégories. Appréciez enfin le « retour sur investissement en huit mois » annoncé par l'équipe du directeur technique et indiquez l'option que vous recommandez. Les totaux s'obtiennent par additions ; aucun calcul actualisé n'est attendu.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
