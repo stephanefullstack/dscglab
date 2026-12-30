@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCG UE 5 : Organiser, exploiter et valoriser les données et piloter les coûts du SI, TALVÉRANE Vétérinaires</title>
+<meta name="description" content="Sujet d'entraînement DSCG UE 5, session 2027, avec corrigé et barème. Organiser, exploiter et valoriser les données et piloter les coûts du SI : TALVÉRANE Vétérinaires : référentiel commun des animaux, des propriétaires, des actes et des produits, outils décisionnels pour trois profils…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex140/sujet.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, exploiter et valoriser les données et piloter les coûts du SI</h1><p class="cas">TALVÉRANE Vétérinaires : référentiel commun des animaux, des propriétaires, des actes et des produits, outils décisionnels pour trois profils, valorisation des données auprès d'un assureur et d'un fabricant et conservation des dossiers, premier contrôle de gestion du SI</p><p><strong>DOSSIER 2 – ORGANISER, EXPLOITER ET VALORISER LES DONNÉES ET PILOTER LES COÛTS DU SI (13 points)</strong></p>
+<p>Durée conseillée : 58 min (13 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 47, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en avril 2029. TALVÉRANE Vétérinaires est un réseau de 62 cliniques vétérinaires constitué depuis 2009 par regroupements et rachats successifs. Société d'exercice libéral par actions simplifiée dont le siège et le premier centre hospitalier vétérinaire sont à Brévillange, une ville moyenne du nord-est de la France, elle est détenue par ses 140 vétérinaires associés, qui exercent tous dans les cliniques. Le réseau compte 48 cliniques consacrées aux animaux de compagnie, 10 cliniques mixtes qui suivent aussi des élevages de bovins et d'ovins, et 4 centres hospitaliers vétérinaires qui assurent les urgences jour et nuit, la chirurgie spécialisée et l'imagerie médicale ; 22 cliniques ont été rachetées depuis 2019. Il suit 380 000 animaux pour 260 000 propriétaires et 1 100 élevages. En 2028, son chiffre d'affaires a atteint 128 M€, dont 84 M€ de consultations et d'actes et 44 M€ de ventes de médicaments et d'aliments. TALVÉRANE emploie 1 240 personnes : 140 vétérinaires associés, 280 vétérinaires salariés, 690 auxiliaires spécialisés vétérinaires et agents d'accueil, et 130 personnes au siège. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « Réseau 2032 », adopté par les associés en 2028, fixe quatre objectifs : offrir la même qualité de soins dans toutes les cliniques ; développer la prévention et le suivi à distance des animaux ; mieux accompagner les élevages, notamment dans l'usage raisonné des antibiotiques ; sécuriser les soins et réduire l'empreinte environnementale du réseau. La direction des systèmes d'information, de 24 personnes, gère un système d'information hérité des rachats : trois logiciels de gestion vétérinaire différents (dossiers médicaux des animaux, agenda, facturation, pharmacie), utilisés respectivement par 34, 18 et 10 cliniques ; un système d'archivage des images médicales dans chaque centre hospitalier ; un service de prise de rendez-vous en ligne et une application pour les propriétaires ; un progiciel de gestion pour la comptabilité, les achats et la paie ; la centrale d'achat interne et son entrepôt ; un portail des éleveurs. Les dépenses du système d'information se sont élevées à environ 5,2 M€ en 2028.</p>
+<p>Vous êtes le directeur (la directrice) de la transformation de TALVÉRANE, recruté(e) en octobre 2028 après huit ans dans le conseil en organisation, et rattaché(e) à la directrice générale, Mme Valérie DROUSSANT. Le président, M. Marc KESSLINGER, vétérinaire associé, est élu par les associés ; le directeur des systèmes d'information, M. Julien HALVERDT, est rattaché à la directrice générale. Celle-ci vous confie trois travaux : orienter, gouverner et organiser le système d'information du réseau (dossier 1) ; organiser, exploiter et valoriser les données et piloter les coûts du SI (dossier 2) ; auditer, protéger et rendre responsable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-talvérane-vétérinaires-et-chiffres-clés">ANNEXE 1.1 – Présentation de TALVÉRANE Vétérinaires et chiffres clés</h3>
+<p>TALVÉRANE Vétérinaires est une société d'exercice libéral par actions simplifiée fondée en 2009 ; elle a constitué son réseau de cliniques vétérinaires par regroupements et rachats successifs. Son siège et son premier centre hospitalier vétérinaire sont à Brévillange, ville moyenne du nord-est de la France. Son capital est détenu par ses 140 vétérinaires associés, qui exercent tous dans les cliniques. Le président, M. Marc KESSLINGER, vétérinaire associé, est élu par les associés. La directrice générale, Mme Valérie DROUSSANT, n'est pas vétérinaire ; le directeur des systèmes d'information, M. Julien HALVERDT, lui est rattaché et dirige une direction des systèmes d'information de 24 personnes. L'exercice correspond à l'année civile : l'exercice 2028, clos le 31 décembre 2028, est le dernier exercice clos.</p>
+<p><strong>Les cliniques et les animaux suivis</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Type de clinique</th>
+<th>Nombre</th>
+<th>Activité</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cliniques pour animaux de compagnie</td>
+<td>48</td>
+<td>soins des animaux de compagnie</td>
+</tr>
+<tr class="even">
+<td>Cliniques mixtes</td>
+<td>10</td>
+<td>animaux de compagnie et élevages de bovins et d'ovins</td>
+</tr>
+<tr class="odd">
+<td>Centres hospitaliers vétérinaires</td>
+<td>4</td>
+<td>urgences jour et nuit, chirurgie spécialisée, imagerie médicale</td>
+</tr>
+<tr class="even">
+<td>Réseau</td>
+<td>62</td>
+<td>dont 22 cliniques rachetées depuis 2019</td>
+</tr>
+</tbody>
+</table>
+<p>Le réseau suit 380 000 animaux, pour 260 000 propriétaires, et 1 100 élevages.</p>
+<p><strong>Les chiffres clés de 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>2028</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chiffre d'affaires</td>
+<td>128 M€</td>
+</tr>
+<tr class="even">
+<td>dont consultations et actes</td>
+<td>84 M€</td>
+</tr>
+<tr class="odd">
+<td>dont ventes de médicaments et d'aliments</td>
+<td>44 M€</td>
+</tr>
+<tr class="even">
+<td>Effectif</td>
+<td>1 240 personnes</td>
+</tr>
+<tr class="odd">
+<td>dont vétérinaires associés</td>
+<td>140</td>
+</tr>
+<tr class="even">
+<td>dont vétérinaires salariés</td>
+<td>280</td>
+</tr>
+<tr class="odd">
+<td>dont auxiliaires spécialisés vétérinaires et agents d'accueil</td>
+<td>690</td>
+</tr>
+<tr class="even">
+<td>dont personnes au siège</td>
+<td>130</td>
+</tr>
+<tr class="odd">
+<td>Dépenses du système d'information</td>
+<td>environ 5,2 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>Trois logiciels de gestion vétérinaire différents, hérités des rachats (dossiers médicaux des animaux, agenda, facturation, pharmacie), désignés ici logiciel A, logiciel B et logiciel C, utilisés respectivement par 34, 18 et 10 cliniques.</li>
+<li>Un système d'archivage des images médicales dans chaque centre hospitalier.</li>
+<li>Un service de prise de rendez-vous en ligne et une application pour les propriétaires.</li>
+<li>Un progiciel de gestion pour la comptabilité, les achats et la paie.</li>
+<li>La centrale d'achat interne et son entrepôt.</li>
+<li>Un portail des éleveurs.</li>
+</ul>
+<p><strong>Le plan « Réseau 2032 » (adopté par les associés en 2028)</strong></p>
+<ol type="1">
+<li>Offrir la même qualité de soins dans toutes les cliniques.</li>
+<li>Développer la prévention et le suivi à distance des animaux.</li>
+<li>Mieux accompagner les élevages, notamment dans l'usage raisonné des antibiotiques.</li>
+<li>Sécuriser les soins et réduire l'empreinte environnementale du réseau.</li>
+</ol>
+<h3 id="annexe-21--les-données-des-animaux-et-des-propriétaires-constats-de-mme-clémence-orvandier-responsable-des-données-à-la-dsi-et-extrait-de-fiches-mars-2029">ANNEXE 2.1 – Les données des animaux et des propriétaires (constats de Mme Clémence ORVANDIER, responsable des données à la DSI, et extrait de fiches, mars 2029)</h3>
+<p><strong>A. Constats</strong></p>
+<ul>
+<li><strong>Trois façons d'enregistrer un animal</strong> : chaque logiciel de gestion vétérinaire a sa propre fiche de l'animal. L'espèce est choisie dans une liste dans le logiciel A (chien, chat, lapin, autre animal de compagnie, bovin, ovin, équin) et dans le logiciel C, avec une autre liste (« carnivore domestique », « rongeur », « ruminant »…) ; elle est saisie en texte libre dans le logiciel B (« chien », « Chien », « canin », « CN »). La race est saisie en texte libre dans les trois logiciels. Le poids est un nombre sans unité : selon les cliniques, il est noté en kilogrammes ou en grammes.</li>
+<li><strong>L'identification des animaux</strong> : le numéro d'identification de l'animal (puce électronique ou tatouage), qui permet de le retrouver dans le fichier national d'identification des animaux, est absent de 18 % des fiches d'animaux ; dans le logiciel B, il est souvent noté dans le champ « remarques » pour les animaux identifiés avant leur arrivée dans la clinique.</li>
+<li><strong>Les propriétaires</strong> : les trois logiciels comptent ensemble environ 300 000 fiches de propriétaires pour 260 000 propriétaires, soit environ 40 000 fiches en double : des propriétaires fréquentent deux cliniques, ont déménagé ou ont été ressaisis avec une autre orthographe. Un animal vu dans une autre clinique du réseau, par exemple aux urgences d'un centre hospitalier, y reçoit une nouvelle fiche, sans son historique.</li>
+<li><strong>Les actes</strong> : chaque logiciel a son propre catalogue d'actes (environ 900 codes dans le logiciel A, 1 400 dans le logiciel B et 600 dans le logiciel C) ; la vaccination annuelle d'un chien porte trois codes et trois libellés différents. Personne ne peut comparer l'activité des cliniques par type d'acte.</li>
+<li><strong>Les produits</strong> : les médicaments et les aliments ont un code propre à chaque logiciel, sans correspondance avec les codes de la centrale d'achat, qui utilise ceux du grossiste ; 20 % des lignes de vente de produits sont saisies en « divers », avec un libellé libre. La centrale ne sait pas ce que chaque clinique vend, et les vétérinaires référents ne retrouvent pas les antibiotiques délivrés à chaque élevage.</li>
+<li><strong>Les rappels de prévention</strong> : chaque clinique envoie les rappels de vaccination depuis son logiciel. En 2028, sur 200 000 rappels envoyés, environ 10 % concernaient un animal déjà vacciné dans une autre clinique du réseau, un animal décédé ou un propriétaire injoignable.</li>
+<li><strong>Les règles</strong> : aucun dictionnaire des données n'existe et personne n'est désigné comme responsable d'une donnée ; chaque clinique crée ses fiches comme elle l'entend, et la DSI corrige les erreurs quand on les lui signale.</li>
+<li><strong>Ce qui est prévu</strong> : le logiciel A doit être généralisé à toutes les cliniques en 2030 ; les données des logiciels B et C y seront reprises.</li>
+</ul>
+<p><strong>B. Trois fiches d'un même animal (extrait)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Logiciel A (centre hospitalier de Brévillange)</th>
+<th>Logiciel B (clinique rachetée en 2022)</th>
+<th>Logiciel C (clinique pour animaux de compagnie)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nom de l'animal</td>
+<td>FILOU</td>
+<td>Filou</td>
+<td>FILOU</td>
+</tr>
+<tr class="even">
+<td>Espèce</td>
+<td>Chien</td>
+<td>canin</td>
+<td>Carnivore domestique</td>
+</tr>
+<tr class="odd">
+<td>Race</td>
+<td>Border collie</td>
+<td>border</td>
+<td>(vide)</td>
+</tr>
+<tr class="even">
+<td>Date de naissance</td>
+<td>12/03/2021</td>
+<td>03/2021</td>
+<td>2021</td>
+</tr>
+<tr class="odd">
+<td>Poids</td>
+<td>18,4</td>
+<td>18400</td>
+<td>18</td>
+</tr>
+<tr class="even">
+<td>Numéro d'identification</td>
+<td>renseigné (15 chiffres)</td>
+<td>« voir remarques »</td>
+<td>(vide)</td>
+</tr>
+<tr class="odd">
+<td>Propriétaire</td>
+<td>VASTRELIN Jérôme</td>
+<td>M. VASTRELIN J.</td>
+<td>Vastrelin Jérome</td>
+</tr>
+<tr class="even">
+<td>Téléphone</td>
+<td>06 xx xx xx 12</td>
+<td>03 xx xx xx 45</td>
+<td>06 xx xx xx 12</td>
+</tr>
+<tr class="odd">
+<td>Dernière vaccination</td>
+<td>15/04/2028</td>
+<td>02/05/2027</td>
+<td>(vide)</td>
+</tr>
+<tr class="even">
+<td>Rappel de vaccination</td>
+<td>prochain rappel prévu en avril 2029</td>
+<td>rappel envoyé en mai 2028</td>
+<td>aucun</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Les besoins de « Réseau 2032 »</strong></p>
+<ul>
+<li>Suivre un animal d'une clinique à l'autre, notamment entre les cliniques et les centres hospitaliers, avec son dossier complet.</li>
+<li>Adresser à chaque propriétaire des rappels de prévention justes (vaccins, traitements antiparasitaires) et développer le suivi des animaux à distance.</li>
+<li>Suivre, pour chaque élevage, les visites, les vaccinations et les antibiotiques délivrés.</li>
+<li>Échanger avec les partenaires (fichier national d'identification des animaux, laboratoires d'analyses, assureurs d'animaux, grossiste) à partir d'identifiants communs.</li>
+</ul>
+<h3 id="annexe-22--les-tableaux-de-suivi-inventaire-et-note-de-m-damien-falcourt-contrôleur-de-gestion-et-propos-recueillis-mars-2029">ANNEXE 2.2 – Les tableaux de suivi (inventaire et note de M. Damien FALCOURT, contrôleur de gestion, et propos recueillis, mars 2029)</h3>
+<p><strong>A. Les fichiers de tableur recensés</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine suivi</th>
+<th>Nombre de fichiers</th>
+<th>Tenus par</th>
+<th>Alimentation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Activité des cliniques (consultations, actes)</td>
+<td>120</td>
+<td>directeurs de clinique, contrôle de gestion</td>
+<td>extraction manuelle mensuelle des trois logiciels</td>
+</tr>
+<tr class="even">
+<td>Fréquentation et rendez-vous</td>
+<td>60</td>
+<td>accueil des cliniques</td>
+<td>saisie à la main, à un rythme variable</td>
+</tr>
+<tr class="odd">
+<td>Ventes de médicaments et d'aliments</td>
+<td>70</td>
+<td>cliniques, centrale d'achat</td>
+<td>extraction manuelle mensuelle</td>
+</tr>
+<tr class="even">
+<td>Stocks</td>
+<td>50</td>
+<td>cliniques, centrale d'achat</td>
+<td>comptages saisis à la main</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td><strong>300</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. La note de M. FALCOURT</strong></p>
+<ul>
+<li>Chaque mois, j'extrais les données des trois logiciels, dans trois présentations différentes, je les recopie et je consolide les 62 cliniques : cela me prend une semaine par mois. Les chiffres du réseau arrivent au comité de direction trois semaines après la fin du mois.</li>
+<li>Chaque fichier a ses propres règles de calcul, rarement écrites ; plusieurs versions d'un même fichier circulent par messagerie. Deux directeurs de clinique ont construit des fichiers avec des macros ; l'un d'eux est parti en 2028, et plus personne ne sait faire fonctionner son fichier.</li>
+<li>Au comité de direction de février 2029, le chiffre d'affaires de janvier du centre hospitalier de Brévillange était de 1 050 k€ selon le directeur du centre et de 980 k€ selon le contrôle de gestion ; la séance a porté sur le bon chiffre. Le fichier du centre compte les ventes d'aliments et retient la date des factures ; le mien ne compte pas les aliments et retient la date des actes.</li>
+<li>Certains fichiers contiennent les noms et les téléphones des propriétaires, par exemple pour suivre les factures impayées, et circulent par messagerie.</li>
+<li>Les vétérinaires référents des élevages n'ont aucun fichier : ils reconstituent à la main, à partir des factures, les antibiotiques délivrés à chaque élevage.</li>
+</ul>
+<p><strong>C. Les besoins de trois profils d'utilisateurs</strong></p>
+<ul>
+<li><strong>La direction du réseau</strong> – Mme Valérie DROUSSANT, directrice générale : « Je veux chaque mois une vue du réseau (activité, chiffre d'affaires, ventes, comparaison des cliniques entre elles), avec les mêmes chiffres pour tout le monde, et pouvoir descendre jusqu'à une clinique quand un chiffre m'étonne. »</li>
+<li><strong>Les directeurs de clinique</strong> – Mme Pauline DORSENNE, directrice d'une clinique pour animaux de compagnie : « Je veux suivre chaque semaine, sans attendre le siège, mon activité, mes rendez-vous non honorés, mes ventes et mes stocks, en les voyant pendant que je travaille dans le logiciel. Je ne suis pas informaticienne et je n'ai pas le temps de construire des tableaux. »</li>
+<li><strong>Les vétérinaires référents</strong> – M. Yannick SOLBREUX, vétérinaire associé, référent des élevages des cliniques mixtes : « Pour chacun des élevages que je suis, je veux voir les visites, les vaccinations et les antibiotiques délivrés, et les comparer à ceux des autres élevages du réseau, y compris depuis ma tablette quand je suis dans l'élevage. Je me pose de nouvelles questions chaque mois. »</li>
+</ul>
+<p><strong>D. Trois familles d'outils étudiées par la DSI</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Famille d'outils</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tableurs avancés partagés</td>
+<td>classeurs communs déposés sur un espace partagé, alimentés par des extractions des logiciels, avec tableaux croisés dynamiques, filtres et graphiques</td>
+</tr>
+<tr class="even">
+<td>Outil de visualisation en libre-service</td>
+<td>outil décisionnel relié à plusieurs sources, dans lequel des utilisateurs formés construisent et partagent leurs tableaux et leurs graphiques à partir d'un modèle de données commun préparé par la DSI ; licences par utilisateur</td>
+</tr>
+<tr class="odd">
+<td>Tableaux de bord intégrés aux logiciels</td>
+<td>tableaux de bord prêts à l'emploi fournis par l'éditeur du logiciel A : activité, rendez-vous, ventes et stocks de la clinique, mis à jour en continu, peu modifiables, limités aux données de ce logiciel</td>
+</tr>
+</tbody>
+</table>
+<h3 id="annexe-23--deux-demandes-et-la-conservation-des-dossiers-courriers-reçus-et-note-de-m-hugo-bertillac-personne-chargée-de-la-protection-des-données-janvier-à-mars-2029">ANNEXE 2.3 – Deux demandes et la conservation des dossiers (courriers reçus et note de M. Hugo BERTILLAC, personne chargée de la protection des données, janvier à mars 2029)</h3>
+<p><strong>A. Le courrier d'un assureur d'animaux (extraits, janvier 2029)</strong></p>
+<p>« Environ 30 000 animaux suivis par vos cliniques sont assurés chez nous. Nous vous proposons de vous verser 90 k€ par an (3 € par animal assuré) pour un accès permanent aux dossiers médicaux et aux factures de ces animaux : diagnostics, traitements, opérations, montants facturés. Ces données nous permettront d'ajuster le tarif de chaque contrat selon les antécédents de l'animal. Le droit européen encourage aujourd'hui le partage des données : le Data Act nous ouvre cet accès. »</p>
+<p><strong>B. Le courrier d'un fabricant d'aliments pour animaux (extraits, février 2029)</strong></p>
+<p>« Nous offrirons à chacun de vos clients un bon de réduction de 10 € sur nos aliments si vous nous transmettez son nom, son adresse, son adresse électronique et le poids de ses animaux, mis à jour à chaque visite. Nous lui adresserons des offres adaptées, notamment pour les animaux en surpoids. Nous vous verserons en outre 1 € par propriétaire transmis. »</p>
+<p>La centrale d'achat de TALVÉRANE référence une partie des aliments de ce fabricant, mais aussi ceux de ses concurrents ; les aliments sont vendus dans les cliniques sur les conseils des vétérinaires et des auxiliaires.</p>
+<p><strong>C. La note de M. BERTILLAC</strong></p>
+<ul>
+<li>Les dossiers médicaux des animaux et les factures sont rattachés à l'identité et aux coordonnées des propriétaires. Ces données ont été collectées pour soigner les animaux, délivrer les médicaments et facturer ; les propriétaires n'ont jamais été informés d'une transmission à des tiers.</li>
+<li>Le registre des traitements existe depuis 2027 ; aucune durée de conservation n'y est inscrite pour les dossiers des animaux ni pour les fiches des propriétaires.</li>
+<li>Depuis 2009, aucune donnée n'a été supprimée : environ 25 % des fiches de propriétaires concernent des personnes qui ne sont pas venues depuis plus de cinq ans.</li>
+<li>Les archives de 16 des 22 cliniques rachetées (dossiers, ordonnances, registres et factures antérieurs au rachat) sont restées sur les serveurs anciens de ces cliniques, avec des logiciels qui ne sont plus maintenus ; seul un ancien prestataire sait encore les lire, et aucune copie n'a été vérifiée.</li>
+<li>Les ordonnances et les registres des médicaments sont conservés tantôt sur papier, tantôt dans les logiciels, selon les cliniques.</li>
+<li>En février 2029, la direction a fixé, sur mes conseils, les durées de conservation suivantes :</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Documents</th>
+<th>Durée de conservation fixée par la direction</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dossier médical de l'animal</td>
+<td>5 ans après la dernière visite de l'animal</td>
+</tr>
+<tr class="even">
+<td>Ordonnances</td>
+<td>5 ans après la délivrance des médicaments</td>
+</tr>
+<tr class="odd">
+<td>Registres des médicaments</td>
+<td>5 ans après la dernière inscription</td>
+</tr>
+<tr class="even">
+<td>Factures</td>
+<td>10 ans après la fin de l'exercice</td>
+</tr>
+<tr class="odd">
+<td>Fiche d'un propriétaire dont aucun animal n'est plus suivi</td>
+<td>3 ans après le dernier contact</td>
+</tr>
+</tbody>
+</table>
+<p>Ces durées sont des faits fixés par la direction : elles ne sont pas à discuter et aucune analyse juridique n'est attendue.</p>
+<h3 id="annexe-24--les-dépenses-du-si-note-de-mme-isabelle-trenvault-directrice-administrative-et-financière-mars-2029">ANNEXE 2.4 – Les dépenses du SI (note de Mme Isabelle TRENVAULT, directrice administrative et financière, mars 2029)</h3>
+<p><strong>A. Les dépenses de la DSI en 2028 (en milliers d'euros)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Nature</th>
+<th>Fonctionnement</th>
+<th>Projets</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Personnel de la DSI (24 personnes)</td>
+<td>1 500</td>
+<td>300</td>
+<td>1 800</td>
+</tr>
+<tr class="even">
+<td>Licences et abonnements (trois logiciels de gestion vétérinaire, progiciel de gestion, messagerie, archivage des images)</td>
+<td>1 300</td>
+<td>100</td>
+<td>1 400</td>
+</tr>
+<tr class="odd">
+<td>Prestations (maintenance des postes et des réseaux des cliniques par des prestataires locaux, environ 600 k€ ; hébergement, assistance des éditeurs, conseil)</td>
+<td>700</td>
+<td>300</td>
+<td>1 000</td>
+</tr>
+<tr class="even">
+<td>Matériels (postes de travail, serveurs, équipements de réseau)</td>
+<td>400</td>
+<td>200</td>
+<td>600</td>
+</tr>
+<tr class="odd">
+<td>Télécommunications</td>
+<td>400</td>
+<td>0</td>
+<td>400</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>4 300</strong></td>
+<td><strong>900</strong></td>
+<td><strong>5 200</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Le fonctionnement regroupe les dépenses nécessaires pour faire tourner le système d'information existant ; les projets, celles qui le transforment (en 2028 : choix et préparation du logiciel unique, nouvelle version de l'application des propriétaires).</p>
+<p><strong>B. Les dépenses informatiques des cliniques</strong></p>
+<p>Les cliniques achètent aussi, sans passer par la DSI, des matériels et des services informatiques, payés sur leurs frais généraux et suivis par personne. Un relevé fait en mars 2029 les estime à environ 800 k€ pour 2028 : matériels (postes supplémentaires, tablettes, imprimantes) 400 k€ ; abonnements à des services en ligne (agenda en ligne, partage de fichiers, logiciels de lecture des radiographies) 300 k€ ; petites prestations de prestataires locaux 100 k€. Toutes sont des dépenses de fonctionnement.</p>
+<p><strong>C. La question des associés et les repères</strong></p>
+<ul>
+<li>À l'assemblée des associés de mars 2029, plusieurs associés ont demandé : « Combien coûte le SI par clinique ? Est-ce trop ? »</li>
+<li>Mme TRENVAULT : « Les dépenses de la DSI représentent environ 4 % du chiffre d'affaires ; elles ne comprennent pas ce que les cliniques achètent elles-mêmes. »</li>
+<li>Repères d'un panel de réseaux de soins multisites de taille comparable (valeurs fictives, à usage pédagogique ; coût complet du SI, achats des sites compris) :</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>Ratio</th>
+<th>Repère du panel</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coût complet du SI / chiffre d'affaires</td>
+<td>de 3 % à 5 %</td>
+</tr>
+<tr class="even">
+<td>Part des projets dans le coût complet du SI</td>
+<td>de 25 % à 35 %</td>
+</tr>
+<tr class="odd">
+<td>Coût complet du SI par site</td>
+<td>de 60 k€ à 90 k€</td>
+</tr>
+</tbody>
+</table>
+<p>Conventions : montants en sommes rondes ; les ratios s'obtiennent par des additions et des divisions simples, en ordre de grandeur (par exemple, 5 % de 128 M€ représentent 6,4 M€). Aucune refacturation, aucune analyse d'écarts, aucune règle comptable et aucun calcul actualisé ne sont à traiter.</p>
+<h3 id="annexe-25--repères-au-31122026">ANNEXE 2.5 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom et statut</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Données de référence et référentiel commun</td>
+<td>notion de cours</td>
+<td>données partagées et stables (animaux, propriétaires, actes, produits) gérées dans un référentiel unique, avec un responsable, et diffusées aux applications qui les utilisent</td>
+</tr>
+<tr class="even">
+<td>Dictionnaire des données</td>
+<td>notion de cours</td>
+<td>description de chaque donnée : nom, définition, format, valeurs admises, règle de saisie ou de calcul, source, responsable</td>
+</tr>
+<tr class="odd">
+<td>Qualité des données</td>
+<td>notion de cours ; ISO/IEC 25012, norme qui décrit un modèle de qualité des données</td>
+<td>dimensions usuelles : exactitude, complétude, unicité, cohérence, actualité, accessibilité</td>
+</tr>
+<tr class="even">
+<td>Gestion des données</td>
+<td>DAMA-DMBOK (DAMA International), 2e édition (2017), révisée en 2024 : référentiel de bonnes pratiques</td>
+<td>il organise la gestion des données en onze domaines de connaissance autour de la gouvernance des données, dont la qualité, les données de référence, l'intégration et l'interopérabilité, l'entrepôt et l'informatique décisionnelle</td>
+</tr>
+<tr class="odd">
+<td>Interopérabilité</td>
+<td>notion de cours</td>
+<td>capacité de systèmes différents à échanger des données et à les utiliser sans intervention manuelle ; elle est technique (formats, interfaces) et organisationnelle (responsabilités, règles communes)</td>
+</tr>
+<tr class="even">
+<td>Informatique décisionnelle</td>
+<td>notion de cours</td>
+<td>démarche qui collecte, nettoie, intègre, stocke et restitue les données pour aider à la décision ; le libre-service permet aux utilisateurs de construire leurs propres analyses à partir de données préparées et gouvernées</td>
+</tr>
+<tr class="odd">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des propriétaires (identité, coordonnées, animaux, factures), des éleveurs et des salariés sont protégées ; elles sont collectées pour des finalités déterminées et ne sont pas traitées ensuite d'une manière incompatible avec ces finalités ; elles sont limitées à ce qui est nécessaire et conservées le temps nécessaire à la finalité ; le responsable du traitement tient un registre de ses traitements ; les données médicales des animaux ne sont pas des données de santé de personnes</td>
+</tr>
+<tr class="even">
+<td>Données des produits connectés</td>
+<td>règlement (UE) 2023/2854 du 13 décembre 2023 (Data Act), applicable depuis le 12 septembre 2025</td>
+<td>l'utilisateur d'un produit connecté peut accéder aux données générées par son utilisation et en demander la transmission à un tiers de son choix</td>
+</tr>
+<tr class="odd">
+<td>Monétisation des données</td>
+<td>autorité de contrôle française, « Monétisation des données personnelles : combien valent nos données ? », 17 novembre 2025</td>
+<td>céder un droit de propriété sur ses données personnelles n'est pas possible dans le cadre légal actuel, et l'on ne renonce pas à ses droits sur ses données ; selon un sondage qu'elle présente, environ un tiers des personnes refusent de vendre leurs données, quel qu'en soit le prix</td>
+</tr>
+<tr class="even">
+<td>Anonymisation</td>
+<td>autorité de contrôle française, « L'anonymisation de données personnelles », 19 mai 2020</td>
+<td>des données anonymisées ne permettent plus d'identifier une personne : il ne doit plus être possible d'isoler un individu, de relier des données le concernant ni d'en déduire des informations sur lui ; des données seulement pseudonymisées restent des données personnelles</td>
+</tr>
+<tr class="odd">
+<td>Archivage</td>
+<td>NF Z42-013 (AFNOR) et son équivalent international ISO 14641 : normes volontaires d'archivage électronique ; ISO 15489-1 : gestion des documents d'activité (concepts et principes)</td>
+<td>un système d'archivage électronique conserve les documents en garantissant leur intégrité, leur lisibilité dans le temps et la traçabilité des opérations ; chaque document a une durée de conservation, puis un sort final (destruction ou conservation définitive)</td>
+</tr>
+<tr class="even">
+<td>Cycle de vie des données</td>
+<td>notion de cours</td>
+<td>une donnée passe par la création, le stockage, l'usage, l'archivage et la suppression ; elle est conservée tant que sa finalité le justifie, puis archivée ou supprimée</td>
+</tr>
+<tr class="odd">
+<td>Contrôle de gestion du SI</td>
+<td>notion de cours</td>
+<td>les dépenses du SI se présentent par nature (personnel, licences, prestations, matériels, télécommunications) et par destination (fonctionnement, projets) ; les ratios de cadrage se lisent sur un périmètre identique à celui du repère auquel on les compare</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>Les animaux, les propriétaires, les actes et les produits sont enregistrés différemment dans les trois logiciels de gestion vétérinaire ; 300 fichiers de tableur tiennent lieu de pilotage ; un assureur d'animaux et un fabricant d'aliments demandent des données des cliniques, alors qu'aucune donnée n'a jamais été supprimée ; les associés demandent combien coûte le système d'information. Mme DROUSSANT vous demande d'organiser, d'exploiter et de valoriser les données et de piloter les coûts du SI. Vous mobiliserez pour cela les annexes 1.1 et 2.1 à 2.5 ainsi que vos connaissances professionnelles.</p>
+<p><strong>2.1 – Le référentiel commun des animaux, des propriétaires, des actes et des produits (4 points)</strong></p>
+<p>Présentez les principes d'organisation des données d'un système d'information : référentiel commun et données de référence, dictionnaire des données, qualité des données, interopérabilité. Relevez ensuite, à partir de l'annexe 2.1, quatre défauts des données du réseau, chacun rattaché à une dimension de la qualité, puis proposez l'organisation d'un référentiel commun des animaux, des propriétaires, des actes et des produits : identifiants, système maître et responsables des données, règles de qualité, circulation des données vers les cliniques et les partenaires. Proposez enfin un indicateur de qualité des données, précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucun modèle de données, aucune requête, aucun schéma de données et aucun produit du marché ne sont attendus.</p>
+<p><strong>2.2 – Les outils décisionnels du réseau (4 points)</strong></p>
+<p>Présentez les trois familles d'outils décisionnels décrites dans l'annexe 2.2 (tableur avancé, outil de visualisation en libre-service, tableaux de bord intégrés aux logiciels), avec une limite de chacune, en distinguant l'outil de la démarche décisionnelle. Relevez ensuite, à partir de l'annexe 2.2, trois défauts du suivi actuel, puis recommandez un outil pour chacun des trois profils d'utilisateurs, en justifiant votre choix, et présentez les quatre conditions d'un libre-service maîtrisé (modèle de données partagé, définitions communes, droits d'accès, accompagnement des utilisateurs). Aucun calcul statistique, aucune requête et aucun produit du marché ne sont attendus.</p>
+<p><strong>2.3 – Les deux demandes et la conservation des dossiers (2,5 points)</strong></p>
+<p>Présentez les enjeux réglementaires et économiques de la monétisation des données et de leur archivage. Répondez ensuite, à partir des annexes 2.3 et 2.5, à chacune des deux demandes (risques, conditions éventuelles, recommandation), puis proposez trois règles de conservation et d'archivage des dossiers du réseau. Aucune analyse juridique, aucune base légale à qualifier et aucune règle des assurances ne sont attendues.</p>
+<p><strong>2.4 – Le coût du système d'information du réseau (2,5 points)</strong></p>
+<p>Présentez les fondamentaux du contrôle de gestion appliqué au système d'information (dépenses par nature et par destination, fonctionnement et projets, coûts engagés hors de la DSI, ratios de cadrage). Reconstituez ensuite, à partir de l'annexe 2.4, le coût complet du SI de 2028 en ajoutant les dépenses des cliniques, calculez en ordre de grandeur trois ratios (coût du SI par clinique, part du chiffre d'affaires, part des projets), puis interprétez-les au regard des repères du panel et de la question des associés. Aucune refacturation, aucune analyse d'écarts et aucune règle comptable ne sont attendues.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

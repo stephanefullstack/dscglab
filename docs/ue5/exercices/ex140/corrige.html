@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Organiser, exploiter et valoriser les données et piloter les coûts du SI, TALVÉRANE Vétérinaires</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Organiser, exploiter et valoriser les données et piloter les coûts du SI : TALVÉRANE Vétérinaires : référentiel commun des animaux, des propriétaires, des actes et des produits, outils décisionnels pour trois profils, valorisation des données…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex140/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>13 points</p><p>58 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Organiser, exploiter et valoriser les données et piloter les coûts du SI</h1><p class="cas">TALVÉRANE Vétérinaires : référentiel commun des animaux, des propriétaires, des actes et des produits, outils décisionnels pour trois profils, valorisation des données auprès d'un assureur et d'un fabricant et conservation des dossiers, premier contrôle de gestion du SI</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1, vocabulaire : dictionnaire, données de référence, métadonnées, entrepôt ; § 7, interopérabilité ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité ; § 8.4, cycle de vie et archivage ; § 8.5, Data Act ; § 8.6, monétisation et anonymisation ; § 10, pièges), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 3, tableau de bord et indicateurs ; § 6, outils décisionnels ; § 7, pièges), F09 performance du SI (§ 0 et § 1, ratios et repères fictifs ; § 2, contrôle de gestion appliqué aux SI ; § 4, indicateurs à cinq champs), F06 connaissances et documents (§ 4, cycle de vie documentaire et ISO 15489-1 ; § 5, archivage à valeur probante, NF Z42-013 et ISO 14641), F15 RGPD opérationnel (§ 2, registre des traitements), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25 et le 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Le référentiel commun des animaux, des propriétaires, des actes et des produits</td>
+<td><code>2.1.a</code> Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.2 Les outils décisionnels du réseau</td>
+<td><code>2.2.d</code> Outils décisionnels : Excel avancé, Power BI, Tableau, etc.</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>2.3 Les deux demandes et la conservation des dossiers</td>
+<td><code>2.3.e</code> Aspects réglementaires (RGPD, archivage légal) et monétisation des données</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>2.4 Le coût du système d'information du réseau</td>
+<td><code>3.1.b</code> Fondamentaux du contrôle de gestion appliqué aux SI</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Organiser, exploiter et valoriser les données et piloter les coûts du SI</strong></td>
+<td></td>
+<td><strong>13</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (données de référence et référentiel commun, dictionnaire des données, dimensions de la qualité, interopérabilité, familles d'outils décisionnels et leurs limites, informatique décisionnelle comme démarche, conditions du libre-service, principes du RGPD, monétisation, anonymisation, Data Act, archivage et cycle de vie, dépenses par nature et par destination, ratios de cadrage) environ 3 points (items 2.1-1, 2.3-1 et 2.4-1, et la moitié des items 2.2-1 et 2.2-4) ; analyse des annexes et recommandations environ 10 points, soit 77 %. Durée conseillée : 13 points × 4,5 minutes = 58 minutes.</p>
+<p>Aucun modèle de données, aucune requête, aucun schéma de données, aucun calcul statistique, aucune analyse juridique, aucune base légale à qualifier, aucune règle des assurances ni de la pharmacie vétérinaire au-delà des faits donnés, aucune refacturation, aucune analyse d'écarts, aucune règle comptable et aucun calcul actualisé ne sont demandés. Les durées de conservation de l'annexe 2.3 sont des faits fixés par la direction.</p>
+<hr />
+<h3 id="21--le-référentiel-commun-des-animaux-des-propriétaires-des-actes-et-des-produits-4-points">2.1 – Le référentiel commun des animaux, des propriétaires, des actes et des produits (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.a</code> « Structurer et organiser les données dans le système d'information afin d'en garantir la cohérence, la qualité, la circulation fluide et l'interopérabilité avec d'autres systèmes », principes d'organisation (référentiel commun et données de référence, dictionnaire, qualité, interopérabilité), diagnostic des données rattaché aux dimensions de la qualité, organisation d'un référentiel commun (identifiants, système maître, responsables, règles de qualité, circulation vers les cliniques et les partenaires), indicateur de qualité à cinq champs. Limites : aucun modèle de données, aucune requête, aucun schéma de données, aucun produit du marché ; ni règles d'urbanisation des échanges avec les partenaires, ni planification de la reprise des données dans le logiciel unique (fait donné).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (trois façons d'enregistrer un animal : espèce en liste ou en texte libre, race en texte libre, poids sans unité ; numéro d'identification absent de 18 % des fiches ; 300 000 fiches pour 260 000 propriétaires, soit environ 40 000 fiches en double ; animal recréé sans historique dans une autre clinique ; 900, 1 400 et 600 codes d'actes ; produits sans code commun avec la centrale, 20 % de lignes en « divers » ; 200 000 rappels, environ 10 % inutiles ; aucun dictionnaire ni responsable ; logiciel A généralisé en 2030 ; trois fiches de FILOU ; besoins de « Réseau 2032 ») ; annexe 2.5 (données de référence, dictionnaire, qualité des données, ISO/IEC 25012, DAMA-DMBOK, interopérabilité) ; annexe 1.1 (380 000 animaux, 260 000 propriétaires, 1 100 élevages, trois logiciels, plan « Réseau 2032 »).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Principes présentés : référentiel commun et données de référence (référentiel unique, identifiant, responsable, diffusion) ; dictionnaire des données ; qualité des données et ses dimensions ; interopérabilité technique et organisationnelle</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Quatre défauts relevés dans l'annexe 2.1, chacun appuyé sur un fait et rattaché à une dimension de la qualité, avec sa conséquence</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Organisation du référentiel commun : identifiants de l'animal, du propriétaire, de l'acte et du produit ; système maître et responsables (propriétaire et gestionnaire des données) ; règles de qualité appliquées aux défauts relevés</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Circulation des données depuis le référentiel vers les logiciels des cliniques, les services aux propriétaires, la centrale et les partenaires, sans ressaisie, avec des identifiants communs</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Un indicateur de qualité des données complet (formule, source, fréquence, cible, axe), relié à un défaut de l'annexe 2.1</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les principes d'organisation des données</strong> (1 pt) (F07 § 1, 7, 8.2 et 8.3 ; annexe 2.5) :</p>
+<ul>
+<li><strong>référentiel commun et données de référence</strong> : les données de référence sont des données partagées et stables, dont dépendent de nombreuses transactions (ici l'animal, le propriétaire, l'acte, le produit) ; elles sont gérées <strong>une seule fois</strong>, dans un référentiel unique, avec un <strong>identifiant unique</strong>, un <strong>responsable</strong>, des règles de création et de mise à jour, puis diffusées aux applications qui les utilisent. C'est l'objet de la gestion des données de référence (<em>Master Data Management</em>, à écrire en toutes lettres), l'un des domaines du DAMA-DMBOK, référentiel de bonnes pratiques ;</li>
+<li><strong>dictionnaire des données</strong> : il décrit chaque donnée (nom, définition, format, valeurs admises, règle de saisie ou de calcul, source, responsable) ; il donne au réseau un langage commun (qu'est-ce qu'une « espèce », un « acte de vaccination », un « poids » ?) ;</li>
+<li><strong>qualité des données</strong> : aptitude des données à servir l'usage qu'on en fait, mesurée selon des dimensions (exactitude, complétude, unicité, cohérence, actualité, accessibilité : ISO/IEC 25012, en principe) ; elle se construit par des contrôles à la saisie, la correction à la source et des responsables désignés, puis se suit par des indicateurs ;</li>
+<li><strong>interopérabilité</strong> : capacité de systèmes différents à échanger des données et à les utiliser sans intervention manuelle ; elle est <strong>technique</strong> (formats, interfaces), sémantique (mêmes codes, mêmes définitions) et <strong>organisationnelle</strong> (responsabilités, règles communes, mises à jour).</li>
+</ul>
+<p><strong>Quatre défauts des données</strong> (1 pt) parmi (annexe 2.1) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Défaut relevé</th>
+<th>Dimension de la qualité</th>
+<th>Conséquence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Espèce, race et poids enregistrés sans règle commune</strong> : espèce en texte libre dans le logiciel B (« chien », « canin », « CN »), deux listes différentes dans A et C, race en texte libre partout, poids sans unité (FILOU pèse 18,4, 18400 ou 18 selon la fiche)</td>
+<td><strong>exactitude</strong> (la valeur ne dit pas sûrement ce qu'elle représente) et <strong>cohérence</strong> entre logiciels</td>
+<td>aucune statistique fiable par espèce ou par race ; une dose de médicament calculée sur un poids mal lu met l'animal en danger</td>
+</tr>
+<tr class="even">
+<td><strong>Numéro d'identification absent de 18 % des fiches</strong>, ou noté dans le champ « remarques » du logiciel B</td>
+<td><strong>complétude</strong> (et accessibilité : l'information existe mais n'est pas exploitable)</td>
+<td>impossible de rapprocher les fiches d'un même animal et d'échanger avec le fichier national d'identification des animaux</td>
+</tr>
+<tr class="odd">
+<td><strong>Environ 40 000 fiches de propriétaires en double</strong> (300 000 fiches pour 260 000 propriétaires) ; animal recréé sans historique aux urgences d'un centre hospitalier ; trois orthographes et deux téléphones pour M. VASTRELIN</td>
+<td><strong>unicité</strong> ; <strong>actualité</strong> (téléphone différent selon la fiche)</td>
+<td>dossier de l'animal éclaté ; environ 10 % des 200 000 rappels de 2028 inutiles (environ 20 000) : FILOU, vacciné en avril 2028 au centre hospitalier, reçoit un rappel en mai 2028 de la clinique du logiciel B</td>
+</tr>
+<tr class="even">
+<td><strong>Actes codés différemment</strong> (900, 1 400 et 600 codes ; trois codes pour la vaccination annuelle d'un chien)</td>
+<td><strong>cohérence</strong></td>
+<td>aucune comparaison de l'activité des cliniques par type d'acte, alors que « Réseau 2032 » vise la même qualité de soins partout</td>
+</tr>
+<tr class="odd">
+<td><strong>Produits sans code commun avec la centrale</strong> ; 20 % des lignes de vente en « divers »</td>
+<td><strong>cohérence</strong> et <strong>complétude</strong></td>
+<td>la centrale ne sait pas ce que vend chaque clinique ; les antibiotiques délivrés à chaque élevage ne peuvent pas être suivis (objectif 3 de « Réseau 2032 »)</td>
+</tr>
+<tr class="even">
+<td><strong>Aucun dictionnaire ni responsable</strong> ; la DSI corrige quand on lui signale une erreur</td>
+<td>cause commune des défauts (toutes dimensions)</td>
+<td>la qualité dépend de chaque clinique ; personne ne corrige à la source</td>
+</tr>
+</tbody>
+</table>
+<p><strong>L'organisation du référentiel commun</strong> (1 pt) (F07 § 1, 8.1 et 8.3) :</p>
+<ul>
+<li><strong>les identifiants</strong> : pour l'<strong>animal</strong>, un identifiant réseau unique attribué à la première visite, associé au <strong>numéro d'identification national</strong> (obligatoire dans la fiche, contrôlé sur son format et rapproché du fichier national) ; pour le <strong>propriétaire</strong>, un identifiant réseau unique, après rapprochement des doublons (nom, téléphone, adresse) et désignation d'une fiche maîtresse ; pour l'<strong>acte</strong>, un <strong>catalogue commun des actes</strong> du réseau, avec une table de correspondance des anciens codes des trois logiciels ; pour le <strong>produit</strong>, un <strong>code produit commun</strong>, aligné sur celui qu'utilise la centrale d'achat, avec la correspondance des anciens codes ;</li>
+<li><strong>le système maître et les responsables</strong> : chaque donnée de référence est créée et modifiée dans un seul système ; les autres la reçoivent sans pouvoir la modifier. Le logiciel A, qui sera généralisé en 2030, peut devenir le système maître des animaux et des propriétaires, le référentiel commun tenant la correspondance avec les logiciels B et C jusque-là ; le catalogue des actes et le catalogue des produits sont tenus dans le référentiel (ou, pour les produits, dans l'outil de la centrale d'achat). Un <strong>propriétaire métier</strong> est désigné pour chaque domaine (un vétérinaire associé référent désigné pour les actes ; la centrale d'achat pour les produits ; la direction des cliniques pour les propriétaires et les animaux) ; un <strong>gestionnaire des données</strong> (ici Mme ORVANDIER) tient le dictionnaire, contrôle la qualité, rapproche les doublons et anime les correspondants des cliniques ; la DSI administre les outils ;</li>
+<li><strong>les règles de qualité</strong>, inscrites au dictionnaire et contrôlées à la saisie : espèce et race choisies dans des listes communes ; poids obligatoire en kilogrammes, avec un contrôle de vraisemblance selon l'espèce ; numéro d'identification obligatoire et contrôlé ; recherche d'un propriétaire ou d'un animal existant avant toute création ; interdiction des lignes « divers » ; date de dernière mise à jour des coordonnées ; correction à la source, et non dans les tableaux de suivi. La reprise des données des logiciels B et C dans le logiciel A est l'occasion de les nettoyer avant de les reprendre.</li>
+</ul>
+<p><strong>La circulation des données</strong> (0,5 pt) (F07 § 7) : le référentiel diffuse les données de référence, sans ressaisie, aux logiciels des cliniques, au service de prise de rendez-vous en ligne et à l'application des propriétaires (une seule fiche du propriétaire et de l'animal, donc des rappels justes), au portail des éleveurs, à la centrale d'achat et au progiciel de gestion (codes produits communs). Vers les <strong>partenaires</strong>, les échanges reposent sur des identifiants communs : numéro d'identification de l'animal avec le fichier national et les laboratoires d'analyses (rattachement sûr des résultats au bon animal), codes produits partagés avec le grossiste ; l'interopérabilité suppose aussi des règles organisationnelles (qui met à jour quoi, dans quel délai, qui traite les anomalies). Un animal reçu aux urgences d'un centre hospitalier y est retrouvé avec son dossier complet.</p>
+<p><strong>Un indicateur de qualité des données</strong> (0,5 pt) parmi (F07 § 8.3 ; F09 § 4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Taux de fiches d'animaux complètes</td>
+<td>fiches d'animaux actives avec un numéro d'identification valide, une espèce de la liste commune et un poids en kilogrammes / fiches d'animaux actives</td>
+<td>contrôles automatiques du référentiel commun</td>
+<td>mensuelle</td>
+<td>98 % à la fin de 2030 (82 % des fiches seulement portent aujourd'hui un numéro d'identification)</td>
+<td>processus</td>
+</tr>
+<tr class="even">
+<td>Taux de fiches de propriétaires en double</td>
+<td>fiches de propriétaires en double / fiches de propriétaires</td>
+<td>référentiel commun (rapprochement des doublons)</td>
+<td>mensuelle</td>
+<td>moins de 1 % à la fin de 2030 (environ 40 000 fiches sur 300 000 en 2029)</td>
+<td>processus</td>
+</tr>
+<tr class="odd">
+<td>Part des lignes de vente en « divers »</td>
+<td>lignes de vente de produits saisies en « divers » / lignes de vente de produits</td>
+<td>logiciels des cliniques, puis logiciel A</td>
+<td>mensuelle</td>
+<td>0 % à la fin de 2030 (20 % en 2029)</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Défaut non listé dans le tableau (par exemple les rappels inutiles ou l'animal recréé aux urgences présentés comme défauts distincts), s'il est tiré de l'annexe 2.1 et rattaché à une dimension de la qualité.</li>
+<li>Dimension nommée autrement (fraîcheur pour actualité, conformité pour exactitude), si elle est expliquée.</li>
+<li>Référentiel commun distinct du logiciel A désigné comme système maître de toutes les données de référence, si les logiciels le consultent sans le modifier et si des responsables sont désignés.</li>
+<li>Indicateur rattaché à un axe ESG (gouvernance), si l'axe est justifié.</li>
+<li>Niveaux d'interopérabilité (technique, syntaxique, sémantique, organisationnelle) présentés en plus des principes demandés.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des données de référence désignée par son sigle seul</em> (<code>ET-13</code>) — le sigle désigne aussi la gestion des terminaux mobiles.</li>
+<li><em>Interopérabilité réduite à sa dimension technique</em> (<code>ET-36</code>) — oublier les règles communes et les responsabilités.</li>
+<li><em>Défauts non rattachés aux faits de l'annexe ou principes récités sans application</em> (<code>JUR-T01</code>) — morceau de cours.</li>
+<li><em>Modèle de données, requête ou schéma de données construit</em> (<code>JUR-T07</code>) — non demandé.</li>
+<li><em>Solution réduite à l'achat d'un outil</em> — le référentiel suppose des identifiants, des règles et des responsables.</li>
+<li><em>Indicateur sans cible ni source</em> (<code>ET-18</code>) — un indicateur porte ses cinq champs.</li>
+<li><em>Hors sujet vers les règles d'urbanisation des échanges avec les partenaires ou la planification du déploiement du logiciel unique</em> — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ISO/IEC 25012, modèle de qualité des données</td>
+<td>dimensions de la qualité, en principe</td>
+<td><code>iso_iec_25012</code> ; F07 § 8.3 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révisée en 2024</td>
+<td>domaines des données de référence, de la qualité, de l'intégration et de l'interopérabilité</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Données de référence, dictionnaire, interopérabilité, propriétaire et gestionnaire des données</td>
+<td>définitions et organisation</td>
+<td>F07 § 1, 7 et 8.1</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--les-outils-décisionnels-du-réseau-4-points">2.2 – Les outils décisionnels du réseau (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.d</code> « Outils décisionnels : Excel avancé, Power BI, Tableau, etc. », rôle et limites des familles d'outils décisionnels (tableur avancé, outil de visualisation en libre-service, tableaux de bord intégrés), informatique décisionnelle comme démarche organisationnelle, choix d'un outil par profil d'utilisateurs, conditions du libre-service (modèle de données partagé, définitions communes, droits, accompagnement). Limites : aucun calcul statistique, aucune requête, aucune manipulation d'outil, aucun produit du marché ; ni conception détaillée d'un tableau de bord, ni instance de gouvernance du SI, ni audit de la délivrance des antibiotiques.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (300 fichiers de tableur : 120 d'activité, 60 de fréquentation, 70 de ventes, 50 de stocks ; extractions manuelles mensuelles ; une semaine par mois de consolidation, chiffres trois semaines après la fin du mois ; règles non écrites, versions multiples, macros d'un directeur parti ; 1 050 k€ contre 980 k€ pour le centre hospitalier de Brévillange ; noms et téléphones des propriétaires par messagerie ; aucun suivi des antibiotiques par élevage ; besoins de la direction, des directeurs de clinique et des vétérinaires référents ; trois familles d'outils) ; annexe 2.1 (aucun code commun pour les actes et les produits) ; annexe 2.5 (informatique décisionnelle et libre-service, RGPD) ; annexe 1.1 (62 cliniques, trois logiciels, plan « Réseau 2032 »).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Trois familles d'outils présentées, avec une limite de chacune, appliquée au cas ; l'outil distingué de la démarche décisionnelle</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Trois défauts du suivi actuel, chacun appuyé sur un fait de l'annexe 2.2 (collecte manuelle et tardive, définitions divergentes, prolifération et fragilité des fichiers, données personnelles qui circulent, besoins non couverts)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Un outil recommandé pour chacun des trois profils, justifié par ses besoins (fréquence, autonomie, sources, mobilité)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Quatre conditions du libre-service présentées et appliquées : modèle de données partagé, définitions communes, droits d'accès, accompagnement des utilisateurs</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les trois familles d'outils et leurs limites</strong> (1 pt) (F08 § 1 et 6 ; annexe 2.5) : un outil décisionnel n'est que la couche de restitution d'une <strong>démarche</strong> décisionnelle, qui collecte, nettoie, intègre, stocke et restitue les données pour éclairer des décisions ; sans données intégrées et définies, aucun outil ne donnera les mêmes chiffres à tous.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Famille</th>
+<th>Ce qu'elle apporte</th>
+<th>Limite principale, appliquée au cas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Tableur avancé</strong> (tableaux croisés dynamiques, filtres, graphiques)</td>
+<td>outil connu de tous, souple, peu coûteux, adapté aux analyses ponctuelles</td>
+<td>versions multiples, règles de calcul non tracées, erreurs de formule et dépendance à l'auteur : c'est la situation des 300 fichiers et du fichier à macros devenu inutilisable ; alimentation manuelle</td>
+</tr>
+<tr class="even">
+<td><strong>Outil de visualisation en libre-service</strong></td>
+<td>relie plusieurs sources, s'appuie sur un modèle de données commun, offre des tableaux interactifs (filtrer, descendre jusqu'au détail), partagés avec des droits</td>
+<td>n'a de valeur que si les données sont préparées et gouvernées (sinon il reproduit la dispersion des tableurs) ; exige une formation et des licences par utilisateur ; risque de multiplication des tableaux et des définitions</td>
+</tr>
+<tr class="odd">
+<td><strong>Tableaux de bord intégrés aux logiciels</strong></td>
+<td>prêts à l'emploi, mis à jour en continu, visibles dans l'outil de travail, sans compétence particulière</td>
+<td>limités aux données d'un seul logiciel (aucune consolidation du réseau, aucune donnée des cliniques des logiciels B et C avant la généralisation du logiciel A) ; peu modifiables ; définitions fixées par l'éditeur</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trois défauts du suivi actuel</strong> (1 pt) parmi (annexe 2.2) :</p>
+<ol type="1">
+<li><strong>Une collecte manuelle, lente et coûteuse</strong> : extractions mensuelles des trois logiciels, recopie et consolidation des 62 cliniques ; le contrôleur de gestion y passe une semaine par mois, soit environ un quart de son temps, et les chiffres arrivent trois semaines après la fin du mois : la direction pilote avec un mois de retard, et le temps du contrôleur va à la recopie plutôt qu'à l'analyse.</li>
+<li><strong>Des chiffres sans définition commune</strong> : 1 050 k€ contre 980 k€ pour le même chiffre d'affaires de janvier, l'un avec les aliments et à la date des factures, l'autre sans les aliments et à la date des actes ; le comité discute du bon chiffre au lieu de décider. S'y ajoutent des données sources incohérentes (annexe 2.1 : actes et produits sans code commun).</li>
+<li><strong>Des fichiers proliférants et fragiles</strong> : 300 fichiers, règles rarement écrites, versions multiples par messagerie, fichier à macros inutilisable depuis le départ de son auteur : le pilotage dépend des personnes et n'est ni tracé ni contrôlé.</li>
+<li><em>Accepté en remplacement</em> : <strong>des données personnelles qui circulent</strong> (noms et téléphones des propriétaires dans des fichiers envoyés par messagerie), contraire à la minimisation et risqué pour la confidentialité ; ou <strong>des besoins non couverts</strong> (aucun suivi des antibiotiques par élevage, reconstitué à la main, alors que l'usage raisonné des antibiotiques est un objectif de « Réseau 2032 »).</li>
+</ol>
+<p><strong>Un outil pour chacun des trois profils</strong> (1 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Profil</th>
+<th>Besoin (annexe 2.2)</th>
+<th>Outil recommandé</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Direction du réseau</strong></td>
+<td>vue mensuelle du réseau, mêmes chiffres pour tous, comparaison des cliniques, descente jusqu'à une clinique</td>
+<td><strong>outil de visualisation</strong>, avec des tableaux préparés et validés par le contrôle de gestion, alimentés automatiquement par un entrepôt de données qui consolide les trois logiciels et le progiciel de gestion</td>
+<td>seule famille qui consolide plusieurs sources et permet de passer du réseau à la clinique ; la direction consulte plus qu'elle ne construit</td>
+</tr>
+<tr class="even">
+<td><strong>Directeurs de clinique</strong></td>
+<td>suivi hebdomadaire de leur site, sans attendre le siège, dans leur outil de travail, sans construire de tableaux</td>
+<td><strong>tableaux de bord intégrés au logiciel A</strong> (dès aujourd'hui dans les 34 cliniques qui l'utilisent, dans toutes après la généralisation), complétés par une page « ma clinique » de l'outil de visualisation pour se comparer au réseau</td>
+<td>besoin opérationnel, fréquent, limité à leur site, sans compétence ni temps disponibles ; les cliniques des logiciels B et C se contentent de la page de l'outil de visualisation jusqu'à leur bascule</td>
+</tr>
+<tr class="odd">
+<td><strong>Vétérinaires référents</strong></td>
+<td>suivi de chaque élevage (visites, vaccinations, antibiotiques délivrés), comparaison aux autres élevages, nouvelles questions chaque mois, sur tablette</td>
+<td><strong>outil de visualisation en libre-service</strong>, sur un modèle de données des élevages préparé par la DSI</td>
+<td>besoin d'exploration et de questions nouvelles, qui suppose de construire ses propres analyses ; plusieurs sources (actes, produits, élevages) ; consultation possible sur tablette</td>
+</tr>
+</tbody>
+</table>
+<p>Le tableur reste utile pour des analyses ponctuelles, à condition d'être alimenté par le modèle de données commun et de ne plus servir de source des chiffres officiels.</p>
+<p><strong>Les quatre conditions d'un libre-service maîtrisé</strong> (1 pt) (F08 § 1 et 3 ; F07 § 6) :</p>
+<ul>
+<li><strong>un modèle de données partagé</strong> : un entrepôt de données (base intégrée et historisée) alimenté automatiquement depuis les logiciels, avec les identifiants du référentiel commun (question 2.1 : actes et produits codés de la même façon), et un modèle commun préparé et contrôlé par la DSI ; chacun construit ses analyses sur les mêmes données, et non sur ses propres extractions ;</li>
+<li><strong>des définitions communes</strong> : chaque indicateur partagé a une définition écrite et validée par la direction (le chiffre d'affaires d'une clinique comprend-il les aliments ? retient-il la date de l'acte ou celle de la facture ? qu'est-ce qu'un rendez-vous non honoré ? un antibiotique délivré ?) ; on distingue les tableaux certifiés, qui font foi en comité, des analyses personnelles ;</li>
+<li><strong>des droits d'accès</strong> : la direction voit tout le réseau, chaque directeur sa clinique et la moyenne du réseau, chaque référent les élevages qu'il suit ; les données personnelles des propriétaires et des éleveurs ne figurent dans les analyses que si elles sont nécessaires, et les fichiers cessent de circuler par messagerie (minimisation, annexe 2.5) ;</li>
+<li><strong>un accompagnement des utilisateurs</strong> : formation adaptée à chaque profil, utilisateurs relais dans les cliniques et parmi les référents, assistance, catalogue des tableaux disponibles ; le temps libéré du contrôleur de gestion (une semaine par mois) sert à animer le dispositif et à analyser les résultats.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Outil de visualisation recommandé aussi aux directeurs de clinique, s'il leur propose des tableaux préparés, sans construction, et si la contrainte du temps est traitée.</li>
+<li>Restitution des données des élevages dans le portail des éleveurs proposée en complément pour les vétérinaires référents, si elle repose sur le même modèle de données.</li>
+<li>Tableurs avancés partagés retenus à titre transitoire, s'ils sont alimentés automatiquement et si leurs règles de calcul sont écrites.</li>
+<li>Chaîne décisionnelle (collecte, nettoyage, intégration, entrepôt, restitution) présentée à la place du modèle de données partagé, si elle est appliquée au cas.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Informatique décisionnelle réduite à un outil</em> (<code>ET-05</code>, <code>JUR-D02</code>) — recommander un outil sans données intégrées ni définitions communes.</li>
+<li><em>Un seul outil pour tous les profils, sans justification par les besoins</em> (<code>JUR-T03</code>) — description plutôt qu'analyse.</li>
+<li><em>Défauts génériques sans lien avec l'annexe</em> (<code>JUR-T01</code>) — ne pas citer les 1 050 et 980 k€, la semaine par mois ou les 300 fichiers.</li>
+<li><em>Liste d'indicateurs ou conception détaillée d'un tableau de bord</em> (<code>JUR-T07</code>) — non demandées.</li>
+<li><em>Calcul statistique, requête ou produit du marché cité comme solution</em> (<code>ET-01</code>) — non demandés.</li>
+<li><em>Hors sujet vers une instance de gouvernance du SI ou vers l'audit de la délivrance des antibiotiques</em> — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Informatique décisionnelle, chaîne de traitement, outils décisionnels et leurs limites</td>
+<td>démarche, familles d'outils, libre-service</td>
+<td>F08 § 1 et 6 ; annexe 2.5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Entrepôt de données</td>
+<td>modèle de données partagé</td>
+<td>F07 § 1 et 6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--les-deux-demandes-et-la-conservation-des-dossiers-25-points">2.3 – Les deux demandes et la conservation des dossiers (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.e</code> « Aspects réglementaires (RGPD, archivage légal) et monétisation des données », enjeux réglementaires (principes du RGPD, registre, recommandations de l'autorité de contrôle sur la monétisation et l'anonymisation, Data Act en principe) et économiques de la monétisation, monétisation analysée de façon critique, archivage et conservation des dossiers. Limites : RGPD et Data Act en principe d'après l'annexe 2.5, sans analyse juridique, sans base légale à qualifier, sans qualification des parties, sans formalité ni sanction ; aucune règle des assurances ni de la pharmacie vétérinaire ; durées de conservation données comme des faits ; ni sobriété numérique, ni conservation des images médicales.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (assureur : 30 000 animaux assurés, 90 k€ par an, accès permanent aux dossiers médicaux et aux factures pour ajuster les tarifs, invocation du Data Act ; fabricant d'aliments : coordonnées et poids des animaux contre un bon de 10 € et 1 € par propriétaire, aliments de plusieurs fabricants vendus sur conseil ; note de M. BERTILLAC : finalités de collecte, propriétaires jamais informés, registre sans durées, rien de supprimé depuis 2009, 25 % de fiches inactives depuis plus de cinq ans, archives de 16 des 22 cliniques rachetées sur des serveurs anciens, ordonnances et registres sur papier ou dans les logiciels, durées fixées par la direction) ; annexe 2.5 (RGPD, Data Act, monétisation, anonymisation, archivage, cycle de vie) ; annexe 1.1 (chiffre d'affaires de 128 M€ dont 44 M€ de ventes de médicaments et d'aliments, 260 000 propriétaires).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Enjeux présentés : réglementaires (données personnelles des propriétaires, finalité et réutilisation incompatible, minimisation, conservation limitée, registre ; pas de cession de propriété ; anonymisation et pseudonymisation ; Data Act limité aux produits connectés) et économiques (valeur faible et incertaine, coût de préparation, confiance et réputation, valeur d'usage interne) ; archivage (durées, sort final, intégrité et lisibilité dans le temps)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Réponse à chacune des deux demandes : risques, conditions éventuelles et recommandation argumentée (0,5 par demande)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Trois règles de conservation et d'archivage appliquées au cas (durées et sort final paramétrés, archives des cliniques rachetées, archivage électronique fiable des ordonnances, des registres et des factures, registre tenu à jour)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les enjeux</strong> (0,5 pt) (F07 § 8.4 à 8.6 ; F06 § 5 ; F15 § 2 ; annexe 2.5) :</p>
+<ul>
+<li><strong>réglementaires</strong> : les dossiers médicaux des animaux et les factures, rattachés à l'identité et aux coordonnées des propriétaires, sont des <strong>données personnelles des propriétaires</strong> (les données médicales des animaux ne sont pas pour autant des données de santé de personnes). Elles ont été collectées pour soigner, délivrer et facturer : une transmission à un assureur pour tarifer, ou à un fabricant pour prospecter, est une <strong>finalité nouvelle</strong>, incompatible avec celle annoncée ; la <strong>minimisation</strong> et la <strong>conservation limitée</strong> s'imposent ; le <strong>registre des traitements</strong> décrit chaque traitement, sa finalité et sa durée de conservation. On ne cède pas un <strong>droit de propriété</strong> sur des données personnelles, et les personnes ne renoncent pas à leurs droits ; seules des données réellement <strong>anonymisées</strong> (plus d'individualisation, de corrélation ni d'inférence possibles) sortent de ce cadre, des données <strong>pseudonymisées</strong> restant personnelles. Le <strong>Data Act</strong> organise l'accès de l'utilisateur d'un produit connecté aux données générées par son utilisation et leur transmission au tiers qu'il choisit : il ne concerne pas des dossiers de soins et ne donne à l'assureur aucun droit d'accès propre : seul l'utilisateur d'un produit connecté peut demander que les données issues de son utilisation soient transmises au tiers de son choix ;</li>
+<li><strong>économiques</strong> : la valeur des données est contextuelle et incertaine ; leur vente suppose un coût de préparation (tri, extraction, contrôle) et fait courir un risque de <strong>confiance</strong> et de <strong>réputation</strong> ; environ un tiers des personnes refusent de vendre leurs données (annexe 2.5) ; la <strong>valeur d'usage</strong> interne (prévention, suivi des élevages, pilotage) est souvent supérieure à un prix de cession ;</li>
+<li><strong>archivage</strong> : chaque document a une durée de conservation, puis un sort final (destruction ou conservation définitive) ; l'archivage électronique doit garantir l'intégrité, la lisibilité dans le temps et la traçabilité (NF Z42-013 et ISO 14641, normes volontaires ; ISO 15489-1 pour la gestion des documents d'activité) ; conserver sans limite multiplie les risques (fuite, données inexactes, coût) sans créer de valeur.</li>
+</ul>
+<p><strong>La réponse aux deux demandes</strong> (1 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Assureur d'animaux</th>
+<th>Fabricant d'aliments</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Risques</strong></td>
+<td>finalité incompatible (tarifer au lieu de soigner) ; accès permanent et complet, contraire à la minimisation ; transmission contre l'intérêt des propriétaires, dont le tarif augmenterait selon les antécédents de leur animal, donc perte de confiance et risque que des propriétaires cachent des antécédents au vétérinaire ; argument du Data Act erroné ; gain dérisoire : 90 k€ par an, moins de 0,1 % du chiffre d'affaires de 128 M€, au regard des 84 M€ de consultations et d'actes qui reposent sur la confiance</td>
+<td>vente de coordonnées et du poids des animaux, donc d'une information sur le surpoids, pour une prospection commerciale que les propriétaires n'ont pas acceptée ; le versement de 1 € par propriétaire en fait une cession de données personnelles ; atteinte à l'indépendance du conseil nutritionnel des vétérinaires et des auxiliaires, alors que la centrale référence plusieurs fabricants ; risque de détourner vers le fabricant des ventes d'aliments faites aujourd'hui en clinique ; gain limité : au plus 260 k€ si les 260 000 propriétaires étaient transmis, environ 0,2 % du chiffre d'affaires</td>
+</tr>
+<tr class="even">
+<td><strong>Conditions éventuelles</strong></td>
+<td>seules des <strong>statistiques agrégées et anonymisées</strong> (fréquence de certaines opérations par espèce, race et âge, par exemple), qui ne permettent ni d'isoler un animal ni son propriétaire, sans exclusivité et sans accès aux dossiers ; transmission d'un document au cas par cas à la demande du propriétaire, pour son propre remboursement ; décision de la direction générale et mise à jour du registre</td>
+<td>aucune transmission de données ; à la rigueur, bons de réduction remis en clinique aux propriétaires qui le souhaitent, sans transfert de leurs données, dans le respect de la liberté de conseil des vétérinaires</td>
+</tr>
+<tr class="odd">
+<td><strong>Recommandation</strong></td>
+<td><strong>refuser l'accès aux dossiers et aux factures</strong> ; répondre que le Data Act ne fonde pas la demande ; étudier, si l'intérêt est réel, la fourniture de statistiques anonymisées</td>
+<td><strong>refuser la transmission des coordonnées et des poids</strong> ; valoriser en interne les données de poids, dans le respect de leur finalité de soin, par des conseils nutritionnels donnés en clinique</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trois règles de conservation et d'archivage</strong> (1 pt) parmi (annexe 2.3 ; F07 § 8.4 ; F06 § 4 et 5) :</p>
+<ol type="1">
+<li><strong>Appliquer les durées fixées par la direction et un sort final</strong> : inscrire les durées dans le registre des traitements et les paramétrer dans les logiciels (le logiciel A, une fois généralisé) ; à l'échéance, supprimer ou anonymiser le dossier médical (cinq ans après la dernière visite) et la fiche d'un propriétaire sans animal suivi (trois ans après le dernier contact), ce qui concerne d'emblée une grande partie des 25 % de fiches inactives depuis plus de cinq ans ; distinguer la base courante et les archives, d'accès restreint ; ne pas reprendre dans le logiciel A les données dont la durée est dépassée.</li>
+<li><strong>Reprendre la maîtrise des archives des 16 cliniques rachetées</strong> : inventaire, extraction dans des formats ouverts et pérennes, vérification de la lisibilité, versement dans le système d'archivage du réseau des seuls documents encore dans leur durée de conservation, destruction tracée des autres, puis arrêt des serveurs anciens ; fin de la dépendance à un ancien prestataire.</li>
+<li><strong>Archiver électroniquement, de façon fiable, les ordonnances, les registres et les factures</strong> : une règle unique pour toutes les cliniques (fin du mélange entre papier et logiciel), dans un système d'archivage qui garantit l'intégrité, l'horodatage, la traçabilité des accès et la lisibilité pendant cinq ou dix ans, en s'inspirant des normes NF Z42-013 et ISO 14641 (volontaires) ; un plan de classement inspiré d'ISO 15489-1 ; une destruction tracée à l'échéance.</li>
+<li><em>Accepté en remplacement</em> : <strong>désigner les responsables et contrôler</strong> : M. BERTILLAC tient le registre et les durées, la DSI exploite le système d'archivage, chaque directeur de clinique veille à l'application ; revue annuelle des purges et des archives.</li>
+</ol>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Refus de toute statistique transmise à l'assureur, s'il est argumenté par la confiance des propriétaires.</li>
+<li>Partenariat avec le fabricant limité à des actions de prévention menées par les cliniques, sans transfert de données.</li>
+<li>Consentement des propriétaires évoqué comme condition, en principe et sans analyse juridique.</li>
+<li>Recours à M. BERTILLAC pour instruire les demandes, présenté comme un choix d'organisation.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Monétisation présentée sans regard critique</em> — accepter 90 k€ ou 1 € par propriétaire comme une recette sans risque.</li>
+<li><em>« Les données appartiennent au réseau »</em> — faux pour les données personnelles des propriétaires (F07 § 10).</li>
+<li><em>Données médicales des animaux présentées comme des données de santé de personnes</em> — elles ne le sont pas ; c'est leur rattachement aux propriétaires qui en fait des données personnelles.</li>
+<li><em>Pseudonymisation présentée comme une anonymisation</em> — des données pseudonymisées restent personnelles.</li>
+<li><em>Data Act présenté comme un droit d'accès de l'assureur</em> — il organise l'accès de l'utilisateur d'un produit connecté et la transmission au tiers qu'il choisit.</li>
+<li><em>Analyse juridique</em> (au-delà des principes attendus par <code>JUR-D04</code>) — base légale, droits des personnes, règles des assurances, sanctions : non demandés et relevant de l'UE 1.</li>
+<li><em>Durées de conservation discutées ou remplacées par d'autres</em> — elles sont fixées par l'annexe.</li>
+<li><em>Hors sujet vers la sobriété numérique ou la conservation des images médicales</em> — non demandées.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>principes : finalités, compatibilité des réutilisations, minimisation, conservation limitée, registre des traitements, en principe</td>
+<td><code>rgpd</code> ; F15 § 2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2023/2854 (Data Act), applicable depuis le 12/09/2025</td>
+<td>accès de l'utilisateur d'un produit connecté aux données de son utilisation et transmission au tiers de son choix, en principe</td>
+<td><code>data_act</code> ; F07 § 8.5 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Autorité de contrôle française, « Monétisation des données personnelles : combien valent nos données ? » (17/11/2025)</td>
+<td>pas de cession de propriété ; environ un tiers des personnes refusent de vendre leurs données</td>
+<td><code>cnil_monetisation_2025</code> ; F07 § 8.6 ; annexe 2.5</td>
+<td>publié</td>
+</tr>
+<tr class="even">
+<td>Autorité de contrôle française, « L'anonymisation de données personnelles » (19/05/2020)</td>
+<td>trois critères de l'anonymisation ; la pseudonymisation laisse des données personnelles</td>
+<td><code>cnil_anonymisation_2020</code> ; F07 § 8.6 ; annexe 2.5</td>
+<td>publié</td>
+</tr>
+<tr class="odd">
+<td>NF Z42-013 et ISO 14641, archivage électronique</td>
+<td>intégrité et conservation des documents, normes volontaires, en principe</td>
+<td><code>nf_z42_013</code>, <code>iso_14641</code> ; F06 § 5 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>ISO 15489-1, gestion des documents d'activité</td>
+<td>concepts et principes, plan de classement, sort final, en principe</td>
+<td><code>iso_15489_1</code> ; F06 § 4 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Cycle de vie des données et conservation</td>
+<td>étapes, durée et sort final</td>
+<td>F07 § 8.4</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--le-coût-du-système-dinformation-du-réseau-25-points">2.4 – Le coût du système d'information du réseau (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance : <code>3.1.b</code> « Fondamentaux du contrôle de gestion appliqué aux SI », dépenses du SI par nature et par destination (fonctionnement et projets), coûts cachés engagés hors de la DSI, ratios de cadrage lus et comparés à un repère de même périmètre, interprétation. Limites : additions et divisions simples en ordre de grandeur ; aucune refacturation, aucune analyse d'écarts, aucune règle comptable, aucun calcul actualisé, aucun coût de revient de produits ou de prestations ; ni coût total de possession, ni tableau de bord du SI, ni instance de gouvernance.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (dépenses de la DSI de 2028 par nature et par destination : 1 800, 1 400, 1 000, 600 et 400 k€ ; fonctionnement 4 300 k€, projets 900 k€, total 5 200 k€ ; dépenses des cliniques hors DSI : 400, 300 et 100 k€, soit 800 k€ de fonctionnement ; question des associés ; « environ 4 % » selon la directrice administrative et financière ; repères du panel : 3 % à 5 %, 25 % à 35 %, 60 à 90 k€ par site ; conventions) ; annexe 2.5 (contrôle de gestion du SI) ; annexe 1.1 (62 cliniques, chiffre d'affaires de 128 M€, dépenses du SI d'environ 5,2 M€, plan « Réseau 2032 »).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Fondamentaux présentés et appliqués : dépenses par nature et par destination, fonctionnement et projets, coûts engagés hors de la DSI, ratios de cadrage lus à périmètre identique</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Coût complet reconstitué : 5 200 + 800 = 6 000 k€, dont fonctionnement 4 300 + 800 = 5 100 k€ et projets 900 k€</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Trois ratios en ordre de grandeur : environ 97 k€ par clinique (près de 100 k€) ; environ 4,7 % du chiffre d'affaires (un peu moins de 5 %) ; 15 % de projets</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Interprétation au regard du panel et réponse argumentée aux associés : niveau dans le haut de la fourchette, structure déséquilibrée vers le fonctionnement, coût par clinique au-dessus du repère et moyenne à nuancer, dépenses des cliniques à rendre visibles</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les fondamentaux</strong> (0,5 pt) (F09 § 2 ; annexe 2.5) : le contrôle de gestion appliqué au SI rend la dépense lisible et la rapproche de ce qu'elle apporte. Il présente les dépenses <strong>par nature</strong> (personnel, licences et abonnements, prestations, matériels, télécommunications) et <strong>par destination</strong> : le <strong>fonctionnement</strong> fait tourner le SI existant, les <strong>projets</strong> le transforment ; l'équilibre entre les deux dit si le SI prépare l'avenir. Il recherche aussi les <strong>coûts engagés hors de la DSI</strong> (achats des sites, abonnements souscrits par les métiers), qui font partie du coût réel du SI. Les <strong>ratios de cadrage</strong> (dépenses du SI rapportées au chiffre d'affaires, part des projets, coût par site ou par utilisateur) se comparent à un repère <strong>de même périmètre</strong> ; ils mesurent un <strong>effort</strong>, non une performance (point valorisé, non exigé), et se complètent par la qualité du service rendu et la valeur créée. À TALVÉRANE, les 5,2 M€ annoncés ne couvrent que la DSI : les 0,8 M€ achetés par les cliniques ne sont suivis par personne.</p>
+<p><strong>Le coût complet du SI de 2028</strong> (0,5 pt) (annexe 2.4) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Destination</th>
+<th>DSI (k€)</th>
+<th>Cliniques (k€)</th>
+<th>Coût complet (k€)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fonctionnement</td>
+<td>4 300</td>
+<td>800 (400 + 300 + 100)</td>
+<td><strong>5 100</strong></td>
+</tr>
+<tr class="even">
+<td>Projets</td>
+<td>900</td>
+<td>0</td>
+<td><strong>900</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td><strong>5 200</strong></td>
+<td><strong>800</strong></td>
+<td><strong>6 000</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les trois ratios</strong> (0,5 pt), en ordre de grandeur :</p>
+<ul>
+<li><strong>coût du SI par clinique</strong> : 6 000 k€ / 62 cliniques, <strong>environ 97 k€</strong>, soit près de 100 k€ (6 000 / 60 = 100) ;</li>
+<li><strong>part du chiffre d'affaires</strong> : 6,0 M€ / 128 M€, <strong>environ 4,7 %</strong>, un peu moins de 5 % (5 % de 128 M€ représentent 6,4 M€) ; et non « environ 4 % », chiffre qui ne retient que la DSI ;</li>
+<li><strong>part des projets</strong> : 900 / 6 000 = <strong>15 %</strong>.</li>
+</ul>
+<p><strong>L'interprétation</strong> (1 pt) :</p>
+<ul>
+<li><strong>le niveau</strong> : avec 4,7 % du chiffre d'affaires, le réseau se situe <strong>dans le haut de la fourchette du panel</strong> (3 % à 5 %). Le chiffre de « 4 % » donné aux associés le place au milieu, mais il n'est pas comparable : le panel retient le coût complet, achats des sites compris ;</li>
+<li><strong>la structure</strong> : les projets ne représentent que <strong>15 %</strong> du coût complet, contre 25 % à 35 % dans le panel : 85 % des dépenses servent à faire tourner un SI hérité des rachats (trois logiciels de gestion vétérinaire et leurs licences, maintenance des postes des cliniques, achats dispersés). Le réseau dépense beaucoup pour maintenir et peu pour transformer, alors que « Réseau 2032 » exige des projets (prévention et suivi à distance, accompagnement des élevages). La généralisation du logiciel A et la fin des achats en double doivent réduire le fonctionnement pour dégager des moyens de projets, à dépense totale comparable ;</li>
+<li><strong>le coût par clinique</strong> : près de 100 k€, <strong>au-dessus du repère</strong> de 60 à 90 k€, ce qui confirme le poids de l'hétérogénéité ; mais cette moyenne est à nuancer : elle répartit aussi les dépenses du siège et des services communs, et un centre hospitalier ouvert jour et nuit, avec son imagerie, consomme bien plus qu'une petite clinique ; un ratio par site dépend de la taille des sites et se lit avec prudence ;</li>
+<li><strong>les dépenses des cliniques</strong> : 0,8 M€, plus d'un dixième du coût complet, engagés hors de la DSI et suivis par personne : coûts cachés, doublons (agenda en ligne à côté du service de rendez-vous du réseau), matériels non inventoriés ; ils doivent être recensés chaque année et intégrés au budget du SI (catalogue d'achats, avis de la DSI) ;</li>
+<li><strong>la réponse aux associés</strong> : « le SI coûte environ 6 M€, près de 100 k€ par clinique et un peu moins de 5 % du chiffre d'affaires : c'est dans la fourchette du panel rapporté au chiffre d'affaires, un peu au-dessus par clinique, mais c'est mal réparti, avec trop de fonctionnement, trop peu de projets et 0,8 M€ dépensés sans pilotage ». Un ratio mesure un effort : il se complète par la qualité du service rendu aux cliniques et par l'avancement de « Réseau 2032 ».</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Coût par clinique arrondi à 100 k€, ou présenté comme compris entre 95 et 100 k€, si le calcul est expliqué.</li>
+<li>Part des projets calculée sur les seules dépenses de la DSI (900 / 5 200, environ 17 %), si le candidat signale que le panel porte sur le coût complet et conclut de même.</li>
+<li>Coût par personne employée (6 000 k€ pour 1 240 personnes, environ 5 k€) proposé en complément, s'il est présenté comme un autre repère et non comparé au panel.</li>
+<li>Distinction entre coûts directs, indirects et cachés présentée en plus des fondamentaux demandés.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Ratio calculé sur les seules dépenses de la DSI et comparé au panel</em> — périmètres différents.</li>
+<li><em>Ratio lu comme une performance</em> — « 4 % du chiffre d'affaires, donc le SI est bien géré ».</li>
+<li><em>Moyenne par clinique présentée sans nuance</em> — un centre hospitalier et une petite clinique n'ont pas les mêmes besoins.</li>
+<li><em>Indicateurs de coûts dans une logique fermée</em> (<code>JUR-A03</code>) — limiter la discussion au montant total sans examiner sa structure.</li>
+<li><em>Refacturation aux cliniques, analyse d'écarts ou coût de revient des actes</em> — hors du sujet et, pour les deux derniers, de l'UE 3.</li>
+<li><em>Règle comptable sur les achats informatiques des cliniques</em> — non demandée (UE 4).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contrôle de gestion appliqué au SI : dépenses par nature et par destination, fonctionnement et projets, coûts cachés, ratios de cadrage comparés à un repère fictif de même périmètre</td>
+<td>définitions, méthode et lecture</td>
+<td>F09 § 0, 1 et 2 ; annexe 2.5</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSCG UE 5 : Auditer, protéger et rendre responsable le système d'information, TALVÉRANE Vétérinaires</title>
+<meta name="description" content="Sujet d'entraînement DSCG UE 5, session 2027, avec corrigé et barème. Auditer, protéger et rendre responsable le système d'information : TALVÉRANE Vétérinaires : facteurs de succès et points de vigilance de l'audit de la chaîne des médicaments, typologie de trois usages des registres distribués…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex141/sujet.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="sujet">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 3</p><p>13 points</p><p>59 min</p><nav><a href="sujet.html" aria-current="page">Sujet</a><a href="corrige.html">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Auditer, protéger et rendre responsable le système d'information</h1><p class="cas">TALVÉRANE Vétérinaires : facteurs de succès et points de vigilance de l'audit de la chaîne des médicaments, typologie de trois usages des registres distribués, analyse d'impact sur cinq processus, rôles et responsabilités autour des systèmes critiques après l'interruption de l'archivage des images, stratégie SI responsable</p><p><strong>DOSSIER 3 – AUDITER, PROTÉGER ET RENDRE RESPONSABLE LE SYSTÈME D'INFORMATION (13 points)</strong></p>
+<p>Durée conseillée : 59 min (13 points sur 40, pour une épreuve de 3 heures, coefficient 1 ; environ 4,5 minutes par point).</p>
+<p>Réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p><strong>Document et matériel autorisés</strong> : aucun document ni aucun matériel n'est autorisé. En conséquence, tout usage d'une calculatrice est interdit et constituerait une fraude.</p>
+<p>Ce dossier est l'un des trois dossiers indépendants du sujet d'entraînement complet n° 47, construits sur un même cas : la présentation et l'annexe 1.1 sont communes aux trois dossiers ; chaque dossier comporte en outre ses propres annexes.</p>
+<h3 id="avertissement">AVERTISSEMENT</h3>
+<p>Si le texte du sujet, de ses questions ou de ses annexes vous conduit à formuler une ou plusieurs hypothèses, il vous est demandé de la (ou les) mentionner explicitement dans votre copie. Toutes les réponses devront être justifiées.</p>
+<p>Il vous est demandé d'apporter un soin particulier à la présentation de votre copie et à la qualité rédactionnelle.</p>
+<hr />
+<h2 id="présentation">Présentation</h2>
+<p>Nous sommes en avril 2029. TALVÉRANE Vétérinaires est un réseau de 62 cliniques vétérinaires constitué depuis 2009 par regroupements et rachats successifs. Société d'exercice libéral par actions simplifiée dont le siège et le premier centre hospitalier vétérinaire sont à Brévillange, une ville moyenne du nord-est de la France, elle est détenue par ses 140 vétérinaires associés, qui exercent tous dans les cliniques. Le réseau compte 48 cliniques consacrées aux animaux de compagnie, 10 cliniques mixtes qui suivent aussi des élevages de bovins et d'ovins, et 4 centres hospitaliers vétérinaires qui assurent les urgences jour et nuit, la chirurgie spécialisée et l'imagerie médicale ; 22 cliniques ont été rachetées depuis 2019. Il suit 380 000 animaux pour 260 000 propriétaires et 1 100 élevages. En 2028, son chiffre d'affaires a atteint 128 M€, dont 84 M€ de consultations et d'actes et 44 M€ de ventes de médicaments et d'aliments. TALVÉRANE emploie 1 240 personnes : 140 vétérinaires associés, 280 vétérinaires salariés, 690 auxiliaires spécialisés vétérinaires et agents d'accueil, et 130 personnes au siège. Les organisations, les personnes, les lieux et les données de ce cas sont fictifs.</p>
+<p>Le plan « Réseau 2032 », adopté par les associés en 2028, fixe quatre objectifs : offrir la même qualité de soins dans toutes les cliniques ; développer la prévention et le suivi à distance des animaux ; mieux accompagner les élevages, notamment dans l'usage raisonné des antibiotiques ; sécuriser les soins et réduire l'empreinte environnementale du réseau. La direction des systèmes d'information, de 24 personnes, gère un système d'information hérité des rachats : trois logiciels de gestion vétérinaire différents (dossiers médicaux des animaux, agenda, facturation, pharmacie), utilisés respectivement par 34, 18 et 10 cliniques ; un système d'archivage des images médicales dans chaque centre hospitalier ; un service de prise de rendez-vous en ligne et une application pour les propriétaires ; un progiciel de gestion pour la comptabilité, les achats et la paie ; la centrale d'achat interne et son entrepôt ; un portail des éleveurs. Les dépenses du système d'information se sont élevées à environ 5,2 M€ en 2028.</p>
+<p>Vous êtes le directeur (la directrice) de la transformation de TALVÉRANE, recruté(e) en octobre 2028 après huit ans dans le conseil en organisation, et rattaché(e) à la directrice générale, Mme Valérie DROUSSANT. Le président, M. Marc KESSLINGER, vétérinaire associé, est élu par les associés ; le directeur des systèmes d'information, M. Julien HALVERDT, est rattaché à la directrice générale. Celle-ci vous confie trois travaux : orienter, gouverner et organiser le système d'information du réseau (dossier 1) ; organiser, exploiter et valoriser les données et piloter les coûts du SI (dossier 2) ; auditer, protéger et rendre responsable le système d'information (dossier 3). L'annexe 1.1 est commune aux trois dossiers, qui sont indépendants ; chaque dossier comporte en outre ses propres annexes. Pour conduire ce travail, vous vous appuierez sur les annexes fournies ainsi que sur vos connaissances professionnelles.</p>
+<h3 id="annexe-11--présentation-de-talvérane-vétérinaires-et-chiffres-clés">ANNEXE 1.1 – Présentation de TALVÉRANE Vétérinaires et chiffres clés</h3>
+<p>TALVÉRANE Vétérinaires est une société d'exercice libéral par actions simplifiée fondée en 2009 ; elle a constitué son réseau de cliniques vétérinaires par regroupements et rachats successifs. Son siège et son premier centre hospitalier vétérinaire sont à Brévillange, ville moyenne du nord-est de la France. Son capital est détenu par ses 140 vétérinaires associés, qui exercent tous dans les cliniques. Le président, M. Marc KESSLINGER, vétérinaire associé, est élu par les associés. La directrice générale, Mme Valérie DROUSSANT, n'est pas vétérinaire ; le directeur des systèmes d'information, M. Julien HALVERDT, lui est rattaché et dirige une direction des systèmes d'information de 24 personnes. L'exercice correspond à l'année civile : l'exercice 2028, clos le 31 décembre 2028, est le dernier exercice clos.</p>
+<p><strong>Les cliniques et les animaux suivis</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Type de clinique</th>
+<th>Nombre</th>
+<th>Activité</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cliniques pour animaux de compagnie</td>
+<td>48</td>
+<td>soins des animaux de compagnie</td>
+</tr>
+<tr class="even">
+<td>Cliniques mixtes</td>
+<td>10</td>
+<td>animaux de compagnie et élevages de bovins et d'ovins</td>
+</tr>
+<tr class="odd">
+<td>Centres hospitaliers vétérinaires</td>
+<td>4</td>
+<td>urgences jour et nuit, chirurgie spécialisée, imagerie médicale</td>
+</tr>
+<tr class="even">
+<td>Réseau</td>
+<td>62</td>
+<td>dont 22 cliniques rachetées depuis 2019</td>
+</tr>
+</tbody>
+</table>
+<p>Le réseau suit 380 000 animaux, pour 260 000 propriétaires, et 1 100 élevages.</p>
+<p><strong>Les chiffres clés de 2028</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>2028</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chiffre d'affaires</td>
+<td>128 M€</td>
+</tr>
+<tr class="even">
+<td>dont consultations et actes</td>
+<td>84 M€</td>
+</tr>
+<tr class="odd">
+<td>dont ventes de médicaments et d'aliments</td>
+<td>44 M€</td>
+</tr>
+<tr class="even">
+<td>Effectif</td>
+<td>1 240 personnes</td>
+</tr>
+<tr class="odd">
+<td>dont vétérinaires associés</td>
+<td>140</td>
+</tr>
+<tr class="even">
+<td>dont vétérinaires salariés</td>
+<td>280</td>
+</tr>
+<tr class="odd">
+<td>dont auxiliaires spécialisés vétérinaires et agents d'accueil</td>
+<td>690</td>
+</tr>
+<tr class="even">
+<td>dont personnes au siège</td>
+<td>130</td>
+</tr>
+<tr class="odd">
+<td>Dépenses du système d'information</td>
+<td>environ 5,2 M€</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Le système d'information en quelques lignes</strong></p>
+<ul>
+<li>Trois logiciels de gestion vétérinaire différents, hérités des rachats (dossiers médicaux des animaux, agenda, facturation, pharmacie), désignés ici logiciel A, logiciel B et logiciel C, utilisés respectivement par 34, 18 et 10 cliniques.</li>
+<li>Un système d'archivage des images médicales dans chaque centre hospitalier.</li>
+<li>Un service de prise de rendez-vous en ligne et une application pour les propriétaires.</li>
+<li>Un progiciel de gestion pour la comptabilité, les achats et la paie.</li>
+<li>La centrale d'achat interne et son entrepôt.</li>
+<li>Un portail des éleveurs.</li>
+</ul>
+<p><strong>Le plan « Réseau 2032 » (adopté par les associés en 2028)</strong></p>
+<ol type="1">
+<li>Offrir la même qualité de soins dans toutes les cliniques.</li>
+<li>Développer la prévention et le suivi à distance des animaux.</li>
+<li>Mieux accompagner les élevages, notamment dans l'usage raisonné des antibiotiques.</li>
+<li>Sécuriser les soins et réduire l'empreinte environnementale du réseau.</li>
+</ol>
+<h3 id="annexe-31--laudit-de-la-chaîne-des-médicaments-décision-de-lassemblée-des-associés-constats-et-propos-recueillis-par-la-direction-de-la-transformation-mars-et-avril-2029">ANNEXE 3.1 – L'audit de la chaîne des médicaments (décision de l'assemblée des associés, constats et propos recueillis par la direction de la transformation, mars et avril 2029)</h3>
+<p><strong>A. La chaîne des médicaments</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>N°</th>
+<th>Étape</th>
+<th>Acteurs</th>
+<th>Outil</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Prescription : le vétérinaire établit l'ordonnance après l'examen de l'animal ou la visite de l'élevage</td>
+<td>vétérinaires</td>
+<td>logiciel de gestion vétérinaire de la clinique</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Délivrance : au comptoir de la clinique, ou dans l'élevage lors d'une visite</td>
+<td>vétérinaires, auxiliaires spécialisés vétérinaires</td>
+<td>au comptoir, logiciel de la clinique ; en élevage, carnet à souches, puis saisie dans le logiciel au retour à la clinique</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Stock de la clinique : réception, rangement, inventaire annuel au 31 décembre</td>
+<td>auxiliaires spécialisés vétérinaires</td>
+<td>module de pharmacie du logiciel de la clinique</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Réapprovisionnement : commandes regroupées par la centrale d'achat interne et livrées depuis son entrepôt</td>
+<td>centrale d'achat</td>
+<td>progiciel de gestion (achats) ; les cliniques du logiciel B commandent directement au grossiste depuis leur logiciel, celles du logiciel C par téléphone ou sur le site du grossiste</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Registres des médicaments : inscription des entrées et des sorties</td>
+<td>auxiliaires spécialisés vétérinaires, vétérinaires</td>
+<td>logiciel de la clinique dans 42 cliniques ; registre papier dans 20 cliniques</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Déclaration annuelle des cessions d'antibiotiques à une plateforme publique, chaque année en mars</td>
+<td>vétérinaires référents des élevages</td>
+<td>tableur, à partir des factures</td>
+</tr>
+</tbody>
+</table>
+<p>Les registres et la déclaration annuelle sont des obligations données ici comme des faits.</p>
+<p><strong>B. Les premiers éléments</strong></p>
+<ul>
+<li>À l'inventaire du 31 décembre 2028, le stock de médicaments des 62 cliniques s'élevait à 5,0 M€ selon les logiciels et à 4,6 M€ selon les comptages : l'écart de 0,4 M€ se répartit entre les cliniques du logiciel A (0,10 M€), du logiciel B (0,15 M€) et du logiciel C (0,15 M€) ; la moitié de l'écart provient des 10 cliniques mixtes. Personne n'analyse les écarts : chaque clinique corrige son stock dans le logiciel après l'inventaire.</li>
+<li>Les quantités d'antibiotiques déclarées pour 2028 à la plateforme publique ne représentent qu'environ 75 % des quantités achetées par les cliniques mixtes la même année ; personne ne sait expliquer la différence. En mars 2029, les vétérinaires référents ont mis trois semaines à reconstituer la déclaration à la main à partir des factures.</li>
+<li>Lors d'un contrôle d'un mois fait en 2028 par une clinique mixte, une délivrance en élevage sur dix notée sur le carnet à souches n'avait jamais été saisie dans le logiciel.</li>
+<li>Un même médicament porte un code différent dans chacun des trois logiciels et à la centrale d'achat.</li>
+</ul>
+<p><strong>C. La décision de l'assemblée des associés du samedi 24 mars 2029</strong></p>
+<p>« L'assemblée des associés, sur proposition du président, demande un audit de la chaîne des médicaments, de la prescription à la déclaration annuelle des cessions d'antibiotiques. Il est conduit par le directeur (la directrice) de la transformation, avec l'appui d'un cabinet spécialisé dans l'audit des systèmes d'information, sur un échantillon de cliniques. Le rapport sera présenté à l'assemblée des associés du jeudi 28 juin 2029. »</p>
+<p>Les premiers éléments de préparation, en avril 2029 :</p>
+<ul>
+<li>le cabinet propose deux auditeurs, spécialistes des progiciels de gestion et du contrôle interne, pour 25 jours ; aucun ne connaît le métier vétérinaire ni les médicaments vétérinaires ;</li>
+<li>l'échantillon proposé par le président réunit les 12 cliniques dont les directeurs se sont portés volontaires : toutes utilisent le logiciel A, et aucune n'est une clinique mixte ;</li>
+<li>la mission doit commencer le lundi 16 avril 2029 ; les campagnes de vaccination de printemps occupent les vétérinaires des cliniques mixtes jusqu'à la fin de mai.</li>
+</ul>
+<p><strong>D. Ce que disent les intéressés</strong></p>
+<ul>
+<li><strong>M. Thierry MERLAUDIN, vétérinaire associé, directeur d'une clinique mixte</strong> : « C'est un audit de contrôle : on cherche qui se sert dans les stocks. Je n'ouvrirai pas mes registres à des consultants qui ne distinguent pas un vaccin d'un antibiotique. »</li>
+<li><strong>M. Julien HALVERDT, directeur des systèmes d'information</strong> : « Les données sont dans trois logiciels qui n'ont pas les mêmes codes ; pour le logiciel C, seul l'éditeur sait faire une extraction, en trois semaines et contre facture. Je n'ai personne de disponible avant juillet : toute mon équipe prépare le logiciel unique. Je peux vous prêter l'ingénieur qui a paramétré le module de pharmacie du logiciel A : il connaît tout. »</li>
+<li><strong>Le responsable de la centrale d'achat</strong> : « Je vous enverrai mes propres tableaux des écarts ; inutile d'aller chercher dans le progiciel. »</li>
+<li><strong>Mme Valérie DROUSSANT, directrice générale</strong> : « Je ne veux ni d'un rapport qui finisse dans un tiroir, ni d'un audit qui braque les associés un an avant le logiciel unique. »</li>
+</ul>
+<p>Aucune norme d'audit, aucun audit légal, aucune écriture, aucune règle comptable et aucune règle de la pharmacie vétérinaire au-delà des faits donnés ne sont attendus.</p>
+<h3 id="annexe-32--les-propositions-de-certavèle-faits-rassemblés-par-la-direction-de-la-transformation-extrait-de-la-note-de-la-société-et-réactions-mars-2029">ANNEXE 3.2 – Les propositions de CERTAVÈLE (faits rassemblés par la direction de la transformation, extrait de la note de la société et réactions, mars 2029)</h3>
+<p>CERTAVÈLE est une jeune entreprise de services fondés sur les registres distribués ; elle a présenté trois propositions à M. Marc KESSLINGER, président.</p>
+<p><strong>A. Les faits</strong></p>
+<ul>
+<li>Les 10 cliniques mixtes délivrent des antibiotiques aux 1 100 élevages suivis ; les médicaments viennent du grossiste, directement ou par la centrale d'achat. Chaque éleveur tient son propre registre d'élevage, le plus souvent sur papier.</li>
+<li>En 2028, les cliniques ont établi environ 30 000 certificats de vaccination, demandés par les propriétaires pour une pension, un voyage ou une exposition, sur papier signé ou en PDF. Deux pensions pour animaux ont signalé trois faux certificats portant l'en-tête d'une clinique du réseau.</li>
+<li>Des propriétaires d'animaux de race demandent à garder des souvenirs numériques de leur animal (photos, origines, prix d'exposition).</li>
+</ul>
+<p><strong>B. Extrait de la note de CERTAVÈLE</strong></p>
+<p>« <strong>Proposition 1 – Tracer les antibiotiques, du grossiste à l'élevage.</strong> Le grossiste, la centrale d'achat, la clinique et l'éleveur inscrivent chacun chaque lot à son passage sur une blockchain de consortium, dont nous faisons fonctionner les nœuds. La déclaration annuelle des cessions se fera toute seule. Abonnement : 60 k€ par an.</p>
+<p><strong>Proposition 2 – Des certificats de vaccination infalsifiables.</strong> Chaque certificat est inscrit sur une blockchain publique, avec le nom de l'animal, son numéro d'identification, le nom du propriétaire, le vaccin et la date ; une pension ou une compagnie aérienne le vérifie en lisant un code imprimé sur le certificat.</p>
+<p><strong>Proposition 3 – Des jetons de collection pour les animaux de race.</strong> Nous émettons pour chaque animal un jeton non fongible unique (photo, origines, prix d'exposition), vendu 30 € au propriétaire et revendable sur une place de marché ; nous reversons au réseau 10 % de chaque revente. C'est une nouvelle source de revenus et un lien fort avec vos clients.</p>
+<p>Nos registres sont conformes à la norme ISO 22739 : nous vous en fournirons le certificat. »</p>
+<p><strong>C. Les réactions</strong></p>
+<ul>
+<li><strong>Mme Isabelle TRENVAULT, directrice administrative et financière</strong> : « Une blockchain, n'est-ce pas simplement une base de données partagée ? Pourquoi payer 60 k€ par an ? »</li>
+<li><strong>M. Yannick SOLBREUX, vétérinaire associé, référent des élevages des cliniques mixtes</strong> : « Si l'éleveur doit inscrire lui-même ses lots, la moitié ne le fera pas. »</li>
+<li><strong>M. Marc KESSLINGER</strong> : « Les jetons de collection plairaient aux jeunes propriétaires. »</li>
+</ul>
+<p>Aucun développement, aucune fiscalité, aucune écriture et aucune analyse juridique ne sont attendus ; aucun cryptoactif n'est à étudier.</p>
+<h3 id="annexe-33--les-processus-et-leur-dépendance-au-si-entretiens-avec-des-directeurs-de-clinique-le-directeur-du-centre-hospitalier-de-brévillange-et-la-directrice-administrative-et-financière-mars-2029">ANNEXE 3.3 – Les processus et leur dépendance au SI (entretiens avec des directeurs de clinique, le directeur du centre hospitalier de Brévillange et la directrice administrative et financière, mars 2029)</h3>
+<p><strong>A. Les cinq processus</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Processus</th>
+<th>Systèmes utilisés</th>
+<th>Solution de repli aujourd'hui</th>
+<th>Périodes critiques</th>
+<th>Ordre de grandeur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Urgences et hospitalisation (quatre centres hospitaliers, jour et nuit)</td>
+<td>logiciel A (dossier de l'animal, prescriptions et soins des animaux hospitalisés) ; système d'archivage des images et appareils d'imagerie ; réseau local et téléphone des urgences</td>
+<td>aucune : il n'existe pas de dossier papier et les images ne sont lisibles qu'à travers le système d'archivage ; les urgences sont envoyées vers un autre centre, souvent hors du réseau</td>
+<td>toute l'année ; nuits et week-ends, qui concentrent environ 60 % des urgences</td>
+<td>environ 80 k€ de chiffre d'affaires par jour pour les quatre centres ; une centaine d'animaux hospitalisés en permanence</td>
+</tr>
+<tr class="even">
+<td>Consultations (58 autres cliniques)</td>
+<td>logiciel de la clinique (agenda, dossier médical) ; prise de rendez-vous en ligne</td>
+<td>dans une partie des cliniques du logiciel A, agenda du lendemain imprimé chaque soir ; aucun accès au dossier médical</td>
+<td>samedis ; saisons des vaccinations des animaux de compagnie (printemps, rentrée)</td>
+<td>environ 200 k€ de consultations et d'actes par jour ouvré ; les rendez-vous manqués sont en grande partie reportés</td>
+</tr>
+<tr class="odd">
+<td>Délivrance des médicaments (comptoir et élevages)</td>
+<td>module de pharmacie du logiciel (ordonnance, stock, registre)</td>
+<td>ventes au comptoir notées sur papier, puis ressaisies ; en élevage, carnet à souches</td>
+<td>campagnes de vaccination de printemps en élevage (de mars à mai)</td>
+<td>environ 130 k€ de ventes de médicaments et d'aliments par jour ouvré</td>
+</tr>
+<tr class="even">
+<td>Facturation et encaissement</td>
+<td>logiciel de la clinique (factures) ; terminaux de paiement du prestataire de paiement ; progiciel de gestion, qui reçoit chaque nuit les ventes des cliniques</td>
+<td>factures manuscrites sur carnet ; les terminaux de paiement fonctionnent seuls</td>
+<td>fins de mois ; clôture annuelle : les ventes et les stocks de l'exercice doivent être dans le progiciel au plus tard le 10 janvier</td>
+<td>environ 400 k€ facturés par jour ouvré pour tout le réseau</td>
+</tr>
+<tr class="odd">
+<td>Approvisionnement par la centrale d'achat</td>
+<td>progiciel de gestion (achats) ; logiciel de l'entrepôt</td>
+<td>commandes par téléphone au grossiste</td>
+<td>campagnes de vaccination de printemps (vaccins) ; inventaire de fin d'année</td>
+<td>environ 30 M€ d'achats par an, soit environ 100 k€ par jour ouvré ; environ deux mois de stock de médicaments en moyenne dans les cliniques, mais une à deux semaines seulement de vaccins pendant les campagnes de printemps</td>
+</tr>
+</tbody>
+</table>
+<p>Les cliniques sont ouvertes environ 300 jours par an ; les centres hospitaliers, tous les jours. Les montants sont des ordres de grandeur en sommes rondes, à lire seulement.</p>
+<p><strong>B. Les sauvegardes</strong></p>
+<ul>
+<li>Logiciel A : serveurs au siège, sauvegardés chaque nuit.</li>
+<li>Logiciels B et C : un serveur dans chaque clinique, sauvegardé chaque semaine sur un disque.</li>
+<li>Systèmes d'archivage des images : hébergés par un prestataire, sauvegardés chaque nuit.</li>
+<li>Progiciel de gestion : hébergé par son éditeur, sauvegardé chaque nuit.</li>
+</ul>
+<p><strong>C. Ce que disent les intéressés</strong></p>
+<ul>
+<li><strong>M. Patrice LAUDREMONT, vétérinaire associé, directeur du centre hospitalier de Brévillange</strong> : « Sans le dossier, l'équipe de nuit ne sait pas ce que l'animal a reçu dans la journée ; sans les images, un chirurgien n'opère pas une fracture. Une heure sans le système, c'est déjà trop. »</li>
+<li><strong>Une directrice de clinique pour animaux de compagnie</strong> : « Si le logiciel s'arrête une matinée, nous vaccinons et nous notons tout sur papier ; au-delà, nous ne retrouvons plus les traitements en cours et les propriétaires partent. »</li>
+<li><strong>M. Thierry MERLAUDIN</strong> : « Au printemps, nos dix cliniques mixtes vaccinent jusqu'à trente élevages par jour : si la centrale ne livre pas les vaccins, la campagne s'arrête. »</li>
+<li><strong>Mme Isabelle TRENVAULT, directrice administrative et financière</strong> : « En janvier 2028, le serveur d'une clinique du logiciel C est resté en panne quatre jours : ses ventes de fin décembre ne sont arrivées dans le progiciel qu'après le 10 janvier, et l'inventaire de ses médicaments a dû être refait. »</li>
+</ul>
+<p><strong>D. L'échelle proposée par la direction générale (impact d'une journée d'interruption)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Niveau</th>
+<th>Soins</th>
+<th>Financier (chiffre d'affaires perdu ou décalé par jour)</th>
+<th>Image</th>
+<th>Réglementaire</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>aucun effet sur les soins</td>
+<td>moins de 10 k€</td>
+<td>aucun effet visible hors du réseau</td>
+<td>aucun effet</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>soins courants retardés</td>
+<td>de 10 à 50 k€</td>
+<td>quelques propriétaires ou éleveurs mécontents</td>
+<td>saisie en retard, rattrapable sans perte</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>soins dégradés ou reportés</td>
+<td>de 50 à 150 k€</td>
+<td>plaintes nombreuses, avis négatifs en ligne</td>
+<td>traçabilité des médicaments incomplète</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>vie ou sécurité d'animaux en jeu</td>
+<td>plus de 150 k€</td>
+<td>réputation du réseau durablement atteinte</td>
+<td>registres ou déclaration annuelle impossibles à tenir de façon exacte</td>
+</tr>
+</tbody>
+</table>
+<p>Un montant seulement décalé, c'est-à-dire rattrapé dans les jours qui suivent, est coté un niveau en dessous d'un montant perdu.</p>
+<p>Aucune règle comptable, aucune écriture et aucun calcul ne sont attendus au-delà de la lecture des ordres de grandeur.</p>
+<h3 id="annexe-34--linterruption-de-larchivage-des-images-au-centre-hospitalier-de-brévillange-chronologie-établie-par-la-direction-de-la-transformation-organisation-actuelle-et-propos-recueillis-mars-2029">ANNEXE 3.4 – L'interruption de l'archivage des images au centre hospitalier de Brévillange (chronologie établie par la direction de la transformation, organisation actuelle et propos recueillis, mars 2029)</h3>
+<p><strong>A. La chronologie</strong></p>
+<ul>
+<li><strong>Samedi 10 février 2029, 22 h</strong> : Mme Chloé ARVENIER, vétérinaire salariée de garde, ne peut plus afficher ni enregistrer les radiographies d'un chien accidenté. Le numéro d'assistance de la DSI ne répond pas le week-end ; elle laisse un message et envoie un courriel au DSI et au directeur du centre.</li>
+<li><strong>Dimanche 11 février, 9 h</strong> : un technicien de la DSI lit le message. Le système d'archivage des images est hébergé depuis 2026 dans le centre de données de STOLVÈRE ; STOLVÈRE répond que ses serveurs fonctionnent et renvoie vers l'éditeur du logiciel d'archivage, dont l'assistance n'ouvre que du lundi au vendredi.</li>
+<li><strong>Lundi 12 février, 11 h</strong> : M. HALVERDT informe Mme DROUSSANT. L'éditeur constate qu'une mise à jour de sécurité installée par STOLVÈRE le samedi soir sur ses serveurs empêche le logiciel d'archivage de fonctionner. STOLVÈRE accepte de revenir à la version précédente sur demande écrite du « client », mais le contrat ne désigne aucun interlocuteur pour une crise : la DSI estime que la décision revient au directeur du centre, qui estime qu'elle revient à la DSI.</li>
+<li><strong>Mardi 13 février, 15 h</strong> : Mme DROUSSANT signe la demande ; le système est rétabli à 22 h.</li>
+<li><strong>Conséquences</strong> : trois jours d'interruption ; 14 opérations programmées reportées ; 35 examens d'imagerie refaits, dont 6 sous anesthésie ; 4 animaux transférés vers un autre centre hospitalier du réseau ; 20 images prises pendant la panne perdues.</li>
+<li><strong>Mardi 20 février</strong> : M. Hugo BERTILLAC, personne chargée de la protection des données, apprend l'incident par un courriel ; le système d'archivage contient aussi le nom et les coordonnées des propriétaires.</li>
+</ul>
+<p><strong>B. L'organisation actuelle</strong></p>
+<ul>
+<li>TALVÉRANE n'a pas de responsable de la sécurité des systèmes d'information : un ingénieur système de la DSI s'en occupe « quand il a le temps ». M. BERTILLAC est rattaché à la directrice administrative et financière.</li>
+<li>Le contrat de STOLVÈRE prévoit l'hébergement, les sauvegardes et une disponibilité mensuelle de 99,5 % ; il ne prévoit ni délai de rétablissement, ni interlocuteur joignable la nuit et le week-end, ni information du réseau avant une mise à jour. L'éditeur du logiciel d'archivage en assure la maintenance aux heures ouvrées.</li>
+<li>Aucune liste des systèmes critiques n'existe, et aucune règle ne dit qui décide pendant une crise.</li>
+</ul>
+<p><strong>C. Les systèmes jugés critiques par les uns et les autres</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Interlocuteur</th>
+<th>Systèmes jugés critiques</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M. Julien HALVERDT, directeur des systèmes d'information</td>
+<td>progiciel de gestion (comptabilité, achats, paie) ; logiciel A ; messagerie ; réseau du siège</td>
+</tr>
+<tr class="even">
+<td>M. Patrice LAUDREMONT, directeur du centre hospitalier de Brévillange</td>
+<td>système d'archivage des images ; appareils d'imagerie ; logiciel A ; réseau local et téléphone des urgences</td>
+</tr>
+<tr class="odd">
+<td>Mme Isabelle TRENVAULT, directrice administrative et financière</td>
+<td>progiciel de gestion ; facturation des trois logiciels ; terminaux de paiement</td>
+</tr>
+<tr class="even">
+<td>Le responsable de la centrale d'achat</td>
+<td>progiciel de gestion (achats) ; logiciel de l'entrepôt</td>
+</tr>
+<tr class="odd">
+<td>M. Yannick SOLBREUX, référent des élevages</td>
+<td>portail des éleveurs ; module de pharmacie des trois logiciels</td>
+</tr>
+</tbody>
+</table>
+<p><strong>D. Ce que disent les intéressés</strong></p>
+<ul>
+<li><strong>Mme Chloé ARVENIER</strong> : « J'ai donné l'alerte, mais je ne savais pas à qui. Pendant trois jours, nous avons soigné sans images. »</li>
+<li><strong>M. Julien HALVERDT</strong> : « La sécurité, c'est mon équipe qui s'en charge : nous installons les correctifs et nous surveillons les serveurs. »</li>
+<li><strong>M. Patrice LAUDREMONT</strong> : « Personne ne m'a jamais dit que j'étais responsable de quoi que ce soit en informatique. »</li>
+<li><strong>Mme Valérie DROUSSANT</strong> : « J'ai appris la panne trente-sept heures après la première alerte. »</li>
+</ul>
+<p>Aucune qualification pénale, aucun test technique de sécurité, aucun paramétrage d'équipement, aucune démarche de certification et aucune sanction ne sont attendus ; le choix de l'hébergeur et l'analyse du contrat ne sont pas à traiter.</p>
+<h3 id="annexe-35--le-si-et-lenvironnement-constats-de-la-dsi-et-de-la-direction-de-la-transformation-et-demande-de-la-directrice-générale-mars-2029">ANNEXE 3.5 – Le SI et l'environnement (constats de la DSI et de la direction de la transformation, et demande de la directrice générale, mars 2029)</h3>
+<p><strong>A. Les constats</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Domaine</th>
+<th>Constats</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Images médicales</td>
+<td>conservées sans limite de durée depuis la mise en service des systèmes d'archivage, examens complets compris (séries ratées, doublons) ; 120 To d'images (comptées en un exemplaire) à la fin de 2025, 240 To à la fin de 2028 ; chaque image est en outre conservée en trois exemplaires chez STOLVÈRE ; selon l'éditeur, moins de 5 % des images de plus de deux ans sont rouvertes</td>
+</tr>
+<tr class="even">
+<td>Postes de travail</td>
+<td>1 300 postes (ordinateurs et écrans des cliniques, des centres et du siège), remplacés par lots tous les quatre ans, qu'ils fonctionnent ou non ; 320 postes retirés en 2028, stockés ou cédés sans suivi</td>
+</tr>
+<tr class="odd">
+<td>Impression</td>
+<td>ordonnances, comptes rendus d'examen et factures imprimés systématiquement, les ordonnances en deux exemplaires dont un est classé, alors que tous ces documents sont aussi conservés dans les logiciels ; environ 3 millions de pages imprimées en 2028 sur 180 imprimantes</td>
+</tr>
+<tr class="even">
+<td>Serveurs</td>
+<td>16 serveurs anciens des cliniques rachetées restent allumés jour et nuit pour quelques consultations d'archives par an</td>
+</tr>
+<tr class="odd">
+<td>Application des propriétaires</td>
+<td>utilisée par 90 000 propriétaires ; environ 60 Mo à l'installation et 8 Mo à chaque ouverture, des vidéos de conseils se lançant automatiquement ; elle ne fonctionne pas sur les téléphones de plus de cinq ans ; la page d'accueil du service de prise de rendez-vous en ligne obtient la note F à l'EcoIndex</td>
+</tr>
+<tr class="even">
+<td>Objets connectés</td>
+<td>« Réseau 2032 » prévoit de proposer aux propriétaires des colliers et des capteurs connectés pour le suivi à distance de 20 000 animaux en 2032 ; le modèle envisagé transmet une mesure par minute, conservée sans limite, et sa batterie, qui ne peut pas être remplacée, oblige à changer le collier tous les deux ans</td>
+</tr>
+<tr class="odd">
+<td>Pilotage et achats</td>
+<td>aucune politique, aucun responsable et aucun indicateur environnemental ; les postes, les imprimantes et l'hébergement sont achetés au meilleur prix, sans critère environnemental</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. La demande de Mme Valérie DROUSSANT</strong></p>
+<p>« Le quatrième objectif de « Réseau 2032 » nous engage à réduire l'empreinte environnementale du réseau. Les associés me parlent d'éteindre les lumières et de trier le papier. Je veux une stratégie pour notre système d'information, intégrée à nos décisions et à nos achats, avec deux indicateurs que le comité de direction suivra chaque année. »</p>
+<p>Aucun calcul d'émissions, aucun facteur d'émission et aucun chiffre d'étude nationale ne sont attendus ; aucun assujettissement à un cadre de durabilité n'est à déterminer ; la durée de conservation des dossiers médicaux n'est pas à traiter.</p>
+<h3 id="annexe-36--repères-au-31122026">ANNEXE 3.6 – Repères (au 31/12/2026)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Repère</th>
+<th>Nom exact et version</th>
+<th>Ce qu'il faut en retenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance du SI</td>
+<td>COBIT 2019 (ISACA), en vigueur</td>
+<td>référentiel de gouvernance et de management de l'information et des technologies, organisé en 40 objectifs ; utilisable comme grille d'audit ; ce n'est ni une norme ni un logiciel</td>
+</tr>
+<tr class="even">
+<td>Contrôle interne</td>
+<td>COSO, <em>Internal Control — Integrated Framework</em> (2013), en vigueur</td>
+<td>cadre de contrôle interne en cinq composantes (environnement de contrôle, évaluation des risques, activités de contrôle, information et communication, pilotage) et dix-sept principes ; les activités de contrôle comprennent des contrôles généraux sur la technologie</td>
+</tr>
+<tr class="odd">
+<td>Vocabulaire des registres distribués</td>
+<td>ISO 22739:2024, <em>Chaînes de blocs et technologies de registres distribués — Vocabulaire</em> (2e édition), en vigueur</td>
+<td>norme de terminologie (bloc, nœud, consensus, jeton, contrat intelligent…) ; elle ne fixe aucune exigence et ne donne lieu à aucune certification</td>
+</tr>
+<tr class="even">
+<td>Management du risque</td>
+<td>ISO 31000:2018, <em>Management du risque — Lignes directrices</em>, en vigueur</td>
+<td>lignes directrices générales : principes, cadre et processus de management du risque (identification, analyse, évaluation et traitement des risques)</td>
+</tr>
+<tr class="odd">
+<td>Continuité d'activité</td>
+<td>ISO 22301:2019, <em>Sécurité et résilience — Systèmes de management de la continuité d'activité — Exigences</em>, en vigueur</td>
+<td>norme d'exigences d'un système de management de la continuité d'activité : analyse des impacts sur l'activité, stratégies de continuité, plans, exercices et amélioration ; son application est volontaire</td>
+</tr>
+<tr class="even">
+<td>Sécurité de l'information</td>
+<td>ISO/IEC 27001:2022, <em>Sécurité de l'information, cybersécurité et protection de la vie privée — Systèmes de management de la sécurité de l'information — Exigences</em>, en vigueur</td>
+<td>norme d'exigences d'un système de management de la sécurité de l'information, fondé sur l'appréciation et le traitement des risques ; la direction s'y implique et les rôles et responsabilités en matière de sécurité sont définis et attribués ; son application est volontaire</td>
+</tr>
+<tr class="odd">
+<td>Gestion des services informatiques</td>
+<td>ITIL 4 (PeopleCert), en vigueur</td>
+<td>cadre de bonnes pratiques de gestion des services informatiques (incidents, changements, niveaux de service)</td>
+</tr>
+<tr class="even">
+<td>Écoconception</td>
+<td>Référentiel général d'écoconception de services numériques (RGESN), version 2 (2024), Arcep, Arcom et ADEME, en vigueur depuis le 17/05/2024</td>
+<td>critères d'écoconception des services numériques, regroupés par thèmes (stratégie, spécifications, architecture, contenus, hébergement…), dont la compatibilité des services avec des équipements anciens</td>
+</tr>
+<tr class="odd">
+<td>Mesure d'une page web</td>
+<td>EcoIndex (Collectif Conception Numérique Responsable), outil en ligne</td>
+<td>note de A à G d'une page web, calculée à partir de la complexité de la page, du poids des données transférées et du nombre de requêtes ; indicateur relatif, qui ne mesure pas l'empreinte complète d'un service</td>
+</tr>
+<tr class="even">
+<td>Données personnelles</td>
+<td>règlement (UE) 2016/679 du 27 avril 2016 (RGPD), applicable depuis le 25 mai 2018</td>
+<td>les données personnelles des propriétaires (identité, coordonnées, animaux, factures), des éleveurs et des salariés sont protégées : collectées pour des finalités déterminées, limitées à ce qui est nécessaire, conservées pendant une durée limitée et protégées par des mesures de sécurité appropriées ; la personne chargée de la protection des données conseille et contrôle ; les données médicales des animaux ne sont pas des données de santé de personnes ; aucune analyse juridique n'est attendue</td>
+</tr>
+</tbody>
+</table>
+<h3 id="travail-à-faire">Travail à faire</h3>
+<p>L'assemblée des associés a décidé un audit de la chaîne des médicaments ; une jeune entreprise propose trois usages d'un registre distribué ; personne n'a mesuré ce qu'une interruption du système d'information coûterait à chaque processus ; l'archivage des images d'un centre hospitalier s'est arrêté trois jours sans que personne sache qui devait décider ; le système d'information n'a aucune politique environnementale. Mme DROUSSANT vous demande d'auditer, de protéger et de rendre responsable le système d'information. Vous mobiliserez pour cela les annexes 1.1 et 3.1 à 3.6 ainsi que vos connaissances professionnelles.</p>
+<p><strong>3.1 – Les conditions de réussite de l'audit de la chaîne des médicaments (2,5 points)</strong></p>
+<p>Présentez les facteurs de succès et les points de vigilance propres à un audit du système d'information. Appliquez-les ensuite, à partir des annexes 3.1 et 3.6, à l'audit décidé par l'assemblée des associés : présentez trois facteurs de succès à réunir et trois points de vigilance, en proposant pour chacun la réponse à apporter. Aucune démarche complète de la mission, aucune lettre de mission, aucune norme d'audit, aucun audit légal et aucune écriture ne sont attendus.</p>
+<p><strong>3.2 – Les trois usages proposés par CERTAVÈLE (1 point)</strong></p>
+<p>Situez, à partir des annexes 3.2 et 3.6, les trois usages proposés dans la typologie des applications des registres distribués (traçabilité, certification, finance décentralisée, jetons non fongibles), en précisant ce qu'un registre distribué apporte par rapport à une base de données partagée. Appréciez ensuite la pertinence de chacun pour le réseau et formulez votre recommandation. Aucun développement, aucune fiscalité et aucune analyse juridique ne sont attendus.</p>
+<p><strong>3.3 – L'analyse d'impact sur les processus (3 points)</strong></p>
+<p>Présentez la méthode d'une analyse d'impact sur les processus. Établissez ensuite, à partir des annexes 3.3 et 3.6, la grille d'impact des cinq processus selon l'échelle de la direction générale (soins, financier, image, réglementaire), en fixant pour chacun une durée maximale d'interruption admissible et une perte de données maximale admissible, puis classez les processus par ordre de criticité. Montrez enfin deux conséquences qu'une interruption du système d'information peut avoir sur les états financiers du réseau. Aucune règle comptable, aucune écriture et aucun calcul ne sont attendus.</p>
+<p><strong>3.4 – Les rôles et les responsabilités autour des systèmes critiques (3 points)</strong></p>
+<p>Présentez les rôles et les responsabilités des acteurs dans la gouvernance des systèmes critiques. Proposez ensuite, à partir des annexes 3.4 et 3.6, une liste commune des systèmes critiques du réseau, puis une matrice des responsabilités (réalise, rend compte, consulté, informé) pour trois activités : la tenue de la liste des systèmes critiques, les changements apportés à un système critique et la conduite d'une crise. Vous y ferez figurer la direction générale, la DSI, un responsable de la sécurité des systèmes d'information à créer, dont vous justifierez le rattachement, la personne chargée de la protection des données, les directeurs de centre et de clinique, les vétérinaires, les prestataires et les éditeurs. Proposez enfin un indicateur de suivi, précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucune qualification pénale, aucun test technique de sécurité, aucun paramétrage d'équipement et aucune démarche de certification ne sont attendus.</p>
+<p><strong>3.5 – Une stratégie SI responsable pour le réseau (3,5 points)</strong></p>
+<p>Présentez les principes d'une stratégie SI responsable (durabilité, sobriété numérique, exigences RSE et environnementales). Proposez ensuite, à partir des annexes 3.5 et 3.6, la stratégie du réseau sous la forme de quatre actions (conservation des images, durée de vie des postes, impression, services aux propriétaires et objets connectés), puis montrez comment l'intégrer à la gouvernance du système d'information et aux achats. Proposez enfin deux indicateurs, chacun précisé par sa formule, sa source, sa fréquence, sa cible et son axe. Aucun calcul d'émissions et aucun assujettissement à un cadre de durabilité ne sont attendus.</p>
+<p class="vers-corrige">Quand vous avez terminé : <a href="corrige.html">ouvrir le corrigé</a>.</p>
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
