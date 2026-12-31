@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Auditer, sécuriser et rendre responsable le système d'information, Groupe DORMENAC</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Auditer, sécuriser et rendre responsable le système d'information : Groupe DORMENAC : constats et note de synthèse d'un audit des stocks en agence, registre distribué des prix dérogatoires, typologie, cartographie et traitement des risques d'un…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex147/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 3</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Auditer, sécuriser et rendre responsable le système d'information</h1><p class="cas">Groupe DORMENAC : constats et note de synthèse d'un audit des stocks en agence, registre distribué des prix dérogatoires, typologie, cartographie et traitement des risques d'un distributeur, architecture de confiance d'un réseau d'agences, trajectoire de numérique responsable et choix d'hébergement</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F10 audit et fiabilisation (§ 1.2, feuilles de constats et hiérarchisation des priorités ; § 3.1 et § 3.2, séparation des tâches, habilitations et piste d'audit ; § 5, note de synthèse d'audit), F11 blockchain et cryptoactifs (§ 1, registre distribué, consensus, distinction avec une base de données ; § 2.2, grille d'opportunité ; § 2.3, limites ; § 3.4, ISO 22739), F12 sécurité et résilience (§ 0 et § 5, typologie des risques et menaces ; § 1, critères de sécurité ; § 2, ISO/IEC 27001:2022 et EBIOS Risk Manager ; § 3, Zero Trust, gestion des identités et des accès, authentification multifacteur, micro-segmentation, shadow IT, indicateurs d'efficacité ; § 4, sauvegardes hors ligne et continuité), F13 intelligence artificielle (§ 1, apprentissage automatique et IA générative ; § 2, cybersécurité défensive et offensive ; § 3, risques ; § 4, gouvernance et charte ; § 5.2, calendrier de l'AI Act), F14 numérique responsable (§ 3, Green IT, sobriété et leviers ; § 4, PUE et indicateurs ; § 5, nuage et centres de données), F15 RGPD opérationnel (§ 4, protection des données dès la conception ; § 5, prestataires ; § 6, violation de données), F06 connaissances (§ 5, signature électronique et niveaux du règlement eIDAS), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition. Les réponses attendues sont volontairement complètes et dépassent ce qu'une copie peut écrire en 1 h 03 : chaque item est acquis dès que son contenu essentiel est présent et appliqué au cas. À la question 3.2 notamment (1 point, environ 4 minutes et demie), quelques lignes par item suffisent.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3.1 L'audit flash des stocks en agence</td>
+<td><code>3.2.d</code> Techniques de rédaction d'un diagnostic d'audit et d'une note de synthèse</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>3.2 Un registre distribué des prix dérogatoires ?</td>
+<td><code>3.3.e</code> Analyse de la valeur ajoutée, des coûts et des limites d'un projet blockchain</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3.3 Les risques du système d'information</td>
+<td><code>4.1.a</code> Détecter, évaluer et traiter les risques associés aux systèmes d'information, en intégrant les dimensions réglementaires, éthiques et technologiques, y compris les apports de l'IA ; <code>4.1.b</code> Typologies des risques SI : cybermenaces, défaillances opérationnelles, risques réglementaires et métiers</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>3.4 L'architecture de confiance du groupe</td>
+<td><code>4.2.c</code> Notions d'architecture de confiance (authentification, chiffrement, segmentation)</td>
+<td>3,5</td>
+</tr>
+<tr class="odd">
+<td>3.5 Une trajectoire de numérique responsable</td>
+<td><code>4.3.f</code> Stratégies de transition numérique responsable (cloud éthique, datacenters verts, réduction de l'empreinte carbone)</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 3 – Auditer, sécuriser et rendre responsable le système d'information</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (techniques de rédaction d'un diagnostic et d'une note ; critères de valeur ajoutée d'un registre distribué ; typologie et démarche de gestion des risques ; principes d'une architecture de confiance ; leviers d'une transition numérique responsable) environ 2,25 points (les items 3.1-1, 3.3-1, 3.4-1 et 3.5-1, la moitié de l'item 3.2-1) ; analyse des annexes et recommandations environ 11,75 points, soit environ 84 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<hr />
+<h3 id="31--laudit-flash-des-stocks-en-agence-25-points">3.1 – L'audit flash des stocks en agence (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.2 – Auditer, contrôler et évaluer la performance et la conformité des systèmes d'information : <code>3.2.d</code> « Techniques de rédaction d'un diagnostic d'audit et d'une note de synthèse » (constat, risque, recommandation, priorité, échéance ; note bornée, hiérarchisée, adressée à un destinataire). Limites : ni démarche ni méthodologie d'audit, ni critères d'évaluation, ni facteurs de succès d'un audit ; aucune écriture, aucune règle comptable, aucun audit légal, aucune norme d'audit ; aucune valorisation des stocks.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.1 (périmètre, point fort de la plateforme, six observations de Mme BRIZARDEL, demande du président) et annexe 1.1 (70 agences de DORMENAC Distribution, progiciel de gestion du négoce, plateforme logistique automatisée depuis 2026, troisième objectif de « Cap Chantier 2032 » : intégrer HALDREVIN).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Techniques de rédaction présentées : diagnostic d'audit (constat factuel et chiffré, cause, risque, recommandation qui traite la cause, priorité, responsable, échéance) ; note de synthèse (destinataire nommé, longueur bornée, appréciation d'ensemble en tête, constats hiérarchisés et non inventaire, faits chiffrés, ton neutre visant les dispositifs, recommandations actionnables, décisions attendues)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Six observations hiérarchisées et classement justifié par l'enjeu (fraude ou perte possible, montants), la fréquence, le lien de cause à effet (les ajustements libres et les comptes d'anciens salariés expliquent ou masquent la démarque, qui en est le symptôme) et la facilité de correction ; les retours ou les inventaires tournants en priorité plus basse, justifiée</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Trois diagnostics dont le constat reprend les faits et les chiffres de l'annexe et dont le risque est précis (pertes ou détournements masqués, actes non imputables, stock faux qui fausse le réassort et la disponibilité affichée)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Recommandations qui traitent la cause (motif obligatoire, validation au-delà d'un seuil, état revu ; retrait des comptes et procédure de départ ; rapprochement des totaux et correction tracée), avec priorité et échéance cohérentes avec mai 2029 et le comité de direction de juin 2029 ; un responsable est apprécié</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Note de synthèse rédigée, adressée au président, de vingt lignes au plus : appréciation d'ensemble en tête, trois à quatre constats chiffrés et hiérarchisés, actions avec responsable et échéance, décisions attendues ; aucun nom de salarié</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p>Les items 3 et 4 sont acquis pour trois observations quelconques, isolées ou regroupées, dès lors que chaque diagnostic porte ses cinq rubriques. Un diagnostic sans risque ou sans échéance vaut au plus la moitié de sa part d'item. Une note qui dépasse nettement vingt lignes ou qui recopie les six observations dans l'ordre de l'annexe vaut au plus la moitié de l'item 5.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les techniques de rédaction</em> (item 1). Un <strong>diagnostic d'audit</strong> présente, pour chaque faiblesse, le <strong>constat</strong> établi sur des faits vérifiables et chiffrés, sa <strong>cause</strong>, le <strong>risque</strong> qu'il fait courir, la <strong>recommandation</strong> qui traite la cause et non le symptôme, la <strong>priorité</strong>, le <strong>responsable</strong> et l'<strong>échéance</strong> (F10 § 1.2). Une <strong>note de synthèse</strong> s'adresse à un <strong>destinataire</strong> nommé, en une longueur <strong>bornée</strong> ; elle commence par l'<strong>appréciation d'ensemble</strong>, <strong>hiérarchise</strong> trois à cinq constats au lieu de tout inventorier, s'appuie sur des <strong>faits chiffrés</strong>, garde un ton <strong>neutre</strong> qui vise les dispositifs et non les personnes, formule des <strong>recommandations actionnables</strong> (un verbe, un responsable, une échéance) et dit les <strong>décisions attendues</strong> du lecteur (F10 § 5).</p>
+<p><em>La hiérarchie des six observations</em> (item 2).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rang</th>
+<th>Observation</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>O2 – Ajustements de stock libres</strong></td>
+<td>environ 600 vendeurs peuvent modifier le stock sans motif ni validation ; 36 000 diminutions en 2028, environ 1,6 M€ au prix d'achat ; personne ne revoit : une perte, une erreur ou un détournement peuvent être effacés du stock sans trace de leur cause ; c'est la faiblesse qui rend possibles toutes les autres</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><strong>O5 – Comptes d'anciens salariés actifs</strong></td>
+<td>80 comptes sur 1 000 (8 %), dont 5 utilisés après le départ, notamment pour des ajustements : des actes non imputables ; correction rapide et peu coûteuse</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>O6 – Démarque inconnue en forte hausse</strong></td>
+<td>1,5 M€ en 2026, 3,0 M€ en 2028 : doublée en deux ans ; c'est le <strong>symptôme</strong> et la mesure de l'enjeu ; la concentration (dix agences pour la moitié) et la coïncidence avec les agences qui ajustent le plus orientent les contrôles, sans prouver une causalité</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><strong>O3 – Transferts non rapprochés</strong></td>
+<td>800 lignes sur 40 000 (2 %) en écart en mars 2029, corrigées à la main par l'agence sans retour à la plateforme : des écarts entre deux logiciels se transforment en démarque, et personne ne sait si la perte est à la plateforme, dans le camion ou à l'agence</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><strong>O1 – Inventaires tournants abandonnés</strong></td>
+<td>35 agences sur 70 seulement ont fait tous leurs comptages, dix aucun : le contrôle qui détecterait les écarts en cours d'année n'existe que dans la moitié des agences ; il devient utile une fois les ajustements maîtrisés</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><strong>O4 – Retours remis en rayon sans contrôle</strong></td>
+<td>30 retours sur 300 (10 %) sans vente d'origine, 20 articles incomplets : dans l'échantillon des dix agences visitées : risque réel de remboursements indus, probablement présent dans toutes les agences, mais sans montant connu et corrigible par une règle simple (retour rattaché à la vente d'origine) ; à traiter après les accès et les ajustements</td>
+</tr>
+</tbody>
+</table>
+<p><em>Les trois diagnostics</em> (items 3 et 4).</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Constat (annexe 3.1)</th>
+<th>Risque</th>
+<th>Recommandation</th>
+<th>Priorité, responsable et échéance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>C1 – Des ajustements de stock sans motif, sans validation et sans revue</strong> (O2, avec O6)</td>
+<td>environ 600 vendeurs peuvent saisir un ajustement ; environ <strong>48 000</strong> en 2028, dont <strong>trois sur quatre</strong> diminuent le stock, pour environ <strong>1,6 M€</strong> au prix d'achat ; ni motif, ni validation, ni état ; neuf des dix agences qui concentrent la moitié de la démarque (<strong>3,0 M€</strong> en 2028, contre 1,5 M€ en 2026) sont parmi celles qui ajustent le plus</td>
+<td>pertes, erreurs ou détournements <strong>effacés du stock</strong> sans trace de leur cause ; aucune séparation entre celui qui vend et celui qui corrige le stock ; stock faux qui fausse le réassort, la disponibilité affichée aux installateurs et la mesure de la démarque</td>
+<td><strong>droit d'ajuster retiré aux vendeurs</strong> et réservé au responsable d'agence ou à son adjoint ; <strong>motif obligatoire</strong> choisi dans une liste (casse, erreur de saisie, vol constaté) ; <strong>validation</strong> par le responsable régional au-delà d'un seuil ; <strong>état mensuel</strong> des ajustements par agence et par auteur, revu par le responsable d'agence et par le contrôle de gestion (F10 § 3.1 et § 3.2) ; contrôle approfondi dans les dix agences qui concentrent la démarque</td>
+<td><strong>priorité 1</strong> ; directeur des agences, direction des systèmes d'information pour les droits et l'état ; droits et motif en <strong>juin 2029</strong> ; état mensuel revu dès juillet 2029 ; contrôle des dix agences avant septembre 2029</td>
+</tr>
+<tr class="even">
+<td><strong>C2 – Des comptes d'anciens salariés toujours actifs</strong> (O5)</td>
+<td><strong>80</strong> comptes sur environ <strong>1 000</strong> (8 %) appartiennent à des salariés partis ; <strong>5</strong> ont servi après le départ, notamment pour des ajustements ; départs signalés « quand on y pense »</td>
+<td>actes faits sous l'identité d'un absent, donc <strong>non imputables</strong> ; accès indu aux prix nets et aux données des installateurs, que le RGPD impose de protéger par des mesures adaptées (annexe 3.6)</td>
+<td><strong>désactivation immédiate</strong> des 80 comptes et examen des cinq utilisations après départ ; <strong>procédure arrivées, mobilités, départs</strong> : la sortie enregistrée par les ressources humaines déclenche le retrait des droits le jour même ; <strong>revue semestrielle</strong> des comptes et des droits par chaque responsable d'agence</td>
+<td><strong>priorité 1</strong> (correction rapide, risque immédiat) ; direction des systèmes d'information et responsables d'agence ; désactivation en <strong>mai 2029</strong> ; procédure en <strong>septembre 2029</strong> ; première revue en <strong>décembre 2029</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>C3 – Des transferts de la plateforme non rapprochés</strong> (O3)</td>
+<td>environ <strong>40 000</strong> lignes de transfert par mois ; <strong>800</strong> (2 %) en écart en mars 2029 ; quantité reçue corrigée à la main par l'agence, sans information de la plateforme ; aucun rapprochement des totaux expédiés et reçus</td>
+<td>écarts transformés en démarque <strong>sans cause connue</strong> (plateforme, camion ou agence) ; erreurs ou détournements pendant le transport non détectés ; deux logiciels durablement discordants</td>
+<td><strong>rapprochement quotidien</strong> des quantités expédiées et reçues, édité par l'interface ; tout écart <strong>tracé</strong> (auteur, motif) et <strong>signalé à la plateforme</strong>, qui l'analyse avant toute correction ; suivi mensuel du taux de lignes en écart par agence</td>
+<td><strong>priorité 2</strong> (enjeu réel mais circonscrit, correction plus longue) ; directrice ou directeur de la logistique et direction des systèmes d'information ; rapprochement en <strong>septembre 2029</strong> ; analyse des causes fin <strong>2029</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Points d'appui de la correction :</p>
+<ul>
+<li>le <strong>point fort</strong> (inventaire permanent de la plateforme, écarts sous 0,5 %) montre que l'outil sait tenir un stock juste : le problème des agences tient aux droits et aux contrôles, non à l'outil ;</li>
+<li>la démarque est le <strong>symptôme</strong> : un candidat qui en fait un « constat » doit en rechercher la cause (ajustements, transferts, comptages) ; la coïncidence entre agences à forte démarque et agences qui ajustent le plus est une <strong>corrélation</strong> qui oriente les contrôles, non une preuve ;</li>
+<li>les recommandations portent sur les droits, les traces et les contrôles du SI, sans valorisation des stocks ni écriture.</li>
+</ul>
+<p><em>La note de synthèse</em> (item 5). Exemple de note (vingt lignes au plus) :</p>
+<!-- note -->
+
+<p>À : M. Édouard DORMENAC, président — De : la direction administrative et financière — Mai 2029 Objet : audit flash des stocks des 70 agences de DORMENAC Distribution (2028)</p>
+<p>Appréciation d'ensemble : nos stocks d'agence ne sont plus maîtrisés. La démarque inconnue a doublé en deux ans (1,5 M€ en 2026, 3,0 M€ en 2028), et nos contrôles ne permettent pas d'en connaître la cause : chacun peut modifier le stock sans laisser de trace.</p>
+<p>Ce qui est grave :</p>
+<ol type="1">
+<li>environ 600 vendeurs peuvent corriger le stock sans motif ni validation : 36 000 baisses en 2028, environ 1,6 M€, jamais revues.</li>
+<li>80 comptes d'anciens salariés restent actifs ; cinq ont servi après le départ.</li>
+<li>2 % des transferts de la plateforme arrivent avec un écart, corrigé à la main sans contrôle. La plateforme, elle, tient un stock juste (écarts sous 0,5 %) : l'outil n'est pas en cause.</li>
+</ol>
+<p>Ce que nous faisons :</p>
+<ul>
+<li>comptes des anciens salariés fermés en mai ; retrait des droits au départ dès septembre (DSI) ;</li>
+<li>ajustements réservés aux responsables d'agence, avec motif, dès juin ; état mensuel revu (directeur des agences) ;</li>
+<li>rapprochement quotidien des transferts en septembre (logistique, DSI).</li>
+</ul>
+<p>Décisions attendues en juin : valider ces règles et un contrôle approfondi des dix agences qui font la moitié de la démarque.</p>
+<!-- /note -->
+
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre hiérarchie, si elle est justifiée par l'enjeu, la cause et la facilité de correction (par exemple O5 en premier, correction immédiate ; O1 avant O3).</li>
+<li>Autre choix de trois observations (par exemple les inventaires tournants : comptages simplifiés aux heures creuses, suivi du taux de réalisation par agence ; ou les retours : retour obligatoirement rattaché à la vente d'origine, contrôle de l'état par un second salarié), si chaque diagnostic porte ses cinq rubriques et s'appuie sur les chiffres de l'annexe.</li>
+<li>Démarque traitée comme constat, si sa cause est recherchée et la recommandation porte sur les contrôles qui la font baisser.</li>
+<li>Note de synthèse présentée en paragraphes, sans intertitres, si elle reste hiérarchisée et dans la borne.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Observations recopiées sans hiérarchie ni risque</em> ; note qui reprend les six observations dans l'ordre de l'annexe (<code>JUR-T03</code> analyser et argumenter, ne pas décrire ; <code>JUR-S07</code> note de synthèse concise).</li>
+<li><em>Recommandations qui traitent le symptôme</em> (« sensibiliser les vendeurs », « faire baisser la démarque ») sans traiter la cause, ou sans responsable ni échéance (<code>JUR-T01</code> contextualiser chaque notion).</li>
+<li><em>Démarche d'audit décrite</em> à la place du diagnostic et de la note demandés, ou <em>audit du SI confondu avec l'audit légal</em> (valorisation des stocks, écritures) (<code>JUR-T07</code> répondre à la seule question posée ; <code>ET-34</code> audit du SI confondu avec l'audit légal).</li>
+<li><em>Corrélation prise pour une causalité</em> : affirmer que les ajustements « sont » des vols (<code>ET-26</code> corrélation et causalité confondues).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Diagnostic d'audit et note de synthèse</td>
+<td>constat, cause, risque, recommandation, priorité, responsable, échéance ; note bornée, hiérarchisée, adressée à un destinataire</td>
+<td>F10 § 1.2 et § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Séparation des tâches, habilitations et piste d'audit</td>
+<td>validation par une autre personne, revue des droits, motif et trace des modifications</td>
+<td>F10 § 3.1 et § 3.2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>sécurité des données des installateurs</td>
+<td><code>rgpd</code> ; F15 § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="32--un-registre-distribué-des-prix-dérogatoires--1-point">3.2 – Un registre distribué des prix dérogatoires ? (1 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.3 – Appréhender les usages et les enjeux des technologies de la blockchain et des cryptoactifs : <code>3.3.e</code> « Analyse de la valeur ajoutée, des coûts et des limites d'un projet blockchain » (besoin réel ou effet de mode, alternative centralisée, intégration au progiciel, données personnelles, consommation énergétique). Limites : ni cryptoactifs ni jetons, ni typologie des applications ; aucun développement de chaîne de blocs ; aucune écriture ; aucun droit de la concurrence.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.2 (circuit des prix dérogatoires, constats de la direction des achats, fonction inutilisée du progiciel, proposition de TRESSALYS), annexe 3.6 (ISO 22739:2024, RGPD) et annexe 1.1 (650 fabricants, progiciel de gestion du négoce qui gère les achats et les prix).</p>
+<p><strong>Barème indicatif (1 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Critères de valeur ajoutée présentés (plusieurs acteurs qui écrivent ; absence de confiance ou de tiers accepté ; besoin d'une preuve horodatée et inaltérable ; données partageables ; volume, intégration, coût et énergie ; sinon, une base centralisée suffit ; ISO 22739 n'en fixe que le vocabulaire) et besoin réel apprécié : deux parties écrivent, mais les litiges viennent d'accords dispersés et non rattachés aux ventes, non d'un manque de confiance ; trois fabricants sur 180, 5 % des accords</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Alternative centralisée proposée (fonction du progiciel : numéro d'accord, quantités, durée, rattachement de chaque vente, échange mensuel de fichiers avec les fabricants) ; deux limites ou coûts justifiés (540 k€ contre 90 k€ sur trois ans, pour au mieux 20 k€ d'abandons évités par an ; nœuds exploités par TRESSALYS ; données personnelles inscrites de façon inaltérable ; intégrité de l'inscription et non vérité de l'accord) ; recommandation motivée</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Critères et besoin réel</em> (item 1). Un <strong>registre distribué</strong> est <strong>répliqué entre les nœuds</strong> de plusieurs participants et mis à jour selon une règle de <strong>consensus</strong>, sans administrateur unique ; chaque inscription, horodatée et chaînée aux précédentes, est pratiquement inaltérable ; une <strong>base centralisée</strong> est tenue par un administrateur auquel les utilisateurs font confiance (F11 § 1). ISO 22739:2024 n'en fixe que le <strong>vocabulaire</strong> (annexe 3.6). Sa valeur ajoutée se juge par une grille (F11 § 2.2) : plusieurs acteurs écrivent-ils dans le même registre ? se défient-ils, sans tiers de confiance accepté ? faut-il une preuve horodatée et inaltérable ? les données peuvent-elles être partagées ? le volume, l'intégration, le coût et l'énergie sont-ils compatibles ? Si l'une des deux premières réponses est négative (un seul acteur écrit, ou les acteurs se font confiance ou acceptent un tiers de confiance), une base centralisée suffit.</p>
+<ul>
+<li><strong>Deux parties écrivent</strong>, le fabricant (l'accord) et le groupe (les ventes) : la première condition est en partie remplie ;</li>
+<li>mais les <strong>litiges</strong> (1 M€ contestés, 400 k€ abandonnés en 2028) viennent d'<strong>accords introuvables</strong>, dispersés dans les messageries, sur trente portails et dans des tableurs, et de ventes <strong>non rattachées</strong> à un accord : c'est un problème d'organisation et de données, non de défiance entre partenaires : les fabricants ont remboursé sans contestation environ 11 M€ sur 12, la relation fonctionne ;</li>
+<li>l'<strong>effet de réseau</strong> manque : <strong>trois fabricants sur 180</strong>, <strong>5 %</strong> des accords, et les deux premiers fabricants de pompes à chaleur refusent.</li>
+</ul>
+<p><em>Alternative, limites et recommandation</em> (item 2).</p>
+<ul>
+<li><strong>Alternative centralisée</strong> : mettre en service la <strong>fonction de gestion des accords du progiciel</strong> : chaque accord reçoit un numéro, ses quantités et sa durée ; chaque vente au prix dérogatoire est <strong>rattachée</strong> à l'accord au moment de la vente ; la demande de remboursement est produite par le progiciel avec la référence de l'accord ; un <strong>échange mensuel de fichiers</strong> avec les fabricants volontaires permet de rapprocher les deux listes ; les accords reçus par courriel sont saisis dans le progiciel avant toute vente.</li>
+<li><strong>Limites ou coûts</strong> (deux attendues) :
+<ul>
+<li><strong>le coût</strong> : registre 90 + 3 × 150 = <strong>540 k€</strong> sur trois ans, contre 60 + 3 × 10 = <strong>90 k€</strong> pour la fonction du progiciel, six fois moins ; avec 5 % des accords, le registre éviterait au mieux 5 % des 400 k€ abandonnés, soit environ <strong>20 k€ par an</strong> ;</li>
+<li><strong>une décentralisation de façade</strong> : TRESSALYS exploiterait les nœuds des fabricants qui n'en veulent pas ; la confiance repose alors sur un tiers, une jeune entreprise dont le groupe dépendrait ;</li>
+<li><strong>les données personnelles</strong> : le nom de l'installateur, souvent un artisan en nom propre, et l'adresse du chantier, chez un particulier, seraient inscrits dans un registre inaltérable partagé, à rebours de la minimisation et de la durée de conservation limitée (annexe 3.6) ;</li>
+<li><strong>l'intégrité n'est pas la vérité</strong> : le registre prouve qu'une inscription n'a pas changé, non que la vente rattachée à l'accord est juste ; une erreur de saisie deviendrait inaltérable (F11 § 2.3).</li>
+</ul></li>
+</ul>
+<p><strong>Recommandation</strong> : <strong>ne pas retenir</strong> le registre de TRESSALYS et mettre en service la <strong>fonction du progiciel</strong>, avec une règle simple : aucune vente au prix dérogatoire sans numéro d'accord. Le registre distribué serait à réexaminer si une démarche de la profession réunissait de nombreux distributeurs et fabricants, chacun exploitant son nœud, et si seules des empreintes des accords, sans donnée personnelle, étaient inscrites.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Essai limité aux trois fabricants intéressés, si le candidat le conditionne à des nœuds exploités par les participants, à l'absence de données personnelles inscrites et à la mise en service préalable de la fonction du progiciel.</li>
+<li>Alternative fondée sur un portail d'échange des accords entre le groupe et les fabricants, relié au progiciel, si elle est centralisée et rattache chaque vente à un accord.</li>
+<li>Mention, en une phrase, d'un consensus économe en énergie (validation entre membres identifiés, sans calcul intensif) comme point non bloquant.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Chaîne de blocs confondue avec une base de données partagée</em>, ou présentée comme garantissant la justesse des accords inscrits (<code>ET-08</code> blockchain confondue avec une base de données distribuée).</li>
+<li><em>Avantages sans limites</em> : promesse de « régler tous les litiges » acceptée sans examen du besoin ni de l'adhésion des fabricants (<code>ET-19</code> opportunités sans risques).</li>
+<li><em>ISO 22739 présentée comme une norme d'exigences ou certifiable</em> ; développement technique, jetons ou droit de la concurrence — non attendus (<code>JUR-T07</code> répondre à la seule question posée).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Registre distribué, grille d'opportunité, limites</td>
+<td>nœuds, consensus, inaltérabilité ; plusieurs acteurs qui écrivent sans se faire confiance ; base centralisée ; données saisies, données personnelles, coût, intégration</td>
+<td>F11 § 1, § 2.2 et § 2.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ISO 22739:2024</td>
+<td>vocabulaire des chaînes de blocs et des registres distribués, non norme d'exigences</td>
+<td><code>iso_22739_2024</code> ; F11 § 3.4</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>minimisation, durée de conservation limitée</td>
+<td><code>rgpd</code> ; F15 § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="33--les-risques-du-système-dinformation-35-points">3.3 – Les risques du système d'information (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.1 – Identifier, analyser et gérer les risques liés aux systèmes d'information : <code>4.1.a</code> « Détecter, évaluer et traiter les risques associés aux systèmes d'information, en intégrant les dimensions réglementaires, éthiques et technologiques, y compris les apports de l'IA » (démarche de détection, d'évaluation et de traitement, cotation, traitement, apports et limites de l'IA) ; <code>4.1.b</code> « Typologies des risques SI : cybermenaces, défaillances opérationnelles, risques réglementaires et métiers » (classement, cartographie probabilité × impact). Limites : aucune qualification pénale, aucune sanction, aucune analyse juridique ; aucun système d'IA classé dans une catégorie de risque ; aucun test technique de sécurité ; ni analyse d'impact sur l'activité ni ateliers détaillés d'une méthode ; l'architecture des accès relève de la question 3.4.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.3 (cinq situations, échelle de cotation et zones), annexe 3.6 (RGPD, AI Act, ISO/IEC 27001:2022, EBIOS Risk Manager) et annexe 1.1 (31 000 installateurs clients, 18 agences d'HALDREVIN, progiciel de négoce depuis 2015, commande en ligne à 18 % du chiffre d'affaires).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Typologie présentée (cybermenace, défaillance opérationnelle, risque réglementaire, risque métier) et démarche décrite : détection (veille, incidents, signalements, enquêtes, supervision), évaluation (probabilité × impact sur une échelle commune, cartographie), traitement (réduire, éviter, transférer, accepter ; responsable, échéance, suivi), en intégrant les dimensions réglementaires (RGPD, AI Act), éthiques (loyauté envers les clients, usage responsable de l'IA) et technologiques ; une méthode comme EBIOS Risk Manager citée en principe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Cinq situations classées selon la typologie, chacune formulée comme un événement (cause → événement → conséquence) ; un classement double est accepté s'il est argumenté</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Cotations justifiées par l'échelle de l'annexe et placement sur la cartographie : S1, S2 et S3 en zone rouge (12), S4 (8) et S5 (8) en zone orange</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Traitement de S1, les faux courriels aux installateurs : mesures techniques, organisationnelles et humaines appliquées (protection du nom de domaine et authentification des courriels du groupe, coordonnées bancaires figées sur les factures et jamais modifiées par courriel, information des installateurs, recherche de l'origine de la fuite, notification si des données personnelles ont fuité)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Traitement de S2, le rançongiciel : sauvegardes isolées et hors ligne, restaurations testées, séparation du réseau d'HALDREVIN, plan de continuité des agences en mode dégradé</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Traitement de S3, l'IA générative des vendeurs : interdiction des données identifiantes et des prix nets dans les outils grand public, outil d'IA fourni et encadré par le groupe, charte, formation à la maîtrise de l'IA, relecture humaine de tout devis</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Apports de l'IA (détection des courriels frauduleux et des comportements anormaux, alerte sur les changements de coordonnées, contrôle de vraisemblance des tarifs, outil d'IA encadré) et limites (faux positifs et faux négatifs, attaques elles-mêmes augmentées par l'IA, hallucinations, explicabilité, données à protéger, contrôle humain nécessaire)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p>Les items 4 à 6 sont acquis si le traitement porte sur les trois situations de la zone rouge, quelle que soit la cotation exacte retenue ; un traitement qui se réduit à l'achat d'un outil vaut au plus la moitié de l'item. Une cotation différente d'un niveau est acceptée si elle est justifiée par l'échelle ; si elle modifie les trois risques les plus élevés, les items 4 à 6 sont appréciés sur les trois risques retenus par le candidat.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Typologie et démarche</em> (item 1). Un risque lié au SI est un <strong>événement redouté</strong>, décrit par sa <strong>cause</strong> et sa <strong>conséquence</strong>, apprécié par sa <strong>probabilité</strong> et son <strong>impact</strong>. On distingue (F12 § 0 et § 5) :</p>
+<ul>
+<li>la <strong>cybermenace</strong> : un acte malveillant contre le SI ou ses utilisateurs (hameçonnage, usurpation, fraude au changement de coordonnées bancaires, rançongiciel), aujourd'hui rendu plus crédible par l'IA ;</li>
+<li>la <strong>défaillance opérationnelle</strong> : une panne, une erreur, une obsolescence ou la défaillance d'un prestataire qui interrompt ou fausse le service ;</li>
+<li>le <strong>risque réglementaire</strong> : un manquement à une règle applicable, ici le RGPD ou l'AI Act (annexe 3.6) ;</li>
+<li>le <strong>risque métier</strong> : une atteinte à l'activité, aux clients, à la marge ou à la réputation, née de l'usage du SI.</li>
+</ul>
+<p>La <strong>démarche</strong> suit trois temps : <strong>détecter</strong> (veille sur les menaces, signalements des clients et des salariés, incidents, enquêtes d'usage, supervision du SI) ; <strong>évaluer</strong> (cotation de la probabilité et de l'impact sur une échelle commune, cartographie, priorités) ; <strong>traiter</strong> (réduire, éviter, transférer, accepter, avec un responsable, une échéance et un suivi du risque résiduel). Elle intègre trois dimensions : <strong>réglementaire</strong> (sécurité des données personnelles, notification d'une violation, maîtrise de l'IA), <strong>éthique</strong> (loyauté envers les installateurs exposés à la fraude, usage responsable de l'IA, transparence) et <strong>technologique</strong> (sauvegardes, segmentation, obsolescence). Une méthode comme <strong>EBIOS Risk Manager</strong> (annexe 3.6) structure cette appréciation, notamment par l'écosystème (prestataires, clients) ; ISO/IEC 27001:2022 en fait un processus d'amélioration continue (F12 § 2).</p>
+<p><em>Classement et cotation des cinq situations</em> (items 2 et 3).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Situation (cause → événement → conséquence)</th>
+<th>Type</th>
+<th>Probabilité</th>
+<th>Impact</th>
+<th>Niveau et zone</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>S1 – De faux courriels détournent les paiements des installateurs</strong> : adresse proche de celle du groupe, données de commandes réelles → installateurs qui paient sur un faux compte → pertes chez les clients, confiance atteinte, fuite de données probable</td>
+<td>cybermenace (usurpation, fraude au changement de coordonnées bancaires) ; dimension métier et éthique</td>
+<td><strong>4</strong> : trois vagues en trois mois, « plusieurs fois par an »</td>
+<td><strong>3</strong> : de nombreux clients touchés (soixante signalements), 210 k€ perdus, données de commandes probablement compromises</td>
+<td><strong>12, rouge</strong></td>
+</tr>
+<tr class="even">
+<td><strong>S2 – Un rançongiciel arrête des agences</strong> : sauvegardes sur le même réseau, réseau relié à celui du groupe → chiffrement des serveurs et des sauvegardes → agences arrêtées, données perdues, propagation possible au groupe</td>
+<td>cybermenace, avec une défaillance opérationnelle (sauvegardes non isolées)</td>
+<td><strong>3</strong> : déjà arrivé dans le groupe en octobre 2028, cause non corrigée</td>
+<td><strong>4</strong> : 18 agences en mode dégradé pendant quatre jours, livraisons arrêtées, environ 0,6 M€ de chiffre d'affaires perdu, neuf jours de données perdus</td>
+<td><strong>12, rouge</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>S3 – Des données de clients confiées à un assistant d'IA grand public</strong> : comptes personnels gratuits, aucun outil fourni → prix nets et coordonnées réutilisables par le fournisseur, contenu inventé dans un devis → manquement à la protection des données, fuite de prix confidentiels, devis faux</td>
+<td>risque réglementaire (RGPD, maîtrise de l'IA) et risque métier (confidentialité des prix, qualité des devis) ; dimension éthique</td>
+<td><strong>4</strong> : se produit déjà chaque semaine, pour un vendeur sur trois</td>
+<td><strong>3</strong> : atteinte à des données personnelles d'installateurs et de particuliers ; prix nets exposés</td>
+<td><strong>12, rouge</strong></td>
+</tr>
+<tr class="even">
+<td><strong>S4 – Le progiciel de négoce privé de correctifs</strong> : fin du support après le 31/12/2031, passage à la version courante long et souvent retardé → progiciel exploité sans correctifs de sécurité → vulnérabilité du cœur du SI (achats, stocks, ventes, prix, facturation)</td>
+<td>défaillance opérationnelle (obsolescence, dépendance à l'éditeur)</td>
+<td><strong>2</strong> : possible dans les trois ans (un projet sur trois dépasse d'un an, ce qui conduirait au-delà de fin 2031)</td>
+<td><strong>4</strong> : toutes les agences dépendent du progiciel</td>
+<td><strong>8, orange</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>S5 – Un prix erroné publié en ligne</strong> : import d'un tableur sans contrôle de vraisemblance → borne au dixième de son prix pendant six heures → 90 commandes honorées à perte</td>
+<td>risque métier (marge, image), né d'une défaillance opérationnelle</td>
+<td><strong>4</strong> : deux erreurs en 2028, une en avril 2029 : plusieurs fois par an</td>
+<td><strong>2</strong> : quelques clients, perte d'environ 60 k€ (moins de 100 k€)</td>
+<td><strong>8, orange</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>Le traitement des trois risques de la zone rouge</em> (items 4 à 6).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Risque</th>
+<th>Option</th>
+<th>Mesures (dimensions)</th>
+<th>Responsable et échéance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>S1 – Faux courriels</strong> (item 4)</td>
+<td>réduire</td>
+<td><strong>technologique</strong> : protéger le nom de domaine du groupe et authentifier ses courriels pour que les messageries des clients rejettent les imitations ; surveiller les noms de domaine proches ; <strong>organisationnelle</strong> : coordonnées bancaires du groupe imprimées sur chaque facture émise par la plateforme agréée et <strong>jamais modifiées par courriel</strong> ; numéro d'appel unique pour vérifier toute demande ; <strong>humaine et éthique</strong> : prévenir sans délai les 31 000 clients (courriel, comptoirs, site), accompagner les sept installateurs victimes ; <strong>réglementaire</strong> : rechercher l'origine des données de commandes et, si une violation est établie, la notifier à l'autorité de contrôle dans les 72 heures (annexe 3.6)</td>
+<td>direction des systèmes d'information et direction commerciale ; information des clients en mai 2029, protection du nom de domaine en juin 2029</td>
+</tr>
+<tr class="even">
+<td><strong>S2 – Rançongiciel</strong> (item 5)</td>
+<td>réduire, puis transférer le risque résiduel</td>
+<td><strong>sauvegardes isolées</strong> du réseau, dont une copie hors ligne et non modifiable, pour HALDREVIN comme pour le groupe ; <strong>restaurations testées</strong> chaque trimestre ; <strong>séparation</strong> du réseau d'HALDREVIN de celui du groupe (question 3.4) ; <strong>plan de continuité</strong> des agences (vente au comptoir en mode dégradé, liste des clients et des prix consultable hors ligne) et <strong>plan de reprise</strong> avec une durée d'interruption et une perte de données maximales fixées ; correctifs de sécurité appliqués ; une cyberassurance peut couvrir le risque résiduel</td>
+<td>direction des systèmes d'information et équipe informatique d'HALDREVIN ; sauvegardes isolées avant septembre 2029, premier test de restauration avant fin 2029</td>
+</tr>
+<tr class="odd">
+<td><strong>S3 – IA générative grand public</strong> (item 6)</td>
+<td>réduire (éviter pour les données identifiantes)</td>
+<td><strong>réglementaire</strong> : interdire la saisie de prix nets et de données identifiantes dans les outils grand public, conformément à la minimisation et à la sécurité des données (annexe 3.6) ; <strong>technologique</strong> : fournir un <strong>assistant d'IA sous contrat</strong>, sans réutilisation des données, hébergé dans l'Union européenne, avec un modèle de devis ; <strong>humaine</strong> : <strong>charte</strong> d'usage de l'IA et <strong>formation</strong> des vendeurs à la maîtrise de l'IA, obligatoire depuis le 2 février 2025 (annexe 3.6 ; F13 § 4) ; <strong>éthique</strong> : relecture humaine de tout devis avant envoi, responsabilité du vendeur maintenue</td>
+<td>direction commerciale, direction des systèmes d'information et personne chargée de la protection des données ; interdiction et charte en juin 2029, outil encadré fin 2029</td>
+</tr>
+</tbody>
+</table>
+<p>S4 et S5, en zone orange, sont à traiter dans l'année : calendrier du passage à la version courante avec une marge avant fin 2031 et suivi en comité de direction (S4) ; contrôle de vraisemblance des prix importés et validation à deux personnes au-delà d'un écart (S5).</p>
+<p><em>Ce que l'IA peut apporter, et ses limites</em> (item 7).</p>
+<ul>
+<li><strong>Apports</strong> : des outils d'<strong>apprentissage automatique</strong> repèrent les courriels frauduleux et les noms de domaine imitant le groupe ; une <strong>analyse des comportements</strong> détecte des connexions ou des chiffrements de fichiers inhabituels, signe d'un rançongiciel en cours ; un <strong>contrôle de vraisemblance</strong> signale un prix importé très éloigné du prix habituel (S5) ; une <strong>IA générative encadrée</strong> aide les vendeurs sans exposer les données (S3) (F13 § 2).</li>
+<li><strong>Limites</strong> : les <strong>fausses alertes</strong> et les <strong>attaques non vues</strong> (une alerte est une probabilité, non une preuve) ; les attaquants utilisent eux aussi l'IA pour écrire des courriels sans fautes et imiter une signature ; l'IA générative <strong>invente</strong> des contenus plausibles (la puissance inventée de S3) ; les outils doivent être <strong>expliqués</strong> et nourris de données que le groupe doit protéger ; aucune IA ne remplace les mesures simples (sauvegardes isolées, coordonnées figées, contre-appel). Elle reste sous <strong>contrôle humain</strong> (F13 § 3).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>S1 classée aussi en risque métier (confiance des clients) ou S5 en défaillance opérationnelle, si le classement est argumenté.</li>
+<li>Cotation de S5 à 3 en probabilité (niveau 6, zone orange), si elle est justifiée : la zone et les trois risques les plus élevés ne changent pas.</li>
+<li>Cotation de S4 à 3 en probabilité (fin du support certaine, retard fréquent) : zone rouge, si elle est justifiée ; le candidat traite alors quatre risques ou en retient trois de façon motivée.</li>
+<li>Mention de la responsabilité du fournisseur de l'outil d'IA comme prestataire traitant des données pour le compte du groupe, en principe.</li>
+<li>Mention de l'obligation de transparence de l'AI Act si l'assistant rédige des contenus remis aux clients, en principe.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Typologie récitée sans cotation ni traitement</em>, ou risques formulés comme des thèmes (« la cybersécurité ») plutôt que comme des événements (<code>JUR-T01</code> contextualiser chaque notion ; <code>JUR-T03</code> analyser et argumenter, ne pas décrire).</li>
+<li><em>IA présentée comme infaillible</em>, ou solution unique à tous les risques (<code>ET-19</code> opportunités sans risques) ; <em>IA générative confondue avec l'apprentissage automatique</em> (<code>ET-09</code> IA générative confondue avec l'apprentissage automatique).</li>
+<li><em>Usage d'outils non approuvés réduit à une faute individuelle</em>, sans offre officielle ni charte (<code>JUR-S07</code> SI fantômes et BYOD).</li>
+<li><em>Qualification pénale de la fraude</em>, sanction, test technique ou classement de l'assistant dans une catégorie de risque de l'AI Act — non attendus (<code>JUR-T07</code> répondre à la seule question posée).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Typologie des risques du SI, cotation et traitement</td>
+<td>cybermenaces, défaillances, risques réglementaires et métiers ; probabilité, impact, options de traitement ; menaces augmentées par l'IA ; sauvegardes hors ligne</td>
+<td>F12 § 0, § 4 et § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>EBIOS Risk Manager</td>
+<td>méthode d'appréciation des risques numériques, en principe</td>
+<td><code>ebios_rm_1_5</code> ; F12 § 2</td>
+<td>version 1.5 (2024)</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 27001:2022</td>
+<td>appréciation et traitement des risques, amélioration continue</td>
+<td><code>iso_27001_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Intelligence artificielle</td>
+<td>apprentissage automatique et IA générative ; cybersécurité défensive et offensive ; hallucination, confidentialité ; charte et formation</td>
+<td>F13 § 1 à § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>AI Act</td>
+<td>maîtrise de l'IA depuis le 02/02/2025 ; transparence depuis le 02/08/2026 ; aucun système classé</td>
+<td><code>ai_act</code>, <code>omnibus_numerique_ia</code> ; F13 § 5.2</td>
+<td>en vigueur, application échelonnée</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>minimisation, sécurité, notification d'une violation sous 72 heures</td>
+<td><code>rgpd</code> ; F15 § 4 et § 6</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="34--larchitecture-de-confiance-du-groupe-35-points">3.4 – L'architecture de confiance du groupe (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.2 – Concevoir, mettre en œuvre et contrôler une politique de sécurité des systèmes d'information : <code>4.2.c</code> « Notions d'architecture de confiance (authentification, chiffrement, segmentation) » (modèle Zero Trust comme cadre d'architecture, authentification forte, accès conditionnel, micro-segmentation, chiffrement, signature électronique au sens du règlement eIDAS, indicateur d'efficacité). Limites : aucun test technique de sécurité ; aucun paramétrage d'équipement ; aucune démarche de certification ; ni politique de sécurité ni rôles de sécurité.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.4 (architecture actuelle, résumé de la doctrine Zero Trust, demande de M. SORVANDE), annexe 3.6 (Zero Trust, eIDAS, ISO/IEC 27001:2022, RGPD) et annexe 1.1 (88 agences ouvertes de 7 h à 18 h, 140 technico-commerciaux itinérants, 120 chauffeurs-livreurs, 31 000 clients, plateforme automatisée, rachat d'HALDREVIN).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Principes présentés : Zero Trust comme cadre d'architecture et non produit (aucune confiance liée à la place dans le réseau, chaque accès vérifié selon l'identité, l'équipement et le contexte, moindre privilège, surveillance continue, démarche progressive) ; authentification forte (deux facteurs de nature différente) ; accès conditionnel ; micro-segmentation contre les déplacements d'un attaquant ; chiffrement des données stockées et des échanges ; signature électronique et ses niveaux</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Authentification des vendeurs au comptoir et des technico-commerciaux : comptes nominatifs, fin de la session commune, facteur de possession rapide au comptoir (badge personnel) sans ralentir l'affluence, second facteur pour les accès itinérants</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Authentification des chauffeurs-livreurs et des installateurs clients : terminal verrouillé et lié à son chauffeur avec un code personnel ; comptes nominatifs par salarié de l'installateur, gérés par le dirigeant, second facteur pour les opérations sensibles</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Deux règles d'accès conditionnel précises (par exemple la télémaintenance des automates ouverte à la demande, pour une durée limitée, par compte nominatif et limitée à la zone des automates ; un accès itinérant autorisé seulement depuis un portable du groupe chiffré et à jour ; une commande livrée à une nouvelle adresse qui exige une nouvelle authentification)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Segmentation du réseau (zones des agences, de la plateforme et des automates, du siège et des serveurs, d'HALDREVIN, des visiteurs ; échanges limités au nécessaire) et chiffrement (portables, terminaux, échanges, sauvegardes) appliqués aux faits de l'annexe</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Signature des devis : signature électronique avancée au sens du règlement eIDAS (signataire identifié, lien univoque, modification ultérieure détectable), horodatage, version figée ; signature qualifiée non nécessaire pour un devis courant</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Un indicateur d'efficacité complet (formule, source, fréquence, cible, axe)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les principes d'une architecture de confiance</em> (item 1). Le <strong>modèle Zero Trust</strong> est un <strong>cadre d'architecture</strong>, et non un produit : être dans le réseau ne donne droit à <strong>aucune confiance</strong> ; <strong>chaque accès</strong> est vérifié selon l'<strong>identité</strong> de l'utilisateur, l'<strong>état de son équipement</strong> et le <strong>contexte</strong>, autorisé pour le <strong>seul besoin</strong> (moindre privilège), puis <strong>surveillé</strong> ; il se met en place <strong>par étapes</strong> et complète la défense en profondeur (annexes 3.4 B et 3.6 ; F12 § 3). Il s'appuie sur :</p>
+<ul>
+<li>l'<strong>authentification forte</strong> : au moins <strong>deux facteurs de nature différente</strong> (ce que l'on sait, ce que l'on possède, ce que l'on est), à distinguer de l'identification (dire qui l'on est) et de l'autorisation (ce que l'on a le droit de faire) ;</li>
+<li>l'<strong>accès conditionnel</strong> : une règle qui accorde, restreint ou refuse l'accès selon le contexte (équipement, lieu, horaire, sensibilité de l'opération) ;</li>
+<li>la <strong>micro-segmentation</strong> : le découpage du réseau en zones fines aux échanges limités, qui empêche un attaquant ou un rançongiciel de passer d'une zone à l'autre ;</li>
+<li>le <strong>chiffrement</strong> des données stockées et échangées, qui les rend illisibles sans la clé en cas de vol ou d'interception ;</li>
+<li>la <strong>signature électronique</strong>, qui identifie le signataire et garantit l'intégrité d'un document, à trois niveaux au sens du règlement eIDAS (annexe 3.6).</li>
+</ul>
+<p><em>L'authentification de quatre publics</em> (items 2 et 3).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Public</th>
+<th>Architecture proposée</th>
+<th>Fait de l'annexe 3.4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Vendeurs au comptoir</strong> (item 2)</td>
+<td><strong>comptes nominatifs</strong> et fin de la session commune ; <strong>badge personnel</strong> posé sur le lecteur du poste (facteur de possession) et code court : un changement de vendeur en quelques secondes, sans ralentir le comptoir à 7 heures ; verrouillage automatique du poste quand le vendeur s'éloigne ; chaque vente, remise et ajustement imputé à son auteur</td>
+<td>session commune, vendeurs connectés sous l'identifiant du premier arrivé, aucun second facteur</td>
+</tr>
+<tr class="even">
+<td><strong>Technico-commerciaux itinérants</strong> (item 2)</td>
+<td><strong>second facteur</strong> (application sur le téléphone professionnel) pour tout accès au logiciel de relation client et au progiciel hors des agences ; portable <strong>enregistré</strong> auprès du groupe</td>
+<td>accès depuis n'importe quel réseau par identifiant et mot de passe ; quatre portables volés en 2028</td>
+</tr>
+<tr class="odd">
+<td><strong>Chauffeurs-livreurs</strong> (item 3)</td>
+<td>terminal <strong>verrouillé</strong> par un code personnel (ou une empreinte) et attribué nominativement au chauffeur pour sa tournée ; <strong>gestion de flotte mobile</strong> : verrouillage et effacement à distance, applications limitées à la tournée ; données de la tournée effacées du terminal en fin de journée</td>
+<td>120 terminaux sans verrouillage qui affichent adresses, noms, téléphones et photos ; six perdus ou volés en 2028</td>
+</tr>
+<tr class="even">
+<td><strong>Installateurs clients</strong> (item 3)</td>
+<td><strong>un compte par salarié</strong> de l'installateur, créé et retiré par le dirigeant (référent du compte), avec des droits limités (commander, consulter les prix nets, gérer les adresses) ; <strong>second facteur</strong> pour la connexion depuis un nouvel appareil et pour les opérations sensibles</td>
+<td>compte unique partagé ; douze commandes passées par un ancien salarié et livrées sur un autre chantier</td>
+</tr>
+</tbody>
+</table>
+<p><em>Deux règles d'accès conditionnel</em> (item 4).</p>
+<ol type="1">
+<li><strong>Télémaintenance des automates</strong> : l'accès de l'éditeur n'est ouvert qu'<strong>à la demande</strong>, pour une <strong>durée limitée</strong>, après validation par la plateforme, par un <strong>compte nominatif</strong> par technicien avec second facteur ; il ne donne accès qu'à la <strong>zone des automates</strong> et chaque session est <strong>journalisée</strong>. Fait : accès permanent, compte partagé, personne ne sait qui se connecte, accès possible aux serveurs du siège.</li>
+<li><strong>Accès itinérant</strong> : le logiciel de relation client et le progiciel ne sont accessibles hors des agences que depuis un <strong>portable du groupe enregistré, chiffré et à jour</strong>, avec second facteur ; une connexion depuis un pays ou à un horaire inhabituels déclenche une nouvelle authentification et une alerte. Fait : accès depuis n'importe quel réseau, portables non chiffrés.</li>
+</ol>
+<p>Autres règles acceptées : commande livrée à une <strong>nouvelle adresse</strong> de chantier ou montant inhabituel → nouvelle authentification de l'installateur ; accès au progiciel depuis un poste de comptoir <strong>en dehors des heures d'ouverture</strong> refusé.</p>
+<p><em>Segmentation et chiffrement</em> (item 5).</p>
+<ul>
+<li><strong>Segmentation</strong> : le réseau unique est découpé en <strong>zones</strong> aux échanges limités au nécessaire : agences (postes de comptoir), plateforme et <strong>automates</strong>, serveurs du siège, <strong>HALDREVIN</strong>, accès des prestataires, visiteurs ; un poste d'agence ne joint plus les automates ; le réseau d'HALDREVIN ne communique avec celui du groupe que pour les échanges utiles, ce qui aurait contenu le rançongiciel d'octobre 2028 sans compter sur une coupure de maintenance.</li>
+<li><strong>Chiffrement</strong> : disques des 140 portables et stockage des 120 terminaux chiffrés (un vol n'expose plus les prix nets ni les adresses des chantiers) ; échanges chiffrés entre les agences, la plateforme et le siège, et sur le site de commande ; sauvegardes chiffrées. Ces mesures protègent les données personnelles des installateurs et des particuliers, comme le demande le RGPD (annexe 3.6).</li>
+</ul>
+<p><em>La signature des devis</em> (item 6). Le devis est accepté par <strong>signature électronique avancée</strong> au sens du règlement eIDAS : signataire <strong>identifié</strong> (compte nominatif de l'installateur ou code reçu sur son téléphone), signature liée au devis <strong>de manière univoque</strong>, <strong>toute modification ultérieure détectable</strong> ; <strong>horodatage électronique</strong> et version du devis <strong>figée</strong> dans le progiciel. La signature qualifiée, équivalente à une signature manuscrite, n'est pas nécessaire pour un devis courant ; elle peut être réservée aux très gros chantiers. Elle répond aux 40 litiges de 2028 sur la version, les quantités ou les prix.</p>
+<p><em>L'indicateur d'efficacité</em> (item 7, un seul attendu) : <strong>taux de comptes nominatifs protégés par un second facteur</strong> = nombre de comptes actifs des salariés et des installateurs, nominatifs et protégés par un second facteur / nombre total de comptes actifs ; source : annuaire des comptes du groupe et comptes de la commande en ligne ; fréquence mensuelle ; cible 100 % fin 2030 ; axe processus.</p>
+<p>La démarche est <strong>progressive</strong> : comptes nominatifs, séparation d'HALDREVIN et télémaintenance d'abord (risques avérés), puis segmentation complète, chiffrement et signature des devis ; elle s'inscrit, en principe, dans une démarche de management de la sécurité conforme à ISO/IEC 27001:2022 (contrôle des accès, authentification, cryptographie, réseaux, fournisseurs : annexe 3.6), sans démarche de certification.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre indicateur complet qui mesure l'efficacité d'une mesure : <strong>délai moyen de retrait des droits au départ d'un salarié</strong> = somme des délais entre la date de départ et la désactivation des comptes / nombre de départs du mois ; source : registre des départs de la direction des ressources humaines et journal de l'annuaire des comptes ; mensuelle ; cible moins d'un jour ouvré fin 2029 ; axe processus ; ou <strong>taux de devis acceptés par signature électronique avancée</strong> = nombre de devis acceptés par signature électronique avancée / nombre de devis acceptés ; source : progiciel de négoce et service de signature ; mensuelle ; cible 80 % fin 2030 ; axe client.</li>
+<li>Biométrie du téléphone ou du terminal comme second facteur, si le candidat la présente comme un facteur parmi d'autres et maintient un recours en cas d'échec.</li>
+<li>Signature électronique simple pour les petits devis, si le candidat en explique la force probante plus faible et maintient l'identification et l'horodatage.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Zero Trust présenté comme un produit</em> à acheter (<code>JUR-S03</code> Zero Trust, cadre architectural et non solution logicielle ; <code>ET-04</code> Zero Trust présenté comme un produit).</li>
+<li><em>Authentification forte confondue avec un mot de passe complexe</em> ; identification, authentification et autorisation confondues (<code>ET-28</code> identification, authentification et autorisation confondues) ; <em>gestion de flotte mobile confondue avec la gestion des données de référence</em> (<code>ET-13</code> MDM sans précision).</li>
+<li><em>Sécurité réduite à une liste d'outils</em>, sans lien avec les faits ni indicateur, ou indicateur incomplet (<code>JUR-S05</code> mesures opérationnelles cohérentes ; <code>ET-18</code> indicateurs génériques).</li>
+<li><em>Paramétrage d'équipements, test technique de sécurité ou démarche de certification</em> — non attendus (<code>JUR-T07</code> répondre à la seule question posée) ; <em>norme, référentiel et solution confondus</em> (<code>JUR-S06</code> confondre référentiels, normes et solutions techniques).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèle Zero Trust</td>
+<td>cadre d'architecture, aucune confiance implicite, accès vérifié en contexte, zones, démarche progressive</td>
+<td><code>zero_trust_anssi</code> ; F12 § 3</td>
+<td>avis de 2021</td>
+</tr>
+<tr class="even">
+<td>Architecture de confiance</td>
+<td>authentification multifacteur, accès conditionnel, gestion des identités et des accès, gestion de flotte mobile, micro-segmentation, chiffrement, indicateurs d'efficacité</td>
+<td>F12 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 27001:2022</td>
+<td>système de management de la sécurité de l'information ; mesures sur les accès, l'authentification, la cryptographie, les réseaux, les fournisseurs</td>
+<td><code>iso_27001_2022</code> ; F12 § 2</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Règlement eIDAS</td>
+<td>services de confiance ; signature simple, avancée, qualifiée ; horodatage</td>
+<td><code>eidas_910_2014</code>, <code>eidas2</code> ; F06 § 5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>sécurité des données des installateurs, des particuliers et des salariés</td>
+<td><code>rgpd</code> ; F15 § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="35--une-trajectoire-de-numérique-responsable-35-points">3.5 – Une trajectoire de numérique responsable (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§4.3 – Intégrer les enjeux de durabilité et de sobriété numérique dans le management des SI : <code>4.3.f</code> « Stratégies de transition numérique responsable (cloud éthique, datacenters verts, réduction de l'empreinte carbone) » (choix d'hébergement selon l'énergie, la localisation et la dépendance, tension entre IA et sobriété, modèles frugaux, sobriété des services, trajectoire suivie par des indicateurs). Limites : aucun calcul d'émissions, aucun chiffre d'étude sur l'empreinte du numérique, aucun assujettissement à un cadre, aucun calcul de rentabilité ; ni grille de maturité, ni mesure de l'empreinte, ni données d'un état de durabilité.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 3.5 (deux salles, trois options d'hébergement, assistant de dimensionnement, catalogue en ligne, demande de la directrice générale), annexe 3.6 (RGESN, AI Act, RGPD) et annexe 1.1 (140 000 références, rachat d'HALDREVIN, quatrième objectif de « Cap Chantier 2032 » : réduire l'empreinte environnementale du système d'information).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Leviers présentés : hébergement (efficacité énergétique, électricité bas-carbone, récupération de chaleur, mutualisation, localisation et droit applicable, durée de vie des serveurs), modèles d'IA frugaux (modèle adapté à la tâche, mesure de la consommation, usage réservé à ce qui a de la valeur), sobriété des services (questionner le besoin, écoconception RGESN, contenus adaptés, purge des données) ; numérique responsable non réduit à l'électricité, intégré à la gouvernance du SI</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Trois options comparées selon quatre critères justifiés par l'annexe (par exemple empreinte environnementale, localisation et maîtrise des données, continuité, dépendance et réversibilité, coût et délai)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Option retenue et motivée (la colocation régionale : PUE 1,3, électricité bas-carbone, chaleur récupérée, serveurs récents conservés, données en France, secours au siège, six mois, coût sur trois ans inférieur à la modernisation), avec ses conditions (engagements chiffrés au contrat, réversibilité)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Position argumentée sur l'assistant : le modèle spécialisé plus petit (90 % de réponses justes contre 85 %, environ dix fois moins d'électricité par réponse, données des logements conservées, périmètre limité) ; le calcul reste fait par les règles de la profession ; information des utilisateurs et contrôle humain</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Position argumentée sur le catalogue : sobriété (images adaptées à l'écran et compressées, vidéos à la demande et non pour toutes les pompes à chaleur, purge des médias des références jamais consultées, une seule copie de travail), avec le bénéfice pour les installateurs sur chantier (affichage plus rapide en réseau mobile)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Trajectoire en trois étapes datées jusqu'en 2032, cohérente avec les choix précédents (décider et lancer ; regrouper et mettre en sobriété ; ancrer dans la gouvernance du SI et généraliser)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Deux indicateurs complets (formule, source, fréquence, cible, axe)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les leviers d'une transition numérique responsable</em> (item 1). Une stratégie de transition numérique responsable réduit l'empreinte du SI <strong>dans la durée</strong> et l'intègre à la <strong>gouvernance du SI</strong> (choix d'architecture, contrats, projets), au lieu d'en faire un ajout marginal (F14 § 3 et § 5) :</p>
+<ul>
+<li><strong>l'hébergement</strong> : un centre de données <strong>efficace</strong> (PUE proche de 1), alimenté par une <strong>électricité bas-carbone</strong>, qui <strong>récupère sa chaleur</strong>, mutualisé ; la <strong>localisation</strong> et le <strong>droit applicable</strong> au prestataire comptent pour la maîtrise des données ; garder les <strong>serveurs</strong> récents, car leur fabrication pèse dans l'empreinte, au même titre que l'électricité ;</li>
+<li><strong>les modèles d'IA frugaux</strong> : choisir le <strong>plus petit modèle qui suffit</strong> à la tâche, mesurer sa consommation avant de le déployer, réserver l'IA aux usages qui ont de la valeur : l'IA et les données massives sont en tension avec la sobriété ;</li>
+<li><strong>la sobriété des services</strong> : <strong>questionner le besoin</strong> avant l'efficacité, <strong>écoconcevoir</strong> les services (RGESN, annexe 3.6 : contenus adaptés à l'écran, service utilisable sur des équipements anciens), <strong>purger</strong> les données inutiles et éviter les copies multiples. Le <strong>numérique responsable ne se réduit pas à l'électricité</strong> : fabrication des équipements, volumes de données, usages et durée de vie comptent aussi.</li>
+</ul>
+<p><em>La comparaison des trois options</em> (item 2).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Option 1 – Salle du siège modernisée</th>
+<th>Option 2 – Colocation régionale</th>
+<th>Option 3 – Nuage public</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Empreinte environnementale</strong></td>
+<td>PUE 2 → 1,6, électricité sans engagement d'origine, chaleur rejetée ; serveurs récents conservés</td>
+<td>PUE <strong>1,3</strong>, électricité <strong>bas-carbone</strong> garantie, <strong>chaleur récupérée</strong> pour un réseau de chaleur ; serveurs récents conservés</td>
+<td>PUE moyen 1,2 annoncé, mais origine de l'électricité variable et <strong>aucune donnée propre au groupe</strong> ; <strong>85 serveurs arrêtés sans réemploi</strong>, dont la moitié a moins de cinq ans : l'efficacité affichée masque un gaspillage de matériel</td>
+</tr>
+<tr class="even">
+<td><strong>Localisation et maîtrise des données</strong></td>
+<td>en France, dans les locaux</td>
+<td>en France, prestataire établi en France, accès réservé au groupe</td>
+<td>dans l'Union européenne, mais <strong>fournisseur soumis aussi au droit de son pays d'origine</strong> : hébergé dans l'Union européenne ne signifie pas souverain</td>
+</tr>
+<tr class="odd">
+<td><strong>Continuité</strong></td>
+<td>un seul site : une panne ou un sinistre arrête tout</td>
+<td>deux salles séparées et un secours au siège</td>
+<td>plusieurs centres : bonne continuité</td>
+</tr>
+<tr class="even">
+<td><strong>Dépendance et réversibilité</strong></td>
+<td>aucune</td>
+<td>contrat de cinq ans, serveurs propriété du groupe : sortie possible</td>
+<td>outils propres au fournisseur, données sortantes facturées, progiciel non pris en charge : forte dépendance</td>
+</tr>
+<tr class="odd">
+<td><strong>Coût et délai</strong></td>
+<td>1,2 + 3 × 0,3 = <strong>2,1 M€</strong> sur trois ans ; 12 mois</td>
+<td>0,3 + 3 × 0,4 = <strong>1,5 M€</strong> sur trois ans ; <strong>6 mois</strong></td>
+<td>0,4 M€ puis 0,5 à 0,7 M€ par an, selon l'usage ; 18 mois et progiciel à faire évoluer</td>
+</tr>
+</tbody>
+</table>
+<p><em>L'option retenue</em> (item 3) : la <strong>colocation régionale</strong> (option 2). Elle est la meilleure sur l'empreinte réelle (électricité bas-carbone, chaleur récupérée, serveurs conservés), garde les données <strong>en France</strong> chez un prestataire qui n'a pas accès aux serveurs, apporte un <strong>secours</strong> que la salle unique du siège n'offre pas, se fait en <strong>six mois</strong>, avant le remplacement des climatiseurs, et coûte moins que la modernisation. Conditions : <strong>engagements chiffrés au contrat</strong> (PUE, origine de l'électricité, chaleur récupérée, relevés mensuels transmis au groupe), <strong>réversibilité</strong> organisée en fin de contrat, accès physiques et journaux sous le contrôle du groupe. Le nuage public pourra être réexaminé application par application, après le passage du progiciel à la version courante.</p>
+<p><em>L'assistant de dimensionnement</em> (item 4). Retenir le <strong>modèle spécialisé plus petit</strong> : à l'essai, il donne <strong>plus de réponses justes</strong> (90 % contre 85 %), consomme <strong>environ dix fois moins d'électricité par réponse</strong>, <strong>garde les données des logements</strong> dans le SI du groupe (protection des données personnelles des particuliers dès la conception, annexe 3.6) et ne répond qu'au dimensionnement : un modèle <strong>adapté à la tâche</strong> suffit, un grand modèle généraliste qui « répond à tout » n'apporte rien ici. Son coût n'est pas plus élevé sur trois ans (200 + 3 × 60 = 380 k€ contre 3 × 150 = 450 k€), sans calcul de rentabilité demandé. Conditions : la <strong>puissance reste calculée</strong> par les règles de la profession, l'assistant n'aide qu'à décrire le logement et à choisir le matériel ; une réponse sur dix reste fausse, d'où une <strong>validation</strong> par l'installateur ou le technico-commercial ; les utilisateurs sont <strong>informés</strong> qu'ils échangent avec un système d'IA (transparence, annexe 3.6) ; la consommation par réponse est suivie.</p>
+<p><em>Le catalogue en ligne</em> (item 5). Le catalogue est un <strong>service à rendre sobre</strong>, au bénéfice même des installateurs : une page de <strong>8 Mo</strong> met <strong>10 secondes</strong> à s'afficher sur un chantier alors que <strong>70 %</strong> des consultations viennent d'un téléphone. Position : <strong>adapter et compresser</strong> les images à l'écran qui les affiche (RGESN, annexe 3.6) ; <strong>vidéos chargées à la demande</strong>, et non une vidéo en très haute définition pour chaque pompe à chaleur : réserver la vidéo aux produits dont l'installation le justifie ; <strong>purger ou archiver</strong> les médias des <strong>70 000 références</strong> jamais consultées en 2028 ; <strong>une seule copie de travail</strong> plus la sauvegarde, au lieu de trois copies ; règle d'écoconception pour tout nouveau contenu. Le volume de <strong>60 To</strong>, qui croît de 30 % par an, doit baisser au lieu de croître.</p>
+<p><em>La trajectoire jusqu'en 2032</em> (item 6).</p>
+<ol type="1">
+<li><strong>2029-2030 – Décider et lancer</strong> : choix de la colocation régionale et contrat assorti d'engagements environnementaux ; règles d'écoconception du catalogue et premières purges ; choix du modèle spécialisé pour l'assistant ; mesure des indicateurs de départ.</li>
+<li><strong>2030-2031 – Regrouper et rendre sobre</strong> : déménagement des deux salles (fin de la salle d'HALDREVIN), réemploi ou recyclage tracé des serveurs retirés ; images adaptées et vidéos à la demande sur tout le catalogue ; assistant en service avec suivi de sa consommation.</li>
+<li><strong>2031-2032 – Ancrer et généraliser</strong> : critères de numérique responsable dans tous les projets et contrats du SI (RGESN pour les nouveaux services, mesure avant tout déploiement d'IA), revue annuelle des indicateurs en comité de direction, durée d'usage des serveurs et des équipements allongée.</li>
+</ol>
+<p><em>Deux indicateurs complets</em> (item 7).</p>
+<ul>
+<li><strong>PUE de l'hébergement du groupe</strong> = énergie totale consommée par l'hébergement / énergie consommée par les équipements informatiques ; source : relevés mensuels du centre de données en colocation ; fréquence mensuelle ; cible 1,3 au plus en 2031 ; axe environnement.</li>
+<li><strong>Poids moyen d'une page de produit</strong> = volume de données transférées pour l'affichage des pages de produit / nombre de pages de produit affichées ; source : mesures d'audience et de performance du site et de l'application ; fréquence mensuelle ; cible 1 Mo au plus fin 2030 ; axe environnement.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres indicateurs complets : <strong>électricité consommée par réponse de l'assistant de dimensionnement</strong> = électricité consommée par les serveurs de l'assistant / nombre de réponses du mois ; source : compteurs du centre de données et journal de l'assistant ; trimestrielle ; cible : pas de hausse d'une version à l'autre du modèle ; axe environnement ; ou <strong>volume des images et vidéos du catalogue</strong> = somme des volumes stockés des images et des vidéos, toutes copies comprises ; source : outil de gestion des contenus du site et sauvegardes ; trimestrielle ; cible 30 To au plus fin 2031 ; axe environnement.</li>
+<li>Option 1 retenue, si le candidat la justifie par la maîtrise complète et l'absence de dépendance, et traite ses faiblesses (secours sur un second site, engagement d'électricité bas-carbone).</li>
+<li>Nuage public retenu pour certaines applications seulement, si le candidat traite la dépendance, le droit applicable et le sort des serveurs arrêtés.</li>
+<li>Grand modèle retenu pour une phase d'essai limitée, si le candidat fixe une date de bascule vers un modèle plus petit et protège les données des logements.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Numérique responsable réduit à l'électricité</em> ou au seul PUE, sans la fabrication des serveurs, les volumes de données ni les usages (<code>ET-12</code> sobriété numérique confondue avec l'économie d'énergie ; <code>ET-38</code> empreinte carbone du SI limitée à l'électricité).</li>
+<li><em>Hébergement dans l'Union européenne présenté comme souverain</em> sans examen du droit applicable au fournisseur (<code>ET-37</code> hébergement souverain confondu avec un hébergement en France).</li>
+<li><em>Tension entre IA et sobriété ignorée</em> : le plus grand modèle retenu parce qu'il « répond à tout » (<code>ET-19</code> opportunités sans risques).</li>
+<li><em>Durabilité traitée en ajout marginal</em> : trajectoire sans indicateurs ni lien avec les projets et les contrats du SI (<code>JUR-T11</code> approche intégrée du management des SI) ; <em>calcul d'émissions ou d'assujettissement</em> — non attendus (<code>JUR-T07</code> répondre à la seule question posée).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Green IT, sobriété, leviers</td>
+<td>sobriété distincte de l'efficacité ; hébergement, IA, logiciels, usages</td>
+<td>F14 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>PUE et indicateurs</td>
+<td>énergie totale / énergie informatique ; limites du PUE</td>
+<td>F14 § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Nuage et centres de données</td>
+<td>mutualisation, localisation, électricité, chaleur, dépendance</td>
+<td>F14 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGESN</td>
+<td>écoconception des services numériques, contenus adaptés, équipements anciens</td>
+<td><code>rgesn_2024</code> ; F14 § 2</td>
+<td>version 2 (2024)</td>
+</tr>
+<tr class="odd">
+<td>Modèles d'IA frugaux</td>
+<td>plus petit modèle suffisant, mesure de la consommation, hallucination</td>
+<td>F13 § 3 ; F14 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>AI Act</td>
+<td>transparence envers les personnes qui interagissent avec un système d'IA, en principe</td>
+<td><code>ai_act</code> ; F13 § 5.2</td>
+<td>en vigueur, application échelonnée</td>
+</tr>
+<tr class="odd">
+<td>RGPD</td>
+<td>protection des données des particuliers dès la conception</td>
+<td><code>rgpd</code> ; F15 § 4</td>
+<td>applicable depuis le 25/05/2018</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

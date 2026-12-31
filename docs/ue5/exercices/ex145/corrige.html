@@ -1,0 +1,1021 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Aligner, organiser et outiller le système d'information du groupe, Groupe DORMENAC</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Aligner, organiser et outiller le système d'information du groupe : Groupe DORMENAC (distribution de matériel électrique, de plomberie et de génie climatique aux installateurs) : stratégie du SI alignée sur « Cap Chantier 2032 », organisation de…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex145/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 1</p><p>14 points</p><p>1 h 03</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Aligner, organiser et outiller le système d'information du groupe</h1><p class="cas">Groupe DORMENAC (distribution de matériel électrique, de plomberie et de génie climatique aux installateurs) : stratégie du SI alignée sur « Cap Chantier 2032 », organisation de l'informatique après un rachat et rattachement du DSI, impacts du traitement automatisé des factures des fournisseurs, contrat SaaS de la plateforme de commande en ligne, cahier des charges d'un outil de dimensionnement des pompes à chaleur, gouvernance des fiches de solutions de l'assistance technique</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F01 alignement stratégique (§ 1, alignement et SAM ; § 3, schéma directeur et portefeuille ; § 4, organisation de la DSI et rôle du DSI ; § 8, pièges), F02 gouvernance et référentiels (§ 2, gouvernance et management ; § 3, COBIT 2019 ; § 5, ITIL ; § 6, comitologie), F03 architecture et cloud (§ 5.2, responsabilité partagée ; § 5.3, réversibilité et portabilité), F04 ESN et contrats (§ 3, SLA et OLA ; § 4, clauses critiques ; § 6, risques de la relation ; § 7, pièges), F05 projets et changement (§ 1, acteurs ; § 3, cahier des charges ; § 7, conduite du changement), F06 connaissances (§ 1, modèle SECI ; § 2.2, gouvernance ; § 2.3, appropriation ; § 6, pièges), F13 intelligence artificielle (§ 1, typologie ; § 2, effets métiers ; § 3, risques ; § 4, gouvernance ; § 5, AI Act), F15 RGPD opérationnel (§ 4, protection des données dès la conception ; § 5, contrat avec un prestataire ; § 7, transferts hors de l'Union européenne), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifiés les 25 et 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1 La stratégie du système d'information au service de « Cap Chantier 2032 »</td>
+<td><code>1.1.a</code> Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes</td>
+<td>3,5</td>
+</tr>
+<tr class="even">
+<td>1.2 L'organisation de l'informatique du groupe</td>
+<td><code>1.2.b</code> Modèles organisationnels de la DSI (centralisée, décentralisée, bimodale, etc.)</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>1.3 Les impacts du traitement automatisé des factures des fournisseurs</td>
+<td><code>1.3.e</code> Impacts organisationnels, juridiques et comptables des nouvelles architectures sur la transformation des métiers</td>
+<td>2,5</td>
+</tr>
+<tr class="even">
+<td>1.4 Le contrat de la plateforme de commerce en ligne</td>
+<td><code>1.4.c</code> Cadre juridique applicable : responsabilité, confidentialité, SLA, RGPD</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>1.5 Le cahier des charges de l'outil de dimensionnement</td>
+<td><code>1.5.c</code> Élaboration d'un cahier des charges fonctionnel et technique</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>1.6 La gouvernance des fiches de solutions de l'assistance technique</td>
+<td><code>1.6.c</code> Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs)</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 1 – Aligner, organiser et outiller le système d'information du groupe</strong></td>
+<td></td>
+<td><strong>14</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (alignement stratégique et son évolution vers l'ESG et l'IA, modèles d'organisation de la DSI, impacts d'une nouvelle architecture sur les métiers, points protecteurs d'un contrat SaaS, structure d'un cahier des charges, gouvernance d'un dispositif de connaissances) environ 3,5 points (items 1.1 a-1, 1.2 a-1, 1.3 a-1, 1.5 a-1 et 1.6 a-1, ainsi que la part de définition de l'item 1.4 a-1) ; analyse des annexes et recommandations environ 10,5 points, soit 75 %. Durée conseillée : 14 points × 4,5 minutes = 63 minutes, soit 1 h 03.</p>
+<p>Aucun droit des sociétés n'est attendu : la société par actions simplifiée, la holding familiale, les 52 cadres associés et le rachat d'HALDREVIN sont des faits donnés par l'énoncé. Aucun droit des contrats au-delà du principe, aucun droit du travail, aucun droit des relations commerciales, aucune règle comptable ni écriture, aucune règle fiscale, aucun calendrier de la réforme de la facturation électronique, aucune analyse stratégique générale du marché, aucun calcul de rentabilité, aucun chiffrage de projet, aucune procédure de choix d'un prestataire, aucune règle des aides à la rénovation énergétique et aucune gestion des compétences ne sont demandés.</p>
+<hr />
+<h3 id="11--la-stratégie-du-système-dinformation-au-service-de--cap-chantier-2032--35-points">1.1 – La stratégie du système d'information au service de « Cap Chantier 2032 » (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.1 – Élaborer et aligner la stratégie des SI : <code>1.1.a</code> « Définir une stratégie des systèmes d'information alignée sur les objectifs métiers, en intégrant les opportunités offertes par les technologies émergentes » ; le guide y rattache l'alignement « défini puis contextualisé », son « évolution vers ESG et IA », les risques de désalignement et le schéma directeur à trois ans. Limite : « Ne pas confondre alignement stratégique et simple adéquation technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.2 (cibles du plan, portefeuille de 2029, propos du directeur commercial et du DSI), 1.1 (plan « Cap Chantier 2032 », système d'information), 1.3 (trois équipes informatiques), 1.4 (module d'IA des factures) et 1.8 (alignement stratégique, AI Act).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Alignement stratégique défini (mise en cohérence permanente, dynamique et bidirectionnelle) et son évolution montrée : vers l'ESG (l'objectif 4 fait de l'empreinte du SI et des livraisons une part de la stratégie) et vers l'IA (opportunités à saisir et à gouverner)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Une orientation du SI pour chacun des quatre objectifs, reliée à ses cibles et formulée comme une orientation, non comme un outil (1 pt pour quatre ; 0,5 pour deux ou trois)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Trois désalignements du portefeuille de 2029 tirés de l'annexe 1.2, chacun avec son risque pour le groupe (0,5 par désalignement)</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Contenu de la trajectoire du SI à trois ans : orientations, portefeuille priorisé et capacité réallouée, jalons reliés aux cibles du plan, organisation et instance d'arbitrage, révision annuelle</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>L'alignement stratégique et son évolution</em> (0,5 pt)</p>
+<p>L'<strong>alignement stratégique</strong> est la mise en cohérence permanente de la stratégie du système d'information avec la stratégie de l'organisation (annexe 1.8 ; F01 § 1). Il est <strong>dynamique</strong> (il se refait quand la stratégie change : « Cap Chantier 2032 » change le métier du groupe, qui passe de la vente de matériel au service aux installateurs), <strong>bidirectionnel</strong> (le SI sert la stratégie, mais une technologie peut aussi en ouvrir une : c'est la perspective du potentiel concurrentiel du modèle SAM de Henderson et Venkatraman, 1993) et <strong>organisationnel</strong> autant que technique.</p>
+<p>Il s'<strong>étend</strong> aujourd'hui :</p>
+<ul>
+<li><strong>aux enjeux ESG</strong> : la stratégie que le SI doit servir comprend désormais des objectifs environnementaux, ici l'objectif 4 (kilomètres par livraison, emballages, durée d'usage des postes et des terminaux). Le SI doit à la fois les <strong>servir</strong> (optimiser les tournées) et <strong>réduire sa propre empreinte</strong>, et pas seulement celle de son électricité ;</li>
+<li><strong>à l'IA</strong> : elle ouvre des opportunités (traitement des factures, aide au dimensionnement), mais elle doit être <strong>gouvernée</strong> : décision humaine, maîtrise de l'IA du personnel (AI Act, en principe), qualité des données, sobriété.</li>
+</ul>
+<p>En l'espèce, le portefeuille de 2029 est arrêté par le DSI et la direction financière, sans instance qui l'examine au regard du plan ; le DSI dit lui-même que « personne ne [lui] a présenté le plan en détail ».</p>
+<p><em>Une orientation du SI pour chacun des quatre objectifs</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Objectif du plan</th>
+<th>Orientation du SI</th>
+<th>Ce qu'elle suppose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Partenaire des installateurs dans la rénovation énergétique</strong> (25 % du chiffre d'affaires en 2032 ; dimensionnement et devis dans toutes les agences en 2031)</td>
+<td><strong>Un SI qui outille le conseil aux installateurs</strong> : dimensionner, chiffrer et préparer un chantier avec les prix nets et les disponibilités du groupe, en agence, chez le particulier ou en ligne</td>
+<td>outil de dimensionnement et de devis relié au progiciel de négoce (question 1.5) ; assistance technique appuyée sur des connaissances fiables (question 1.6) ; technico-commerciaux équipés en mobilité</td>
+</tr>
+<tr class="even">
+<td><strong>2. Livraison en moins de trois heures et commande en ligne à 30 %</strong></td>
+<td><strong>Un SI de la promesse de service</strong> : une commande en ligne fiable (prix nets, stocks réels des agences et de la plateforme) et une chaîne commande – préparation – tournée assez rapide pour tenir trois heures</td>
+<td>commerce en ligne réintégré dans la gouvernance du SI et protégé par son contrat (question 1.4) ; échanges maîtrisés entre le site, le progiciel, la logistique et les tournées</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Intégration d'HALDREVIN et dix agences</strong></td>
+<td><strong>Un SI unique et reproductible</strong> : mêmes processus et mêmes outils pour les 88 agences, puis pour les dix nouvelles</td>
+<td>convergence d'HALDREVIN vers le progiciel du groupe avant fin 2030 ; « agence type » outillée d'emblée ; une seule informatique (question 1.2)</td>
+</tr>
+<tr class="even">
+<td><strong>4. Empreinte environnementale</strong></td>
+<td><strong>Un SI sobre, qui aide à réduire l'empreinte des livraisons</strong></td>
+<td>durée d'usage des postes et des terminaux portée à six ans ; critères environnementaux dans les choix de solutions et de matériels ; données des tournées et des livraisons utilisées pour réduire les kilomètres et les livraisons incomplètes</td>
+</tr>
+</tbody>
+</table>
+<p>Ces orientations s'appuient sur des conditions transverses : sécurité du SI, données fiables, IA gouvernée (le module des factures en est le premier cas). La stratégie du SI ne se réduit pas à une liste d'outils : chaque orientation dit ce que le SI doit permettre au métier.</p>
+<p><em>Trois désalignements du portefeuille de 2029 et leurs risques</em> (1,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Désalignement (annexe 1.2)</th>
+<th>Risque pour le groupe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>L'objectif 1, au cœur du plan, n'a aucune capacité</strong> : rien pour l'outil de dimensionnement, alors que la direction commerciale le veut pour septembre 2030 et le plan dans toutes les agences en 2031 ; 45 % de la capacité va à une montée de version « à fonctions identiques »</td>
+<td>plan non tenu sur son objectif principal ; installateurs captés par les outils que leur proposent déjà les fabricants, et rôle de conseil du groupe affaibli ; direction commerciale tentée d'acheter son propre outil, hors de la DSI, comme pour le commerce en ligne</td>
+</tr>
+<tr class="even">
+<td><strong>L'objectif 2 est servi hors de la DSI ou pas du tout</strong> : aucune capacité pour les livraisons en moins de trois heures ; le passage en SaaS de la plateforme, qui doit porter 30 % du chiffre d'affaires, est conduit par l'équipe du commerce en ligne et son prestataire, sans la DSI</td>
+<td>canal stratégique bâti sur un contrat qui protège mal le groupe (annexe 1.5) et sur des échanges avec le progiciel qui ne sont pas maîtrisés ; informatique parallèle qui s'étend ; promesse de livraison impossible à tenir sans outils de préparation et de tournées adaptés</td>
+</tr>
+<tr class="odd">
+<td><strong>L'objectif 3 est repoussé</strong> : l'intégration du SI d'HALDREVIN est reportée à 2031, alors que le plan veut les mêmes processus et outils fin 2030 et que le président ne veut « plus avoir deux informatiques »</td>
+<td>deux progiciels, deux salles et deux équipes qui durent, avec leurs doubles coûts et une sécurité inégale ; ouverture de dix agences sans modèle commun ; intégration de la filiale freinée</td>
+</tr>
+</tbody>
+</table>
+<p>Autres désalignements admis (dans la limite de trois) :</p>
+<ul>
+<li><strong>objectif 4 contredit</strong> : renouvellement de 500 postes de travail âgés de quatre ans (10 % de la capacité), alors que le plan veut porter la durée d'usage à six ans ; risque : empreinte accrue et dépenses avancées, plan contredit par la DSI elle-même ;</li>
+<li><strong>priorités de la direction de rattachement</strong> : 10 % de la capacité pour deux projets de la direction financière (états de clôture, factures), aucune pour la direction commerciale ; risque : SI tourné vers les fonctions support plutôt que vers la stratégie ;</li>
+<li><strong>alignement réduit à la technique</strong> : le portefeuille est d'abord technique (montée de version, messagerie, postes : 65 %), arrêté sans instance d'arbitrage au regard du plan.</li>
+</ul>
+<p><em>Le contenu de la trajectoire du SI à trois ans</em> (0,5 pt)</p>
+<p>La trajectoire 2029-2032 ne se réduit pas à une liste de projets. Elle comprend :</p>
+<ul>
+<li>les <strong>orientations</strong> ci-dessus, reliées aux objectifs et aux cibles du plan ;</li>
+<li>un <strong>portefeuille priorisé</strong> par la contribution au plan, le risque et l'effort, avec la <strong>capacité réallouée</strong> : montée de version maintenue si elle est un préalable, mais découpée ou étalée ; renouvellement des postes revu à six ans ; capacité ouverte dès 2029 pour l'outil de dimensionnement et pour la convergence d'HALDREVIN ;</li>
+<li>des <strong>jalons</strong> reliés aux échéances du plan : première version de l'outil de dimensionnement en septembre 2030, HALDREVIN sur les outils du groupe fin 2030, livraison en moins de trois heures en 2031, commande en ligne à 30 % en 2032 ;</li>
+<li>l'<strong>organisation</strong> de la fonction SI (question 1.2) et les moyens en ordre de grandeur (capacité interne, recours à des prestataires), sans chiffrage détaillé ;</li>
+<li>une <strong>instance d'arbitrage</strong>, un comité stratégique du numérique présidé par la directrice générale, qui suit la trajectoire et la révise chaque année (F02 § 6 ; COBIT 2019, en appui : la gouvernance évalue, oriente et surveille) ;</li>
+<li>les <strong>conditions</strong> et les risques : sécurité, données, gouvernance de l'IA.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Lecture par le modèle SAM : perspective du potentiel concurrentiel pour l'outil de dimensionnement (la technologie porte une offre nouvelle), perspective de l'exécution de la stratégie pour l'intégration d'HALDREVIN, valorisée si elle reste appliquée au cas.</li>
+<li>Montée de version présentée comme un préalable à l'outil de dimensionnement et à la convergence d'HALDREVIN, si le candidat relève qu'elle ne sert aucun objectif tant qu'elle n'est pas reliée au plan.</li>
+<li>Orientations formulées autrement (« SI orienté installateurs », « une seule informatique », « SI sobre »), si elles couvrent les quatre objectifs.</li>
+<li>Trajectoire présentée comme un schéma directeur allégé, si le candidat ne se lance pas dans sa construction complète.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Alignement réduit à l'adéquation technique</em> (« la montée de version aligne le SI ») ou <em>stratégie du SI réduite à une liste d'outils</em> (ET-06 ; <code>JUR-G02</code> ; F01 § 8).</li>
+<li><em>Désalignements cités sans leur risque</em> ou sans les chiffres de l'annexe 1.2 (<code>JUR-T01</code> ; <code>JUR-T03</code>).</li>
+<li><em>Schéma directeur confondu avec un plan de projet</em> ; trajectoire réduite à un calendrier de projets (ET-07).</li>
+<li><em>IA présentée comme une opportunité sans conditions</em> (ET-19) ; <em>empreinte du SI réduite à l'électricité</em> (ET-12).</li>
+<li><em>Analyse générale du marché et de la concurrence, calcul de rentabilité, chiffrage des projets</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alignement stratégique ; modèle SAM (Henderson et Venkatraman, 1993)</td>
+<td>cohérence permanente, bidirectionnelle ; perspectives d'alignement, en appui</td>
+<td><code>henderson_venkatraman_1993</code> ; F01 § 1</td>
+<td>publié [V]</td>
+</tr>
+<tr class="even">
+<td>Portefeuille de projets ; schéma directeur</td>
+<td>arbitrage par la valeur, le risque et le coût ; horizon de trois à cinq ans</td>
+<td>F01 § 3 ; ET-07</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>COBIT 2019</td>
+<td>gouvernance et management ; comité d'arbitrage, en appui</td>
+<td><code>cobit_2019</code> ; F02 § 3 et § 6</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="even">
+<td>AI Act (règlement (UE) 2024/1689, modifié par le règlement (UE) 2026/1744)</td>
+<td>maîtrise de l'IA depuis le 02/02/2025, en principe</td>
+<td><code>ai_act</code> ; F13 § 5</td>
+<td>en vigueur ; application échelonnée [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12--lorganisation-de-linformatique-du-groupe-3-points">1.2 – L'organisation de l'informatique du groupe (3 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.2 – Concevoir et piloter la gouvernance des SI : <code>1.2.b</code> « Modèles organisationnels de la DSI (centralisée, décentralisée, bimodale, etc.) » ; le guide y rattache les modèles centralisé, décentralisé, fédéral et bimodal, le positionnement du DSI, du RSSI et du responsable des données, et l'analyse d'un organigramme de DSI.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.3 (organigramme, constats, demande du président), 1.2 (portefeuille arrêté avec la direction financière, propos du DSI), 1.1 (40 personnes à la DSI, 6 chez HALDREVIN, 88 agences) et 1.8 (organisation de la fonction SI, rôles transverses, COBIT 2019).</p>
+<p><strong>Barème indicatif (3 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Quatre modèles présentés (centralisé, décentralisé, fédéral, bimodal), avec leur principe et leur limite</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Organisation actuelle caractérisée à partir de l'annexe 1.3 : trois informatiques juxtaposées (DSI centralisée organisée par technologies, informatique décentralisée de fait chez HALDREVIN, informatique parallèle du commerce en ligne), sans instance commune</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux modèles cibles comparés selon des critères appliqués au cas, et l'un retenu avec ses conditions (1 pt ; 0,5 si la comparaison n'est pas appliquée ou si le choix n'est pas justifié)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Rattachement du DSI argumenté sur le fond (direction générale attendue), même si la recommandation réduit le périmètre du candidat</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-5</td>
+<td>Place d'un responsable de la sécurité des SI (rôle dédié, distinct des infrastructures, à l'échelle du groupe, avec une autorité transverse) et d'un responsable des données (rôle transverse qui fait désigner un responsable pour chaque ensemble de données)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les modèles d'organisation d'une DSI</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Modèle</th>
+<th>Principe</th>
+<th>Limite</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Centralisé</strong></td>
+<td>une direction des systèmes d'information unique décide et opère pour toute l'organisation</td>
+<td>éloignement des métiers, lenteur si elle est organisée en silos</td>
+</tr>
+<tr class="even">
+<td><strong>Décentralisé</strong></td>
+<td>chaque entité gère son informatique</td>
+<td>redondances, hétérogénéité, sécurité inégale</td>
+</tr>
+<tr class="odd">
+<td><strong>Fédéral</strong></td>
+<td>une direction centrale fixe la gouvernance, l'architecture, la sécurité et le socle commun ; des équipes locales servent les besoins locaux</td>
+<td>coordination exigeante, rôles à écrire</td>
+</tr>
+<tr class="even">
+<td><strong>Bimodal</strong></td>
+<td>un mode stable (fiabilité du cœur du SI) et un mode exploratoire (innovation rapide) <strong>au sein de la même DSI</strong></td>
+<td>risque d'une informatique « à deux vitesses » et de tensions entre les deux modes</td>
+</tr>
+</tbody>
+</table>
+<p>(annexe 1.8 ; F01 § 4)</p>
+<p><em>L'organisation actuelle</em> (0,5 pt)</p>
+<p>DORMENAC juxtapose, sans l'avoir choisi, <strong>trois informatiques</strong> :</p>
+<ul>
+<li>une <strong>DSI centralisée</strong> de 40 personnes pour DORMENAC Distribution, <strong>organisée par technologies</strong> (infrastructures, études, exploitation, assistance) : une agence qui signale un problème de prix peut être renvoyée d'une équipe à l'autre ; rattachée depuis 2015 à la direction financière, dont elle sert d'abord les priorités ;</li>
+<li>une <strong>informatique décentralisée de fait</strong> chez HALDREVIN : 6 personnes rattachées au dirigeant de la filiale, avec leur progiciel, leur salle et leurs priorités, sans règle commune ;</li>
+<li>une <strong>informatique parallèle</strong> de la direction commerciale : l'équipe du commerce en ligne (8 personnes) choisit ses outils et son prestataire, fait développer les échanges avec le progiciel, et la DSI l'apprend après coup.</li>
+</ul>
+<p>S'y ajoutent une <strong>sécurité en cumul</strong> (« en plus de son poste »), <strong>aucun rôle sur les données</strong> et <strong>aucune instance</strong> qui arbitre entre ces acteurs : la fonction SI a une gestion courante, pas de gouvernance (COBIT 2019, en appui ; F02 § 2).</p>
+<p><em>Deux modèles cibles comparés et le modèle retenu</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Modèle fédéral (DSI de groupe qui fixe les règles ; HALDREVIN et le commerce en ligne gardent leurs équipes)</th>
+<th>DSI de groupe unique, bimodale, organisée par domaines métiers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Intégration et cohérence</strong> (objectif 3, demande du président)</td>
+<td>partielle : deux équipes restent hors de la DSI ; « deux informatiques » demeurent, sous des règles communes</td>
+<td>forte : une seule DSI, un seul portefeuille, des règles d'architecture et de sécurité communes ; l'équipe d'HALDREVIN conduit la convergence de la filiale</td>
+</tr>
+<tr class="even">
+<td><strong>Rapidité d'innovation</strong> (objectifs 1 et 2 : outil de dimensionnement, commande en ligne)</td>
+<td>conservée pour le commerce en ligne, mais rien n'est prévu pour l'outil de dimensionnement</td>
+<td>assurée par un <strong>mode exploratoire</strong> : une équipe produit du numérique (commerce en ligne et outil de dimensionnement), co-pilotée avec la direction commerciale, aux mises à jour fréquentes</td>
+</tr>
+<tr class="odd">
+<td><strong>Proximité des agences et des métiers</strong></td>
+<td>proximité de la filiale conservée</td>
+<td>à organiser : DSI organisée par <strong>domaines</strong> (agences et négoce, logistique et livraisons, numérique et services aux installateurs, fonctions support) plutôt que par technologies, avec un interlocuteur par domaine ; équipe d'HALDREVIN maintenue comme relais de proximité des 18 agences pendant la convergence</td>
+</tr>
+<tr class="even">
+<td><strong>Risque principal</strong></td>
+<td>informatique parallèle légitimée, convergence d'HALDREVIN retardée</td>
+<td>DSI « à deux vitesses » si les deux modes ne partagent pas les mêmes règles</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Modèle retenu : une DSI de groupe unique, bimodale et organisée par domaines métiers.</strong> Le modèle fédéral convient à des filiales qui restent autonomes ; or le plan veut qu'HALDREVIN travaille avec les mêmes processus et outils fin 2030. Conditions : une charte des rôles écrite ; un portefeuille unique arbitré par un comité stratégique du numérique présidé par la directrice générale ; l'équipe du commerce en ligne et celle d'HALDREVIN rejoignent la DSI, avec un calendrier de transition ; le mode exploratoire partage l'architecture, la sécurité et les règles de données du mode stable (F01 § 4 ; F02 § 6).</p>
+<p><em>Le rattachement du directeur des systèmes d'information</em> (0,5 pt)</p>
+<p>Le DSI devrait être <strong>rattaché à la directrice générale</strong> et siéger au comité de direction. Le SI porte désormais la stratégie commerciale du groupe (objectifs 1 et 2) ; rattaché à la direction financière, il a donné 10 % de sa capacité aux projets de celle-ci et aucune aux objectifs commerciaux, et il ignore le plan (F01 § 4). Le candidat argumente sur le fond, même si sa recommandation lui retire le DSI : la direction financière garde son rôle dans le comité stratégique du numérique (moyens, arbitrages, contrôle des dépenses du SI) et reste un client de la DSI comme les autres directions.</p>
+<p><em>Un responsable de la sécurité et un responsable des données</em> (0,5 pt)</p>
+<ul>
+<li><strong>Responsable de la sécurité des systèmes d'information</strong> : un rôle <strong>dédié</strong>, à l'échelle du <strong>groupe</strong> (HALDREVIN comprise), et non plus un cumul avec les infrastructures, où il contrôlerait son propre travail ; placé auprès de la direction générale (ou d'une fonction des risques), avec une autorité fonctionnelle sur les équipes de la DSI et un accès direct au comité de direction (annexe 1.8 ; ET-15). Ses mesures relèvent d'un autre travail.</li>
+<li><strong>Responsable des données</strong> : un rôle <strong>transverse</strong>, placé auprès de la direction générale, qui veille à ce que chaque ensemble de données ait un responsable dans les directions (prix nets des clients, tarifs négociés avec les fabricants, données des livraisons) ; ni les principes ni les instances de la gouvernance des données ne sont attendus ici.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Modèle fédéral retenu <strong>à titre transitoire</strong>, jusqu'à la convergence d'HALDREVIN fin 2030, puis intégration dans une DSI unique, s'il est justifié par le calendrier de la convergence.</li>
+<li>Comparaison d'autres modèles (centralisé simple contre bimodal), si les critères sont appliqués au cas et si le choix est justifié.</li>
+<li>DSI maintenu auprès du directeur administratif et financier, à condition qu'il siège au comité de direction et que le portefeuille soit arbitré par un comité présidé par la directrice générale, si le candidat l'argumente.</li>
+<li>Responsable de la sécurité rattaché au DSI, à condition d'un accès direct à la direction générale et d'une séparation nette d'avec les infrastructures ; responsable des données rattaché à la DSI ou à la direction commerciale, si son rôle transverse est garanti.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Fédéral confondu avec décentralisé</em> ; <em>bimodal confondu avec un « hybride entre interne et externe »</em> (F01 § 8).</li>
+<li><em>Organisation recommandée sans les faits de l'annexe 1.3</em> (trois équipes, organisation par technologies, sécurité en cumul) (<code>JUR-G05</code> ; <code>JUR-T03</code>).</li>
+<li><em>Responsable de la sécurité confondu avec un technicien des infrastructures</em> ou subordonné à ceux qu'il contrôle (ET-15).</li>
+<li><em>Plaidoyer pour garder le DSI</em>, sans argument tiré du cas ; <em>gestion des compétences ou droit du travail</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Modèles d'organisation de la DSI ; rôle et rattachement du DSI</td>
+<td>centralisé, décentralisé, fédéral, bimodal ; rattachement à la direction générale</td>
+<td>F01 § 4 et § 8</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Responsable de la sécurité des SI</td>
+<td>rôle distinct, autorité transverse</td>
+<td>ET-15</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Gouvernance et management ; comitologie</td>
+<td>comité stratégique du numérique, portefeuille unique</td>
+<td>F02 § 2 et § 6</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>COBIT 2019</td>
+<td>distinction gouvernance et management, en appui</td>
+<td><code>cobit_2019</code> ; F02 § 3</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="13--les-impacts-du-traitement-automatisé-des-factures-des-fournisseurs-25-points">1.3 – Les impacts du traitement automatisé des factures des fournisseurs (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.3 – Diagnostiquer et piloter l'évolution des architectures et de l'urbanisation des systèmes d'information : <code>1.3.e</code> « Impacts organisationnels, juridiques et comptables des nouvelles architectures sur la transformation des métiers » ; le guide y rattache l'évolution des métiers (de la production à la supervision), les compétences, la responsabilité en cas d'erreur et la piste d'audit. Limite : « L'usage de l'IA doit notamment être analysé dans ses effets métiers et non uniquement comme outil technique. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.4 (situation, projet, essai, propos du service et des acheteurs), 1.1 (plateforme agréée depuis 2026, progiciel de négoce) et 1.8 (piste d'audit, intelligence artificielle, facturation électronique).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Impacts d'une nouvelle architecture présentés : organisationnels (tâches, rôles, contrôles, compétences), juridiques (responsabilité, preuve, contrats, données), comptables (fiabilité de l'information, contrôle interne, piste d'audit), appliqués à la chaîne plateforme agréée – module – progiciel</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Évolution de deux métiers tirée de l'annexe 1.4 (comptables des fournisseurs, acheteurs ; ou magasiniers, trésorerie) et compétences qu'elle demande (0,5 par métier)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Responsabilité en cas d'erreur du module : le groupe reste responsable envers les fabricants ; recours contre l'éditeur selon le contrat ; propriétaire du module et règles approuvées en interne ; contrôle humain ; IA non infaillible (essai : 9 000 €, tarif de 2028)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Trois conditions d'une piste d'audit fiable, reliées à l'essai (0,5 pour trois ; 0 pour moins)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les impacts d'une nouvelle architecture sur les métiers</em> (0,5 pt)</p>
+<p>Une nouvelle architecture ne change pas seulement les outils : elle <strong>redistribue le travail et les responsabilités</strong> (F13 § 2 ; <code>JUR-D03</code>).</p>
+<ul>
+<li><strong>Organisationnels</strong> : tâches automatisées, tâches nouvelles (supervision, traitement des exceptions), rôles et contrôles redéfinis, compétences nouvelles, résistances à accompagner.</li>
+<li><strong>Juridiques</strong>, en principe : qui répond d'une erreur, comment prouver une décision, ce que garantit le contrat avec l'éditeur, quelles données personnelles sont traitées.</li>
+<li><strong>Comptables</strong>, en principe : fiabilité de l'information (dettes envers les fournisseurs, paiements), contrôle interne, séparation des tâches, piste d'audit.</li>
+</ul>
+<p>En l'espèce, la chaîne relie la <strong>plateforme agréée</strong> (factures reçues dans un format structuré depuis 2026, préalable à l'automatisation), un <strong>module d'apprentissage automatique</strong> qui rapproche, valide sous un seuil et met en paiement, et le <strong>progiciel de négoce</strong> (commandes, réceptions, tarifs négociés). Le module apprend de l'historique : il prédit qu'une facture est conforme, il peut se tromper (annexe 1.8 ; F13 § 1).</p>
+<p><em>L'évolution de deux métiers et les compétences</em> (1 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Métier</th>
+<th>Aujourd'hui</th>
+<th>Avec le module</th>
+<th>Compétences demandées</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Comptables des fournisseurs</strong> (douze)</td>
+<td>rapprochement de chaque facture (environ 40 000 par mois), traitement des écarts, mise en paiement</td>
+<td>de la <strong>production</strong> à la <strong>supervision</strong> : traitement des seules exceptions, contrôle par sondage des factures validées par le module, analyse des écarts récurrents par fabricant, explication des paiements aux fabricants et traitement des contestations, propositions d'ajustement des règles ; l'inquiétude exprimée (« à quoi je sers ? ») appelle un rôle redéfini et une association au projet (F05 § 7)</td>
+<td>analyse des écarts et des données ; compréhension du fonctionnement et des limites du module (maîtrise de l'IA, AI Act, en principe) ; contrôle interne ; relation avec les fabricants</td>
+</tr>
+<tr class="even">
+<td><strong>Acheteurs</strong> (direction des achats)</td>
+<td>négociation des tarifs, saisie « quand nous avons le temps »</td>
+<td>les tarifs négociés deviennent la <strong>donnée qui déclenche le paiement</strong> : un tarif saisi en retard fait payer un prix faux (tarif de 2028 encore appliqué en 2029, faute de saisie du nouveau) ou bloque des factures justes ; ils traitent les écarts de prix avec les fabricants</td>
+<td>rigueur de la donnée tarifaire (saisie avant la première facture, dates de validité) ; suivi des écarts signalés par le module</td>
+</tr>
+</tbody>
+</table>
+<p>Autres métiers admis : <strong>magasiniers des agences et de la plateforme</strong> (la réception enregistrée à temps et juste devient une condition du paiement) ; <strong>trésorerie</strong> (paiements automatiques à l'échéance, à surveiller).</p>
+<p><em>La responsabilité en cas d'erreur du module</em> (0,5 pt)</p>
+<ul>
+<li>Le module est un <strong>outil</strong> : envers les fabricants, c'est <strong>DORMENAC Distribution</strong> qui répond de ses paiements (facture de 300 lignes payée avec 9 000 € d'écart ; factures du fabricant de chauffe-eau payées en retard). Le groupe ne peut pas opposer au fabricant que « le module s'est trompé ».</li>
+<li>Son <strong>recours contre l'éditeur</strong> dépend du contrat (performances annoncées, traitement des erreurs, explication des décisions, sort des données) : à vérifier avant la généralisation, sans analyse juridique.</li>
+<li>En interne, la responsabilité se <strong>désigne</strong> : un propriétaire du module (la responsable de la comptabilité des fournisseurs), des règles et un seuil <strong>approuvés</strong> par la direction administrative et financière, un <strong>contrôle humain</strong> maintenu. L'erreur des 9 000 € vient d'un choix humain de paramétrage (seuil par ligne, sans plafond par facture) ; celle du chauffe-eau, d'une donnée tarifaire périmée (tarif de 2029 non saisi) : l'IA n'est <strong>pas infaillible</strong> et apprend d'un historique qui contient lui-même des erreurs (F13 § 3).</li>
+</ul>
+<p><em>Trois conditions d'une piste d'audit fiable</em> (0,5 pt)</p>
+<ol type="1">
+<li><strong>Un chaînage complet</strong> de chaque paiement à sa facture reçue par la plateforme agréée, à la commande, à la réception et au <strong>tarif négocié en vigueur</strong> à la date de la commande, dans les deux sens (annexe 1.8).</li>
+<li><strong>Des décisions du module traçables et explicables</strong> : pour chaque facture, un journal horodaté et non modifiable de qui ou de quel traitement a validé, avec quelle règle, quel seuil, quel tarif et quelle version du module ; c'est ce qui manque pour expliquer au fabricant de chauffe-eau pourquoi certaines de ses factures ont été validées et d'autres rejetées.</li>
+<li><strong>Des règles documentées et contrôlées</strong> : seuil et règles écrits, approuvés et modifiés selon une procédure, avec séparation des tâches (celui qui paramètre le module n'est pas celui qui met en paiement) ; seuil fixé aussi par facture, en cumul ; contrôles par sondage des validations automatiques ; conservation des données et des journaux.</li>
+</ol>
+<p>Ces conditions servent la fiabilité de l'information financière et le contrôle interne, en principe ; aucune écriture, aucune règle comptable et aucune règle fiscale ne sont attendues.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Impacts présentés par acteur plutôt que par nature, s'ils couvrent les dimensions organisationnelle, juridique et comptable.</li>
+<li>Remarque sur le taux annoncé (80 %) et le taux de l'essai (70 %) : trois fabricants et deux mois ne suffisent pas à garantir le résultat.</li>
+<li>Mention des données personnelles des interlocuteurs des fournisseurs (RGPD, en principe) ou de la maîtrise de l'IA du personnel (AI Act, en principe).</li>
+<li>Autres conditions de la piste d'audit (réceptions enregistrées à temps, données des tarifs historisées), si elles sont reliées à l'annexe 1.4.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Impacts réduits à la technique</em> (« le module se branche sur la plateforme ») sans les métiers (<code>JUR-T03</code> ; limite du programme).</li>
+<li><em>IA présentée comme infaillible</em>, sans contrôle humain ni contestation possible (<code>JUR-D06</code>).</li>
+<li><em>« L'erreur vient de l'éditeur, la responsabilité aussi »</em> (F04 § 7).</li>
+<li><em>IA générative confondue avec l'apprentissage automatique</em> (ET-09).</li>
+<li><em>Écritures, règles comptables, règles fiscales, calendrier de la réforme ou droit du travail</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Effets de l'IA sur les métiers</td>
+<td>de la production à la supervision, compétences, validation humaine</td>
+<td>F13 § 1, § 2 et § 3 ; <code>JUR-D03</code></td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>AI Act (règlement (UE) 2024/1689, modifié par le règlement (UE) 2026/1744)</td>
+<td>maîtrise de l'IA du personnel, en principe</td>
+<td><code>ai_act</code> ; F13 § 5</td>
+<td>en vigueur ; application échelonnée [V]</td>
+</tr>
+<tr class="odd">
+<td>Facturation électronique</td>
+<td>factures échangées par des plateformes agréées, format structuré, en principe</td>
+<td><code>facturation_electronique_fr</code> ; <code>facturation_electronique_pa</code></td>
+<td>en vigueur [S]</td>
+</tr>
+<tr class="even">
+<td>Conduite du changement</td>
+<td>rôles redéfinis, accompagnement</td>
+<td>F05 § 7</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="14--le-contrat-de-la-plateforme-de-commerce-en-ligne-15-point">1.4 – Le contrat de la plateforme de commerce en ligne (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.4 – Gérer les relations contractuelles et opérationnelles avec les ESN : <code>1.4.c</code> « Cadre juridique applicable : responsabilité, confidentialité, SLA, RGPD » ; le guide y rattache « SLA et OLA, pénalités, confidentialité, réversibilité et portabilité, sous-traitant au sens de l'art. 28 RGPD, localisation des données ». Limite : « L'analyse juridique approfondie relève du droit des contrats informatiques et est exclue du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.5 (extraits du projet de contrat, engagement de la DSI envers les agences), 1.2 (commande en ligne : 18 % puis 30 % du chiffre d'affaires), 1.3 (équipe du commerce en ligne hors de la DSI) et 1.8 (niveaux de service, contrat de services numériques, RGPD).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Points protecteurs d'un contrat SaaS présentés, puis trois points du projet à renégocier, chacun avec son risque et le principe de la clause à obtenir (1 pt : présentation et trois points complets, avec risque et clause ; 0,5 : présentation et deux points, ou trois points sans présentation ; 0 en deçà)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Articulation du SLA de l'éditeur avec l'engagement de la DSI envers les agences : engagement de l'éditeur adossé aux heures et aux délais promis aux agences, accord interne (OLA) entre l'assistance et l'équipe qui tient le contrat, point d'entrée unique</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les points d'un contrat SaaS qui protègent le client et trois points à renégocier</em> (1 pt)</p>
+<p>En mode SaaS, le client ne détient pas l'outil : ses garanties tiennent au contrat, et il <strong>reste responsable</strong> de ses données, de ses accès et de ses usages (F03 § 5.2 ; F04 § 7). Un contrat protecteur prévoit : un <strong>SLA</strong> mesurable (disponibilité sur les heures utiles, délais de prise en charge et de rétablissement, horaires du support), contrôlable par le client et assorti de <strong>pénalités</strong> effectivement dissuasives ; la <strong>confidentialité</strong> et la sécurité des données ; un contrat qui encadre le <strong>traitement des données personnelles</strong> par l'éditeur pour le compte du client ; la <strong>localisation</strong> des données et l'autorisation préalable des <strong>sous-traitants</strong> ; la <strong>réversibilité</strong> et la <strong>portabilité</strong> ; un droit d'audit (annexe 1.8 ; F04 § 3 et § 4).</p>
+<p>Trois points à renégocier (parmi ceux-ci) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Point du projet (annexe 1.5)</th>
+<th>Risque pour le groupe</th>
+<th>Principe de la clause à obtenir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Disponibilité et pénalités</strong> : 98 % « hors de la plage de maintenance quotidienne de 7 h à 12 h », pénalité plafonnée à 800 € par mois, support de 9 h à 17 h en semaine</td>
+<td>aucun engagement aux heures de pointe : 40 % des commandes en ligne passent entre 7 h et 10 h, les agences ouvrent à 7 h et le samedi ; une pénalité de 800 € n'incite pas l'éditeur à protéger un canal d'environ 100 M€ de ventes par an</td>
+<td>disponibilité mesurée sur les heures d'ouverture et de commande, maintenance hors de ces heures, délai de rétablissement garanti, support joignable aux heures des agences, rapport mensuel contrôlable par le groupe, pénalités proportionnées et appliquées</td>
+</tr>
+<tr class="even">
+<td><strong>Hébergement et données personnelles</strong> : sous-traitant hors de l'Union européenne, changeable sans information ; aucune clause sur le traitement des données personnelles</td>
+<td>données des installateurs, de leurs salariés et des adresses des chantiers transférées et traitées sans garanties, alors que le groupe en reste responsable (RGPD, en principe)</td>
+<td>un contrat qui encadre le traitement pour le compte du groupe (instructions, sécurité, autres prestataires soumis à son accord, aide en cas de violation, sort des données en fin de contrat, audit) ; hébergeur nommé, lieu déclaré, de préférence dans l'Union européenne ; information préalable de tout changement, que le groupe peut refuser ; hors de l'Union, seulement avec les garanties prévues par le règlement (F15 § 5 et § 7)</td>
+</tr>
+<tr class="odd">
+<td><strong>Réversibilité</strong> « sur demande », sans format ni délai</td>
+<td>dépendance sur le canal qui doit porter 30 % du chiffre d'affaires en 2032 : comptes, historique des commandes et prix nets impossibles à reprendre sans rupture</td>
+<td>plan de réversibilité : restitution de toutes les données et de leur historique dans un format ouvert et documenté, délai fixé, assistance de l'éditeur, maintien du service pendant la transition, essai de restitution, suppression attestée ensuite (F03 § 5.3 ; F04 § 4)</td>
+</tr>
+<tr class="even">
+<td><strong>Confidentialité des prix nets</strong> : aucune clause</td>
+<td>fuite des conditions négociées avec les 31 000 clients ; l'article 11 dit à qui sont les données, pas comment elles sont protégées</td>
+<td>engagement de confidentialité et de sécurité, accès limités aux personnes habilitées, notification sans délai de tout incident, droit d'audit</td>
+</tr>
+</tbody>
+</table>
+<p><em>L'articulation avec l'engagement de la DSI envers les agences</em> (0,5 pt)</p>
+<p>La DSI promet aux agences une prise en charge en moins de 30 minutes et un rétablissement en moins de 4 heures, de 7 h à 18 h en semaine et le samedi matin ; elle ne peut tenir cette promesse pour le site que si :</p>
+<ul>
+<li>le <strong>SLA de l'éditeur y est adossé</strong> : mêmes plages horaires (samedi compris), délai de rétablissement plus court que les 4 heures promises aux agences, support joignable pendant ces heures ;</li>
+<li>un <strong>accord interne (OLA)</strong> fixe qui fait quoi entre l'assistance de la DSI, point d'entrée unique des agences, et l'équipe qui tient le contrat (aujourd'hui l'équipe du commerce en ligne) : transmission immédiate de l'incident, signalement à l'éditeur dans un délai fixé, suivi du rétablissement, escalade, information des agences ; un simple courriel ne suffit pas ;</li>
+<li>l'assistance a un <strong>accès</strong> au support de l'éditeur et à l'état de la plateforme, et la disponibilité est <strong>mesurée par le groupe</strong> (F04 § 3 et § 5 ; ET-22).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres points retenus parmi les quatre ou regroupés autrement (hébergement et données personnelles séparés), si chacun porte son risque et sa clause.</li>
+<li>Valeurs cibles proposées librement (99,5 % ou plus sur les heures utiles, rétablissement en deux heures), si elles sont justifiées par les heures des agences et des commandes.</li>
+<li>Mention d'un comité de suivi du contrat ou d'une clause d'audit.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>SLA et OLA confondus</em> ; SLA sans mesure contrôlable ni conséquence (ET-22 ; F04 § 7).</li>
+<li><em>Externalisation présentée comme un transfert de responsabilité</em> (« c'est l'éditeur qui répond des données ») (<code>JUR-A05</code> ; <code>JUR-G11</code>).</li>
+<li><em>Article 11 jugé suffisant</em> (« les données restent la propriété du client ») ; réversibilité oubliée (F03 § 7).</li>
+<li><em>Analyse juridique des clauses, rôle juridique de chaque partie au regard du RGPD, négociation, procédure de choix d'un prestataire</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SLA, OLA, pénalités</td>
+<td>engagement mesurable et accord interne</td>
+<td>F04 § 3 ; ET-22</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>ITIL</td>
+<td>gestion des niveaux de service, en principe</td>
+<td><code>itil</code> ; F02 § 5</td>
+<td>en vigueur [V]</td>
+</tr>
+<tr class="odd">
+<td>Clauses critiques, réversibilité et portabilité</td>
+<td>plan de réversibilité, confidentialité, sous-traitance, localisation</td>
+<td>F04 § 4 ; F03 § 5.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>contrat avec un prestataire qui traite des données pour le compte d'un organisme ; transferts hors de l'Union, en principe</td>
+<td><code>rgpd</code> ; F15 § 5 et § 7</td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="15--le-cahier-des-charges-de-loutil-de-dimensionnement-2-points">1.5 – Le cahier des charges de l'outil de dimensionnement (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.5 – Planifier, organiser et conduire des projets de systèmes d'information : <code>1.5.c</code> « Élaboration d'un cahier des charges fonctionnel et technique » ; le guide y rattache la structure du cahier des charges, l'expression des besoins, la priorisation (MoSCoW) et le rôle des utilisateurs. Limite : « L'aspect budgétaire détaillé ne relève pas du programme de l'UE. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.6 (objet, délai, besoins B1 à B12), 1.2 (cibles de l'objectif 1, aucune capacité affectée), 1.1 (progiciel de négoce, technico-commerciaux) et 1.8 (cahier des charges et MoSCoW, RGPD).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Structure d'un cahier des charges fonctionnel (contexte, objectifs, périmètre, acteurs, processus, exigences priorisées, règles de gestion, contraintes, critères d'acceptation) et technique (exigences non fonctionnelles, interfaces, environnement) ; rôle des utilisateurs dans l'expression et la validation</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Quatre besoins exprimés comme des solutions (B2, B4, B6, B8) reformulés en besoins fonctionnels (0,5 pour quatre ; 0 pour moins de trois)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux exigences non fonctionnelles vérifiables (mobilité sans réseau, temps de réponse, intégration au progiciel de négoce, protection des données)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-4</td>
+<td>Six besoins classés selon MoSCoW, chaque classement justifié par le délai de septembre 2030, la valeur pour l'installateur ou un risque</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>La structure du cahier des charges et le rôle des utilisateurs</em> (0,5 pt)</p>
+<p>Le cahier des charges exprime le <strong>besoin</strong> (ce que l'outil doit permettre, et pourquoi) et les <strong>contraintes</strong>, sans imposer la solution ; chaque exigence est vérifiable (annexe 1.8 ; F05 § 3).</p>
+<ul>
+<li><strong>Partie fonctionnelle</strong> : contexte et enjeux (objectif 1 du plan) ; objectifs mesurables ; périmètre (inclus et exclus de la première version) ; acteurs (technico-commerciaux, installateurs, agences, direction de l'offre) ; processus cibles (dimensionner, chiffrer, commander, préparer le chantier) ; exigences fonctionnelles priorisées (MoSCoW) ; règles de gestion ; volumes ; contraintes (délai, protection des données) ; critères d'acceptation.</li>
+<li><strong>Partie technique</strong> : exigences non fonctionnelles (mobilité, fonctionnement sans réseau, temps de réponse, sécurité), interfaces avec le progiciel de négoce, environnement (tablettes, site en ligne), exploitabilité et réversibilité.</li>
+<li><strong>Rôle des utilisateurs</strong> : la maîtrise d'ouvrage (direction commerciale et direction de l'offre) rédige avec eux ; technico-commerciaux et installateurs, <strong>utilisateurs clés</strong>, expriment leurs besoins en ateliers, valident les exigences reformulées sur des maquettes et participent à la recette ; la DSI, maîtrise d'œuvre, garantit la faisabilité (F05 § 1).</li>
+</ul>
+<p><em>Quatre besoins reformulés</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Besoin exprimé comme une solution</th>
+<th>Besoin fonctionnel reformulé</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>B2</strong> – « Un bouton pour importer le plan de la maison en photo »</td>
+<td>Recueillir les dimensions et la configuration des pièces du logement sans ressaisie fastidieuse, à partir des documents dont dispose l'installateur</td>
+</tr>
+<tr class="even">
+<td><strong>B4</strong> – « Comme le logiciel du fabricant X, avec ses menus déroulants »</td>
+<td>Guider pas à pas la saisie d'un dimensionnement, avec des valeurs proposées et contrôlées, pour qu'un technico-commercial ou un installateur l'utilise sans formation longue</td>
+</tr>
+<tr class="odd">
+<td><strong>B6</strong> – « Le devis en PDF dans ma boîte mail »</td>
+<td>Mettre à la disposition de l'installateur, dès qu'il est établi, un devis qu'il peut conserver, modifier et remettre au particulier</td>
+</tr>
+<tr class="even">
+<td><strong>B8</strong> – « Un bouton pour envoyer la commande au comptoir »</td>
+<td>Transformer un devis accepté en commande dans le progiciel de négoce, sans ressaisie, avec le choix entre retrait en agence et livraison sur le chantier</td>
+</tr>
+</tbody>
+</table>
+<p><em>Deux exigences non fonctionnelles vérifiables</em> (0,5 pt)</p>
+<ul>
+<li><strong>Mobilité sans réseau</strong> (d'après B3) : l'outil fonctionne sur les tablettes des technico-commerciaux sans connexion ; les dimensionnements réalisés hors réseau sont synchronisés automatiquement au retour du réseau. Vérification : en recette, un dimensionnement complet réalisé dans un sous-sol sans réseau est retrouvé intact dans le progiciel après synchronisation.</li>
+<li><strong>Temps de réponse</strong> (d'après B7) : le résultat d'un dimensionnement s'affiche en moins de dix secondes dans au moins 95 % des cas, sur une tablette connectée par le réseau mobile. Vérification : mesure sur un jeu de dimensionnements types en recette.</li>
+<li>Autres exigences admises : <strong>intégration</strong> (d'après B11 : articles, prix nets et disponibilités lus dans le progiciel de négoce, sans fichier intermédiaire, à jour au moins chaque jour) ; <strong>protection des données</strong> (ne collecter sur les particuliers que les données nécessaires au dimensionnement et au devis, accès limités ; RGPD, en principe ; F15 § 4).</li>
+</ul>
+<p><em>Six besoins classés selon MoSCoW</em> (0,5 pt)</p>
+<p>La première version doit être prête en septembre 2030 et aucune capacité n'est encore affectée : le classement isole ce qui est indispensable à un premier service utile.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Classe</th>
+<th>Besoins (exemple de classement)</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Must</strong> (indispensable)</td>
+<td>B1 – calcul de la puissance</td>
+<td>cœur du service de dimensionnement (objectif 1)</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>B5 – prix nets et disponibilité dans l'agence</td>
+<td>sans eux, le devis n'a pas de valeur pour l'installateur, ni de lien avec la vente</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>B11 – articles et prix issus du progiciel</td>
+<td>condition de devis justes ; un fichier à part se périme</td>
+</tr>
+<tr class="even">
+<td><strong>Should</strong> (important)</td>
+<td>B10 – accessoires proposés</td>
+<td>devis complet et chantier mieux préparé, mais l'outil reste utile sans</td>
+</tr>
+<tr class="odd">
+<td><strong>Could</strong> (souhaitable)</td>
+<td>B9 – logo de l'installateur</td>
+<td>confort commercial, sans effet sur le dimensionnement</td>
+</tr>
+<tr class="even">
+<td><strong>Won't</strong> (exclu de cette version)</td>
+<td>B12 – montant des aides publiques</td>
+<td>règles qui changent souvent et engagent la responsabilité du groupe ; hors du périmètre d'une première version</td>
+</tr>
+</tbody>
+</table>
+<p>Classements admis s'ils sont justifiés : B8 reformulé en <em>Must</em> ou en <em>Should</em> ; B2 en <em>Won't</em> (complexité, délai) ; B3 et B7 traités comme exigences non fonctionnelles <em>Must</em>.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres reformulations, si elles expriment le besoin sans imposer la solution ; ajout d'un critère d'acceptation, valorisé.</li>
+<li>Classement MoSCoW différent, si chaque classement est justifié par le délai, la valeur pour l'installateur ou un risque.</li>
+<li>Rôle de maîtrise d'ouvrage confié à la seule direction commerciale, si les installateurs et les technico-commerciaux restent associés à l'expression et à la validation.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Besoins reformulés en d'autres solutions</em> (« une application avec un formulaire ») ; <em>exigences non vérifiables</em> (« un outil rapide et simple ») (F05 § 3).</li>
+<li><em>Tous les besoins en Must</em> ; MoSCoW sans justification (F05 § 3).</li>
+<li><em>Maîtrise d'ouvrage et maîtrise d'œuvre inversées</em> ; utilisateurs consultés seulement à la recette (ET-32).</li>
+<li><em>Chiffrage du projet, choix d'une solution ou d'une méthode de projet, règles des aides à la rénovation énergétique</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cahier des charges ; MoSCoW</td>
+<td>parties fonctionnelle et technique, exigences vérifiables, priorisation</td>
+<td>F05 § 3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Acteurs du projet</td>
+<td>maîtrise d'ouvrage, maîtrise d'œuvre, utilisateurs clés</td>
+<td>F05 § 1 ; ET-32</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Protection des données dès la conception</td>
+<td>minimisation des données des particuliers, en principe</td>
+<td>F15 § 4 ; <code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="16--la-gouvernance-des-fiches-de-solutions-de-lassistance-technique-15-point">1.6 – La gouvernance des fiches de solutions de l'assistance technique (1,5 point)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§1.6 – Mettre en œuvre et piloter la gestion des connaissances au sein du système d'information : <code>1.6.c</code> « Méthodes de gouvernance des dispositifs (rôles, responsabilités, indicateurs) » ; le guide y rattache les rôles, la politique de mise à jour et les indicateurs d'usage et de qualité d'une base de connaissances. Limites : « La gestion des connaissances dépasse la seule numérisation de l'information. » « Le pilotage nécessite une approche systémique : outils, processus, culture. »</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexes 1.7 (assistance, base de fiches, constats), 1.1 (rachat d'HALDREVIN, fabricants) et 1.8 (gouvernance d'un dispositif de connaissances, RGPD).</p>
+<p><strong>Barème indicatif (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>a-1</td>
+<td>Composantes de la gouvernance présentées (rôles, règles, indicateurs, animation ; démarche qui ne se réduit pas à un outil) et rôles attribués à des acteurs du cas (sponsor, responsable, référents par domaine, contributeurs, DSI)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>a-2</td>
+<td>Politique de mise à jour : propriétaire et date de révision de chaque fiche, validation avant publication, événements déclencheurs tirés de l'annexe 1.7, revue périodique et retrait, rattrapage priorisé</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>a-3</td>
+<td>Deux indicateurs, l'un d'usage et l'autre de qualité, reliés aux constats, dont au moins un complet (formule, source, fréquence, cible, axe)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Les composantes de la gouvernance et les rôles</em> (0,5 pt)</p>
+<p><strong>Gouverner</strong> un dispositif de connaissances, c'est fixer qui en répond, qui produit, qui valide et qui anime, selon quelles règles de publication, de mise à jour et de retrait, et le piloter par des indicateurs d'usage et de qualité ; c'est une démarche qui associe outils, processus et culture, et non le choix d'un outil (annexe 1.8 ; F06 § 2.2 ; ET-21). Aujourd'hui, la base n'a ni responsable, ni validation, ni date de révision, ni mesure.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rôle</th>
+<th>Titulaire proposé</th>
+<th>Responsabilités</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Sponsor</strong></td>
+<td>le directeur commercial, M. Stéphane CORVALEC (ou la direction de l'offre)</td>
+<td>répond du dispositif ; relie l'assistance à l'objectif 1 du plan ; arbitre les moyens</td>
+</tr>
+<tr class="even">
+<td><strong>Responsable du dispositif</strong></td>
+<td>M. Romain PELVARDIN, responsable de l'assistance technique</td>
+<td>fixe le modèle de fiche et les règles ; organise le rattrapage et les revues ; suit les indicateurs ; anime les conseillers</td>
+</tr>
+<tr class="odd">
+<td><strong>Référents par domaine</strong></td>
+<td>génie climatique : les deux techniciens venus d'HALDREVIN ; électricité et plomberie : un conseiller expert désigné pour chacun</td>
+<td>valident toute fiche de leur domaine avant publication ; en sont propriétaires ; la révisent</td>
+</tr>
+<tr class="even">
+<td><strong>Contributeurs</strong></td>
+<td>les douze conseillers, les technico-commerciaux</td>
+<td>proposent une fiche ou signalent une erreur ; transforment en fiche la réponse obtenue d'un collègue</td>
+</tr>
+<tr class="odd">
+<td><strong>Direction des systèmes d'information</strong></td>
+<td>M. Yannick SORVANDE et son équipe</td>
+<td>accès à la fiche depuis l'outil de suivi des appels ; historique des versions ; alertes de révision ; statistiques de consultation</td>
+</tr>
+</tbody>
+</table>
+<p><em>La politique de mise à jour</em> (0,5 pt)</p>
+<ul>
+<li><strong>Chaque fiche</strong> a un propriétaire (le référent du domaine), une date de validation et une date de révision ; aucune fiche n'est publiée sans validation.</li>
+<li><strong>Événements déclencheurs</strong> : changement de gamme ou de codes d'erreur annoncé par un fabricant (cas de la pompe à chaleur renouvelée en 2028) ; retour d'un installateur ou second déplacement chez un particulier ; question sans fiche, traitée en appelant un collègue (la réponse devient une fiche).</li>
+<li><strong>Revue et retrait</strong> : revue annuelle de chaque fiche ; fiches des modèles retirés archivées et signalées.</li>
+<li><strong>Rattrapage priorisé</strong> : d'abord les fiches du fabricant qui a renouvelé sa gamme, puis le génie climatique (60 % des appels) ; en électricité (30 % des appels), les 150 notes éparses sont reprises en fiches validées (externalisation puis combinaison, au sens du modèle SECI ; F06 § 1) ; le savoir du technicien qui part en 2030 est recueilli avant son départ (binômes, entretiens).</li>
+<li><strong>Appropriation</strong> : consulter la base avant d'appeler un collègue devient la règle, et chaque contribution est reconnue (F06 § 2.3).</li>
+</ul>
+<p><em>Deux indicateurs de pilotage</em> (0,5 pt)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Usage : part des appels techniques traités avec la consultation d'une fiche</strong></td>
+<td>appels techniques au cours desquels une fiche a été consultée / appels techniques du mois × 100</td>
+<td>outil de suivi des appels rapproché des journaux de consultation de la base</td>
+<td>mensuelle</td>
+<td>au moins 60 % fin 2030 (aujourd'hui non mesuré)</td>
+<td>apprentissage</td>
+</tr>
+<tr class="even">
+<td><strong>Qualité : part des fiches publiées validées depuis moins de douze mois</strong></td>
+<td>fiches publiées dont la dernière validation date de moins de douze mois / fiches publiées × 100</td>
+<td>base des fiches (dates de validation)</td>
+<td>mensuelle</td>
+<td>100 % fin 2030 pour le génie climatique et l'électricité (aujourd'hui aucune fiche n'est datée)</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p>Les journaux de consultation portent sur des salariés : ils sont agrégés et utilisés seulement pour piloter le dispositif (RGPD, en principe).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres titulaires (direction de l'offre comme sponsor, fabricants comme contributeurs pour leurs notes techniques), si une seule personne répond de chaque fiche et si validation et mise à jour sont distinguées.</li>
+<li>Autres indicateurs : nombre de seconds déplacements chez un particulier imputables à une fiche erronée (cible nulle, axe client) ; part des appels résolus dès le premier appel ; part des questions sans fiche transformées en fiche dans le mois ; un seul indicateur complet suffit pour la note maximale si le second est relié aux constats.</li>
+<li>Mention du modèle SECI en appui, si la réponse reste centrée sur la gouvernance.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gestion des connaissances réduite à un outil</em> (« il suffit d'acheter une nouvelle base ») (ET-21 ; limite du programme).</li>
+<li><em>Rôles sans responsabilités</em> ou un seul administrateur qui fait tout (<code>JUR-T01</code>).</li>
+<li><em>Indicateurs génériques</em> (« nombre de fiches ») ou incomplets (ET-18 ; <code>JUR-A02</code>).</li>
+<li><em>Choix d'un produit, gestion des compétences des conseillers</em> (<code>JUR-T07</code>) — non demandés.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gouvernance des dispositifs de connaissances</td>
+<td>rôles, règles, indicateurs</td>
+<td>F06 § 2.2 ; ET-21</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Appropriation</td>
+<td>intégration au flux de travail, reconnaissance</td>
+<td>F06 § 2.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Modèle SECI (Nonaka et Takeuchi, 1995)</td>
+<td>externalisation et combinaison des savoirs, en appui</td>
+<td><code>nonaka_takeuchi_seci</code> ; F06 § 1</td>
+<td>publié [V]</td>
+</tr>
+<tr class="even">
+<td>RGPD</td>
+<td>journaux de consultation des salariés, en principe</td>
+<td><code>rgpd</code></td>
+<td>en vigueur [V]</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Architecturer, analyser et gouverner les données et piloter la performance logistique, Groupe DORMENAC</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Architecturer, analyser et gouverner les données et piloter la performance logistique : Groupe DORMENAC : architectures orientées données pour les produits, les ventes et les objets connectés, représentation et diagnostic d'un pilote d'agences…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex146/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Architecturer, analyser et gouverner les données et piloter la performance logistique</h1><p class="cas">Groupe DORMENAC : architectures orientées données pour les produits, les ventes et les objets connectés, représentation et diagnostic d'un pilote d'agences, gouvernance stratégique de la donnée, revue du tableau de bord de la logistique et roue de Deming</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1, vocabulaire ; § 6.2, entrepôt, lac et référentiel de données maîtres ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité des données ; § 8.4, cycle de vie ; § 8.6, valeur des données et approche critique de la monétisation), F08 décisionnel et visualisation (§ 3, tableau de bord et indicateurs ; § 5, choix d'une représentation, biais, corrélation et causalité), F09 performance du SI (§ 4.1, structure d'un tableau de bord ; § 4.2, indicateurs à cinq champs ; § 4.3, revue et amélioration continue), F15 RGPD opérationnel (§ 1, délégué à la protection des données ; § 2, registre des traitements ; § 4, protection des données dès la conception), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par sous-question et par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Les architectures des données du groupe</td>
+<td><code>2.1.c</code> Architectures orientées données (datawarehouse, datalake, etc.)</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.2 Le diagnostic du pilote d'agences</td>
+<td><code>2.2.e</code> Représentation visuelle des résultats et formulation de diagnostics argumentés</td>
+<td>3,5</td>
+</tr>
+<tr class="odd">
+<td>2.3 La gouvernance stratégique de la donnée</td>
+<td><code>2.3.a</code> Mettre en place une gouvernance stratégique de la donnée intégrant les enjeux de qualité, de conformité, de sécurité, de valorisation et de cycle de vie des actifs numériques</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>2.4 La revue du tableau de bord de la logistique</td>
+<td><code>3.1.e</code> Revue et amélioration continue des dispositifs de pilotage</td>
+<td>2,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Architecturer, analyser et gouverner les données et piloter la performance logistique</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (quatre architectures orientées données comparées selon quatre critères ; règles de choix d'une représentation et biais ; composantes d'une gouvernance stratégique de la donnée ; revue d'un dispositif de pilotage et roue de Deming) environ 2,75 points (les items 2.1-1, 2.2-1 et 2.4-1, la moitié de l'item 2.3-1) ; analyse des annexes et recommandations environ 9,25 points, soit 77 %. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<hr />
+<h3 id="21--les-architectures-des-données-du-groupe-4-points">2.1 – Les architectures des données du groupe (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.c</code> « Architectures orientées données (datawarehouse, datalake, etc.) », entrepôt de données, lac de données, architecture hybride (<em>lakehouse</em>) et référentiel de données maîtres définis et comparés selon quatre critères imposés, une architecture retenue pour chacun de trois besoins (référentiel des produits, analyse des ventes et des marges sur cinq ans, données des opérations logistiques), articulation et ordre de mise en place. Limites : aucun nom de produit ni de logiciel, aucun modèle de données, aucune requête, aucun détail technique des échanges, aucune option d'hébergement, aucun chiffrage du projet ; ni l'alignement du portefeuille, ni l'organisation de la DSI, ni l'outil de dimensionnement (dossier 1) ; ni l'audit des stocks, ni l'hébergement (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (140 000 références dans le progiciel de négoce ; 45 000 chez HALDREVIN, dont 36 000, soit 80 %, communes sous d'autres codes et 9 000, soit 20 %, arrêtées ; 650 fabricants, dont 150 dans un format commun et 500 en tableurs ou catalogues ; 8 000 fiches créées ou modifiées par mois ; 42 000 fiches, soit 30 %, sans poids ni dimensions ; 6 millions de lignes de vente par an, 30 millions sur cinq ans ; outil décisionnel limité à deux mois et au seul progiciel de négoce ; huit jours d'extractions par mois ; 3 millions d'événements des automates, environ 150 000 positions, 1 500 preuves de livraison et 2 000 photos de chantier par jour ; analyses encore inconnues) ; annexe 1.1 (deux progiciels, outil décisionnel, plateforme automatisée depuis 2026, objectifs 2 et 3 de « Cap Chantier 2032 »).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Quatre architectures définies et comparées selon les quatre critères imposés (finalité, nature des données, moment où la structure est définie, exigences de gouvernance)</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Une architecture retenue pour chaque besoin, justifiée par les chiffres de l'annexe 2.1 (0,5 par besoin) : référentiel de données maîtres des produits ; entrepôt de données ; lac de données gouverné (ou architecture hybride)</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Articulation des architectures (identifiant commun, alimentation de l'entrepôt et du lac, agrégats du lac vers l'entrepôt, évolution vers une architecture hybride) et ordre de mise en place justifié (référentiel en premier)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Quatre architectures orientées données, comparées selon quatre critères</strong> (1,5 pt) (F07 § 1 et 6.2) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>Entrepôt de données</th>
+<th>Lac de données</th>
+<th>Architecture hybride (<em>lakehouse</em>)</th>
+<th>Référentiel de données maîtres</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Finalité</strong></td>
+<td>piloter et analyser : indicateurs stables, comparables dans le temps, historiques</td>
+<td>explorer : conserver des données brutes pour des analyses encore inconnues, y compris prédictives</td>
+<td>servir sur une même plateforme l'exploration des données brutes et le pilotage par des indicateurs fiables</td>
+<td>tenir une <strong>version unique et contrôlée</strong> des données partagées et stables (produits, clients, fournisseurs) et la diffuser à toutes les applications ; il ne produit ni historique ni analyse</td>
+</tr>
+<tr class="even">
+<td><strong>Nature des données</strong></td>
+<td>données <strong>structurées</strong>, intégrées depuis plusieurs applications, nettoyées et historisées (des faits mesurés, comme les ventes, analysés selon des axes : agence, produit, client, mois)</td>
+<td>données <strong>brutes, hétérogènes et volumineuses</strong> : journaux d'automates, positions, photos, documents</td>
+<td>les deux : une zone de données brutes et une couche de données structurées et contrôlées</td>
+<td>données de référence peu volumineuses mais <strong>critiques</strong>, partagées par de nombreuses applications</td>
+</tr>
+<tr class="odd">
+<td><strong>Moment où la structure est définie</strong></td>
+<td><strong>à l'écriture</strong> : les données sont mises en forme avant d'être chargées</td>
+<td><strong>à la lecture</strong> : la structure est donnée au moment de l'analyse</td>
+<td>à la lecture pour la zone brute, à l'écriture pour la couche structurée</td>
+<td>à l'écriture, selon un <strong>modèle de référence gouverné</strong> et des règles de rapprochement</td>
+</tr>
+<tr class="even">
+<td><strong>Exigences de gouvernance</strong></td>
+<td>fortes : règles de chargement, définitions communes des indicateurs, dictionnaire</td>
+<td><strong>indispensables</strong> : catalogue, finalités, responsables, durées de conservation ; sinon le lac devient un « marécage » où personne ne retrouve ni ne croit les données</td>
+<td>celles de l'entrepôt et celles du lac, sur une même plateforme</td>
+<td>maximales : un <strong>propriétaire</strong> par domaine, des <strong>règles de qualité</strong> et de rapprochement, un identifiant commun ; le référentiel n'a de valeur que s'il fait foi</td>
+</tr>
+</tbody>
+</table>
+<p>Le référentiel de données maîtres s'écrit en toutes lettres (<em>Master Data Management</em>), pour ne pas le confondre avec la gestion des terminaux mobiles. Ces architectures ne sont pas des substituts : elles servent des besoins différents et se complètent.</p>
+<p><strong>Une architecture pour chaque besoin</strong> (1,5 pt, 0,5 par besoin) :</p>
+<ul>
+<li><strong>Besoin 1 – un référentiel de données maîtres des produits.</strong> Le problème n'est ni le volume ni l'analyse, mais l'<strong>unicité et la qualité</strong> d'une donnée partagée : le même produit porte deux codes et deux libellés dans les deux progiciels (36 000 références communes, 80 % du catalogue d'HALDREVIN), 9 000 références arrêtées restent actives, 42 000 fiches (30 %) n'ont ni poids ni dimensions, et 500 des 650 fabricants envoient leurs données dans des formats divers. Le référentiel attribue à chaque produit un <strong>identifiant unique du groupe</strong>, rapproche les deux codes, fixe une fiche de référence complète (caractéristiques techniques, poids, dimensions, famille commune) validée par un propriétaire, et la <strong>diffuse</strong> aux deux progiciels, au logiciel des tournées, au site de commande en ligne et à l'outil décisionnel. Il intègre les données des fabricants une fois, au lieu de les ressaisir dans chaque application, et sa charge (8 000 fiches par mois) reste modeste.</li>
+<li><strong>Besoin 2 – un entrepôt de données.</strong> L'analyse des ventes et des marges par agence, famille de produits, client et mois sur cinq ans est un besoin de <strong>pilotage</strong> sur des données <strong>structurées</strong>, à <strong>historiser</strong> (30 millions de lignes sur cinq ans) et à <strong>intégrer</strong> depuis deux progiciels. L'outil décisionnel actuel ne lit que deux mois et un seul progiciel ; les extractions coûtent huit jours par mois et produisent des chiffres divergents. L'entrepôt, alimenté chaque nuit par les deux progiciels, donne des définitions communes (chiffre d'affaires, marge commerciale, famille) et des chiffres que toutes les directions partagent ; l'outil décisionnel s'appuie sur lui pour la restitution.</li>
+<li><strong>Besoin 3 – un lac de données gouverné.</strong> Les données des opérations sont <strong>brutes, hétérogènes et massives</strong> (3 millions d'événements des automates, environ 150 000 positions, 1 500 preuves de livraison et 2 000 photos par jour, en hausse), et les <strong>usages sont encore inconnus</strong> (« elle ne sait pas encore quelles analyses seront utiles ») : c'est la définition d'un lac, où la structure est donnée à la lecture. Il doit être gouverné dès le départ : catalogue des données versées, finalité de chaque source, responsable, durée de conservation (les positions des chauffeurs et les photos de chantier sont des données personnelles : question 2.3).</li>
+</ul>
+<p><strong>Articulation et ordre de mise en place</strong> (1 pt) :</p>
+<ul>
+<li><strong>Le référentiel des produits fait le lien</strong> : son identifiant commun est la clé qui permet à l'entrepôt de comparer les agences d'HALDREVIN et de DORMENAC Distribution par famille de produits, et au lac de rattacher une pesée, une livraison ou un chargement à un produit. Les données de référence circulent du référentiel vers les applications, l'entrepôt et le lac ; en sens inverse, les pesées des automates peuvent aider à compléter les poids manquants, validés par le propriétaire des fiches.</li>
+<li><strong>Le lac alimente l'entrepôt</strong> : les données brutes restent dans le lac pour l'exploration, mais leurs agrégats utiles au pilotage (heure d'arrivée réelle des livraisons, retards par agglomération) sont chargés dans l'entrepôt, où ils rejoignent les ventes et nourrissent le tableau de bord de la logistique (question 2.4).</li>
+<li><strong>À terme, une architecture hybride</strong> : quand les analyses logistiques se seront stabilisées, l'entrepôt et le lac pourront être réunis dans une architecture hybride, qui sert sur une même plateforme l'exploration et le pilotage.</li>
+<li><strong>Le référentiel en premier</strong> : il conditionne les deux autres (sans identifiant commun, l'entrepôt reproduirait dans ses règles de chargement les rapprochements manuels des contrôleurs de gestion, et le lac empilerait des données impossibles à relier aux produits) ; il porte peu de volume ; il apporte des gains immédiats (les fiches sans poids ni dimensions faussent le chargement des camions : annexe 2.3) et prépare l'intégration d'HALDREVIN (objectif 3 du plan). L'entrepôt suit, puis le lac, dont les usages se préciseront avec la livraison en moins de trois heures.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Besoin 3 confié directement à une architecture hybride (<em>lakehouse</em>), si le candidat justifie ce choix par la nécessité de produire aussi des indicateurs de livraison fiables et prévoit sa gouvernance.</li>
+<li>Entrepôt mis en place en premier, si le candidat prévoit un rapprochement préalable des deux catalogues (table de correspondance des codes) et justifie l'ordre par l'urgence de l'analyse des ventes : 0,5 point sur 1 pour l'item 3 si le référentiel n'est pas présenté comme la clé de l'articulation.</li>
+<li>Référentiel élargi aux clients (4 000 clients communs aux deux sociétés, annexe 2.3), si le référentiel des produits reste au cœur de la réponse.</li>
+<li>Comparaison en texte plutôt qu'en tableau, ou schéma en couches (sources, référentiel, lac, entrepôt, restitution) lisible (<code>JUR-T10</code>), si les quatre critères sont traités.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Entrepôt de données confondu avec le lac de données</em> (<code>ET-24</code>), ou <em>architectures présentées comme des substituts</em> : elles se complètent.</li>
+<li><em>Référentiel de données maîtres confondu avec la gestion des terminaux mobiles</em> (<code>ET-13</code>).</li>
+<li><em>Recommandation d'un outil ou d'un produit</em> au lieu d'une architecture, ou <em>informatique décisionnelle réduite à l'outil décisionnel</em> (<code>ET-05</code>, <code>JUR-D02</code>).</li>
+<li><em>Un lac unique « qui reçoit tout »</em>, y compris les fiches de produits : il ne règle ni les doublons ni les fiches incomplètes.</li>
+<li><em>Choix non justifiés par les chiffres de l'annexe</em> (80 % de références communes, 30 % de fiches incomplètes, 30 millions de lignes, 3 millions d'événements par jour) (<code>JUR-T03</code>, <code>JUR-T08</code>).</li>
+<li><em>Modèle de données, requête ou dimensionnement technique développés</em> : exclus par l'énoncé (<code>JUR-T07</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Entrepôt de données, lac de données, architecture hybride, référentiel de données maîtres</td>
+<td>définitions et critères de choix</td>
+<td>F07 § 1 et 6.2 ; périmètre <code>2.1.c</code> (guide p. 260)</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>domaines « données de référence et données maîtres » et « entrepôts de données et informatique décisionnelle »</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--le-diagnostic-du-pilote-dagences-35-points">2.2 – Le diagnostic du pilote d'agences (3,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.e</code> « Représentation visuelle des résultats et formulation de diagnostics argumentés », règles de choix d'une représentation selon le message, biais d'ancrage, de sélection et de confirmation, corrélation et causalité, diagnostic d'un pilote d'agences relié à la décision de généralisation. Limites : aucun calcul statistique, aucune requête, aucune manipulation d'outil, aucune tarification, aucun calcul de rentabilité ; aucune analyse stratégique générale du marché.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (20 agences pilotes sur 88 depuis octobre 2027, choisies parmi des volontaires ; 16 en grande agglomération contre 15 des 50 autres ; 12 ouvertes ou rénovées entre 2024 et 2026 contre 5 des 50 autres ; chiffre d'affaires + 14 % contre + 6 %, mais + 15 % contre + 12 % en grande agglomération et + 10 % contre + 3 % ailleurs ; clients + 12 % contre + 3 % ; panier moyen + 2 % contre + 3 % ; retrait en casiers 9 % en 2028, de 3 % à 13 % par trimestre ; 35 % des retraits avant 7 h, 40 % pendant les heures d'ouverture, 25 % après 18 h, le samedi après-midi et le dimanche ; « + 40 % » à Vernistal-Est ; 12 agences présentées sur 20 ; « huit points de croissance » ; généralisation proposée aux 88 agences en 2030) ; annexe 1.1 (88 agences ouvertes de 7 h à 18 h du lundi au samedi midi, dont 18 d'HALDREVIN ; objectif 2 de « Cap Chantier 2032 »).</p>
+<p><strong>Barème indicatif (3,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Règles de choix d'une représentation (partir du message ; type de graphique selon le message ; référence ; axes et échelles honnêtes) et biais d'un diagnostic définis (ancrage, sélection, confirmation, confusion entre corrélation et causalité)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Une représentation justifiée pour chacun des trois messages : barres groupées par type d'agence ; courbe trimestrielle ; barre empilée à 100 %</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Deux biais de la présentation, chacun expliqué avec les chiffres de l'annexe : ancrage sur les + 40 % de Vernistal-Est ; sélection des 12 agences favorables, qui nourrit un biais de confirmation</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Corrélation et causalité distinguées (agences urbaines, récentes et volontaires) ; diagnostic argumenté (écart réduit à trois points à type d'agence comparable, croissance par les clients et non par le panier, casiers utilisés hors des heures d'ouverture) et conclusion sur la généralisation</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Règles de choix et biais</strong> (0,5 pt) (F08 § 5) : une représentation part du <strong>message</strong> à transmettre et de son destinataire : une <strong>évolution</strong> dans le temps se montre par une courbe, une <strong>comparaison</strong> entre catégories par des barres, de préférence triées, la <strong>part d'un tout</strong> par une barre empilée à 100 % (un secteur à la rigueur, pour deux à cinq parts), un <strong>écart à une cible</strong> par des barres avec une ligne de cible. Elle donne une <strong>référence</strong> (période précédente, groupe témoin, cible), utilise des axes qui partent de zéro pour des barres et des échelles identiques entre graphiques comparés, et évite la troisième dimension et les couleurs non signifiantes. Un diagnostic est menacé par des <strong>biais</strong> : l'<strong>ancrage</strong> (le premier chiffre vu sert de référence), la <strong>sélection</strong> (un échantillon non représentatif), la <strong>confirmation</strong> (ne retenir que ce qui conforte l'idée de départ) et la confusion entre <strong>corrélation et causalité</strong> (deux variables évoluent ensemble sans que l'une cause l'autre, par exemple parce qu'un facteur commun les explique).</p>
+<p><strong>Trois représentations pour le comité de direction</strong> (1 pt) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Message</th>
+<th>Représentation</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Croissance du chiffre d'affaires des agences pilotes comparée à celle des autres, à type d'agence comparable</strong></td>
+<td><strong>barres groupées</strong> : pour les agences de grande agglomération, puis pour les autres agences, une barre pour les pilotes et une barre pour les autres agences (+ 15 % et + 12 % ; + 10 % et + 3 %), axe partant de zéro, valeurs et nombre d'agences affichés (16 et 15 ; 4 et 35)</td>
+<td>une comparaison entre catégories ; la comparaison globale (+ 14 % contre + 6 %) mélange des agences qui ne se ressemblent pas : la grouper par type d'agence montre l'écart réel et la fragilité du groupe de quatre agences</td>
+</tr>
+<tr class="even">
+<td><strong>2. Montée du retrait en casiers depuis le lancement</strong></td>
+<td><strong>courbe trimestrielle</strong> de la part des commandes des agences pilotes retirées en casiers, du quatrième trimestre 2027 (3 %) au premier trimestre 2029 (13 %), axe partant de zéro</td>
+<td>une évolution dans le temps ; la courbe montre une adoption régulière, qui ralentit au dernier trimestre (de 12 % à 13 %)</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Répartition des retraits en casiers selon le moment de la journée</strong></td>
+<td><strong>barre empilée à 100 %</strong> en trois segments (pendant les heures d'ouverture : 40 % ; avant 7 h : 35 % ; après 18 h, le samedi après-midi et le dimanche : 25 %), les deux segments hors des heures d'ouverture regroupés visuellement</td>
+<td>la part d'un tout en trois parts ; le message clé, 60 % des retraits hors des heures d'ouverture, se lit d'un coup d'œil</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Deux biais de la présentation du directeur commercial</strong> (1 pt) :</p>
+<ul>
+<li><strong>Un biais d'ancrage</strong> : la présentation s'ouvre sur « + 40 % à l'agence pilote de Vernistal-Est », le meilleur résultat d'une seule agence. Ce premier chiffre sert ensuite de référence au comité, alors que l'ensemble des 20 agences pilotes progresse de 14 %, et de 15 % ou 10 % selon leur type.</li>
+<li><strong>Un biais de sélection, qui nourrit un biais de confirmation</strong> : M. CORVALEC ne présente que les 12 agences pilotes dont le chiffre d'affaires a progressé de plus de 10 % et écarte les 8 autres comme des cas particuliers (« difficultés locales ») ; il retient ce qui conforte son idée et explique ce qui la contredit par des causes extérieures. Les résultats défavorables font pourtant partie du résultat du pilote : un diagnostic porte sur les 20 agences.</li>
+</ul>
+<p>On accepte aussi le <strong>biais de sélection dans le choix des agences pilotes</strong> (volontaires, urbaines, récentes), développé ci-dessous.</p>
+<p><strong>Corrélation, causalité et diagnostic</strong> (1 pt) :</p>
+<ul>
+<li><strong>Corrélation n'est pas causalité</strong> (<code>ET-26</code>). Les agences pilotes ont progressé plus vite (+ 14 % contre + 6 %), mais elles ne ressemblent pas aux autres : 16 sur 20 sont dans une grande agglomération (contre 15 sur 50), 12 sur 20 ont été ouvertes ou rénovées entre 2024 et 2026 (contre 5 sur 50), et toutes étaient volontaires. Or les agences de grande agglomération progressent plus vite sans le pilote (+ 12 %), et une agence neuve ou rénovée attire de nouveaux clients pendant ses premières années : ces <strong>facteurs communs</strong> expliquent une grande partie de l'écart. Les « huit points de croissance » attribués au pilote ne sont pas démontrés.</li>
+<li><strong>À type d'agence comparable, l'écart se réduit</strong> : trois points en grande agglomération (+ 15 % contre + 12 %) ; sept points ailleurs (+ 10 % contre + 3 %), mais sur quatre agences pilotes seulement, ce qui ne permet pas de conclure. Une partie de ces écarts peut encore tenir à l'ancienneté des agences.</li>
+<li><strong>La croissance vient des clients, pas du panier</strong> : le nombre de clients progresse de 12 % (contre 3 %), le panier moyen de 2 % (contre 3 %). Le libre-service élargi ne fait pas acheter davantage ; les casiers, eux, offrent un <strong>service nouveau</strong> : 60 % des retraits ont lieu hors des heures d'ouverture (avant 7 h, ou après 18 h, le samedi après-midi et le dimanche), quand l'agence est fermée, et leur part monte régulièrement (de 3 % à 13 %). C'est un mécanisme plausible, cohérent avec un gain de clients, mais l'annexe ne permet pas d'en mesurer l'effet propre.</li>
+<li><strong>Conclusion sur la généralisation</strong> : le pilote a probablement un effet positif, mais bien inférieur aux huit points annoncés, et l'annexe ne l'établit pas. Une généralisation aux 88 agences en 2030 n'est pas justifiée en l'état. Il est préférable d'<strong>étendre le pilote de façon contrôlée</strong> : une nouvelle vague de quelques agences, comparée à des agences de même type (agglomération, ancienneté) restées hors du pilote, sur au moins un an ; de <strong>distinguer les deux leviers</strong> (les casiers, dont l'usage hors des heures d'ouverture est le résultat le plus net, et le libre-service élargi) ; d'<strong>inclure des agences d'HALDREVIN</strong> une fois leurs ventes comparables (ce qui suppose le référentiel et l'entrepôt de la question 2.1) ; et de présenter les résultats de toutes les agences concernées. Le coût du dispositif, absent de l'annexe, devra aussi éclairer la décision (<code>JUR-D06</code>).</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Pour le message 1, tableau de quatre valeurs ou barres horizontales triées, si la comparaison se fait à type d'agence comparable ; pour le message 3, secteur à trois parts, s'il est plat et que les deux parts hors des heures d'ouverture sont mises en évidence.</li>
+<li>Biais du survivant ou de sélection présenté seul pour les 12 agences retenues, s'il est expliqué avec les chiffres.</li>
+<li>Extension limitée aux seules agences de grande agglomération, si elle est présentée comme une étape mesurée et justifiée par l'écart de trois points et par l'usage des casiers.</li>
+<li>Diagnostic qui retient un effet propre du pilote « de l'ordre de quelques points », sans chiffre précis, si la démarche est argumentée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Corrélation présentée comme causalité</em> : « les agences pilotes progressent plus, donc le pilote marche » (<code>ET-26</code>).</li>
+<li><em>Conclusion du directeur commercial reprise sans examen</em>, ou au contraire <em>pilote rejeté en bloc</em> malgré l'usage des casiers (<code>JUR-D06</code>).</li>
+<li><em>Représentation choisie sans lien avec le message</em> (secteur pour une évolution, courbe pour des catégories) ou <em>axe tronqué</em> pour des barres.</li>
+<li><em>Calcul statistique développé</em> (test, intervalle de confiance) : exclu par l'énoncé ; la démarche se décrit.</li>
+<li><em>Diagnostic sans les chiffres de l'annexe</em> ou sans conséquence pour la décision (<code>JUR-T03</code>, <code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Choix d'une représentation selon le message ; axes, échelles et référence</td>
+<td>règles de représentation</td>
+<td>F08 § 5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Biais d'ancrage, de sélection, de confirmation ; corrélation et causalité ; facteur commun</td>
+<td>lecture critique et diagnostic</td>
+<td>F08 § 5 ; périmètre <code>2.2.e</code></td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--la-gouvernance-stratégique-de-la-donnée-2-points">2.3 – La gouvernance stratégique de la donnée (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.a</code> « Mettre en place une gouvernance stratégique de la donnée intégrant les enjeux de qualité, de conformité, de sécurité, de valorisation et de cycle de vie des actifs numériques », appliquée à cinq situations d'un distributeur sans instance de gouvernance : principes, instances, rôles (propriétaire, intendant), une mesure par enjeu. Limites : RGPD et publication de l'autorité de contrôle en principe d'après l'annexe 2.5, sans base légale à déterminer, sans droits des personnes, sans qualification des parties au-delà du principe, sans formalité ni sanction ; aucune analyse juridique, aucun droit de la concurrence ; aucune évaluation financière des données ; rôles illustratifs, non normatifs ; ni l'organisation de la DSI (dossier 1) ; ni les mesures techniques de sécurité, ni la cartographie des risques, ni le registre partagé avec les fabricants (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (400 livraisons reportées au premier trimestre 2029 faute de poids et de dimensions ; acheteurs et logistique sans responsabilité sur les fiches ; positions des chauffeurs conservées depuis 2026 sans durée, consultables par la plateforme et les 70 agences ; export par un technico-commercial des prix nets de 250 clients, prix de tous les clients ouverts aux 140 technico-commerciaux ; deux fabricants qui veulent payer les ventes par client installateur, artisans en nom propre ; données d'HALDREVIN sans responsable, 4 000 clients communs ; aucune instance) ; annexe 2.5 (RGPD, publication de l'autorité de contrôle sur la monétisation, ISO/IEC 25012, DAMA-DMBOK) ; annexe 2.1 (42 000 fiches sans poids ni dimensions, référentiel des produits) ; annexe 1.1 (agences, technico-commerciaux, chauffeurs, HALDREVIN, objectif 3 de « Cap Chantier 2032 »).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Composantes de la gouvernance stratégique de la donnée (principes, instances, rôles, politiques, indicateurs), distinguée de la gestion technique ; principes, instances et rôles proposés pour le groupe, dont les propriétaires des données d'HALDREVIN</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Qualité et sécurité : une mesure appliquée pour chacune (fiches de produits complètes à la création, sous la responsabilité d'un propriétaire ; prix nets classés confidentiels, accès selon le besoin décidé par le propriétaire, exports encadrés)</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Conformité et cycle de vie : une mesure appliquée pour chacune (finalité et accès des positions des chauffeurs, registre ; durées de conservation par catégorie, archivage des références arrêtées, purges tracées)</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Valorisation : réponse aux deux fabricants avec un regard critique (pas de détail par client installateur, éventuellement des agrégats, décision de l'instance de gouvernance)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Composantes, principes, instances et rôles</strong> (0,5 pt) : la gouvernance stratégique de la donnée est l'ensemble des <strong>principes, des instances, des rôles, des politiques et des indicateurs</strong> qui font des données un <strong>actif</strong> maîtrisé au service de la stratégie : qui définit une donnée, en garantit la qualité, en autorise l'usage et le partage, la protège et décide de sa durée de vie (F07 § 8 ; le DAMA-DMBOK place la gouvernance au centre de ses onze domaines, annexe 2.5). Elle ne se confond ni avec la gestion technique des données par la DSI (stockage, sauvegarde, exploitation), ni avec la seule conformité au RGPD. Au groupe DORMENAC, où « chaque direction décide seule », elle comprendrait :</p>
+<ul>
+<li>des <strong>principes</strong>, peu nombreux, adoptés par la direction générale : chaque domaine de données a un propriétaire dans les métiers ; une donnée partagée est créée complète et corrigée à la source ; l'accès est accordé selon le besoin ; une donnée personnelle sert une finalité déterminée et a une durée de conservation ; tout partage extérieur est décidé par l'instance de gouvernance ; les mêmes règles valent pour HALDREVIN ;</li>
+<li>une <strong>instance</strong> : un <strong>comité de la donnée</strong> trimestriel, présidé par le directeur (la directrice) administratif et financier, sponsor de la démarche par délégation de la directrice générale, avec les propriétaires, le directeur des systèmes d'information, un représentant d'HALDREVIN et la personne chargée de la protection des données (à désigner si le groupe n'en a pas) ; il adopte les politiques (qualité, accès, partage, conservation), arbitre les conflits et les demandes extérieures, et suit des indicateurs de qualité des données ;</li>
+<li>des <strong>rôles</strong> (illustratifs, F07 § 8.1) : des <strong>propriétaires</strong> par domaine, et non par application ni par société : la direction de l'offre pour les produits, M. Stéphane CORVALEC, directeur commercial, pour les clients et les prix nets, Mme Laure ABRESSAC pour les données de la logistique et des livraisons, le directeur (la directrice) administratif et financier pour les ventes et les marges ; les données d'HALDREVIN sont rattachées à ces mêmes propriétaires, ce qui règle la situation 5 ; des <strong>intendants</strong> qui tiennent les données au quotidien (par exemple un acheteur référent par famille de produits, un intendant dans l'équipe d'HALDREVIN) ; le <strong>directeur des systèmes d'information</strong>, dépositaire, qui met en œuvre les règles ; la <strong>personne chargée de la protection des données</strong>, qui conseille et aide à tenir le registre des traitements (F15 § 1 et 2). Un responsable des données peut animer la démarche.</li>
+</ul>
+<p><strong>Une mesure par enjeu, appliquée au cas</strong> :</p>
+<ul>
+<li><strong>Qualité</strong> (0,5 pt avec la sécurité) : une fiche de produit ne peut être activée sans poids, dimensions et caractéristiques techniques de base ; la direction de l'offre, propriétaire, fixe ces règles et ses intendants complètent les 42 000 fiches incomplètes en commençant par les produits les plus livrés, à partir des données des fabricants et, à défaut, des pesées des automates ; la complétude et l'exactitude des fiches (critères d'ISO/IEC 25012, annexe 2.5) sont suivies par le comité. Les 400 livraisons reportées montrent que la qualité d'une donnée créée aux achats se paie à la logistique : la responsabilité doit être fixée à la source.</li>
+<li><strong>Sécurité</strong> : les données sont <strong>classées selon leur sensibilité</strong> ; les prix nets négociés sont <strong>confidentiels</strong>. Le directeur commercial, propriétaire, décide des accès selon le besoin : chaque technico-commercial voit les prix de ses clients, pas ceux des 31 000 clients du groupe ; les exports massifs sont réservés à quelques fonctions et tracés ; les accès sont revus à chaque départ et chaque année. La mesure est une règle de gouvernance, mise en œuvre ensuite par la DSI.</li>
+<li><strong>Conformité</strong> (0,5 pt avec le cycle de vie) : les positions des chauffeurs sont des données personnelles (RGPD, en principe, annexe 2.5) : elles ne servent qu'aux <strong>finalités déterminées</strong> (annoncer l'heure d'arrivée, prouver la livraison), elles ne sont consultables que par les personnes qui en ont besoin (et non par les 70 agences), et le traitement est inscrit au <strong>registre</strong> avec l'aide de la personne chargée de la protection des données ; la même démarche vaut pour les photos de chantier des particuliers (protection des données dès la conception, F15 § 4).</li>
+<li><strong>Cycle de vie</strong> : chaque catégorie de données reçoit une <strong>durée de conservation</strong>, fixée par son propriétaire avec la personne chargée de la protection des données, au terme de laquelle elle est archivée ou supprimée ; les données suivent un cycle de création, stockage, usage, archivage et suppression (F07 § 8.4). Appliqué au cas : les positions conservées depuis 2026 sont purgées au-delà du temps nécessaire à la livraison et au traitement des réclamations ; les 9 000 références arrêtées d'HALDREVIN sont archivées ; les 4 000 clients communs sont rapprochés avant la reprise des données de la filiale ; les purges sont programmées et tracées.</li>
+<li><strong>Valorisation</strong> (0,5 pt) : les données de vente ont une valeur, mais la proposition des deux fabricants ne peut pas être acceptée en l'état. Le détail par client installateur porte des <strong>données personnelles</strong> (beaucoup d'installateurs sont des artisans en nom propre) et une donnée personnelle n'est pas une marchandise (publication de l'autorité de contrôle, annexe 2.5) ; il livre aussi aux fabricants la liste des clients du groupe, ce qui menace la confiance des installateurs et la relation du distributeur avec eux. La politique de partage, adoptée par le comité de la donnée, peut prévoir des <strong>données agrégées</strong> (ventes par famille, par zone et par trimestre, sans aucun client identifiable), encadrées par un contrat qui en fixe l'usage. La valorisation s'apprécie de façon critique (F07 § 8.6) : la valeur première de ces données est interne (analyse des ventes et des marges, question 2.1), et la « recette facile » ne doit pas coûter la confiance des clients.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Propriétaire des produits confié à la direction des achats, ou comité de la donnée présidé par la directrice générale, si le choix est justifié et que les rôles restent dans les métiers.</li>
+<li>Responsable des données (<em>Chief Data Officer</em>) proposé, présenté comme illustratif et non obligatoire.</li>
+<li>Proposition des fabricants refusée sans alternative, si le refus est argumenté (données personnelles, confiance des installateurs, immaturité de la gouvernance).</li>
+<li>Durées de conservation différentes, si elles sont justifiées par la finalité et non par une règle juridique précise.</li>
+<li>Copie qui relève que l'énoncé ne dit pas si le groupe a désigné une personne chargée de la protection des données, et qui en propose la désignation.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Gouvernance réduite à la conformité au RGPD, à un outil ou à la DSI</em> : elle couvre la qualité, la valeur et la durée de vie, et repose sur des rôles dans les métiers (<code>JUR-G10</code>).</li>
+<li><em>Personne chargée de la protection des données présentée comme propriétaire des données ou responsable de la sécurité</em> (<code>ET-29</code>).</li>
+<li><em>Sécurité réduite à des mesures techniques</em> : la gouvernance fixe des règles et des responsabilités.</li>
+<li><em>Vente des données par client acceptée sans regard critique</em>, ou <em>analyse juridique développée</em> (base légale, droits des personnes, sanctions, droit de la concurrence) : hors du champ de l'UE 5 et exclue par l'énoncé.</li>
+<li><em>Mesures génériques</em> sans les situations de l'annexe 2.3 (<code>JUR-T01</code>, <code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>finalités, minimisation, conservation limitée, sécurité, registre des traitements, en principe</td>
+<td><code>rgpd</code> ; F15 § 1, 2 et 4 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Publication de l'autorité de contrôle française du 17/11/2025 sur la monétisation des données personnelles</td>
+<td>une donnée personnelle n'est pas une marchandise, en principe</td>
+<td><code>cnil_monetisation_2025</code> ; F07 § 8.6 ; annexe 2.5</td>
+<td>publié</td>
+</tr>
+<tr class="odd">
+<td>ISO/IEC 25012 (2008)</td>
+<td>critères de qualité des données</td>
+<td><code>iso_iec_25012</code> ; F07 § 8.3 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>gouvernance au centre de onze domaines ; propriétaire et intendant</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.1 et 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>Qualité, cycle de vie ; valeur et monétisation critique</td>
+<td>création, stockage, usage, archivage, suppression</td>
+<td>F07 § 8.3, 8.4 et 8.6</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--la-revue-du-tableau-de-bord-de-la-logistique-25-points">2.4 – La revue du tableau de bord de la logistique (2,5 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance (budgets, indicateurs, tableaux de bord) : <code>3.1.e</code> « Revue et amélioration continue des dispositifs de pilotage », revue du tableau de bord mensuel de la logistique et des livraisons créé en 2024, roue de Deming, révision des cibles et un nouvel indicateur à cinq champs. Limites : aucune analyse d'écarts, aucune refacturation, aucun calcul de coût ; pas de construction d'un tableau de bord complet ; ni l'alignement du portefeuille de la DSI (dossier 1) ; ni la sécurité des terminaux des chauffeurs, ni l'empreinte du SI (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (cinq indicateurs ; cibles de 2024 jamais revues ; moyennes de 2028 : 97 % pour 95 %, 96 % pour 90 %, 93 % pour 92 %, 58 € pour 60 €, 12 réclamations pour 1 000 livraisons pour 10 ; HALDREVIN absente ; « à l'heure » mesuré au départ du camion ; environ 1 500 livraisons par jour, la moitié des réclamations sur des retards d'arrivée ; 80 % des camions arrivés dans le créneau annoncé au relevé de mars 2029 ; livraison en moins de trois heures à l'essai dans deux agglomérations, non mesurée ; rien sur l'empreinte environnementale ; envoi par courriel le 10 du mois, aucune réunion ni action) ; annexe 2.5 (roue de Deming) ; annexe 2.1 (preuves de livraison horodatées des terminaux) ; annexe 1.1 (objectifs 2, 3 et 4 de « Cap Chantier 2032 »).</p>
+<p><strong>Barème indicatif (2,5 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Revue d'un dispositif de pilotage et roue de Deming définies</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Quatre faiblesses tirées de l'annexe 2.4, chacune avec ses chiffres</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Étapes de la revue selon la roue de Deming (une action par étape) et révision des cibles</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Un nouvel indicateur complet (formule, source, fréquence, cible, axe), relié aux constats</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La revue d'un dispositif de pilotage et la roue de Deming</strong> (0,5 pt) : un tableau de bord est un ensemble restreint d'indicateurs choisis pour décider, avec des cibles, des responsables et des commentaires (F08 § 3). Sa <strong>revue</strong> vérifie périodiquement qu'il mesure encore ce qui compte : que ses indicateurs servent les objectifs actuels, que leurs définitions mesurent ce qu'elles prétendent mesurer, que son périmètre est complet, que ses cibles restent pertinentes et qu'il sert à décider ; elle conduit à supprimer, regrouper, ajouter des indicateurs et à fixer cibles et responsables (F09 § 4.3). La <strong>roue de Deming</strong> est une boucle d'amélioration continue en quatre étapes, planifier, faire, vérifier, agir, qui se répète (annexe 2.5).</p>
+<p><strong>Quatre faiblesses</strong> (1 pt) parmi :</p>
+<ol type="1">
+<li><strong>Des indicateurs et des cibles figés</strong> : créés en 2024, avant l'automatisation de la plateforme, jamais revus ; quatre cibles sur cinq sont atteintes (97 % pour 95 %, 96 % pour 90 %, 93 % pour 92 %, 58 € pour 60 €) : le tableau ne signale plus rien, sauf les réclamations (12 pour 1 000 livraisons, au-dessus de la cible de 10).</li>
+<li><strong>Une définition qui mesure le point de vue interne, pas celui du client</strong> : « à l'heure » est mesuré au départ du camion de la plateforme ; l'indicateur affiche 96 % ; mesurée à l'arrivée, la ponctualité n'est que de 80 % (relevé de mars 2029), et la moitié des réclamations porte sur un camion arrivé en retard sur le chantier. Ce que vit l'installateur, c'est l'heure d'arrivée.</li>
+<li><strong>Un périmètre incomplet</strong> : l'entrepôt et les livraisons d'HALDREVIN (18 agences) n'y figurent pas, alors que l'intégration de la filiale est un objectif du plan.</li>
+<li><strong>Des objectifs du plan non mesurés</strong> : la livraison en moins de trois heures, à l'essai dans deux agglomérations, n'a aucun indicateur ; l'empreinte environnementale des livraisons non plus, alors que les terminaux enregistrent les tournées (objectifs 2 et 4 de « Cap Chantier 2032 »).</li>
+<li><strong>Un tableau sans usage</strong> : envoyé par courriel le 10 du mois, il n'est examiné dans aucune réunion ; aucune action n'en sort ; aucun responsable ni commentaire n'est prévu.</li>
+</ol>
+<p><strong>Les étapes de la revue selon la roue de Deming et la révision des cibles</strong> (0,5 pt) :</p>
+<ul>
+<li><strong>planifier</strong> : avec Mme ABRESSAC, les responsables d'agence et la direction commerciale, partir des objectifs du plan et des attentes des installateurs ; redéfinir les indicateurs (heure d'arrivée sur le chantier plutôt que départ du camion, livraison en moins de trois heures, kilomètres par livraison), étendre le périmètre à HALDREVIN, nommer un responsable par indicateur ;</li>
+<li><strong>faire</strong> : produire le nouveau tableau chaque mois à partir des données des terminaux et des logiciels, commenté, et l'examiner dans une <strong>revue mensuelle de la performance logistique</strong> où des actions sont décidées et suivies ;</li>
+<li><strong>vérifier</strong> : chaque trimestre, confronter les indicateurs à ce que vivent les installateurs (réclamations, retours des agences), contrôler la fiabilité des données et mesurer l'usage du tableau (actions décidées et menées) ;</li>
+<li><strong>agir</strong> : ajuster les définitions et les cibles, supprimer ou ramener à un simple seuil d'alerte les indicateurs toujours atteints (le taux de service à 97 %), puis relancer la boucle chaque année.</li>
+</ul>
+<p><strong>La révision des cibles</strong> : chaque cible est <strong>datée</strong>, proposée par le responsable de l'indicateur et <strong>validée par le comité de direction</strong>, avec un <strong>seuil d'alerte</strong> ; elle part du <strong>réalisé</strong> (une cible toujours dépassée est relevée ou remplacée, une cible jamais atteinte est réexaminée avec ses causes), des <strong>attentes des installateurs</strong> et de la <strong>trajectoire du plan</strong> (montée de la livraison en moins de trois heures) ; elle peut être <strong>différenciée</strong> (agglomérations livrées en moins de trois heures, autres zones) ; pour un indicateur nouveau, elle est fixée après quelques mois de mesure ; elle est revue chaque année et à chaque changement du contexte (intégration d'HALDREVIN, extension de la livraison rapide).</p>
+<p><strong>Un nouvel indicateur complet</strong> (0,5 pt), par exemple :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>client</td>
+<td>Taux de livraisons arrivées sur le chantier dans le créneau annoncé</td>
+<td>livraisons dont l'heure d'arrivée enregistrée par le terminal du chauffeur se situe dans le créneau annoncé à l'installateur / livraisons du mois × 100, pour tout le groupe, HALDREVIN comprise</td>
+<td>preuves de livraison horodatées des terminaux des chauffeurs et créneaux annoncés dans le logiciel de gestion des tournées</td>
+<td>mensuelle, examinée lors de la revue mensuelle de la performance logistique</td>
+<td>au moins 85 % fin 2029 puis 90 % en 2030, à partir des 80 % relevés en mars 2029, avec un seuil d'alerte à 80 %, puis revue chaque année</td>
+<td>96 % de « livraisons à l'heure » mesurées au départ du camion, contre 80 % d'arrivées dans le créneau annoncé en mars 2029 ; la moitié des réclamations porte sur des retards d'arrivée</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres indicateurs complets et justifiés par l'annexe : part des livraisons en moins de trois heures tenues dans les agglomérations de l'essai (client) ; kilomètres parcourus par livraison (environnement) ; réclamations pour 1 000 livraisons, par motif et par société (client).</li>
+<li>Axe « processus » pour le taux de livraisons arrivées dans le créneau, si le choix est justifié.</li>
+<li>Revue complète semestrielle au lieu d'annuelle, si elle reste liée à une mesure de l'usage.</li>
+<li>Cycle d'amélioration continue présenté sous son sigle anglais, s'il comporte les quatre étapes appliquées.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Indicateurs génériques</em>, <em>sans les cinq champs</em> ni justification par un constat (<code>ET-18</code>, <code>JUR-A02</code>).</li>
+<li><em>Construction d'un tableau de bord complet</em> au lieu de la revue demandée (<code>JUR-T07</code>).</li>
+<li><em>Analyse d'écarts développée</em> ou <em>calcul de coût</em> : exclus par l'énoncé.</li>
+<li><em>Cibles atteintes lues comme une bonne performance</em>, sans voir que la définition de l'indicateur est en cause.</li>
+<li><em>Faiblesses citées sans les chiffres de l'annexe</em> (<code>JUR-T03</code>, <code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Roue de Deming : planifier, faire, vérifier, agir</td>
+<td>amélioration continue d'un dispositif de pilotage</td>
+<td>F09 § 4.3 ; périmètre <code>3.1.e</code> (guide p. 265-266) ; annexe 2.5</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Tableau de bord, indicateurs à cinq champs, revue d'un dispositif et des cibles</td>
+<td>structure, revue</td>
+<td>F08 § 3 ; F09 § 4.1 à 4.3</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
