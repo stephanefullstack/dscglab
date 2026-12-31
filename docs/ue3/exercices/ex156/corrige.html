@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 3 : Fiabiliser la gestion prévisionnelle : écarts sur le chiffre d'affaires de 2028 et…, ÉLIDRANE</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 3, session 2027. Fiabiliser la gestion prévisionnelle : écarts sur le chiffre d'affaires de 2028 et budget 2029 sous la contrainte d'un composant : ÉLIDRANE : écart sur le chiffre d'affaires de 2028 (prix, volume, composition par marché), interprétation, budget…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue3/exercices/ex156/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 3</span></a>
+<p>Dossier 2</p><p>6 points</p><p>1 h 12</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Fiabiliser la gestion prévisionnelle : écarts sur le chiffre d'affaires de 2028 et budget 2029 sous la contrainte d'un composant</h1><p class="cas">ÉLIDRANE : écart sur le chiffre d'affaires de 2028 (prix, volume, composition par marché), interprétation, budget 2029 avec un composant livré en quantité limitée</p><p class="avant">Corrigé indicatif et barème. Les mentions [V] signalent un point vérifié sur la source officielle ; les renvois F01 à F13 et JUR désignent des fiches de travail et les constats des rapports du jury.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F10 pilotage stratégique et gestion prévisionnelle (§ 0, compétences 3.1.a à 3.1.f ; § 1, conventions ; § 2, boucle du pilotage et ordre des budgets, ressource rare d'abord ; § 5, écarts sur chiffre d'affaires, volume global et composition), F04 pilotage des processus de production (§ 5, facteur rare et valeur marginale), F13 registre des auteurs (toutes à jour au 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des auteurs, des textes et des données, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur le choix et la justification des outils, la justesse des calculs, la pertinence de l'analyse au regard du cas et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet) ; pour chaque question, la présentation des concepts et outils avant leur mobilisation puis la conclusion sont notées. Une erreur n'est sanctionnée qu'une fois : les calculs et les analyses qui en découlent sont notés en cohérence avec les résultats antérieurs du candidat.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Schéma d'analyse de l'écart sur le chiffre d'affaires de 2028 choisi et justifié ; écart total, écarts sur prix, sur quantité, sur volume global et sur composition des ventes, par marché et au total</td>
+<td><code>3.1.c</code> Concevoir et mettre en œuvre des outils de contrôle budgétaire adaptés au contexte</td>
+<td style="text-align: right;">1,5</td>
+</tr>
+<tr class="even">
+<td>2.2 Interprétation des écarts par marché (clients, concurrence, approvisionnements) ; ce que révèle l'écart sur composition ; leçons sur la construction du budget 2028</td>
+<td><code>3.1.d</code> Interpréter les résultats obtenus</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>2.3 Budget de la ressource rare (microcontrôleurs disponibles, engagements fermes, répartition par marge par microcontrôleur), budget des ventes en quantités et en valeur, budget des achats de composants ; écart avec le budget voté et demande non servie</td>
+<td><code>3.1.b</code> Élaborer des documents prévisionnels (budgets et états financiers prévisionnels) à partir de prévisions</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>2.4 Note à Mme Céline BROUTAVIN (20 lignes au maximum) : boucle du pilotage, enseignements des écarts et du budget reconstruit, positions appréciées, préconisations reliées au deuxième axe du plan</td>
+<td><code>3.1.a</code> S'approprier la boucle du pilotage stratégique ; <code>3.1.e</code> Élaborer des préconisations ; <code>3.1.f</code> Produire une synthèse rédigée et structurée portant sur la gestion prévisionnelle</td>
+<td style="text-align: right;">1,5</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Fiabiliser la gestion prévisionnelle : écarts sur le chiffre d'affaires de 2028 et budget 2029 sous la contrainte d'un composant</strong></td>
+<td></td>
+<td style="text-align: right;"><strong>6</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-2--fiabiliser-la-gestion-prévisionnelle--écarts-sur-le-chiffre-daffaires-de-2028-et-budget-2029-sous-la-contrainte-dun-composant-6-points">DOSSIER 2 – FIABILISER LA GESTION PRÉVISIONNELLE : ÉCARTS SUR LE CHIFFRE D'AFFAIRES DE 2028 ET BUDGET 2029 SOUS LA CONTRAINTE D'UN COMPOSANT (6 points)</h2>
+<h3 id="21-analyser-lécart-sur-le-chiffre-daffaires-de-2028-15-pt">2.1 Analyser l'écart sur le chiffre d'affaires de 2028 (1,5 pt)</h3>
+<p><strong>Compétence visée :</strong></p>
+<ul>
+<li><code>3.1.c</code> — Concevoir et mettre en œuvre des outils de contrôle budgétaire adaptés au contexte (écarts sur chiffre d'affaires à plusieurs produits : prix, quantité, volume global, composition)</li>
+</ul>
+<p><strong>Barème (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1-01</td>
+<td>Schéma choisi et justifié : contrôle budgétaire du <strong>chiffre d'affaires</strong>, seule grandeur dont le budget et le réel sont donnés, décomposé <strong>par marché</strong> parce que les quatre marchés ont des prix très différents (70 € à 240 €) : un écart sur prix, puis un écart sur quantité scindé en <strong>volume global</strong> et <strong>composition des ventes</strong> ; convention de signe rappelée. CA budgété <strong>101 825 k€</strong>, réel <strong>96 000 k€</strong>, <strong>écart total − 5 825 k€, défavorable</strong> (énergie − 2 800 ; ferroviaire + 2 925 ; médical − 4 750 ; machinisme agricole − 1 200)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.1-02</td>
+<td><strong>Écart sur prix + 800 k€, favorable</strong> (ferroviaire + 1 800 ; médical − 1 000 ; énergie et agricole 0) ; <strong>écart sur quantité − 6 625 k€, défavorable</strong> (énergie − 2 800 ; ferroviaire + 1 125 ; médical − 3 750 ; agricole − 1 200) ; contrôle : + 800 − 6 625 = − 5 825</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.1-03</td>
+<td>Quantités réelles à la composition budgétée (478 400 ; 105 800 ; 211 600 ; 124 200) ; <strong>écart sur volume global − 8 146 k€</strong> (= − 80 000 cartes × 101,8250 €), soit − 2 912 ; − 2 070 ; − 2 300 ; − 864 ; <strong>écart sur composition + 1 521 k€, favorable</strong> (énergie + 112 ; ferroviaire <strong>+ 3 195</strong> ; médical <strong>− 1 450</strong> ; agricole − 336) ; contrôle : − 8 146 + 1 521 = − 6 625 ; conclusion : le volume explique tout l'écart défavorable, que le prix et la composition atténuent</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : le <strong>contrôle budgétaire du chiffre d'affaires</strong>, qui compare le réel au budget et décompose l'écart selon ses causes. Comme ÉLIDRANE vend sur quatre marchés dont les prix moyens vont de 70 € (énergie) à 225 € ou 240 € (ferroviaire), l'écart sur quantité mélange deux phénomènes : l'entreprise a vendu <strong>moins de cartes</strong> au total (volume global) et elle a vendu un <strong>autre assortiment</strong> de cartes (composition des ventes). Le schéma retenu les sépare, marché par marché, comme le demandent les conventions de l'annexe 2.4.</li>
+<li>Alternatives acceptées : volume global et composition calculés au total seulement par les prix moyens (écart sur volume global = (920 000 − 1 000 000) × 101,8250 = − 8 146 k€ ; écart sur composition = (103,4783 − 101,8250) × 920 000 = + 1 521 k€), si la répartition par marché est ensuite donnée ou commentée ; présentation en euros. Un écart sur marge n'est pas exigible : les marges de 2028 ne sont pas fournies.</li>
+</ul>
+<p><strong>Conventions rappelées</strong> (annexe 2.4)</p>
+<ul>
+<li>Écart = réel − budget ; sur un chiffre d'affaires, positif = favorable. Prix : (prix réel − budgété) × quantité réelle ; quantité : (quantité réelle − budgétée) × prix budgété = volume global + composition ; k€ sans décimale, prix moyens à quatre décimales.</li>
+</ul>
+<p><strong>Calculs détaillés</strong></p>
+<p><em>Chiffres d'affaires et quantités (k€)</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Marché</th>
+<th style="text-align: right;">CA budgété</th>
+<th style="text-align: right;">CA réel</th>
+<th style="text-align: right;">Part budgétée des quantités</th>
+<th style="text-align: right;">Quantité réelle à la composition budgétée (920 000 × part)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Énergie</td>
+<td style="text-align: right;">520 000 × 70 = 36 400</td>
+<td style="text-align: right;">480 000 × 70 = 33 600</td>
+<td style="text-align: right;">52,00 %</td>
+<td style="text-align: right;">478 400</td>
+</tr>
+<tr class="even">
+<td>Ferroviaire</td>
+<td style="text-align: right;">115 000 × 225 = 25 875</td>
+<td style="text-align: right;">120 000 × 240 = 28 800</td>
+<td style="text-align: right;">11,50 %</td>
+<td style="text-align: right;">105 800</td>
+</tr>
+<tr class="odd">
+<td>Médical</td>
+<td style="text-align: right;">230 000 × 125 = 28 750</td>
+<td style="text-align: right;">200 000 × 120 = 24 000</td>
+<td style="text-align: right;">23,00 %</td>
+<td style="text-align: right;">211 600</td>
+</tr>
+<tr class="even">
+<td>Machinisme agricole</td>
+<td style="text-align: right;">135 000 × 80 = 10 800</td>
+<td style="text-align: right;">120 000 × 80 = 9 600</td>
+<td style="text-align: right;">13,50 %</td>
+<td style="text-align: right;">124 200</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>101 825</strong></td>
+<td style="text-align: right;"><strong>96 000</strong></td>
+<td style="text-align: right;">100 %</td>
+<td style="text-align: right;">920 000</td>
+</tr>
+</tbody>
+</table>
+<p>Prix moyen budgété = 101 825 000 / 1 000 000 = <strong>101,8250 €</strong> ; prix moyen réel = 96 000 000 / 920 000 = 104,3478 €. Taux de réalisation du budget : 96 000 / 101 825 = 94,28 %.</p>
+<p><em>Décomposition de l'écart (k€ ; F = favorable, D = défavorable)</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Marché</th>
+<th style="text-align: right;">Écart sur prix</th>
+<th style="text-align: right;">Écart sur quantité</th>
+<th style="text-align: right;">dont volume global</th>
+<th style="text-align: right;">dont composition</th>
+<th style="text-align: right;">Écart total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Énergie</td>
+<td style="text-align: right;">(70 − 70) × 480 000 = 0</td>
+<td style="text-align: right;">(480 000 − 520 000) × 70 = − 2 800</td>
+<td style="text-align: right;">(478 400 − 520 000) × 70 = − 2 912</td>
+<td style="text-align: right;">(480 000 − 478 400) × 70 = + 112</td>
+<td style="text-align: right;">− 2 800 D</td>
+</tr>
+<tr class="even">
+<td>Ferroviaire</td>
+<td style="text-align: right;">(240 − 225) × 120 000 = + 1 800</td>
+<td style="text-align: right;">(120 000 − 115 000) × 225 = + 1 125</td>
+<td style="text-align: right;">(105 800 − 115 000) × 225 = − 2 070</td>
+<td style="text-align: right;">(120 000 − 105 800) × 225 = + 3 195</td>
+<td style="text-align: right;">+ 2 925 F</td>
+</tr>
+<tr class="odd">
+<td>Médical</td>
+<td style="text-align: right;">(120 − 125) × 200 000 = − 1 000</td>
+<td style="text-align: right;">(200 000 − 230 000) × 125 = − 3 750</td>
+<td style="text-align: right;">(211 600 − 230 000) × 125 = − 2 300</td>
+<td style="text-align: right;">(200 000 − 211 600) × 125 = − 1 450</td>
+<td style="text-align: right;">− 4 750 D</td>
+</tr>
+<tr class="even">
+<td>Machinisme agricole</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">(120 000 − 135 000) × 80 = − 1 200</td>
+<td style="text-align: right;">(124 200 − 135 000) × 80 = − 864</td>
+<td style="text-align: right;">(120 000 − 124 200) × 80 = − 336</td>
+<td style="text-align: right;">− 1 200 D</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>+ 800 F</strong></td>
+<td style="text-align: right;"><strong>− 6 625 D</strong></td>
+<td style="text-align: right;"><strong>− 8 146 D</strong></td>
+<td style="text-align: right;"><strong>+ 1 521 F</strong></td>
+<td style="text-align: right;"><strong>− 5 825 D</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Contrôles : 800 − 6 625 = − 5 825 = 96 000 − 101 825 ; − 8 146 + 1 521 = − 6 625. L'écart sur volume global de chaque marché est aussi égal à − 8 % (920 000 / 1 000 000 − 1) de son chiffre d'affaires budgété.</p>
+<p><strong>Réponse attendue</strong></p>
+<p>Le contrôle budgétaire compare les réalisations aux prévisions pour en expliquer les écarts et réagir. Sur un chiffre d'affaires vendu sur plusieurs marchés, l'écart se décompose en un effet du prix de vente, mesuré sur les quantités réellement vendues, et un effet des quantités, mesuré aux prix budgétés ; ce dernier sépare l'effet du <strong>nombre total de cartes</strong> (volume global, à la composition budgétée) et celui de leur <strong>répartition entre les marchés</strong> (composition des ventes), qui compte ici parce qu'une carte ferroviaire vaut plus de trois cartes d'énergie.</p>
+<p>En l'espèce, le chiffre d'affaires de 2028 est inférieur de <strong>5 825 k€</strong> (5,72 %) au budget. Tout l'écart défavorable vient du <strong>volume</strong> : 80 000 cartes de moins que prévu coûtent <strong>8 146 k€</strong> au prix moyen budgété. Deux effets favorables l'atténuent : les <strong>prix</strong> (+ 800 k€), parce que la hausse ferroviaire (+ 1 800) a plus que compensé la baisse médicale (− 1 000), et la <strong>composition</strong> (+ 1 521 k€), parce que les ventes ont glissé vers le ferroviaire, le marché au prix le plus élevé (+ 3 195), au détriment du médical (− 1 450). Le marché médical est le plus défavorable (− 4 750 k€), le ferroviaire le seul favorable (+ 2 925 k€).</p>
+<p><strong>Conclusion</strong> : l'écart de − 5 825 k€ est un écart de volume (− 8 146 k€) que les prix et la composition des ventes réduisent de 2 321 k€ ; le médical et l'énergie portent l'essentiel de la perte, le ferroviaire progresse.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Écarts au total calculés par les prix moyens (variante ci-dessus), avec un écart sur composition de 1 521 k€ à quelques k€ près si le prix moyen est arrondi.</li>
+<li>Ordre de décomposition inverse (écart sur quantité aux prix réels, écart sur prix aux quantités budgétées), s'il est annoncé comme une hypothèse : prix + 575 k€ (15 × 115 000 − 5 × 230 000), quantité − 6 400 k€ ; la convention de l'annexe 2.4 reste la référence.</li>
+<li>Présentation en euros, en M€ à deux décimales ou en pourcentage du budget en complément.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-P03</code> — Décomposition mal maîtrisée : écart sur prix calculé sur les quantités budgétées, ou écart sur quantité aux prix réels, sans le dire ; somme des sous-écarts différente de l'écart total.</li>
+<li><code>JUR-T07</code> — Calculer un seul écart sur quantité, sans séparer volume global et composition, alors que les prix des marchés sont très contrastés ; ou ne pas justifier le schéma.</li>
+<li><code>JUR-P02</code> — Prendre la part du marché dans le chiffre d'affaires budgété (35,75 % pour l'énergie) au lieu de sa part dans les <strong>quantités</strong> budgétées (52 %) pour la quantité réelle à la composition budgétée.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3, partie 3.1 (l. 874 : « contrôle budgétaire : calculs et analyse d'écarts » ; l. 869-870 : techniques d'écarts « au profit de situations complexes ») ; guide p. 125</td>
+<td>schéma d'écart adapté</td>
+<td>[V]</td>
+<td>F10 § 0, § 5</td>
+</tr>
+<tr class="even">
+<td>Écarts sur prix, quantité, volume global et composition (convention écrite dans l'annexe) ; présentation par produit de l'annexe 4 du sujet 2024</td>
+<td>décomposition</td>
+<td>[V] LISEZMOI ; [S] sujet 2024</td>
+<td>F10 § 1, § 5</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22-interpréter-les-écarts-de-2028-1-pt">2.2 Interpréter les écarts de 2028 (1 pt)</h3>
+<p><strong>Compétence visée :</strong></p>
+<ul>
+<li><code>3.1.d</code> — Interpréter les résultats obtenus (interpréter et non décrire les écarts, en les reliant au micro-environnement et au macro-environnement)</li>
+</ul>
+<p><strong>Barème (1 pt)</strong> — grille de notation d'une réponse rédigée</p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.2-01</td>
+<td>Interprétation par marché reliée aux faits de l'annexe 2.2 et qualifiée (subi ou provoqué, durable ou ponctuel, pilotable ou non) : <strong>énergie</strong> − 2 800 k€ = pénurie de microcontrôleurs (25 000 cartes, <strong>− 1 750 k€</strong>, contrainte d'approvisionnement aggravée par un choix d'allocation interne) + commandes reportées (15 000 cartes, <strong>− 1 050 k€</strong>, simple décalage qui revient dans la demande de 2029) ; <strong>ferroviaire</strong> + 2 925 k€ = pouvoir de prix (+ 1 800 : clients qui acceptent la hausse, essais de qualification, délais) et relocalisation d'une série (+ 1 125) ; <strong>médical</strong> − 4 750 k€ = concurrence d'un assembleur à bas coûts (perte de 30 000 cartes, − 3 750) et concession de prix pour retenir les autres clients (− 1 000) ; <strong>machinisme agricole</strong> − 1 200 k€ = recul conjoncturel du marché, subi</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.2-02</td>
+<td>Ce que révèle la composition (+ 1 521 k€) : glissement vers le <strong>ferroviaire</strong> (+ 3 195), marché exigeant où la qualité, la proximité et les qualifications protègent ÉLIDRANE des assembleurs à bas coûts, et recul du <strong>médical</strong> (− 1 450), où la concurrence par les prix mord ; composition en partie <strong>subie</strong> (pénurie, client perdu, recul agricole) et non voulue : le propos du directeur commercial (« nous avons gagné en valeur ») est à nuancer (80 000 cartes perdues, prix moyen réel 104,35 € contre 101,83 €) ; leçon sur le budget : l'écart sur volume global (− 8 146 k€) montre un budget construit sur les seules prévisions des clients, sans rapprochement avec les composants disponibles ni révision en cours d'année</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : une <strong>lecture des écarts par cause</strong>, qui rattache chaque écart à un fait de l'annexe 2.2 et le qualifie : origine externe (marché, concurrence, fournisseur) ou interne (choix de prix, d'allocation des composants, méthode budgétaire), caractère durable ou ponctuel, possibilité d'agir. Le guide demande d'« interpréter » et non de décrire les écarts, en les reliant à l'environnement.</li>
+<li>Alternatives acceptées : lecture par les forces concurrentielles (pouvoir de négociation des clients, menace des concurrents à bas coûts, pouvoir du distributeur de composants), si elle débouche sur la stratégie ; tableau qui classe les écarts (subis ou pilotables) avec commentaire.</li>
+</ul>
+<p><strong>Calculs détaillés</strong></p>
+<p>Énergie : 25 000 cartes non livrées faute de microcontrôleurs × 70 € = <strong>− 1 750 k€</strong> ; 15 000 cartes reportées × 70 € = <strong>− 1 050 k€</strong> ; total − 2 800 k€ (aucun écart sur prix). Ferroviaire : + 15 € × 120 000 = + 1 800 k€ ; + 5 000 cartes × 225 € = + 1 125 k€. Médical : − 30 000 cartes × 125 € = − 3 750 k€ ; − 5 € × 200 000 = − 1 000 k€. Prix moyen réel 104,3478 € contre 101,8250 € budgété.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Énergie : un écart d'approvisionnement plus que de marché.</em> Plus de 60 % de l'écart (− 1 750 k€ sur − 2 800 k€) viennent de la pénurie de microcontrôleurs, que l'entreprise a subie mais dont elle a choisi la répartition : elle a protégé les clients à qui elle avait promis des quantités. Le reste (− 1 050 k€) est un report : la demande n'est pas perdue, elle se retrouve dans la demande de 2029 (540 000 cartes). Le marché de l'énergie n'a donc pas reculé ; c'est la capacité d'ÉLIDRANE à le servir qui a manqué.</p>
+<p><em>Ferroviaire : un pouvoir de négociation.</em> Les clients ont accepté 15 € de plus par carte sans réduire leurs commandes et l'un d'eux a même rapatrié une série : ils paient la qualité, les essais de qualification et la proximité, et changer d'assembleur leur coûterait cher. C'est le marché où ÉLIDRANE détient un avantage concurrentiel.</p>
+<p><em>Médical : la menace des assembleurs à bas coûts.</em> La perte d'un client (− 3 750 k€) et la baisse consentie aux autres (− 1 000 k€) montrent que, sur des séries plus standard, les clients comparent les prix et que l'écart de coût avec l'Europe de l'Est pèse. La baisse de prix a été échangée contre des engagements fermes pour 2029 : elle protège le volume au prix de la marge.</p>
+<p><em>Machinisme agricole : un écart conjoncturel subi</em> (− 1 200 k€), sur lequel l'entreprise n'a pas de prise à court terme.</p>
+<p><em>Ce que révèle la composition.</em> L'écart sur composition favorable (+ 1 521 k€) traduit un <strong>glissement vers le ferroviaire</strong>, marché exigeant, à prix élevé, où ÉLIDRANE est protégée par sa qualité et sa proximité, et un recul du médical, exposé à la concurrence par les prix. C'est cohérent avec une stratégie de spécialisation sur des clients exigeants, peu sensibles au prix, plutôt qu'une concurrence frontale sur les coûts. Mais cette composition est en grande partie <strong>subie</strong> (pénurie, client perdu, recul agricole) : le directeur commercial a raison de dire que le prix moyen progresse (104,35 € contre 101,83 €), pas que l'entreprise a « gagné en valeur » volontairement. Elle a perdu 80 000 cartes.</p>
+<p><em>Ce qu'enseignent les écarts sur le budget.</em> L'écart principal est un écart de volume global (− 8 146 k€) : le budget reprenait les prévisions des clients sans les confronter aux composants disponibles ni à la concurrence, et n'a pas été révisé quand la pénurie est apparue au second semestre. Il était un objectif commercial, pas une prévision.</p>
+<p><strong>Conclusion</strong> : les écarts de 2028 désignent deux faiblesses à traiter (dépendance à un composant, vulnérabilité du médical face aux prix bas) et une force à exploiter (pouvoir de prix sur le ferroviaire) ; ils montrent qu'un budget qui ignore la contrainte d'approvisionnement n'est pas fiable.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Lecture qui considère la pénurie comme entièrement subie, si le choix d'allocation au profit du ferroviaire et du médical est cité.</li>
+<li>Qualification de la composition comme un choix stratégique, si le candidat montre qu'il faudrait le confirmer (le budget 2029 le dira).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T03</code> — Paraphraser le tableau (« l'écart sur prix est favorable de 800 k€ ») sans expliquer pourquoi ni ce qu'il faut en faire.</li>
+<li><code>JUR-G02</code> — Ne pas relier les écarts au marché et à la concurrence (assembleurs à bas coûts, clients ferroviaires qui relocalisent, distributeur qui rationne).</li>
+<li><code>JUR-T02</code> — Lire une composition favorable comme une réussite sans voir qu'elle cache une perte de 80 000 cartes et un client perdu.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Guide p. 125 (« non pas décrire, ni commenter, mais interpréter ») ; programme UE 3, partie 3.1 (l. 875)</td>
+<td>interprétation des écarts</td>
+<td>[V]</td>
+<td>F10 § 0</td>
+</tr>
+<tr class="even">
+<td>Sujet 2024, question 2.1 (écarts fournis à interpréter au regard de l'environnement)</td>
+<td>lien écarts – environnement</td>
+<td>[S]</td>
+<td>F10 § 0, § 5</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23-construire-le-budget-2029-à-partir-de-la-ressource-rare-2-pts">2.3 Construire le budget 2029 à partir de la ressource rare (2 pts)</h3>
+<p><strong>Compétence visée :</strong></p>
+<ul>
+<li><code>3.1.b</code> — Élaborer des documents prévisionnels à partir de prévisions (budgets opérationnels dans le bon ordre : en cas de pénurie, commencer par le budget de la ressource rare)</li>
+</ul>
+<p><strong>Barème (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.3-01</td>
+<td>Méthode justifiée : en cas de pénurie, le <strong>budget de la ressource rare</strong> est établi en premier, car c'est lui qui fixe le niveau d'activité ; microcontrôleurs disponibles = 1 240 000 + 80 000 − 100 000 = <strong>1 220 000</strong> ; besoin pour toute la demande = 540 000 + 260 000 + 630 000 = <strong>1 430 000</strong> ; <strong>pénurie 210 000</strong> (14,69 % du besoin) ; engagements fermes = 300 000 + 200 000 + 450 000 = <strong>950 000</strong> microcontrôleurs ; reste <strong>270 000</strong></td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.3-02</td>
+<td>Répartition par <strong>marge sur coût des composants par microcontrôleur</strong> (et non par carte) : énergie 30 / 1 = <strong>30 €</strong>, ferroviaire 90 / 2 = <strong>45 €</strong>, médical 60 / 3 = <strong>20 €</strong> ; cartes agricoles sans microcontrôleur servies en entier ; ordre ferroviaire, énergie, médical ; ferroviaire + 30 000 cartes (60 000 microcontrôleurs), énergie + 210 000 cartes (210 000), médical aucune carte au-delà de ses engagements ; budget des ventes en quantités : <strong>510 000 ; 130 000 ; 150 000 ; 120 000</strong>, soit <strong>910 000 cartes</strong> ; budget des microcontrôleurs : 80 000 + 1 240 000 − 1 220 000 = 100 000 (la comparaison avec un classement par marge par carte, 37 800 k€, est valorisée comme justification, sans être exigée)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.3-03</td>
+<td>Budget des ventes en valeur : <strong>35 700 ; 31 200 ; 18 000 ; 9 600</strong>, soit <strong>94 500 k€</strong> ; marge sur coût des composants <strong>39 600 k€</strong> ; budget des achats de composants : microcontrôleurs 1 240 000 × 8 € = <strong>9 920 k€</strong> + autres composants <strong>45 140 k€</strong> (16 320 ; 17 420 ; 5 400 ; 6 000) = <strong>55 060 k€</strong> (ou 54 900 k€ de composants consommés + 160 k€ de stock supplémentaire)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.3-04</td>
+<td>Écart avec le budget voté : CA 103 800 k€ → <strong>− 9 300 k€</strong> (− 8,96 %) ; marge 44 100 k€ → <strong>− 4 500 k€</strong> ; achats 59 860 k€ → <strong>− 4 800 k€</strong> (le budget voté supposait 1 450 000 microcontrôleurs achetés, 210 000 de plus que la quantité garantie) ; <strong>demande non servie : 90 000 cartes</strong> (énergie 30 000, médical 60 000 ; 9 300 k€ de chiffre d'affaires), taux de service 91 % ; commentaire : budget tenable, mais inférieur au réel de 2028 (910 000 cartes contre 920 000, 94 500 k€ contre 96 000 k€), et médical rationné</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : le <strong>budget de la ressource rare</strong>, construit avant le budget des ventes parce que les microcontrôleurs de la famille M, et non la demande des clients, limitent l'activité de 2029. Les microcontrôleurs sont répartis selon la méthode du <strong>facteur rare</strong> : après les engagements fermes, la priorité va au marché qui rapporte la plus grande marge sur coût des composants <strong>par microcontrôleur consommé</strong>, puisque c'est le microcontrôleur qui manque, et non la carte. La marge sur coût des composants est la marge pertinente : les autres charges ne varient pas avec la répartition (annexe 2.3). Le budget des ventes, puis celui des achats, en découlent.</li>
+<li>Alternatives acceptées : allocation présentée sous forme de tableau unique (besoin, priorité, quantités, microcontrôleurs) ; budget des achats limité aux microcontrôleurs si les autres composants sont mentionnés ; programme en quantités de microcontrôleurs puis converti en cartes.</li>
+</ul>
+<p><strong>Conventions rappelées</strong> (annexes 2.3 et 2.4)</p>
+<ul>
+<li>Microcontrôleurs disponibles = livraisons garanties + stock au 1er janvier − stock visé au 31 décembre ; engagements fermes servis d'abord ; reste réparti pour maximiser la marge, dans la limite de la demande ; production = ventes ; autres composants sans stock ; achats = coût des composants des cartes produites + variation du stock de microcontrôleurs × 8 €.</li>
+</ul>
+<p><strong>Calculs détaillés</strong></p>
+<p><em>Budget de la ressource rare (microcontrôleurs de la famille M)</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Marché</th>
+<th style="text-align: right;">Demande (cartes)</th>
+<th style="text-align: right;">Microcontrôleurs par carte</th>
+<th style="text-align: right;">Besoin (demande)</th>
+<th style="text-align: right;">Marge par carte (€)</th>
+<th style="text-align: right;">Marge par microcontrôleur (€)</th>
+<th style="text-align: right;">Rang</th>
+<th style="text-align: right;">Engagements fermes (cartes)</th>
+<th style="text-align: right;">Microcontrôleurs des engagements</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Énergie</td>
+<td style="text-align: right;">540 000</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">540 000</td>
+<td style="text-align: right;">70 − 40 = 30</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">300 000</td>
+<td style="text-align: right;">300 000</td>
+</tr>
+<tr class="even">
+<td>Ferroviaire</td>
+<td style="text-align: right;">130 000</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">260 000</td>
+<td style="text-align: right;">240 − 150 = 90</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">100 000</td>
+<td style="text-align: right;">200 000</td>
+</tr>
+<tr class="odd">
+<td>Médical</td>
+<td style="text-align: right;">210 000</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">630 000</td>
+<td style="text-align: right;">120 − 60 = 60</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">150 000</td>
+<td style="text-align: right;">450 000</td>
+</tr>
+<tr class="even">
+<td>Machinisme agricole</td>
+<td style="text-align: right;">120 000</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">80 − 50 = 30</td>
+<td style="text-align: right;">sans objet</td>
+<td style="text-align: right;">servie en entier</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;">1 000 000</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>1 430 000</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>950 000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Disponibles : 1 240 000 + 80 000 − 100 000 = <strong>1 220 000</strong> ; pénurie : 1 430 000 − 1 220 000 = <strong>210 000</strong> (14,69 % du besoin ; couverture 85,31 %). Après les engagements : 1 220 000 − 950 000 = <strong>270 000</strong>. La marge retenue ne déduit que le coût des composants (hypothèse de l'annexe 2.3 : les autres charges ne varient pas avec la répartition) ; une marge sur l'ensemble des coûts variables, si elle était retenue ailleurs dans le sujet, serait plus faible, sans rien changer pour les cartes agricoles, hors contrainte.</p>
+<p>Répartition du reste : (1) ferroviaire, demande restante 30 000 cartes × 2 = 60 000 microcontrôleurs → reste 210 000 ; (2) énergie, demande restante 240 000 cartes, 210 000 microcontrôleurs seulement → <strong>+ 210 000 cartes</strong> → reste 0 ; (3) médical : rien au-delà de 150 000 cartes. Contrôle : 510 000 + 260 000 + 450 000 = 1 220 000 consommés ; stock : 80 000 + 1 240 000 − 1 220 000 = <strong>100 000</strong> au 31 décembre.</p>
+<p><em>Budget des ventes et budget des achats de composants 2029 (k€)</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Marché</th>
+<th style="text-align: right;">Ventes (cartes)</th>
+<th style="text-align: right;">Chiffre d'affaires</th>
+<th style="text-align: right;">Marge sur coût des composants</th>
+<th style="text-align: right;">Composants consommés</th>
+<th style="text-align: right;">dont microcontrôleurs (8 €)</th>
+<th style="text-align: right;">Autres composants achetés</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Énergie</td>
+<td style="text-align: right;">510 000</td>
+<td style="text-align: right;">35 700</td>
+<td style="text-align: right;">15 300</td>
+<td style="text-align: right;">20 400</td>
+<td style="text-align: right;">4 080</td>
+<td style="text-align: right;">16 320</td>
+</tr>
+<tr class="even">
+<td>Ferroviaire</td>
+<td style="text-align: right;">130 000</td>
+<td style="text-align: right;">31 200</td>
+<td style="text-align: right;">11 700</td>
+<td style="text-align: right;">19 500</td>
+<td style="text-align: right;">2 080</td>
+<td style="text-align: right;">17 420</td>
+</tr>
+<tr class="odd">
+<td>Médical</td>
+<td style="text-align: right;">150 000</td>
+<td style="text-align: right;">18 000</td>
+<td style="text-align: right;">9 000</td>
+<td style="text-align: right;">9 000</td>
+<td style="text-align: right;">3 600</td>
+<td style="text-align: right;">5 400</td>
+</tr>
+<tr class="even">
+<td>Machinisme agricole</td>
+<td style="text-align: right;">120 000</td>
+<td style="text-align: right;">9 600</td>
+<td style="text-align: right;">3 600</td>
+<td style="text-align: right;">6 000</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6 000</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>910 000</strong></td>
+<td style="text-align: right;"><strong>94 500</strong></td>
+<td style="text-align: right;"><strong>39 600</strong></td>
+<td style="text-align: right;"><strong>54 900</strong></td>
+<td style="text-align: right;">9 760</td>
+<td style="text-align: right;"><strong>45 140</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Achats de microcontrôleurs : 1 240 000 × 8 € = <strong>9 920 k€</strong> (9 760 consommés + 20 000 × 8 € = 160 k€ de stock supplémentaire). Achats de composants : 9 920 + 45 140 = <strong>55 060 k€</strong> = 54 900 + 160.</p>
+<p><em>Comparaison avec le budget voté en décembre 2028 (k€)</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Grandeur</th>
+<th style="text-align: right;">Budget voté (toute la demande)</th>
+<th style="text-align: right;">Budget reconstruit</th>
+<th style="text-align: right;">Écart</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cartes</td>
+<td style="text-align: right;">1 000 000</td>
+<td style="text-align: right;">910 000</td>
+<td style="text-align: right;">− 90 000</td>
+</tr>
+<tr class="even">
+<td>Chiffre d'affaires</td>
+<td style="text-align: right;">37 800 + 31 200 + 25 200 + 9 600 = 103 800</td>
+<td style="text-align: right;">94 500</td>
+<td style="text-align: right;"><strong>− 9 300</strong> (− 8,96 %)</td>
+</tr>
+<tr class="odd">
+<td>Marge sur coût des composants</td>
+<td style="text-align: right;">16 200 + 11 700 + 12 600 + 3 600 = 44 100</td>
+<td style="text-align: right;">39 600</td>
+<td style="text-align: right;"><strong>− 4 500</strong></td>
+</tr>
+<tr class="even">
+<td>Achats de composants</td>
+<td style="text-align: right;">59 700 + 160 = 59 860</td>
+<td style="text-align: right;">55 060</td>
+<td style="text-align: right;"><strong>− 4 800</strong></td>
+</tr>
+<tr class="odd">
+<td>Microcontrôleurs à acheter</td>
+<td style="text-align: right;">1 430 000 + 20 000 = 1 450 000</td>
+<td style="text-align: right;">1 240 000</td>
+<td style="text-align: right;">− 210 000</td>
+</tr>
+</tbody>
+</table>
+<p>Demande non servie : énergie 30 000 cartes (2 100 k€), médical 60 000 cartes (7 200 k€), soit <strong>90 000 cartes et 9 300 k€</strong> de chiffre d'affaires, 4 500 k€ de marge (30 000 × 30 + 60 000 × 60). Taux de service : 910 000 / 1 000 000 = 91 %.</p>
+<p>Classement par marge par carte (erreur type) : ferroviaire (90), médical (60), énergie (30) : médical servi en entier (+ 60 000 cartes, 180 000 microcontrôleurs), énergie limitée à 330 000 cartes ; marge <strong>37 800 k€</strong>, soit <strong>1 800 k€ de moins</strong> (180 000 microcontrôleurs × (30 − 20) €).</p>
+<p><strong>Réponse attendue</strong></p>
+<p>Quand une ressource manque, le budget ne peut pas partir de la demande : il part de la ressource rare, qui fixe le niveau d'activité, puis en déduit les ventes, la production et les achats. En 2029, ÉLIDRANE disposera de 1 220 000 microcontrôleurs pour en consommer, si toute la demande était servie, 1 430 000 : il en manque 210 000, près de 15 %. La contrainte ne touche pas les cartes agricoles, qui n'en utilisent pas.</p>
+<p>Une fois les engagements fermes servis (950 000 microcontrôleurs), les 270 000 restants vont là où un microcontrôleur rapporte le plus : le <strong>ferroviaire</strong> (45 € par microcontrôleur), puis l'<strong>énergie</strong> (30 €). Le <strong>médical</strong>, qui consomme trois microcontrôleurs par carte, ne rapporte que 20 € par microcontrôleur malgré sa marge de 60 € par carte : il est limité à ses engagements. Classer les marchés par marge par carte aurait servi le médical en entier et coûté 1 800 k€ de marge.</p>
+<p>Le budget reconstruit prévoit <strong>910 000 cartes et 94 500 k€</strong> de chiffre d'affaires, <strong>9 300 k€ de moins</strong> que le budget voté, pour une marge sur coût des composants de <strong>39 600 k€</strong> (− 4 500 k€) et des achats de composants de <strong>55 060 k€</strong>. Il est inférieur au réel de 2028 (96 000 k€) : la croissance attendue par les clients ne pourra pas être servie. Les 90 000 cartes non servies concernent l'énergie (30 000) et surtout le médical (60 000), marché où l'entreprise vient de perdre un client au profit d'un concurrent à bas coûts.</p>
+<p><strong>Conclusion</strong> : le budget de 2029 doit être reconstruit à 94 500 k€ ; il est tenable parce qu'il repose sur la quantité de composants garantie, mais il rationne le médical, ce qui pose un problème stratégique à traiter dans la note.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Calcul sans la variation de stock (1 240 000 disponibles), si l'hypothèse est écrite et le stock visé discuté : énergie 530 000 cartes, CA 95 900 k€ ; le barème ne sanctionne alors qu'une fois l'oubli.</li>
+<li>Répartition qui sert le médical avant l'énergie par choix stratégique, si le classement par marge par microcontrôleur est d'abord établi et le coût de ce choix (1 800 k€) chiffré.</li>
+<li>Montants en euros ou en M€ à deux décimales.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-V02</code> — Ne pas reconnaître le facteur rare, ou classer les marchés par marge par carte (médical avant énergie) : 37 800 k€ de marge au lieu de 39 600 k€.</li>
+<li><code>JUR-T10</code> — Partir de la demande et réduire tous les marchés au prorata (85,31 %), sans engagements fermes ni classement ; oublier que les cartes agricoles n'utilisent pas le composant.</li>
+<li><code>JUR-P02</code> — Oublier les stocks (disponibles = livraisons garanties + stock initial − stock final visé) ou les ajouter dans le mauvais sens ; oublier la variation de stock dans le budget des achats.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3, partie 3.1 (l. 870-871 : « budgets et plans prévisionnels opérationnels : ventes, achats ») ; guide p. 125 (en cas de pénurie, la ressource rare « définit le niveau d'activité »)</td>
+<td>ordre des budgets, ressource rare d'abord</td>
+<td>[V]</td>
+<td>F10 § 0, § 2</td>
+</tr>
+<tr class="even">
+<td>Méthode du facteur rare (marge par unité de ressource rare, minimums servis d'abord, valeur marginale) ; jury 2024 p. 26</td>
+<td>répartition des microcontrôleurs</td>
+<td>[S] ; [V] jury</td>
+<td>F04 § 5</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24-rédiger-la-note-à-mme-céline-broutavin-20-lignes-au-maximum-15-pt">2.4 Rédiger la note à Mme Céline BROUTAVIN (20 lignes au maximum) (1,5 pt)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>3.1.a</code> — S'approprier la boucle du pilotage stratégique</li>
+<li><code>3.1.e</code> — Élaborer des préconisations</li>
+<li><code>3.1.f</code> — Produire une synthèse rédigée et structurée portant sur la gestion prévisionnelle</li>
+</ul>
+<p><strong>Barème (1,5 pt)</strong> — grille de notation d'une réponse rédigée</p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.4-01</td>
+<td><strong>Boucle du pilotage</strong> présentée et appliquée : plan « ÉLIDRANE 2032 » → budget → écarts → adaptation ; en 2028 la boucle était rompue (budget tiré des prévisions des clients, sans contrainte d'approvisionnement, écarts examinés une fois, à la clôture) ; les écarts conduisent à revoir la méthode budgétaire elle-même, et non seulement à corriger l'action ; enseignements résumés : volume (− 8 146 k€) dû en partie à la pénurie, pouvoir de prix ferroviaire, vulnérabilité du médical, budget reconstruit à 94 500 k€ (− 9 300 k€ contre le budget voté)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.4-02</td>
+<td><strong>Positions appréciées et chiffrées</strong> : directeur commercial : servir tout le médical coûte <strong>1 800 k€</strong> de marge (180 000 microcontrôleurs × 10 €), à mettre en regard du risque de perdre des clients médicaux ; distributeur : un supplément de <strong>12 €</strong> est inférieur à la valeur d'un microcontrôleur de plus (<strong>30 €</strong> sur l'énergie, <strong>20 €</strong> sur le médical) : acheter les lots proposés (+ 18 € et + 8 € par microcontrôleur, jusqu'à 540 k€ et 1 440 k€), mais hors budget faute de garantie, d'abord sur l'énergie selon la valeur marginale ; l'affectation des lots au médical avant l'énergie est acceptée si elle est justifiée par le risque client et chiffrée (300 k€ au plus) ; représentant de VAUBRIANT Capital : budget tenable fondé sur les 1 220 000 microcontrôleurs disponibles et point mensuel</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.4-03</td>
+<td><strong>Préconisations</strong> faisables et reliées au deuxième axe du plan : qualifier la famille N avec les clients de l'énergie (six mois : effet au second semestre) puis rechercher un second fournisseur ; réviser les prix au 1er juillet là où l'entreprise a un pouvoir de négociation (ferroviaire : hausse de 2028 acceptée sans baisse des commandes, annexe 2.4), sans toucher aux prix médicaux accordés contre les engagements fermes ; prévisions révisées en cours d'année intégrant les livraisons du distributeur ; suivi mensuel de l'allocation (microcontrôleurs reçus, consommés et alloués par marché, taux de service, marge par microcontrôleur) ; note structurée, 20 lignes au maximum, qui prend position</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : une <strong>note de synthèse de gestion prévisionnelle</strong> qui part de la <strong>boucle du pilotage</strong> (stratégie, plans, budgets, écarts, adaptation), reprend les résultats des questions 2.1 à 2.3 sans les recalculer, chiffre les positions de l'annexe 2.4 par la <strong>valeur marginale</strong> d'un microcontrôleur (ce qu'une unité de plus rapporterait : 30 € tant que l'énergie n'est pas servie en entier, puis 20 €), et en tire des préconisations. Au sens d'Argyris et Schön (1978), réviser la méthode budgétaire et les choix de marché à partir des écarts relève de l'apprentissage en double boucle.</li>
+<li>Alternatives acceptées : plan différent (constat, budget, arbitrages, préconisations) ; arbitrage intermédiaire sur le médical (servir une partie de la demande non servie avec les premiers lots ponctuels, ou réserver une part des microcontrôleurs à un client médical stratégique), s'il est chiffré ; indicateurs de suivi différents s'ils portent sur l'allocation de la ressource rare et le service aux clients.</li>
+</ul>
+<p><strong>Calculs détaillés</strong></p>
+<p>Demande médicale servie en entier : 60 000 cartes × 3 = 180 000 microcontrôleurs pris à l'énergie (180 000 cartes) ; marge perdue 180 000 × 30 € = 5 400 k€, marge gagnée 60 000 × 60 € = 3 600 k€ : <strong>− 1 800 k€</strong> (= 180 000 × (30 − 20)). Lots ponctuels : gain net par microcontrôleur = 30 − 12 = <strong>18 €</strong> sur l'énergie (30 000 microcontrôleurs : <strong>540 k€</strong>), puis 20 − 12 = <strong>8 €</strong> sur le médical (180 000 microcontrôleurs : <strong>1 440 k€</strong>). Affecter les 30 000 premiers microcontrôleurs des lots au médical plutôt qu'à l'énergie coûte 30 000 × (30 − 20) = <strong>300 k€</strong> au plus.</p>
+<p><strong>Réponse attendue</strong> (exemple de note, 20 lignes environ)</p>
+<blockquote>
+<p><strong>Note à Mme Céline BROUTAVIN — budget 2029 et leçons de 2028 — mi-mars 2029</strong></p>
+<p><strong>1. Leçons de 2028.</strong> Le budget reprenait les prévisions des clients sans les confronter aux composants et n'a été comparé au réel qu'à la clôture : la boucle plan, budget, écarts, adaptation était rompue. L'écart (− 5 825 k€) est tout en quantités (− 6 625 k€, dont 1 750 k€ dus à la pénurie ; volume global − 8 146 k€) ; le ferroviaire accepte nos hausses de prix, le médical cède aux assembleurs à bas coûts.</p>
+<p><strong>2. Budget 2029.</strong> Bâti sur les 1 220 000 microcontrôleurs disponibles (− 210 000), engagements fermes d'abord, puis marge par microcontrôleur : 910 000 cartes, 94 500 k€ (− 9 300 k€ contre le budget voté), 55 060 k€ d'achats. Il est tenable.</p>
+<p><strong>3. Arbitrages.</strong> Servir tout le médical coûterait 1 800 k€ de marge : je ne le propose pas dans le budget. Les lots ponctuels du distributeur restent rentables malgré le supplément de 12 € (18 € net par microcontrôleur sur l'énergie, 8 € sur le médical) : à acheter hors budget, faute de garantie, et à réserver d'abord au médical pour ne pas pousser ces clients vers l'assembleur à bas coûts, ce qui coûte au plus 300 k€ par rapport à l'ordre des marges.</p>
+<p><strong>4. Préconisations (deuxième axe).</strong> Qualifier la famille N avec les clients de l'énergie d'ici septembre, puis un second fournisseur ; relever au 1er juillet les prix ferroviaires, sans toucher aux prix médicaux ; réviser les prévisions chaque trimestre ; suivre chaque mois, pour l'actionnaire principal, les microcontrôleurs reçus et alloués par marché, le taux de service et la marge par microcontrôleur.</p>
+</blockquote>
+<p><strong>Grille</strong> : critères 1 à 6 de la grille de notation (concept, mobilisation, faits du cas, analyse, préconisation, forme). La note doit situer le budget dans la boucle du pilotage, prendre position sur la demande du directeur commercial avec un chiffre, distinguer ce qui est budgété (quantité garantie) de ce qui ne l'est pas (lots ponctuels, famille N) et proposer des préconisations à la mesure d'une entreprise de 540 salariés.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Choix de servir le médical en entier, s'il est justifié par le risque de perdre des clients médicaux face aux assembleurs à bas coûts et si son coût (1 800 k€ de marge) est assumé.</li>
+<li>Inscription au budget d'une partie des lots ponctuels, si l'incertitude est signalée et traitée comme une hypothèse haute.</li>
+<li>Préconisations complémentaires argumentées : constitution d'un stock de sécurité plus élevé, dialogue avec les clients pour lisser les commandes, révision de la répartition à mi-année.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T05</code> — Note purement technique, qui ne relie pas le budget à la stratégie (marchés à protéger, dépendance au distributeur, deuxième axe du plan).</li>
+<li><code>JUR-T03</code> — Reprendre les calculs sans prendre position sur les demandes du directeur commercial et du représentant de VAUBRIANT Capital.</li>
+<li><code>JUR-T06</code> — Longueur dépassée, absence de structure, préconisations non hiérarchisées.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3, partie 3.1 (l. 868-869 : « boucle du pilotage stratégique : articulation stratégie / plans / budgets / écarts / adaptation » ; l. 876-878 : préconisations, synthèse) ; guide p. 124-125</td>
+<td>boucle du pilotage, préconisations</td>
+<td>[V]</td>
+<td>F10 § 0, § 2</td>
+</tr>
+<tr class="even">
+<td>Argyris et Schön, <em>Organizational Learning</em>, 1978 (apprentissage en simple et en double boucle)</td>
+<td>réviser la méthode budgétaire à partir des écarts</td>
+<td>[S]</td>
+<td>F13</td>
+</tr>
+<tr class="odd">
+<td>Valeur marginale d'une unité de ressource rare (plafond d'un supplément de prix acceptable)</td>
+<td>chiffrage des lots ponctuels</td>
+<td>[S]</td>
+<td>F04 § 5</td>
+</tr>
+<tr class="even">
+<td>Grille à six critères des réponses rédigées</td>
+<td>notation</td>
+<td>[V]</td>
+<td>grille de notation du gabarit de corrigé</td>
+</tr>
+</tbody>
+</table>
+<hr />
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
