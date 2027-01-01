@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 5 : Fiabiliser, analyser et gouverner les données et piloter le service du numérique, Muséum d'Ardemance</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 5, session 2027. Fiabiliser, analyser et gouverner les données et piloter le service du numérique : Muséum d'Ardemance : qualité des observations des sciences participatives, méthodes d'analyse de la fréquentation et prévision de la demande, cycle de vie des…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue5/exercices/ex149/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 5</span></a>
+<p>Dossier 2</p><p>12 points</p><p>54 min</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Fiabiliser, analyser et gouverner les données et piloter le service du numérique</h1><p class="cas">Muséum d'Ardemance : qualité des observations des sciences participatives, méthodes d'analyse de la fréquentation et prévision de la demande, cycle de vie des fichiers de numérisation et rôles de la gouvernance de l'information, tableau de bord du service du numérique</p><p class="avant">Corrigé indicatif et barème sur 40. Les renvois F01 à F15 désignent des fiches de travail datées, les codes JUR les constats des rapports du jury ; les erreurs types sont nommées en clair.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F07 données, modélisation et gouvernance (§ 1, dictionnaire de données et métadonnées ; § 8.1, rôles ; § 8.2, DAMA-DMBOK ; § 8.3, qualité des données et indicateurs de qualité ; § 8.4, cycle de vie et archivage), F08 décisionnel et visualisation (§ 1, chaîne décisionnelle ; § 2, méthodes d'analyse ; § 3, tableau de bord et indicateurs ; § 7, pièges : corrélation et causalité, extrapolation), F09 performance du SI (§ 4.1, structure du tableau de bord du SI et axes ; § 4.2, indicateurs à cinq champs ; § 4.3, critique d'un suivi), F13 intelligence artificielle (§ 3, risques : biais, confidentialité, dépendance ; § 4, validation humaine et maîtrise de l'IA ; § 5, AI Act), F06 (ISO 15489-1), F02 § 1 (norme, référentiel et solution), F15 § 1 (personne chargée de la protection des données), <code>erreurs_types.md</code>, et la base des référentiels datés (vérifié le 25 et le 26/10/2026).</p>
+<p>Bien que le corrigé mentionne des modèles, des référentiels et des textes, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur la justesse des définitions, leur application aux annexes, la pertinence et la priorisation des recommandations, et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet). Le corrigé officiel du sujet zéro ne donne les points que par question : la répartition par item est une proposition.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 La qualité des observations des sciences participatives</td>
+<td><code>2.1.e</code> Gouvernance de la donnée : qualité, cycle de vie, dictionnaire de données</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>2.2 Les méthodes d'analyse au service des publics</td>
+<td><code>2.2.c</code> Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model</td>
+<td>4</td>
+</tr>
+<tr class="odd">
+<td>2.3 Le cycle de vie des fichiers de numérisation</td>
+<td><code>2.3.b</code> Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression ; <code>2.3.c</code> Gouvernance de l'information : rôles, responsabilités, référentiels (ex. : DAMA-DMBOK)</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>2.4 Le tableau de bord trimestriel du service du numérique</td>
+<td><code>3.1.d</code> Construction et suivi de tableaux de bord SI (KPI, équilibrage performance / risques / coûts)</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Dossier 2 – Fiabiliser, analyser et gouverner les données et piloter le service du numérique</strong></td>
+<td></td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Répartition indicative : connaissances (gouvernance de la qualité des données ; méthodes d'analyse descriptive, exploratoire et prédictive et leur adaptation au modèle d'un établissement public ; étapes du cycle de vie et rôles selon le DAMA-DMBOK ; construction d'un tableau de bord du SI équilibré) environ 2,5 points (items 2.1-1, 2.2-1, 2.2-2, 2.3-1 et 2.4-1) ; analyse des annexes et recommandations environ 9,5 points, soit près de 80 %. Durée conseillée : 12 points × 4,5 minutes = 54 minutes.</p>
+<hr />
+<h3 id="21--la-qualité-des-observations-des-sciences-participatives-4-points">2.1 – La qualité des observations des sciences participatives (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.1 – Concevoir l'organisation des données et assurer leur interopérabilité : <code>2.1.e</code> « Gouvernance de la donnée : qualité, cycle de vie, dictionnaire de données », diagnostic d'observations transmises par deux canaux (application et formulaire) selon quatre dimensions de la qualité (ISO/IEC 25012), dictionnaire de trois attributs, trois règles de contrôle à la saisie ou à la validation, indicateur de qualité à cinq champs. Limites : aucune requête, aucun modèle de données, aucune règle de protection des espèces (la sensibilité d'une localisation est un fait) ; l'application de sciences participatives n'est pas ici un outil à situer dans une chaîne de valeur (dossier 1), et la demande de l'université est un usage des données, pas une relation à organiser.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.1 (150 000 observations en 2028 : 105 000 par l'application, soit 70 %, avec date, heure et position relevées automatiquement et espèce choisie dans une liste ; 45 000 par le formulaire, soit 30 %, avec date et espèce en texte libre et point placé au centre de la commune quand seule la commune est indiquée ; photo facultative ; renvois de l'application quand le réseau est faible ; 20 validateurs, 12 bénévoles et 8 agents, sans règle écrite, observation validée jamais réexaminée ; au 31/12/2028, 90 000 validées (60 %), 6 000 refusées (4 %), 54 000 en attente (36 %) ; carte publique au mètre près, y compris pour la loutre d'Europe, la chouette chevêche et des orchidées rares, piétinement et cueillettes constatés en mars 2029 ; demande de l'équipe d'écologie de l'université sur quelque 11 000 observations d'amphibiens de 2021 à 2028 : validées, datées au jour près, localisées à moins de 100 m, sans doublon, décrites ; extrait : OBS-28-041207 et OBS-28-041208 identiques, « grenouille » au « début mai » au centre de la commune, Salamandre tachetée le « 09/06 » à 2 km près où un second validateur voit un triton palmé, validée, Loutre d'Europe à 5 m près affichée sur la carte publique, « crapaud » le « 03/09/28 » au centre de la commune, sans photo, validé ; contrôle de 1 000 observations : 6 % de doublons, 9 % d'espèces mal identifiées dont 40 sur 90 déjà validées, 18 % de localisations imprécises, 7 % de dates incomplètes, toutes du formulaire, 41 % sans photo) ; annexe 2.5 (ISO/IEC 25012, DAMA-DMBOK, RGPD) ; annexe 1.1 (7 000 observateurs majeurs, application développée en 2021 avec l'université, qui l'héberge, recherche et sciences participatives dans « Nature en partage 2033 »).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Gouvernance de la qualité des données : dimensions (ISO/IEC 25012 ; unicité), dictionnaire de données, cycle de vie, rôles</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Quatre dimensions diagnostiquées, chacune avec un constat de l'extrait ou du contrôle, sa cause et sa conséquence pour l'établissement</td>
+<td>1,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Entrée du dictionnaire de données pour trois attributs d'une observation : définition, format, règle de validité, source et propriétaire (caractère obligatoire, sensibilité ou diffusion en plus)</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Trois règles de contrôle, à la saisie ou à la validation, reliées aux défauts constatés</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Un indicateur de qualité des observations complet : formule, source, fréquence, cible, axe</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p>Quatre dimensions complètes (constat, cause, conséquence) donnent les 1,5 point de l'item 2 ; une dimension nommée sans cause ni conséquence vaut la moitié d'une dimension complète. Trois attributs décrits chacun par les cinq rubriques demandées (définition, format, règle de validité, source, propriétaire) donnent le point de l'item 3 ; deux attributs ainsi décrits, 0,5 point ; les autres rubriques du corrigé (caractère obligatoire, sensibilité ou diffusion) sont valorisées sans être exigées.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La gouvernance de la qualité des données</strong> (0,5 pt) : une donnée est de qualité si elle est apte à l'usage qu'on en attend ; une observation peut suffire à une carte de découverte et être inutilisable pour un article scientifique. ISO/IEC 25012, norme qui décrit un modèle de qualité des données (annexe 2.5), en retient notamment l'<strong>exactitude</strong> (la valeur correspond au réel : la bonne espèce, le bon lieu), la <strong>complétude</strong> (les valeurs attendues sont renseignées), la <strong>cohérence</strong> (mêmes formats et mêmes règles d'un canal à l'autre), l'<strong>actualité</strong> (la donnée est disponible et valable au moment de l'usage) et l'<strong>accessibilité</strong> (la donnée peut être obtenue par ceux qui en ont besoin, dans le contexte de leur usage) ; l'<strong>unicité</strong> (un fait du réel enregistré une seule fois) est une dimension usuelle (F07 § 8.3). La gouvernance de la qualité s'appuie sur :</p>
+<ul>
+<li>un <strong>dictionnaire de données</strong>, qui décrit chaque donnée (nom, définition, type et format, domaine de valeurs ou règle, source, propriétaire, sensibilité) et fixe une définition commune à tous les canaux (F07 § 1) ; il ne se confond pas avec un modèle de données ;</li>
+<li>la maîtrise du <strong>cycle de vie</strong> : la qualité se construit dès la création (contrôles à la saisie), se vérifie à l'usage (validation) et se maintient jusqu'à l'archivage ou à la suppression (F07 § 8.4) ;</li>
+<li>des <strong>rôles</strong> : un propriétaire qui décide des règles et du niveau de qualité attendu, un intendant qui les applique au quotidien, mesure et corrige (F07 § 8.1 ; DAMA-DMBOK, annexe 2.5) ;</li>
+<li>la <strong>mesure</strong> par des indicateurs et la correction à la source plutôt qu'un nettoyage ponctuel. Les observations du Muséum n'ont ni dictionnaire, ni règle de validation écrite, ni responsable.</li>
+</ul>
+<p><strong>Quatre dimensions de la qualité des observations</strong> (1,5 pt), parmi les suivantes :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Constat (annexe 2.1)</th>
+<th>Cause</th>
+<th>Conséquence pour l'établissement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Unicité</td>
+<td>6 % de doublons au contrôle ; OBS-28-041207 et OBS-28-041208 identiques (même observateur, même espèce, même date et heure, même point), l'une validée, l'autre en attente</td>
+<td>l'application renvoie une observation déjà partie quand le réseau est faible ; aucun contrôle des observations identiques à l'arrivée</td>
+<td>effectifs et répartitions surestimés dans l'article de l'université ; temps des validateurs perdu alors que 54 000 observations attendent ; total de 150 000 observations gonflé</td>
+</tr>
+<tr class="even">
+<td>Exactitude (de l'espèce)</td>
+<td>9 % d'espèces mal identifiées, dont 40 observations sur 90 déjà validées ; Salamandre tachetée validée alors qu'un second validateur voit un triton palmé ; « crapaud » validé sans photo</td>
+<td>espèce en texte libre dans le formulaire, photo facultative (41 % d'observations sans photo), critères propres à chaque validateur, observation validée jamais réexaminée</td>
+<td>une observation « validée » ne garantit pas l'espèce : données inutilisables en l'état pour la recherche ; crédibilité du programme auprès de l'université et des réseaux de muséums atteinte</td>
+</tr>
+<tr class="odd">
+<td>Exactitude et précision de la localisation (ou complétude)</td>
+<td>18 % de localisations imprécises (plus de 1 km, ou point au centre de la commune) ; « grenouille » et « crapaud » placés au centre de la commune ; Salamandre à 2 km près</td>
+<td>le formulaire accepte la seule commune et place un point par défaut, sans signaler qu'il est fictif ; la précision n'est pas exigée</td>
+<td>observations inutilisables pour l'université, qui demande moins de 100 m ; cartes faussées (faux regroupements au centre des communes)</td>
+</tr>
+<tr class="even">
+<td>Cohérence (formats entre canaux) et complétude de la date</td>
+<td>7 % de dates incomplètes ou en texte libre, toutes du formulaire : « début mai », « 09/06 » (9 juin ou 6 septembre ? année absente), « 03/09/28 », « hier »</td>
+<td>date relevée automatiquement dans l'application, tapée librement dans le formulaire : deux canaux, deux règles</td>
+<td>observations impossibles à dater au jour près, exclues de l'article et de toute analyse de l'évolution dans le temps</td>
+</tr>
+<tr class="odd">
+<td>Actualité</td>
+<td>36 % des observations de 2028 (54 000) non encore examinées au 31/12/2028</td>
+<td>20 validateurs pour 150 000 observations, sans ordre de priorité ; doublons et observations sans photo qui allongent l'examen</td>
+<td>données validées disponibles avec retard ; observateurs découragés de ne pas voir leurs observations traitées</td>
+</tr>
+<tr class="even">
+<td>Confidentialité (diffusion selon la sensibilité), dimension usuelle liée à la sécurité des données</td>
+<td>localisations au mètre près visibles par tous, y compris la Loutre d'Europe (OBS-28-071105, 5 m) et des orchidées rares ; piétinement et cueillettes autour d'une station signalée sur la carte</td>
+<td>aucune règle ne distingue ce que voit le public, ce que voient les validateurs et ce que reçoivent les chercheurs</td>
+<td>atteinte aux espèces que le Muséum veut faire connaître ; risque pour la réputation de l'établissement et de son programme</td>
+</tr>
+</tbody>
+</table>
+<p>La cause commune est <strong>organisationnelle</strong> : deux canaux aux règles différentes, aucune définition écrite d'une observation valide, « personne n'a jamais décrit nos données ».</p>
+<p><strong>L'entrée du dictionnaire de données pour trois attributs</strong> (1 pt). Exemple :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rubrique</th>
+<th>Espèce observée</th>
+<th>Date de l'observation</th>
+<th>Localisation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Définition</td>
+<td>espèce à laquelle l'observateur rattache l'individu vu ; elle est distinguée de l'<strong>espèce validée</strong>, attribut rempli par le validateur</td>
+<td>jour, et si possible heure, où l'individu a été vu (et non jour de transmission)</td>
+<td>point où l'individu a été vu, avec la précision de ce point</td>
+</tr>
+<tr class="even">
+<td>Type et format</td>
+<td>code choisi dans la liste des espèces tenue par le Muséum, affiché avec le nom commun et le nom scientifique ; niveau d'identification précisé (espèce, genre)</td>
+<td>date au format JJ/MM/AAAA, heure HH:MM facultative</td>
+<td>coordonnées géographiques (latitude, longitude) et précision en mètres</td>
+</tr>
+<tr class="odd">
+<td>Domaine de valeurs ou règle</td>
+<td>uniquement les codes de la liste, dans l'application comme dans le formulaire ; une espèce inscrite sur la liste des espèces sensibles déclenche la règle de diffusion</td>
+<td>date postérieure au lancement du programme et au plus tard égale à la date de transmission</td>
+<td>précision renseignée ; une localisation réduite à la commune est marquée « communale » et n'est jamais présentée comme un point</td>
+</tr>
+<tr class="even">
+<td>Caractère obligatoire</td>
+<td>obligatoire</td>
+<td>obligatoire au jour près</td>
+<td>obligatoire</td>
+</tr>
+<tr class="odd">
+<td>Source</td>
+<td>observateur (application, formulaire) ; espèce validée : validateur</td>
+<td>relevée automatiquement par l'application ; choisie dans un calendrier dans le formulaire</td>
+<td>position relevée par le téléphone, ou point placé par l'observateur sur la carte</td>
+</tr>
+<tr class="even">
+<td>Propriétaire</td>
+<td>direction des collections et de la recherche</td>
+<td>direction des collections et de la recherche</td>
+<td>direction des collections et de la recherche</td>
+</tr>
+<tr class="odd">
+<td>Sensibilité et diffusion</td>
+<td>liste des espèces sensibles tenue par l'intendant</td>
+<td>donnée liée à l'observateur, personne majeure : donnée personnelle (RGPD, annexe 2.5)</td>
+<td>précise pour les validateurs et les chercheurs autorisés ; élargie à une maille de plusieurs kilomètres sur la carte publique pour les espèces sensibles ; donnée personnelle, car elle révèle les déplacements de l'observateur</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trois règles de contrôle</strong> (0,5 pt), parmi :</p>
+<ul>
+<li><strong>à la saisie, les mêmes règles dans les deux canaux</strong> : dans le formulaire, espèce choisie dans la liste, date choisie dans un calendrier et jamais postérieure à la transmission, point obligatoirement placé sur la carte avec sa précision ; la seule commune n'est plus acceptée, ou l'observation est marquée « communale » ;</li>
+<li><strong>à la saisie, un seul enregistrement par observation</strong> : chaque observation reçoit dans le téléphone un identifiant unique, et un second envoi portant le même identifiant, ou le même observateur, la même espèce, la même date et heure et le même point, est écarté à l'arrivée ;</li>
+<li><strong>à la saisie, photo exigée</strong> pour les espèces difficiles à identifier ou sensibles ; sans photo, l'observation reste une donnée de découverte, non validable pour la recherche ;</li>
+<li><strong>à la validation, une grille écrite commune</strong> (ce qu'est une observation valide, niveau d'identification, photo nécessaire), une seconde validation pour les espèces sensibles ou sans photo, et un contrôle annuel d'un échantillon d'observations déjà validées ;</li>
+<li><strong>à la diffusion</strong>, localisation élargie sur la carte publique pour les espèces de la liste sensible.</li>
+</ul>
+<p><strong>Un indicateur de qualité des observations</strong> (0,5 pt). Exemple :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Nom</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Axe</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Taux d'observations exploitables pour la recherche</td>
+<td>observations validées, datées au jour près, localisées à moins de 100 m et sans doublon / observations transmises sur la période × 100</td>
+<td>export de l'application de sciences participatives ; contrôle annuel d'un échantillon par deux validateurs pour l'exactitude de l'espèce</td>
+<td>trimestrielle, présentée au propriétaire ; contrôle d'échantillon annuel</td>
+<td>au moins 80 % des observations transmises en 2030</td>
+<td>processus</td>
+</tr>
+</tbody>
+</table>
+<p>L'indicateur se lit avec les parts du contrôle (6 % de doublons, 18 % de localisations imprécises, 7 % de dates incomplètes, 36 % en attente) : chacune réduit la part des observations exploitables.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres attributs du dictionnaire (statut de validation, photo, observateur identifié par son pseudonyme), si les cinq rubriques demandées sont renseignées.</li>
+<li>Localisation imprécise rattachée à la complétude (la précision manque) plutôt qu'à l'exactitude, si la cause et la conséquence sont vues.</li>
+<li>Diffusion des espèces sensibles rattachée à l'accessibilité (qui voit quoi), si le constat de l'annexe est exploité.</li>
+<li>Indicateur de délai de validation (part des observations examinées dans les 30 jours) ou taux de doublons, s'il porte ses cinq champs et se relie à l'annexe.</li>
+<li>Chargée des sciences participatives proposée comme intendante des observations, un comité des validateurs tenant la grille commune, si la distinction entre décider et appliquer est respectée.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Dimensions récitées sans les relier aux observations de l'extrait ni aux parts du contrôle</em> (<code>JUR-T01</code>, <code>JUR-T08</code>).</li>
+<li><em>Dictionnaire de données confondu avec un modèle de données</em>, ou <em>requête de dédoublonnage, modèle de données</em> — exclus par l'énoncé (<code>JUR-T07</code>, <code>ET-23</code>).</li>
+<li><em>Solution réduite à un nettoyage ponctuel des 150 000 observations</em> : sans contrôle à la saisie ni grille de validation, les défauts reviennent chaque année.</li>
+<li><em>Indicateur sans formule, source, fréquence, cible ou axe</em>, ou générique (<code>ET-18</code>).</li>
+<li><em>Analyse du droit de la protection des espèces</em> au lieu d'une règle de diffusion des données — hors de la question.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ISO/IEC 25012 (2008), modèle de qualité des données</td>
+<td>exactitude, complétude, cohérence, actualité, accessibilité</td>
+<td><code>iso_iec_25012</code> ; F07 § 8.3 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Dictionnaire de données ; unicité ; indicateurs de qualité</td>
+<td>rubriques d'un dictionnaire ; dimension usuelle ; démarche de mesure</td>
+<td>F07 § 1 et § 8.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>propriétaire et intendant ; qualité et métadonnées parmi les onze domaines</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.1 et 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>données personnelles des observateurs, exactes et protégées, en principe</td>
+<td><code>rgpd</code> ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="22--les-méthodes-danalyse-au-service-des-publics-4-points">2.2 – Les méthodes d'analyse au service des publics (4 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.2 – Collecter, traiter, analyser et interpréter des données à des fins décisionnelles : <code>2.2.c</code> « Méthodologies d'analyse de données (descriptive, exploratoire, prédictive) adaptées au business model », trois questions de la directrice associées aux analyses descriptive, exploratoire et prédictive, avec données, limite et condition d'organisation, dans un établissement public dont environ un quart des produits sont des ressources propres ; appréciation critique d'une offre de prévision par l'IA. Limites : aucun calcul statistique, aucune requête, aucun nom de produit, aucune question de prix (la tarification relève de l'UE 3) ; aucune procédure de choix d'un prestataire ; ni chaîne décisionnelle à décrire, ni outils à comparer ; l'IA n'est pas présentée comme infaillible.</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.2 (billetterie, boutique et locations d'espaces : 5,3 M€, environ un quart des produits ; trois questions : évolution depuis 2023 par mois et par public et trajectoire des 450 000 entrées, profils des 9 500 titulaires du pass, séances du planétarium et classes refusées ; entrées de 300 000 en 2023 à 380 000 en 2028 : individuels de 185 000 à 235 000, élèves de 80 000 à 90 000, entrées des titulaires du pass de 35 000 à 55 000, planétarium de 92 000 à 110 000 ; entrées mensuelles de 2028, de 22 000 en janvier et en septembre à 40 000 en avril, aucun élève en juillet et en août ; 1 100 séances de 180 places remplies à environ 55 %, 260 complètes (mercredi, week-end, vacances), 420 à moins de la moitié (matins de semaine hors vacances) ; 350 demandes de classes refusées de mars à juin, séances du matin à moitié vides en janvier et en novembre ; billetterie depuis mars 2023, totaux mensuels avant, rouverture en 2022 ; refus téléphoniques enregistrés depuis septembre 2027 ; passages des titulaires depuis janvier 2025, ni âge ni composition du foyer, accompagnants non enregistrés ; météo jamais rapprochée ; calendrier scolaire ressaisi ; une chargée d'études, des chercheurs qui pratiquent la statistique sur leurs données, ni entrepôt ni outil ; offre : fiabilité de 98 % un an à l'avance, aucune préparation des données, copie de toutes les données, titulaires du pass compris, réutilisées pour tous les clients, modèle mis au point sur des parcs de loisirs et des sites touristiques, méthode confidentielle, abonnement de trois ans) ; annexe 2.5 (AI Act, RGPD) ; annexe 1.1 (produits de 22 M€ dont 15 M€ de contributions des membres, 450 000 entrées en 2033, offre pour les publics éloignés des musées, 90 000 élèves).</p>
+<p><strong>Barème indicatif (4 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Analyses descriptive, exploratoire et prédictive définies par la question à laquelle chacune répond</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Adaptation au modèle d'un établissement public dont environ un quart des produits sont propres : analyses au service de la mission et des ressources propres</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Chacune des trois questions associée à une méthode, avec les données mobilisées et une limite tirée de l'annexe (0,5 par question)</td>
+<td>1,5</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Une condition d'organisation par question, appliquée au cas</td>
+<td>0,5</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Offre du prestataire appréciée : trois points de vigilance argumentés et suite proposée à la directrice</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Les trois méthodes d'analyse</strong> (0,5 pt) (F08 § 2) :</p>
+<ul>
+<li>l'analyse <strong>descriptive</strong> répond à « que s'est-il passé ? » : agrégats, évolutions, répartitions, comparaisons à une cible, présentés dans des tableaux de bord ;</li>
+<li>l'analyse <strong>exploratoire</strong> répond à « que montrent les données que l'on ne cherchait pas ? » : profils, groupes, motifs, valeurs inhabituelles, recherchés sans hypothèse arrêtée à l'avance ;</li>
+<li>l'analyse <strong>prédictive</strong> répond à « que va-t-il se passer ? » : estimation d'une valeur future ou d'une probabilité à partir de l'historique et de facteurs explicatifs, qui reste une estimation, à présenter en fourchette. Elles se complètent et vont de la description à l'anticipation ; aucune ne décide à la place de la direction.</li>
+</ul>
+<p><strong>L'adaptation au modèle de l'établissement</strong> (0,5 pt) : le Muséum est un établissement public dont les contributions des membres (15 M€ sur 22 M€) financent l'essentiel de l'activité, mais dont la billetterie, la boutique et les locations d'espaces (5,3 M€) représentent environ un quart des produits. Les analyses ne servent donc pas d'abord à maximiser des recettes, comme dans une entreprise de loisirs : elles servent la <strong>mission</strong> (accueillir 450 000 entrées en 2033, ne plus refuser de classes, toucher des publics éloignés des musées, fidéliser les habitants) <strong>et</strong> les <strong>ressources propres</strong> (remplissage des séances, renouvellement des pass). Elles doivent aussi permettre de <strong>rendre compte</strong> aux membres de l'usage des moyens publics. Une séance du matin à moitié vide n'est pas seulement une recette perdue : c'est un créneau qui pourrait accueillir une classe refusée. Les indicateurs retenus mêlent donc fréquentation, diversité des publics et ressources, sans question de prix.</p>
+<p><strong>Les trois questions de la directrice</strong> (1,5 pt, 0,5 par question) :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Méthode</th>
+<th>Données mobilisées</th>
+<th>Une limite</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Évolution de la fréquentation depuis 2023, par mois et par public ; trajectoire des 450 000 entrées</td>
+<td><strong>descriptive</strong> : entrées par mois et par public, évolution, comparaison à la trajectoire. Lecture du tableau : de 300 000 à 380 000 entrées, mais la hausse de 2024 suit la réouverture et une année 2023 en partie reconstituée ; depuis 2024, le rythme est d'environ 12 000 à 13 000 entrées de plus par an (+ 15, + 10, + 15, + 10 milliers), moins que les 14 000 par an nécessaires pour atteindre 450 000 en 2033 : sans action, la trajectoire n'est pas tenue, d'autant que la hausse vient surtout des visiteurs individuels (+ 50 000) et des titulaires du pass (+ 20 000), les élèves ne progressant que de 10 000</td>
+<td>billets et entrées de la billetterie depuis mars 2023, réservations des groupes, passages des titulaires du pass, tableau de la chargée d'études</td>
+<td><strong>rupture de la série</strong> : avant mars 2023, seuls des totaux mensuels avec d'autres catégories de billets ; janvier et février 2023 sont reconstitués, et 2023 n'est donc pas comparable mois par mois ; les années d'avant la rénovation ne le sont pas du tout ; passages des titulaires enregistrés depuis 2025 seulement, leurs entrées de 2023 et 2024 étant des estimations de la direction des publics ; accompagnants des titulaires non comptés</td>
+</tr>
+<tr class="even">
+<td>2. Qui sont les titulaires du pass, et existe-t-il des groupes aux habitudes différentes ?</td>
+<td><strong>exploratoire</strong> : regrouper les titulaires selon leurs habitudes (nombre de visites, jours et mois, séances du planétarium, ancienneté d'adhésion, code postal), sans groupes fixés à l'avance, puis interpréter les groupes avec la direction des publics</td>
+<td>titulaires du pass (date d'adhésion, adresse) et passages au contrôle depuis janvier 2025, billets du planétarium</td>
+<td>passages connus depuis 2025 seulement ; ni âge ni composition du foyer : « seul ou accompagné » ne peut pas être observé ; groupes décrits par des habitudes, non par des profils ; les données des titulaires sont des données personnelles (annexe 2.5)</td>
+</tr>
+<tr class="odd">
+<td>3. Séances pleines ou à moitié vides ; séances et créneaux des classes à prévoir, période par période</td>
+<td><strong>prédictive</strong> : estimer, par période (semaine, jour, demi-journée), la demande des séances et des classes à partir de l'historique des ventes et des demandes de classes, du calendrier scolaire et de la météo, pour ajuster le nombre de séances et les créneaux réservés aux classes ; la partie « pourquoi » est d'abord une analyse descriptive des séances</td>
+<td>séances du planétarium (places vendues par séance depuis mars 2023), réservations des groupes avec les refus, calendrier scolaire, météo quotidienne</td>
+<td><strong>la demande n'est pas observée</strong> : une séance complète ou une classe refusée masque la demande non satisfaite, et les refus au téléphone ne sont enregistrés que depuis septembre 2027 ; historique court (depuis mars 2023) ; météo jamais rapprochée des entrées ; une corrélation (séances pleines pendant les vacances) n'est pas une explication certaine (F08 § 7) ; la prévision est une fourchette, pas une certitude</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Une condition d'organisation par question</strong> (0,5 pt), par exemple :</p>
+<ul>
+<li><strong>question 1</strong> : des <strong>définitions communes</strong> (ce qu'est une entrée, un visiteur, un public), une table de correspondance entre les anciennes et les nouvelles catégories de billets, et un propriétaire des données de fréquentation (la direction des publics) ; les exports du tableur font place à une base commune aux analyses ;</li>
+<li><strong>question 2</strong> : le <strong>respect des données personnelles</strong> des titulaires : finalité déterminée (proposer des activités), données limitées à ce qui est nécessaire, analyses conduites sur des données où les noms sont remplacés par un code, avis de la personne chargée de la protection des données ; et, pour connaître la composition des foyers, une question facultative au renouvellement du pass ;</li>
+<li><strong>question 3</strong> : des <strong>compétences d'analyse</strong> que la direction des publics n'a pas : un binôme entre la chargée d'études, qui connaît les publics, et un chercheur de l'établissement ou de l'université, qui pratique l'analyse statistique ; l'enregistrement systématique de toutes les demandes de classes refusées ; la décision (nombre de séances, créneaux réservés aux classes) reste à la directrice des publics et au responsable du planétarium.</li>
+</ul>
+<p><strong>L'offre du prestataire</strong> (1 pt ; trois points de vigilance argumentés sans suite proposée à la directrice : 0,5 point), parmi :</p>
+<ul>
+<li><strong>une promesse de fiabilité invérifiable</strong> : « 98 % un an à l'avance » ne dit ni ce qui est mesuré, ni sur quelles données ; avec un historique commencé en mars 2023 et une demande non observée (séances complètes, classes refusées), aucune prévision ne peut être garantie. Une IA n'est pas infaillible : ses prévisions sont des estimations à éprouver ;</li>
+<li><strong>un modèle mis au point ailleurs</strong> : les parcs de loisirs et les sites touristiques n'ont ni groupes scolaires, ni planétarium, ni mission publique ; un modèle appris sur d'autres publics porte leurs <strong>biais</strong> et peut se tromper systématiquement (F13 § 3) ;</li>
+<li><strong>« aucune préparation des données »</strong> : le modèle héritera de la rupture de 2023, des refus non enregistrés et de l'absence de profils ; la qualité des données conditionne celle des prévisions (F07 § 8.3) ;</li>
+<li><strong>les données personnelles</strong> : copier toutes les données de la billetterie, titulaires du pass compris, et les réutiliser pour les autres clients du prestataire va contre les principes de finalité déterminée et de données limitées à ce qui est nécessaire (RGPD, annexe 2.5) ; seules les données utiles, sans identité, devraient être transmises, dans un cadre contractuel qui en fixe l'usage ;</li>
+<li><strong>une méthode confidentielle</strong> : des prévisions livrées sans explication ne peuvent être ni comprises ni discutées ; le personnel qui les utilisera doit avoir un niveau suffisant de maîtrise de l'IA, exigé depuis le 2 février 2025 (AI Act, annexe 2.5), et la décision reste humaine (F13 § 4) ;</li>
+<li><strong>la dépendance</strong> : abonnement de trois ans, modèle et prévisions qui restent chez le prestataire, rien sur la reprise des données à la fin. <strong>Suite proposée</strong> : ne pas souscrire l'offre en l'état ; commencer par l'analyse descriptive et la fiabilisation des données (question 1, enregistrement des refus), puis, si la directrice le souhaite, un essai limité : prévoir la saison 2028 sans la connaître et comparer aux entrées réelles, avec des données réduites et sans identité, une méthode expliquée et des clauses sur l'usage et la restitution des données. Aucune procédure de choix d'un prestataire n'est à organiser.</li>
+</ul>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Sur la trajectoire, conclusion inverse (établissement sur la trajectoire), si elle s'appuie sur la moyenne de 2023 à 2028 et en signale la fragilité.</li>
+<li>Question 1 rattachée à une analyse descriptive prolongée d'une analyse diagnostique (expliquer pourquoi les élèves progressent peu), si la description est d'abord vue.</li>
+<li>Question 3 traitée par une analyse descriptive des séances puis une analyse prédictive, ou par des scénarios (prudent, central, favorable), si la limite de la demande non observée est vue.</li>
+<li>Autres conditions d'organisation (entrepôt de données simple, démarche progressive, comité de pilotage des analyses), si elles sont appliquées au cas.</li>
+<li>Essai de l'offre présenté comme une preuve de concept, si ses conditions (données réduites, mesure de la fiabilité, décision humaine) sont données.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>IA présentée comme infaillible</em>, offre acceptée sur la foi des « 98 % » (<code>ET-19</code>) ; <em>IA générative confondue avec l'apprentissage automatique</em> (<code>ET-09</code>).</li>
+<li><em>Corrélation présentée comme causalité</em> (<code>ET-26</code>) ; <em>données d'avant extrapolées sans précaution</em>, par exemple la série d'avant mars 2023 comparée telle quelle (<code>JUR-D06</code>).</li>
+<li><em>Analyses réduites à la recherche de recettes</em>, sans la mission de l'établissement public, ou <em>grille de prix et tarification</em> — hors de la question.</li>
+<li><em>Calcul statistique, modèle de prévision décrit techniquement</em> — exclus par l'énoncé (<code>JUR-T07</code>).</li>
+<li><em>Méthodes récitées sans les données ni les limites de l'annexe</em> (<code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Méthodes d'analyse descriptive, exploratoire et prédictive</td>
+<td>définitions et choix</td>
+<td>F08 § 2</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Corrélation et causalité ; extrapolation</td>
+<td>prudence d'interprétation</td>
+<td>F08 § 7 ; <code>erreurs_types.md</code> (ET-26)</td>
+<td>notion de cours</td>
+</tr>
+<tr class="odd">
+<td>Risques et gouvernance de l'IA</td>
+<td>biais, confidentialité, dépendance, validation humaine</td>
+<td>F13 § 3 et § 4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Règlement (UE) 2024/1689 (AI Act), modifié par le règlement (UE) 2026/1744</td>
+<td>maîtrise de l'IA du personnel depuis le 02/02/2025, application générale depuis le 02/08/2026, en principe</td>
+<td><code>ai_act</code> ; F13 § 5 ; annexe 2.5</td>
+<td>en vigueur, application échelonnée</td>
+</tr>
+<tr class="odd">
+<td>Règlement (UE) 2016/679 (RGPD), applicable depuis le 25/05/2018</td>
+<td>finalités déterminées, données limitées à ce qui est nécessaire, en principe</td>
+<td><code>rgpd</code> ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="23--le-cycle-de-vie-des-fichiers-de-numérisation-2-points">2.3 – Le cycle de vie des fichiers de numérisation (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§2.3 – Élaborer et piloter la gouvernance stratégique des données : <code>2.3.b</code> « Étapes du cycle de vie des données : création, stockage, usage, archivage, suppression », appliquées à deux catégories de fichiers de numérisation en suivant le projet de politique de conservation fourni ; <code>2.3.c</code> « Gouvernance de l'information : rôles, responsabilités, référentiels (ex. : DAMA-DMBOK) », rôles de propriétaire, d'intendant, de producteur et de dépositaire. Limites : durées fixées par l'établissement et données dans l'annexe ; aucune règle du code du patrimoine, aucune durée légale, aucune analyse juridique ; la numérisation est ici un cycle de vie de fichiers, sans cartographie du parcours d'une pièce (dossier 1) ; les versions conservées relèvent du cycle de vie, sans mesure d'empreinte (dossier 3).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.3 (environ 120 000 spécimens photographiés et 600 modèles 3D depuis 2016 ; métadonnées des prises de vue dans un tableur à part ; fichiers bruts, 96 To, tous conservés depuis 2016 ; versions de travail des images, 40 To, sans usage après validation, conservées sans limite ; images de référence, 12 To, validées par le conservateur, dans la base d'images hébergée par un laboratoire de l'université ; modèles 3D, 24 To, 8 versions en moyenne par modèle, toutes conservées ; données des chercheurs associés, 28 To, sur les disques du laboratoire et chez l'université ; disques remplis à 90 %, achat annuel de disques ; personne ne décide de la suppression ; aucun rôle désigné ; projet de politique de 2028 jamais validé : bruts 1 an après validation, versions de travail 3 mois, images de référence et modèles finals conservés tant que le spécimen figure dans les collections avec copie d'archivage relue chaque année, données des chercheurs jusqu'à 2 ans après le programme, accord de la personne désignée avant toute suppression, métadonnées enregistrées avec le fichier) ; annexe 2.5 (DAMA-DMBOK, ISO 15489-1) ; annexe 1.1 (laboratoire de numérisation du centre de conservation, service du numérique de 7 personnes, portail des collections de « Nature en partage 2033 »).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Étapes du cycle de vie (création, stockage, usage, archivage, suppression) et rôles de la gouvernance de l'information selon le DAMA-DMBOK</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Cycle de vie de deux catégories de fichiers, de la création à la suppression ou à l'archivage, avec les durées et le sort final du projet de politique (0,5 par catégorie)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Rôles de propriétaire, d'intendant, de producteur et de dépositaire attribués au sein de l'établissement, avec ce que fait chacun</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>Le cycle de vie et les rôles</strong> (0,5 pt) : toute donnée passe par cinq étapes, <strong>création, stockage, usage, archivage et suppression</strong> (F07 § 8.4) ; pour chacune, on fixe la durée d'usage courant, l'archivage éventuel, le sort final et la personne qui en décide. ISO 15489-1 pose le même principe pour les documents d'activité : des règles écrites, de la création au sort final (annexe 2.5 ; F06). Le DAMA-DMBOK, référentiel de bonnes pratiques et non norme (annexe 2.5 ; F02 § 1), place la gouvernance des données au centre de ses onze domaines, dont la qualité, les métadonnées, le stockage et les documents et contenus (F07 § 8.2). Le DAMA-DMBOK décrit notamment le <strong>propriétaire</strong>, responsable métier qui <strong>décide</strong>, et l'<strong>intendant</strong>, qui <strong>applique</strong> au quotidien (annexe 2.5 ; F07 § 8.1). On y ajoute usuellement ceux qui <strong>créent</strong> les données (producteurs), ceux qui les <strong>utilisent</strong>, et celui qui les <strong>garde</strong> techniquement sans décider de leur usage (dépositaire).</p>
+<p><strong>Le cycle de vie de deux catégories de fichiers</strong> (1 pt, 0,5 par catégorie). Exemple :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Fichiers bruts des prises de vue</th>
+<th>Images de référence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Création</td>
+<td>prise de vue par un technicien du laboratoire, plusieurs fichiers par spécimen ; métadonnées (numéro d'inventaire, date, technicien, appareil, réglages) enregistrées avec le fichier dès la prise de vue, et non plus dans un tableur à part</td>
+<td>retouche d'un fichier brut par un technicien, puis validation par le conservateur du domaine ; métadonnées enregistrées avec l'image</td>
+</tr>
+<tr class="even">
+<td>Stockage</td>
+<td>disques du laboratoire (96 To aujourd'hui)</td>
+<td>base d'images des conservateurs, hébergée par un laboratoire de l'université</td>
+</tr>
+<tr class="odd">
+<td>Usage</td>
+<td>produire l'image de référence ou le modèle 3D ; usage courant <strong>jusqu'à la validation, puis 1 an</strong></td>
+<td>publications, prêts, médiation, futur portail des collections, <strong>tant que le spécimen figure dans les collections</strong></td>
+</tr>
+<tr class="even">
+<td>Archivage</td>
+<td>aucun</td>
+<td><strong>copie d'archivage sur un second support, au centre de conservation, relue chaque année</strong></td>
+</tr>
+<tr class="odd">
+<td>Suppression ou sort final</td>
+<td><strong>suppression</strong> au terme de l'année qui suit la validation, avec l'accord de la personne désignée ; les bruts des spécimens déjà validés depuis plus d'un an, l'essentiel des 96 To, sont à supprimer dès l'adoption de la politique</td>
+<td><strong>conservation définitive</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Autres catégories possibles : <strong>versions de travail des images et versions intermédiaires des modèles 3D</strong> (création par les retouches successives ; stockage sur les disques du laboratoire ; usage jusqu'à la validation de l'image ou du modèle final, puis 3 mois ; aucun archivage ; suppression : les 40 To de versions de travail des images, sans usage, et la plupart des 8 versions par modèle 3D) ; <strong>données des chercheurs associés</strong> (création par les chercheurs ; stockage sur les disques du laboratoire et chez l'université ; usage pendant le programme de recherche, puis 2 ans ; remise au chercheur et à son établissement, ou archivage au Muséum des données qui documentent des spécimens ; suppression des copies du laboratoire).</p>
+<p>Appliquer la politique libère l'essentiel des disques du laboratoire, remplis à 90 %, sans rien perdre de ce qui doit durer : c'est l'image de référence et le modèle final, archivés, qui documentent le spécimen.</p>
+<p><strong>Les quatre rôles pour les fichiers de numérisation</strong> (0,5 pt). Exemple :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rôle</th>
+<th>Qui</th>
+<th>Ce qu'il fait</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Propriétaire</td>
+<td>la direction des collections et de la recherche</td>
+<td><strong>décide</strong> : fait valider la politique de conservation par la directrice, fixe les usages autorisés et les accès (portail, prêts, chercheurs), désigne la personne qui autorise les suppressions, arbitre avec les conservateurs qui veulent « tout garder »</td>
+</tr>
+<tr class="even">
+<td>Intendant</td>
+<td>M. Corentin QUINTERAC, responsable de la numérisation</td>
+<td><strong>applique</strong> : tient l'inventaire des fichiers et de leurs métadonnées, propose chaque trimestre la liste des fichiers arrivés au terme de leur durée, fait appliquer la politique au laboratoire, suit les dépôts des chercheurs, signale les écarts au propriétaire</td>
+</tr>
+<tr class="odd">
+<td>Producteurs</td>
+<td>les techniciens du laboratoire (fichiers bruts, versions de travail, images et modèles) ; les conservateurs, qui valident les images de référence ; les chercheurs associés (données déposées)</td>
+<td><strong>créent et décrivent</strong> : enregistrent les métadonnées à la création, signalent la validation qui fait courir les durées, trient et décrivent leurs dépôts avant la fin de leur programme</td>
+</tr>
+<tr class="even">
+<td>Dépositaire</td>
+<td>le service du numérique, M. Nicolas DERSANVAL (disques du laboratoire, copie d'archivage au centre de conservation) ; le laboratoire de l'université (base d'images et espace de stockage), avec des durées à convenir</td>
+<td><strong>garde</strong> : stocke, fait relire chaque année la copie d'archivage, exécute les suppressions décidées, sans décider de l'usage ni du sort des fichiers</td>
+</tr>
+</tbody>
+</table>
+<p>Le rôle qui manque aujourd'hui est celui du propriétaire : « personne ne décide de la suppression », et le service du numérique, simple dépositaire, a raison de ne pas décider à sa place.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autres catégories traitées (versions de travail, modèles 3D, données des chercheurs), si les cinq étapes sont renseignées avec les durées du projet de politique.</li>
+<li>Directrice de l'établissement proposée comme propriétaire, ou chaque conservateur pour son domaine, si le rôle de décision est décrit.</li>
+<li>Rôle d'utilisateur (médiation, communication, futur portail, chercheurs) mentionné en plus des quatre rôles demandés.</li>
+<li>Rôles présentés sous la forme d'une matrice de responsabilités (réalise, rend compte, consulté, informé), si les quatre rôles y figurent.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Cycle de vie réduit à l'archivage</em>, ou <em>durées inventées</em> au lieu de celles du projet de politique (<code>JUR-T08</code>).</li>
+<li><em>Conservation sans limite défendue « au cas où »</em>, ou <em>achat de disques présenté comme la solution</em>.</li>
+<li><em>Service du numérique présenté comme propriétaire des fichiers</em> : il en est dépositaire ; gouvernance confondue avec la gestion des disques.</li>
+<li><em>Règles du code du patrimoine ou durées légales</em> — exclues par l'énoncé (<code>JUR-T07</code>).</li>
+<li><em>Cartographie du parcours d'une pièce</em> ou <em>mesure de l'empreinte du stockage</em> — hors de la question (dossiers 1 et 3).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cycle de vie des données</td>
+<td>création, stockage, usage, archivage, suppression</td>
+<td>F07 § 8.4</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>DAMA-DMBOK, 2e édition (2017), révision lancée en 2024</td>
+<td>gouvernance au centre de onze domaines ; propriétaire et intendant</td>
+<td><code>dama_dmbok2</code> ; F07 § 8.1 et 8.2 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="odd">
+<td>ISO 15489-1, gestion des documents d'activité (concepts et principes), édition de 2016</td>
+<td>règles écrites de la création au sort final</td>
+<td><code>iso_15489_1</code> ; F06 ; annexe 2.5</td>
+<td>en vigueur</td>
+</tr>
+<tr class="even">
+<td>Rôles de producteur et de dépositaire</td>
+<td>création et garde des données, sans décision sur leur usage</td>
+<td>notion de cours (non décrite dans F07 ; dépositaire déjà retenu dans ex134)</td>
+<td>notion de cours</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="24--le-tableau-de-bord-trimestriel-du-service-du-numérique-2-points">2.4 – Le tableau de bord trimestriel du service du numérique (2 points)</h3>
+<p><strong>Référence au programme</strong></p>
+<ul>
+<li>§3.1 – Concevoir, construire et exploiter des outils de pilotage de la performance (budgets, indicateurs, tableaux de bord) : <code>3.1.d</code> « Construction et suivi de tableaux de bord SI (KPI, équilibrage performance / risques / coûts) », tableau de bord trimestriel du comité de direction en quatre axes (IT Balanced Scorecard), un indicateur par axe justifié par l'annexe, deux indicateurs complets. Limites : aucune analyse d'écarts, aucune refacturation, aucun coût complet, aucun calcul au-delà d'une lecture ; les sauvegardes non testées et les comptes actifs sont des indicateurs de risque, sans cadre de référence de sécurité (dossier 3) ; la panne de la billetterie est un indicateur, sans mission d'audit (dossier 3) ; les bornes hors service sont un constat, sans contrat (dossier 1).</li>
+</ul>
+<p><strong>Annexes mobilisées</strong> : annexe 2.4 (demande de la directrice : une page par trimestre sur ce qui fonctionne, ce qui menace, ce que coûte le numérique et ce qu'il prépare ; aucun tableau de bord ; 180 incidents notés au premier trimestre 2029 dans le tableur de M. DERSANVAL, sans ceux reçus par les autres agents ; 3 jours ouvrés en moyenne, 50 incidents sans date de résolution, aucun délai fixé ; billetterie en ligne : 99,9 %, 99,1 % et 100 %, panne de 6 heures un samedi des vacances d'hiver ; 7 séances annulées sur 280 ; 4 bornes sur 12 hors service depuis plus de deux mois ; sauvegardes jamais restaurées à l'essai ; 30 comptes de vacataires partis toujours actifs sur 45 ; dépenses de 2028 : 1 200 k€, dont personnel 420, abonnements 250, maintenance 180, matériel 150, site 90, dépannages urgents 70, études et projets nouveaux 40, soit un peu plus de 5 % des produits, et environ 3 % pour les études et projets) ; annexe 2.5 (IT Balanced Scorecard) ; annexe 1.1 (service du numérique de 7 personnes, dépenses du SI d'environ 1,2 M€, « Nature en partage 2033 » : portail en 2031, galerie « Vivant en mouvement »).</p>
+<p><strong>Barème indicatif (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Sous-question / item</th>
+<th>Attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Construction d'un tableau de bord du SI équilibré : objectifs, indicateurs restreints, axes, cibles et seuils, destinataire et fréquence, équilibre performance, risques et coûts</td>
+<td>0,5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Quatre axes, un indicateur par axe justifié par un constat de l'annexe 2.4, performance, risques et coûts représentés (0,25 par indicateur)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Deux indicateurs complets : formule, source, fréquence, cible et axe (0,25 par indicateur)</td>
+<td>0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Réponse attendue</strong></p>
+<p><strong>La construction d'un tableau de bord du SI équilibré</strong> (0,5 pt) : un tableau de bord est un ensemble <strong>restreint</strong> d'indicateurs reliés aux objectifs de son destinataire, avec des cibles, des seuils d'alerte, une tendance et un commentaire, pour décider (F08 § 3 ; F09 § 4.1). Il se construit à partir des objectifs (ici, ceux que fixe la directrice et « Nature en partage 2033 »), puis des questions de décision, des indicateurs, de leurs sources et de leur fréquence. L'IT Balanced Scorecard (annexe 2.5) l'organise en quatre axes : <strong>contribution</strong> à l'organisation (coûts), <strong>utilisateurs</strong> (service rendu aux équipes et aux publics), <strong>excellence opérationnelle</strong> (fonctionnement du service, continuité, sécurité) et <strong>orientation future</strong> (préparation de l'avenir). L'équilibre entre <strong>performance, risques et coûts</strong> évite les angles morts : un service disponible mais dont les sauvegardes n'ont jamais été testées, ou peu coûteux parce qu'il n'investit pas, ne sert pas l'établissement. Un tableau de bord <strong>trimestriel</strong> destiné au comité de direction est stratégique : une page, quelques indicateurs, et non l'inventaire des incidents (F09 § 4.1). Chaque indicateur porte une formule, une source, une fréquence, une cible et un axe, un responsable et, si possible, une action associée ; sa source doit être fiable, ce qui suppose d'enregistrer tous les incidents dans un même outil, au lieu du tableur actuel qui en ignore une partie.</p>
+<p><strong>Quatre axes, un indicateur par axe, dont deux complets</strong> (1 pt pour les quatre indicateurs justifiés, 0,5 pt pour deux indicateurs complets). Exemple :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Axe</th>
+<th>Indicateur</th>
+<th>Formule</th>
+<th>Source</th>
+<th>Fréquence</th>
+<th>Cible</th>
+<th>Constat de l'annexe 2.4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>utilisateurs (client) : performance</td>
+<td>Disponibilité de la billetterie en ligne</td>
+<td>heures de disponibilité / heures du mois × 100, relevé mensuel, et nombre de pannes de plus d'une heure un jour d'ouverture</td>
+<td>disponibilité publiée par l'éditeur, complétée par les signalements de la direction des publics</td>
+<td>mensuelle, présentée chaque trimestre</td>
+<td>au moins 99,5 % chaque mois et aucune panne de plus d'une heure un samedi ou pendant les vacances</td>
+<td>99,1 % en février 2029, panne de 6 heures un samedi des vacances d'hiver, aucune vente en ligne, file aux caisses</td>
+</tr>
+<tr class="even">
+<td>excellence opérationnelle (processus) : risques</td>
+<td>Part des applications critiques dont la restauration a été testée avec succès</td>
+<td>applications critiques restaurées avec succès lors d'un essai au cours du trimestre / applications critiques × 100</td>
+<td>comptes rendus des essais de restauration du service du numérique</td>
+<td>trimestrielle</td>
+<td>100 % d'ici fin 2029, en commençant par le logiciel de gestion des collections</td>
+<td>sauvegarde chaque nuit du serveur du logiciel de gestion des collections, aucune restauration d'essai jamais faite</td>
+</tr>
+<tr class="odd">
+<td>contribution (financier) : coûts</td>
+<td>Dépenses du SI rapportées aux produits de l'établissement</td>
+<td>dépenses du SI cumulées depuis le 1er janvier / produits cumulés sur la même période × 100, avec le détail par poste</td>
+<td>progiciel de gestion financière mis à disposition par la métropole</td>
+<td>trimestrielle (cumul)</td>
+<td>au plus 6 % des produits, avec la part des dépannages urgents en baisse</td>
+<td>1 200 k€ en 2028, un peu plus de 5 % des produits, dont 70 k€ de dépannages urgents par des prestataires</td>
+</tr>
+<tr class="even">
+<td>orientation future (apprentissage)</td>
+<td>Part des dépenses du SI consacrées aux études et projets de « Nature en partage 2033 »</td>
+<td>dépenses d'études et de projets nouveaux / dépenses du SI × 100</td>
+<td>progiciel de gestion financière, dépenses rattachées aux projets</td>
+<td>trimestrielle (cumul)</td>
+<td>au moins 10 % en 2030 (portail des collections en 2031, galerie « Vivant en mouvement »)</td>
+<td>40 k€ en 2028, environ 3 % des dépenses du SI</td>
+</tr>
+</tbody>
+</table>
+<p>Le corrigé donne les quatre indicateurs complets ; deux suffisent pour l'item 3. Le tableau de bord est présenté chaque trimestre au comité de direction par l'administrateur (l'administratrice) général(e) et M. DERSANVAL, avec pour chaque indicateur sa valeur, sa cible, sa tendance et l'action engagée.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Part des comptes de personnes parties désactivés dans les 48 heures (30 comptes de vacataires partis toujours actifs sur 45) à la place de l'indicateur de restauration, sur l'axe des risques.</li>
+<li>Part des séances du planétarium réalisées (7 annulées sur 280) ou part des bornes interactives en service (8 sur 12) sur l'axe des utilisateurs.</li>
+<li>Délai de résolution des incidents ou part des incidents résolus dans le délai fixé (3 jours en moyenne, 50 sans date, aucun délai) sur l'axe de l'excellence opérationnelle, si le tableau comporte par ailleurs un indicateur de risque.</li>
+<li>Axes nommés autrement (service rendu, fonctionnement et risques, coûts, préparation de l'avenir) ou indicateur environnemental, social ou de gouvernance intégré à un axe, si l'équilibre performance, risques et coûts est respecté.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><em>Indicateurs génériques</em>, <em>sans les cinq champs</em> ou <em>sans lien avec un constat de l'annexe</em> (<code>ET-18</code>) ; <em>tableau de bord limité aux indicateurs techniques</em>, sans coûts ni risques (<code>JUR-A02</code>).</li>
+<li><em>Nombre d'incidents présenté comme une mesure de la performance</em>, ou <em>inventaire de tous les constats</em> au lieu d'une page pour le comité de direction.</li>
+<li><em>Analyse d'écarts sur budget, refacturation aux directions ou coût complet</em> — exclus par l'énoncé (<code>JUR-T07</code>).</li>
+<li><em>Sauvegardes et comptes traités comme une politique de sécurité à construire</em> — hors de la question (dossier 3).</li>
+<li><em>Constats cités sans les chiffres de l'annexe</em> (<code>JUR-T08</code>).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Référentiel daté / fiche</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tableau de bord du SI ; indicateurs à cinq champs ; niveaux stratégique et de pilotage</td>
+<td>structure, équilibre, critique d'un suivi</td>
+<td>F08 § 3 ; F09 § 4.1 à 4.3</td>
+<td>notion de cours</td>
+</tr>
+<tr class="even">
+<td>Tableau de bord prospectif appliqué aux SI (<em>IT Balanced Scorecard</em>), Van Grembergen, 2001</td>
+<td>quatre axes : contribution, utilisateurs, excellence opérationnelle, orientation future</td>
+<td><code>van_grembergen_it_bsc</code> ; F09 § 4.1 ; annexe 2.5</td>
+<td>publié (modèle théorique)</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
