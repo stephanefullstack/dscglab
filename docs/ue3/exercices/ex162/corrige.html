@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrigé DSCG UE 3 : Intervenir partout en moins de trois jours : antennes en propre, réseau de…, VERNÉLIA</title>
+<meta name="description" content="Corrigé détaillé et barème, DSCG UE 3, session 2027. Intervenir partout en moins de trois jours : antennes en propre, réseau de réparateurs affiliés ou plateforme de mise en relation : VERNÉLIA : théorie des coûts de transaction et coût complet d'une intervention pour comparer des antennes en…">
+<link rel="canonical" href="https://stephanefullstack.github.io/dscglab/ue3/exercices/ex162/corrige.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfbf9'/%3E%3Cpath d='M8 0v32' stroke='%23c8475d' stroke-width='2'/%3E%3Cpath d='M0 11h32M0 19h32M0 27h32' stroke='%23a9c4e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+<script defer src="https://analytics.digitslane.com/script.js" data-website-id="68e8e7f6-691b-4430-bf7c-74b5f1236732" data-domains="stephanefullstack.github.io" data-do-not-track="true"></script>
+</head>
+<body class="corrige">
+<div class="copie">
+<aside class="marge">
+<a class="sigle" href="../../../index.html"><span>DSCG</span></a><a class="sigle ue" href="../../index.html"><span>UE 3</span></a>
+<p>Dossier 2</p><p>7 points</p><p>1 h 24</p><nav><a href="sujet.html">Sujet</a><a href="corrige.html" aria-current="page">Corrigé</a></nav>
+</aside>
+<main>
+<h1>Intervenir partout en moins de trois jours : antennes en propre, réseau de réparateurs affiliés ou plateforme de mise en relation</h1><p class="cas">VERNÉLIA : théorie des coûts de transaction et coût complet d'une intervention pour comparer des antennes en propre, un réseau de réparateurs affiliés et une plateforme de mise en relation dans les zones rurales</p><p class="avant">Corrigé indicatif et barème. Les mentions [V] signalent un point vérifié sur la source officielle ; les renvois F01 à F13 et JUR désignent des fiches de travail et les constats des rapports du jury.</p><p>Le sujet et son corrigé ont été construits sur la base de la réglementation applicable au 31/12/2026, sauf mention contraire.</p>
+<p>Textes intégrés (fiches datées) : F03 l'organisation et ses frontières (§ 0, compétences 1.4.c à 1.4.i ; § 2, théorie des coûts de transaction ; § 3.1, politiques de gestion du périmètre ; § 3.2, entreprise-réseau, marketplace et ubérisation ; § 3.3, gabarit d'argumentation ; § 5, pièges), F02 valeur et modèle économique (§ 2, charges fixes et variables, levier opérationnel), F13 registre des auteurs (§ 4, Coase et Williamson) (toutes à jour au 25/10/2026).</p>
+<p>Bien que le corrigé mentionne des auteurs, des textes et des données, il n'est pas attendu des candidats qu'ils en citent précisément les références. L'évaluation porte sur le choix et la justification des outils, la justesse des calculs, la pertinence de l'analyse au regard du cas et la qualité de la rédaction. Toute hypothèse explicite et cohérente avec l'énoncé est acceptée (avertissement du sujet) ; pour chaque question, la présentation des concepts et outils avant leur mobilisation puis la conclusion sont notées. Une erreur n'est sanctionnée qu'une fois : les calculs et les analyses qui en découlent sont notés en cohérence avec les résultats antérieurs du candidat.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Compétence visée</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1 Politique de périmètre actuelle et des trois options ; analyse de la transaction par la théorie des coûts de transaction (outil justifié) ; forme de coordination à privilégier</td>
+<td><code>1.4.c</code> Distinguer les choix de politique de gestion du périmètre de l'entité</td>
+<td style="text-align: right;">1,5</td>
+</tr>
+<tr class="even">
+<td>2.2 Coût annuel et coût complet par intervention des trois options dans le bassin pilote (production et transaction) ; volume d'indifférence entre l'antenne et le réseau d'affiliés ; option la moins coûteuse par bassin</td>
+<td><code>1.4.d</code> Évaluer ces choix au regard du contexte étudié</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td>2.3 Appréciation des trois options au-delà du coût (délai promis et qualité, dépendance et contrôle, flexibilité, image, techniciens associés)</td>
+<td><code>1.4.d</code> Évaluer ces choix au regard du contexte étudié ; <code>1.4.e</code> Argumenter des décisions relatives à la gestion du périmètre</td>
+<td style="text-align: right;">1,5</td>
+</tr>
+<tr class="even">
+<td>2.4 Politique préconisée pour les six bassins, objectifs, risques et dispositifs de pilotage</td>
+<td><code>1.4.e</code> Argumenter des décisions relatives à la gestion du périmètre</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>2.5 Note à M. Pascal DRUVENOT et à Mme Sandrine TORMELAY (20 lignes au maximum)</td>
+<td><code>1.4.i</code> Produire une synthèse rédigée et structurée concernant les choix en matière de gestion du périmètre</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td><strong>Dossier 2 – Intervenir partout en moins de trois jours : antennes en propre, réseau de réparateurs affiliés ou plateforme de mise en relation</strong></td>
+<td></td>
+<td style="text-align: right;"><strong>7</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dossier-2--intervenir-partout-en-moins-de-trois-jours--antennes-en-propre-réseau-de-réparateurs-affiliés-ou-plateforme-de-mise-en-relation-7-points">DOSSIER 2 – INTERVENIR PARTOUT EN MOINS DE TROIS JOURS : ANTENNES EN PROPRE, RÉSEAU DE RÉPARATEURS AFFILIÉS OU PLATEFORME DE MISE EN RELATION (7 points)</h2>
+<h3 id="21-caractériser-la-politique-de-périmètre-et-analyser-la-transaction-15-pt">2.1 Caractériser la politique de périmètre et analyser la transaction (1,5 pt)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>1.4.c</code> — Distinguer les choix de politique de gestion du périmètre de l'entité</li>
+</ul>
+<p><strong>Barème (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.1-01</td>
+<td>Politiques de périmètre définies (extension par intégration ou internalisation ; réduction ou réorganisation par externalisation ; dépassement des frontières : entreprise-réseau, réseaux d'entreprises, marketplace et ubérisation) et appliquées : politique actuelle = <strong>internalisation complète</strong> (toutes les interventions par des techniciens salariés, agences en propre, croissance par ouverture d'agences) ; A = <strong>internalisation</strong>, prolongement de la politique actuelle (extension du périmètre par une implantation nouvelle) ; B = <strong>dépassement des frontières : entreprise-réseau</strong> dont VERNÉLIA est la firme pivot (indépendants coordonnés par un contrat de trois ans : exclusivité de zone, formation, tenue, forfait, délai, contrôles) ; C = <strong>externalisation de l'intervention par une marketplace</strong>, logique d'<strong>ubérisation</strong> (indépendants payés à la tâche, attribués par la plateforme, sans lien durable avec VERNÉLIA)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.1-02</td>
+<td>Outil choisi et justifié : la <strong>théorie des coûts de transaction</strong> (la question oppose faire soi-même, faire faire par un partenaire lié par contrat et acheter sur un marché) ; Coase et Williamson présentés d'après le registre, chacun dans une phrase ; attributs de la transaction « intervention chez un abonné dans un bassin rural » appliqués au cas : <strong>spécificité des actifs</strong> moyenne à forte (méthodes de diagnostic de VERNÉLIA, relation avec l'abonné et réputation de la marque engagées à chaque visite, implantation dédiée au bassin ; savoir-faire de base de réparateur en revanche répandu) ; <strong>incertitude</strong> forte (volumes irréguliers, pointes de + 30 %, qualité d'une réparation qui ne se révèle qu'après coup, comportement d'un indépendant qui garde ses clients) ; <strong>fréquence</strong> forte et récurrente dans les grands bassins (2 000 interventions, environ 9 par jour ouvré sur quelque 220 jours), plus faible dans le bassin 6 (800)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.1-03</td>
+<td>Hypothèses comportementales appliquées (<strong>rationalité limitée</strong> : aucun contrat ne peut prévoir toutes les pannes ni définir une réparation « bien faite » ; <strong>opportunisme</strong> : priorité donnée à ses propres clients les semaines chargées, travail bâclé payé au forfait, hausse de la commission une fois la dépendance installée) et conclusion : la théorie conduit à écarter le <strong>marché</strong> (plateforme) pour une transaction spécifique, incertaine et fréquente, à privilégier la <strong>hiérarchie</strong> (antenne) là où la fréquence est la plus forte et une <strong>forme hybride</strong> (réseau d'affiliés encadré par contrat, formation et contrôles) ailleurs ; le recours au marché n'est défendable que pour des volumes faibles ou en appoint</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : la <strong>théorie des coûts de transaction</strong>, parce que la question porte sur la frontière de l'organisation : réaliser l'intervention en interne, la confier à un partenaire lié par un contrat durable ou l'acheter sur un marché. C'est l'outil du programme pour arbitrer entre internalisation et externalisation ; il prépare le chiffrage de la question 2.2, qui sépare coûts de production et coûts de transaction.</li>
+<li>Alternatives acceptées : une grille « faire ou faire faire » (compétence clé, contrôle, coût, flexibilité) si elle mobilise au moins la spécificité, l'incertitude et la fréquence ; la qualification de l'option C comme simple <strong>externalisation</strong> (réduction du périmètre) si la marketplace est nommée.</li>
+<li>Non accepté : une analyse de la structure interne de VERNÉLIA (forme ou configuration structurelle) à la place de l'analyse de la transaction ; un outil de diagnostic du secteur ; la qualification de VERNÉLIA comme plateforme dans l'option C (c'est un client de la plateforme).</li>
+</ul>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Concepts.</em> La <strong>gestion du périmètre</strong> fixe ce que l'organisation fait elle-même et ce qu'elle confie à d'autres. Elle peut <strong>étendre</strong> son périmètre (intégration, internalisation), le <strong>réduire ou le réorganiser</strong> (externalisation, recentrage) ou le <strong>dépasser</strong> en coordonnant des partenaires indépendants : <strong>entreprise-réseau</strong> (une firme pivot coordonne des partenaires juridiquement indépendants par des contrats et garde la marque, les méthodes et la relation client), réseaux d'entreprises, <strong>marketplace</strong> (plateforme qui met en relation offreurs et clients contre une commission) et <strong>ubérisation</strong> (coordination par une plateforme d'indépendants rémunérés à la tâche).</p>
+<p><em>Politique actuelle et options.</em></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Forme de coordination</th>
+<th>Politique de périmètre</th>
+<th>Faits du cas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Politique actuelle</td>
+<td>hiérarchie</td>
+<td><strong>internalisation complète</strong> ; croissance du périmètre par ouverture d'agences</td>
+<td>860 techniciens salariés, 34 agences, aucune intervention confiée à l'extérieur depuis 1986</td>
+</tr>
+<tr class="even">
+<td>A – Antennes en propre</td>
+<td>hiérarchie</td>
+<td><strong>internalisation</strong>, prolongement de la politique actuelle par une implantation nouvelle</td>
+<td>deux techniciens salariés, local, véhicules, encadrement par l'agence de rattachement</td>
+</tr>
+<tr class="odd">
+<td>B – Réparateurs affiliés</td>
+<td>forme hybride</td>
+<td><strong>dépassement des frontières : entreprise-réseau</strong>, VERNÉLIA firme pivot</td>
+<td>contrat de trois ans, exclusivité de zone, formation aux méthodes, tenue VERNÉLIA, forfait, délai de trois jours, visites de contrôle ; les affiliés restent indépendants et gardent leurs clients</td>
+</tr>
+<tr class="even">
+<td>C – Plateforme de mise en relation</td>
+<td>marché</td>
+<td><strong>externalisation</strong> de l'intervention par une <strong>marketplace</strong> ; logique d'<strong>ubérisation</strong></td>
+<td>réparateurs inscrits, payés à l'intervention, attribués au premier qui accepte, sous leur propre nom ; commission ; aucun engagement, préavis de trois mois</td>
+</tr>
+</tbody>
+</table>
+<p><em>Outil : la théorie des coûts de transaction.</em> Selon Coase (1937), internaliser une activité se justifie quand les coûts de transaction du marché (recherche du partenaire, négociation, contrôle) dépassent les coûts d'organisation interne. Williamson (1975, 1985) explique le choix entre marché, hiérarchie et formes hybrides par trois attributs de la transaction, la spécificité des actifs, l'incertitude et la fréquence, sous deux hypothèses de comportement, la rationalité limitée et l'opportunisme.</p>
+<p><em>Application à la transaction « intervention chez un abonné dans un bassin rural ».</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Attribut</th>
+<th>Lecture dans le cas</th>
+<th>Forme favorisée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Spécificité des actifs</td>
+<td>moyenne à forte : méthodes de diagnostic et de réparation propres à VERNÉLIA, pièces et diagnostic à distance du centre de relation clients, relation avec l'abonné et réputation de la marque engagées à chaque visite (objectif de trois jours du deuxième axe), implantation dédiée au bassin ; le savoir-faire de base d'un réparateur est en revanche répandu (2 à 5 réparateurs inscrits par bassin)</td>
+<td>hiérarchie ou hybride</td>
+</tr>
+<tr class="even">
+<td>Incertitude</td>
+<td>forte : pannes irrégulières (pointes de + 30 %), qualité d'une réparation qui ne se révèle qu'après le départ du réparateur (10 % de reprises lors de l'essai), comportement de partenaires qui servent aussi leurs propres clients</td>
+<td>hiérarchie ou hybride</td>
+</tr>
+<tr class="odd">
+<td>Fréquence</td>
+<td>forte et récurrente : de 800 à 2 000 interventions par an et par bassin, soit de 3 à 9 par jour ouvré environ ; la plus forte dans les bassins 1 et 2</td>
+<td>hiérarchie pour les plus fréquentes</td>
+</tr>
+<tr class="even">
+<td>Rationalité limitée</td>
+<td>aucun contrat ne peut décrire toutes les pannes ni définir à l'avance une réparation « bien faite »</td>
+<td>contrat incomplet à compléter par des contrôles</td>
+</tr>
+<tr class="odd">
+<td>Opportunisme</td>
+<td>l'affilié peut servir d'abord ses clients les semaines chargées (annexe 2.4), bâcler une intervention payée au forfait ; la plateforme peut relever sa commission quand VERNÉLIA dépendra d'elle (« elle suivra le marché »)</td>
+<td>marché risqué</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conclusion</strong> : la transaction est assez spécifique, incertaine et fréquente pour que la théorie écarte le recours au marché comme solution principale. Elle conduit à privilégier la <strong>hiérarchie</strong> (antenne) dans les bassins où la fréquence est la plus forte, et une <strong>forme hybride</strong> (réseau d'affiliés encadré par un contrat, une formation et des contrôles) ailleurs. La plateforme ne se défend que pour des volumes faibles ou comme appoint. Le chiffrage de la question 2.2 doit le vérifier : c'est pour l'option C que les coûts de transaction devraient être les plus lourds.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Spécificité des actifs jugée faible (un réparateur sait réparer un lave-linge), si le candidat montre que l'incertitude sur la qualité et la fréquence justifient quand même une forme hybride.</li>
+<li>Option B rapprochée d'un réseau d'entreprises de type franchise, si le candidat relève ce qui l'en distingue dans le cas (ni droit d'entrée ni redevance : c'est VERNÉLIA qui paie l'affilié).</li>
+<li>Option A qualifiée d'intégration ou d'extension du périmètre, si le lien avec la politique actuelle est fait.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T04</code> — Citer Coase ou Williamson sans définir les attributs de la transaction, ou les définir sans les appliquer à l'intervention en zone rurale.</li>
+<li><code>JUR-T01</code> — Réciter la théorie des coûts de transaction sans conclure sur la forme de coordination à privilégier.</li>
+<li><code>JUR-T03</code> — Recopier la description des options sans les situer parmi les politiques de périmètre.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3, partie 1.4 (théorie des coûts de transaction ; internalisation et externalisation ; entreprise-réseau, marketplace et « ubérisation ») ; guide pédagogique, p. 118 (extension, réduction, dépassement)</td>
+<td>politiques de périmètre</td>
+<td>[V]</td>
+<td>F03 § 0, § 2, § 3.1, § 3.2</td>
+</tr>
+<tr class="even">
+<td>Coase (1937), « The Nature of the Firm »</td>
+<td>coût du recours au marché</td>
+<td>[S]</td>
+<td>F13 § 4</td>
+</tr>
+<tr class="odd">
+<td>Williamson (1975, 1985)</td>
+<td>spécificité, incertitude, fréquence ; rationalité limitée, opportunisme ; marché, hiérarchie, formes hybrides</td>
+<td>[S]</td>
+<td>F13 § 4 ; F03 § 2</td>
+</tr>
+<tr class="even">
+<td>Sujet 2024, q. 2.4 (marketplace)</td>
+<td>commission, dépendance envers la plateforme</td>
+<td>[V]</td>
+<td>F03 § 3.2</td>
+</tr>
+</tbody>
+</table>
+<h3 id="22-chiffrer-les-trois-options-2-pts">2.2 Chiffrer les trois options (2 pts)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>1.4.d</code> — Évaluer ces choix au regard du contexte étudié</li>
+</ul>
+<p><strong>Barème (2 pts)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.2-01</td>
+<td>Option A, bassin pilote (1 600 interventions) : production 140 000 + 18 × 1 600 = <strong>168 800 €</strong> ; transaction (coordination interne) <strong>20 000 €</strong> ; coût annuel <strong>188 800 €</strong> ; coût complet <strong>118,00 €</strong> par intervention (105,50 + 12,50)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.2-02</td>
+<td>Option B : production 92 × 1 600 = <strong>147 200 €</strong> ; transaction 12 000 + 8 000 + 1 600 × 5 % × 120 = 12 000 + 8 000 + 9 600 = <strong>29 600 €</strong> ; coût annuel <strong>176 800 €</strong>, <strong>110,50 €</strong> par intervention. Option C : production 80 × 1 600 = <strong>128 000 €</strong> ; transaction 25 600 + 19 200 + 9 600 = <strong>54 400 €</strong> (commission 20 % × 80 × 1 600 ; reprises 1 600 × 10 % × 120 ; 48 abonnés perdus × 200) ; coût annuel <strong>182 400 €</strong>, <strong>114,00 €</strong> par intervention ; lecture : la production coûte le moins en C et le plus en A, la transaction l'inverse (<em>valorisé, non exigé</em> : 10,59 %, 16,74 %, 29,82 % du coût annuel) ; B est l'option la moins coûteuse du bassin pilote</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.2-03</td>
+<td>Volume d'indifférence entre A et B : 160 000 + 18 V = 20 000 + 98 V, d'où <strong>V = 140 000 / 80 = 1 750 interventions</strong> par an (coût commun 191 500 €, 109,43 € par intervention) ; au-delà, l'antenne est moins coûteuse, parce que ses charges sont surtout fixes</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.2-04</td>
+<td>Option la moins coûteuse par bassin, justifiée par les coûts des trois options ou par les volumes d'indifférence (A/B 1 750 ; B/C 20 000 / 16 = <strong>1 250</strong>) : bassins 1 et 2 → <strong>A</strong> (196 000 € et 194 200 €) ; bassins 3 et 4 → <strong>B</strong> (176 800 € et 157 200 €) ; bassins 5 et 6 → <strong>C</strong> (136 800 € et 91 200 €) ; <em>valorisé, non exigé</em> : total 952 200 €, 106,99 € par intervention, contre 1 121 400 € au coût actuel de 126 € ; avance faible dans le bassin 5 (800 € sur B)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : un <strong>coût complet par intervention</strong> qui ajoute aux coûts de production les coûts de transaction, comme le demande la théorie de la question 2.1 : comparer le coût interne au prix externe <strong>augmenté</strong> des coûts de transaction. Le <strong>volume d'indifférence</strong> s'appuie sur la séparation entre charges fixes et charges variables (raisonnement du seuil de rentabilité appliqué à deux structures de coûts).</li>
+<li>Alternatives acceptées : un graphique des trois droites de coût annuel ; le volume d'indifférence trouvé par le coût par intervention (160 000 / V + 18 = 20 000 / V + 98).</li>
+<li>Non accepté : comparer les seuls coûts de production (C paraîtrait la moins chère partout, à 80 € par intervention) ; oublier les abonnés perdus ou les reprises ; une actualisation des coûts sur la durée du contrat (hors du champ de la question).</li>
+</ul>
+<p><strong>Conventions rappelées</strong> (annexe 2.5)</p>
+<p>Coût annuel = coûts de production + coûts de transaction, pour le volume prévu en 2030 ; coût complet par intervention = coût annuel / interventions ; reprises = interventions × taux × 120 € ; abonnés perdus = interventions × 3 / 100 × 200 € ; part annuelle de la recherche, de la sélection et de la formation des affiliés = 36 000 / 3 = 12 000 €.</p>
+<p><strong>Calculs détaillés</strong> (bassin pilote : 1 600 interventions prévues en 2030)</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">A – Antenne en propre</th>
+<th style="text-align: right;">B – Réparateurs affiliés</th>
+<th style="text-align: right;">C – Plateforme</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coûts fixes de production</td>
+<td style="text-align: right;">104 000 + 18 000 + 12 000 + 6 000 = 140 000</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="even">
+<td>Coûts variables de production</td>
+<td style="text-align: right;">18 × 1 600 = 28 800</td>
+<td style="text-align: right;">92 × 1 600 = 147 200</td>
+<td style="text-align: right;">80 × 1 600 = 128 000</td>
+</tr>
+<tr class="odd">
+<td><strong>Coûts de production</strong></td>
+<td style="text-align: right;"><strong>168 800</strong></td>
+<td style="text-align: right;"><strong>147 200</strong></td>
+<td style="text-align: right;"><strong>128 000</strong></td>
+</tr>
+<tr class="even">
+<td>Coordination interne (planification, encadrement)</td>
+<td style="text-align: right;">20 000</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="odd">
+<td>Recherche, sélection, formation (part annuelle)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">36 000 / 3 = 12 000</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="even">
+<td>Visites de contrôle</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">16 × 500 = 8 000</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="odd">
+<td>Commission</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">20 % × 80 × 1 600 = 25 600</td>
+</tr>
+<tr class="even">
+<td>Reprises</td>
+<td style="text-align: right;">comprises dans l'antenne</td>
+<td style="text-align: right;">1 600 × 5 % × 120 = 9 600</td>
+<td style="text-align: right;">1 600 × 10 % × 120 = 19 200</td>
+</tr>
+<tr class="odd">
+<td>Abonnés perdus</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">1 600 × 3 / 100 = 48 × 200 = 9 600</td>
+</tr>
+<tr class="even">
+<td><strong>Coûts de transaction</strong></td>
+<td style="text-align: right;"><strong>20 000</strong></td>
+<td style="text-align: right;"><strong>29 600</strong></td>
+<td style="text-align: right;"><strong>54 400</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Coût annuel</strong></td>
+<td style="text-align: right;"><strong>188 800</strong></td>
+<td style="text-align: right;"><strong>176 800</strong></td>
+<td style="text-align: right;"><strong>182 400</strong></td>
+</tr>
+<tr class="even">
+<td>Coût de production par intervention</td>
+<td style="text-align: right;">105,50</td>
+<td style="text-align: right;">92,00</td>
+<td style="text-align: right;">80,00</td>
+</tr>
+<tr class="odd">
+<td>Coût de transaction par intervention</td>
+<td style="text-align: right;">12,50</td>
+<td style="text-align: right;">18,50</td>
+<td style="text-align: right;">34,00</td>
+</tr>
+<tr class="even">
+<td><strong>Coût complet par intervention</strong></td>
+<td style="text-align: right;"><strong>118,00</strong></td>
+<td style="text-align: right;"><strong>110,50</strong></td>
+<td style="text-align: right;"><strong>114,00</strong></td>
+</tr>
+<tr class="odd">
+<td>Part des coûts de transaction</td>
+<td style="text-align: right;">10,59 %</td>
+<td style="text-align: right;">16,74 %</td>
+<td style="text-align: right;">29,82 %</td>
+</tr>
+</tbody>
+</table>
+<p><em>Fonctions de coût annuel</em> (V = interventions par an) : A = 160 000 + 18 V ; B = 20 000 + 98 V (92 + 5 % × 120 = 98) ; C = 114 V (80 + 16 + 12 + 6 = 114, sans coût fixe).</p>
+<p><em>Volumes d'indifférence.</em></p>
+<ul>
+<li>A et B : 160 000 + 18 V = 20 000 + 98 V, soit 80 V = 140 000 et <strong>V = 1 750 interventions</strong> par an ; coût annuel commun 191 500 €, soit 109,43 € par intervention.</li>
+<li>B et C : 20 000 + 98 V = 114 V, soit <strong>V = 1 250 interventions</strong> par an ; coût commun 142 500 € (114,00 € par intervention).</li>
+<li><em>Valorisé, non exigé</em> : A et C : 160 000 / 96 = 1 666,67, soit 1 667 interventions.</li>
+</ul>
+<p><em>Option la moins coûteuse par bassin</em> (coûts annuels en euros)</p>
+<table>
+<thead>
+<tr class="header">
+<th>Bassin</th>
+<th style="text-align: right;">Interventions 2030</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">B</th>
+<th style="text-align: right;">C</th>
+<th style="text-align: center;">Option la moins coûteuse</th>
+<th style="text-align: right;">Avance sur la suivante</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 – Manche (sud)</td>
+<td style="text-align: right;">2 000</td>
+<td style="text-align: right;"><strong>196 000</strong> (98,00)</td>
+<td style="text-align: right;">216 000</td>
+<td style="text-align: right;">228 000</td>
+<td style="text-align: center;">A</td>
+<td style="text-align: right;">20 000</td>
+</tr>
+<tr class="even">
+<td>2 – Orne (est)</td>
+<td style="text-align: right;">1 900</td>
+<td style="text-align: right;"><strong>194 200</strong> (102,21)</td>
+<td style="text-align: right;">206 200</td>
+<td style="text-align: right;">216 600</td>
+<td style="text-align: center;">A</td>
+<td style="text-align: right;">12 000</td>
+</tr>
+<tr class="odd">
+<td>3 – Eure-et-Loir (sud)</td>
+<td style="text-align: right;">1 600</td>
+<td style="text-align: right;">188 800</td>
+<td style="text-align: right;"><strong>176 800</strong> (110,50)</td>
+<td style="text-align: right;">182 400</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: right;">5 600</td>
+</tr>
+<tr class="even">
+<td>4 – Somme (est)</td>
+<td style="text-align: right;">1 400</td>
+<td style="text-align: right;">185 200</td>
+<td style="text-align: right;"><strong>157 200</strong> (112,29)</td>
+<td style="text-align: right;">159 600</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: right;">2 400</td>
+</tr>
+<tr class="odd">
+<td>5 – Aisne (nord)</td>
+<td style="text-align: right;">1 200</td>
+<td style="text-align: right;">181 600</td>
+<td style="text-align: right;">137 600</td>
+<td style="text-align: right;"><strong>136 800</strong> (114,00)</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: right;">800</td>
+</tr>
+<tr class="even">
+<td>6 – Loir-et-Cher (nord)</td>
+<td style="text-align: right;">800</td>
+<td style="text-align: right;">174 400</td>
+<td style="text-align: right;">98 400</td>
+<td style="text-align: right;"><strong>91 200</strong> (114,00)</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: right;">7 200</td>
+</tr>
+<tr class="odd">
+<td><strong>Six bassins</strong></td>
+<td style="text-align: right;"><strong>8 900</strong></td>
+<td style="text-align: right;">1 120 200</td>
+<td style="text-align: right;">992 200</td>
+<td style="text-align: right;">1 014 600</td>
+<td style="text-align: center;"><strong>952 200</strong> (106,99)</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>Entre parenthèses : coût complet par intervention de l'option la moins coûteuse. Au coût actuel de 126 € par intervention, les 8 900 interventions coûteraient 1 121 400 € ; la combinaison la moins coûteuse économiserait 169 200 € par an.</p>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Concept.</em> Le coût de chaque option additionne des <strong>coûts de production</strong> (réaliser l'intervention) et des <strong>coûts de transaction</strong> (trouver, former, coordonner et contrôler le prestataire, et supporter ses défaillances). Les trois options ont des <strong>structures de coûts</strong> opposées : l'antenne a des charges surtout fixes (160 000 € par an), la plateforme des charges entièrement variables (114 € par intervention) ; le réseau d'affiliés est entre les deux.</p>
+<p><em>Lecture.</em> Dans le bassin pilote, la plateforme a le coût de production le plus faible (80 €) mais les coûts de transaction les plus lourds (34 € par intervention, 29,82 % de son coût) : la commission, les reprises et les abonnés perdus effacent son avantage. L'antenne a les coûts de transaction les plus faibles (12,50 €) mais des charges fixes trop lourdes pour 1 600 interventions. Le réseau d'affiliés est le moins coûteux (110,50 €), 7,50 € de moins que l'antenne et 3,50 € de moins que la plateforme. Le chiffrage confirme la théorie : plus on se rapproche du marché, plus les coûts de transaction pèsent.</p>
+<p><strong>Conclusion</strong> : l'antenne devient moins coûteuse que le réseau d'affiliés à partir de <strong>1 750 interventions</strong> par an, et le réseau moins coûteux que la plateforme à partir de 1 250. Sur le seul critère du coût, il faut des antennes dans les bassins 1 et 2, des affiliés dans les bassins 3 et 4 et la plateforme dans les bassins 5 et 6 (952 200 € par an, 106,99 € par intervention). Toutes ces options coûtent moins que la situation actuelle (126 €). L'avance de la plateforme dans le bassin 5 est minime (800 €, 0,67 € par intervention) et le bassin 2 ne dépasse le volume d'indifférence que de 150 interventions (7,89 % de son volume).</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Abonnés perdus classés hors des coûts de transaction (coût de la non-qualité présenté à part), si ce coût est compté dans le coût complet.</li>
+<li>Recherche, sélection et formation des affiliés comptées pour 36 000 € la première année, si l'hypothèse est écrite et si le candidat signale qu'elle pénalise l'option B par rapport à la convention.</li>
+<li>Option la moins coûteuse par bassin déterminée à partir des seuls volumes d'indifférence, sans les coûts de chaque bassin.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-P02</code> — Ne pas appliquer les conventions de l'annexe 2.5 : part annuelle de la formation, classement de la coordination interne de l'antenne, abonnés perdus.</li>
+<li><code>JUR-T10</code> — Calculer un volume d'indifférence avec les coûts par intervention d'un seul volume (118,00 contre 110,50) au lieu des fonctions de coût.</li>
+<li><code>JUR-T08</code> — Calculer sans interpréter : ne pas relever que les coûts de transaction font perdre à la plateforme son avantage de coût de production.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3, partie 1.4 ; guide pédagogique, p. 118 (évaluer les choix au regard du contexte) ; sujet 2024, q. 2.5 (comparaison chiffrée de deux contrats de réseau)</td>
+<td>chiffrage des options</td>
+<td>[V] ; [S] pour le seuil d'indifférence entre une charge variable et une charge fixe (F03)</td>
+<td>F03 § 0, § 3.2</td>
+</tr>
+<tr class="even">
+<td>Comparaison du coût interne et du prix externe augmenté des coûts de transaction</td>
+<td>coût complet par intervention</td>
+<td>[S]</td>
+<td>F03 § 2</td>
+</tr>
+<tr class="odd">
+<td>Charges fixes et variables, structure de coûts</td>
+<td>volume d'indifférence</td>
+<td>[V]</td>
+<td>F02 § 2</td>
+</tr>
+</tbody>
+</table>
+<h3 id="23-apprécier-les-options-au-delà-du-coût-15-pt">2.3 Apprécier les options au-delà du coût (1,5 pt)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>1.4.d</code> — Évaluer ces choix au regard du contexte étudié</li>
+<li><code>1.4.e</code> — Argumenter des décisions relatives à la gestion du périmètre</li>
+</ul>
+<p><strong>Barème (1,5 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.3-01</td>
+<td>Objectif de trois jours du deuxième axe et qualité : A le tient le mieux (95 % en moins de trois jours, méthodes et tenue VERNÉLIA) tant que le volume reste dans la capacité, mais le bassin 1 occupe l'antenne à <strong>100 %</strong> et le bassin 2 à <strong>95 %</strong> : les pointes de + 30 % ne passent pas sans appoint ; B le tient par contrat (délai de trois jours, formation, contrôles), sous réserve de la priorité que l'affilié donne à ses clients et de sa capacité (700 interventions par réparateur dans le bassin 3) ; C ne la tient pas (71 % lors de l'essai, 10 % de reprises, 12 résiliations pour 400 demandes), alors que les abonnés éloignés résilient déjà deux fois plus souvent</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.3-02</td>
+<td>Dépendance, contrôle et flexibilité : A = contrôle complet, mais charges fixes (160 000 €) rigides face à des volumes incertains et recrutement de six mois ; B = dépendance réciproque (exclusivité de zone, un à trois affiliés par bassin, un seul candidat dans le bassin 2), contrôle par les visites et le contrat, coût presque entièrement variable ; C = la plus flexible (aucun engagement, préavis de trois mois, pas de frais fixes) mais aucune maîtrise de la qualité ni de la commission, révisable chaque année (« elle suivra le marché ») : le coût de 114 € n'est garanti qu'un an ; sensibilité : si le volume du bassin 2 baissait de 10 % (1 710), B y deviendrait moins coûteuse (187 580 € contre 190 780 €)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="odd">
+<td>2.3-03</td>
+<td>Image, relation client et techniciens associés : en C, l'abonné voit un réparateur inconnu sous un autre nom (la relation client et la réputation passent à la plateforme) ; en B, tenue VERNÉLIA mais risque de confusion ; réaction des techniciens associés (fait du cas) : l'antenne est acceptée et des volontaires se proposent (recrutement plus rapide), le recours à des indépendants heurte le projet coopératif (« ceux qui réparent sont ceux qui décident ») ; la responsable de l'agence voisine ne peut pas contrôler des indépendants ; conclusion par option</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : une <strong>grille multicritère</strong> (délai et qualité, contrôle et dépendance, flexibilité, image et relation client, acceptation interne) qui complète le coût de la question 2.2 par les critères que la théorie des coûts de transaction met en avant (incertitude, opportunisme) et par les positions de l'annexe 2.4.</li>
+<li>Alternatives acceptées : une grille d'avantages et d'inconvénients par option, si la conclusion compare les options ; une grille notée et pondérée, si les poids sont justifiés par l'axe 2 du plan.</li>
+<li>Non accepté : une appréciation sans les faits du cas (capacité de l'antenne, essai de 2028, commission révisable, positions) ; une discussion du statut juridique des indépendants ou des règles des sociétés coopératives (hors du champ de la question).</li>
+</ul>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Concept.</em> Un choix de périmètre ne s'apprécie pas sur le seul coût : il engage la maîtrise de la qualité, la dépendance envers des partenaires, la capacité d'adaptation aux volumes, l'image auprès des clients et l'adhésion des salariés. Les coûts de transaction chiffrés (reprises, abonnés perdus) ne mesurent qu'une partie des risques d'opportunisme et d'incertitude.</p>
+<p><em>Appréciation.</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Critère</th>
+<th>A – Antenne en propre</th>
+<th>B – Réparateurs affiliés</th>
+<th>C – Plateforme</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Objectif de trois jours du deuxième axe et qualité</td>
+<td>le mieux tenu : 95 % en moins de trois jours, méthodes et tenue VERNÉLIA ; mais bassin 1 à 100 % de la capacité, bassin 2 à 95 % : les pointes de + 30 % ne passent pas</td>
+<td>tenu par contrat, formation et contrôles ; affilié tenté de servir d'abord ses clients les semaines chargées ; capacité à vérifier (700 interventions pour le candidat du bassin 3)</td>
+<td>non tenu : 71 % lors de l'essai, 10 % de reprises, 12 résiliations pour 400 demandes ; or les abonnés éloignés résilient déjà deux fois plus souvent</td>
+</tr>
+<tr class="even">
+<td>Contrôle et dépendance</td>
+<td>contrôle complet ; dépend du recrutement (six mois)</td>
+<td>dépendance réciproque : exclusivité de zone, peu de candidats (un seul dans le bassin 2) ; contrôle par seize visites par an</td>
+<td>dépendance envers un intermédiaire qui fixe sa commission chaque année ; aucune maîtrise du choix du réparateur</td>
+</tr>
+<tr class="odd">
+<td>Flexibilité face à des volumes incertains</td>
+<td>faible : 160 000 € de charges fixes ; au-dessous de 1 750 interventions, l'antenne coûte plus que le réseau</td>
+<td>bonne : coût presque entièrement variable (20 000 € fixes), engagement de trois ans</td>
+<td>maximale : aucun engagement, préavis de trois mois, aucun coût fixe</td>
+</tr>
+<tr class="even">
+<td>Image et relation client</td>
+<td>renforcées : l'abonné est servi par VERNÉLIA</td>
+<td>tenue VERNÉLIA, mais un indépendant qui peut proposer ses propres services</td>
+<td>l'abonné est servi par un inconnu sous son propre nom ; la relation passe à la plateforme</td>
+</tr>
+<tr class="odd">
+<td>Techniciens associés et agences</td>
+<td>acceptée ; des techniciens se portent volontaires</td>
+<td>heurte le projet coopératif : d'autres que les associés font le métier</td>
+<td>rejet encore plus net ; contrôle impossible pour l'agence voisine</td>
+</tr>
+</tbody>
+</table>
+<p><em>Sensibilité.</em> Dans le bassin 2, le volume ne dépasse le seuil de 1 750 que de 150 interventions : avec 10 % d'interventions en moins (1 710), B coûterait 187 580 € contre 190 780 € pour l'antenne. Dans le bassin 5, l'avance de la plateforme (800 €) est très inférieure au coût de ses abonnés perdus (36 abonnés, 7 200 €), que la convention ne compte que pour une année alors qu'un abonné perdu l'est souvent pour plusieurs années.</p>
+<p><strong>Conclusion</strong> : l'antenne est la meilleure option pour l'objectif de délai et l'adhésion interne, mais seulement dans les bassins assez grands et avec un appoint pour les pointes. Le réseau d'affiliés offre le meilleur compromis entre coût, délai et flexibilité, sous réserve d'un contrat et d'un contrôle exigeants. La plateforme, la plus flexible, ne tient pas l'objectif de trois jours qui fonde le deuxième axe du plan et transfère la relation client à un tiers : elle ne convient qu'en appoint.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Plateforme jugée acceptable dans le bassin 6 (faible fréquence, coût le plus bas), si le candidat pose des conditions de délai et de qualité et prévoit d'en changer si elles ne sont pas tenues.</li>
+<li>Autres critères cohérents (sécurité des clients à domicile, conditions de travail des techniciens sur la route).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T05</code> — Apprécier les options sans revenir au chiffrage (capacité de l'antenne, volumes d'indifférence, faible avance de la plateforme dans le bassin 5).</li>
+<li><code>JUR-T02</code> — Énumérer des avantages et des inconvénients généraux de l'externalisation sans les faits de l'annexe 2.4 ni l'essai de 2028.</li>
+<li><code>JUR-T01</code> — Traiter la réaction des techniciens associés comme une question juridique au lieu d'un fait du cas qui conditionne la réussite de l'option.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Guide pédagogique, p. 118 : évaluer les choix de périmètre au regard du contexte ; décisions argumentées</td>
+<td>appréciation</td>
+<td>[V]</td>
+<td>F03 § 0, § 3.3</td>
+</tr>
+<tr class="even">
+<td>Sujet 2024, q. 2.4 et 2.5 (avantages et inconvénients, puis analyse comparative)</td>
+<td>structure de l'appréciation</td>
+<td>[V]</td>
+<td>F03 § 3.2, § 3.3</td>
+</tr>
+<tr class="odd">
+<td>Ubérisation : coordination d'indépendants à la tâche par une plateforme, qualité, partage de la valeur</td>
+<td>option C</td>
+<td>[S]</td>
+<td>F03 § 3.2</td>
+</tr>
+</tbody>
+</table>
+<h3 id="24-préconiser-la-politique-et-son-pilotage-1-pt">2.4 Préconiser la politique et son pilotage (1 pt)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>1.4.e</code> — Argumenter des décisions relatives à la gestion du périmètre</li>
+</ul>
+<p><strong>Barème (1 pt)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Attendu</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2.4-01</td>
+<td>Politique préconisée, argumentée et chiffrée, par bassin : par exemple <strong>antennes dans les bassins 1 et 2</strong> (au-dessus de 1 750), <strong>réseau d'affiliés dans les bassins 3 à 6</strong> (y compris 5 et 6, où la plateforme est un peu moins coûteuse mais ne tient pas le délai), <strong>plateforme en appoint</strong> pour les pointes des antennes ; coût <strong>960 200 €</strong> par an (107,89 € par intervention), hors coût de l'appoint (chaque intervention confiée à la plateforme pendant une pointe coûte 96 € de plus qu'à l'antenne, 114 − 18, les charges fixes de l'antenne restant dues), <strong>8 000 €</strong> de plus que la combinaison la moins coûteuse (0,84 %), <strong>161 200 €</strong> de moins qu'aujourd'hui ; objectifs (95 % des interventions en moins de trois jours ouvrés dans les six bassins dès 2030, coût par intervention sous 126 €, résiliations ramenées au niveau des autres abonnés) et risques (recrutement des quatre techniciens, faible nombre de candidats, opportunisme des affiliés, volume du bassin 2 proche du seuil, rejet par les associés)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+<tr class="even">
+<td>2.4-02</td>
+<td>Dispositifs de pilotage : indicateurs mensuels par bassin et par option (délai moyen et part des interventions en moins de trois jours, taux de reprise, réclamations et résiliations, coût complet par intervention comparé à 98 à 123 €, volume comparé aux seuils de 1 750 et 1 250, occupation des antennes) ; conditions de performance dans les contrats des affiliés (part du forfait liée au délai et aux reprises, fait du cas à négocier) et visites de contrôle ; suivi de la commission de la plateforme ; <strong>révision annuelle</strong> du choix de chaque bassin dans le budget ; présentation du projet aux techniciens associés (volontaires pour les antennes, rôle de formateurs et de contrôleurs des affiliés)</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : une <strong>décision par bassin</strong>, fondée sur les volumes d'indifférence corrigés par l'appréciation de la question 2.3, et un <strong>dispositif de pilotage</strong> (indicateurs, contrats, révision) qui réduit l'incertitude et l'opportunisme relevés à la question 2.1.</li>
+<li>Alternatives acceptées : la plateforme retenue dans le bassin 6, avec des conditions de délai et une bascule prévue vers les affiliés ; l'antenne écartée dans le bassin 2 (réseau d'affiliés avec un second candidat à trouver), si la sensibilité au volume est invoquée ; une mise en œuvre progressive (bassin pilote en 2030, autres bassins en 2031).</li>
+<li>Non accepté : la plateforme pour tous les bassins au motif de la flexibilité ; des antennes partout (1 120 200 €, 168 000 € de plus que la combinaison la moins coûteuse) ; une préconisation sans indicateurs ni révision.</li>
+</ul>
+<p><strong>Réponse attendue</strong></p>
+<p><em>Concept.</em> Une décision de périmètre doit être argumentée sur des critères économiques, opérationnels et humains, et s'accompagner d'un pilotage : les formes hybrides et le recours au marché déplacent le contrôle de gestion vers le suivi des partenaires (indicateurs de performance, conditions des contrats, contrôles).</p>
+<p><em>Préconisation : une politique différenciée selon le volume des bassins.</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>Bassin</th>
+<th>Option retenue</th>
+<th>Justification</th>
+<th style="text-align: right;">Coût annuel</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 et 2</td>
+<td>antenne en propre, avec la plateforme en appoint pour les pointes</td>
+<td>au-dessus de 1 750 interventions ; fréquence la plus forte ; techniciens volontaires ; capacité à 100 % et 95 % : l'appoint couvre les pointes ; hors coût de l'appoint (96 € de plus par intervention confiée à la plateforme, 114 − 18)</td>
+<td style="text-align: right;">196 000 + 194 200 = 390 200</td>
+</tr>
+<tr class="even">
+<td>3 et 4</td>
+<td>réseau de réparateurs affiliés</td>
+<td>option la moins coûteuse ; trois candidats dans chaque bassin</td>
+<td style="text-align: right;">176 800 + 157 200 = 334 000</td>
+</tr>
+<tr class="odd">
+<td>5 et 6</td>
+<td>réseau de réparateurs affiliés, plutôt que la plateforme</td>
+<td>800 € et 7 200 € de plus par an, soit 0,67 € et 9,00 € par intervention, pour tenir la promesse de délai là où l'essai de la plateforme a échoué (71 %) ; deux candidats dans chaque bassin</td>
+<td style="text-align: right;">137 600 + 98 400 = 236 000</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td></td>
+<td>hors coût de l'appoint ; 8 000 € de plus que la combinaison la moins coûteuse (0,84 %) ; 161 200 € de moins qu'aujourd'hui</td>
+<td style="text-align: right;"><strong>960 200</strong> (107,89 € par intervention)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Objectifs</em> : 95 % des interventions en moins de trois jours ouvrés dans les six bassins à la fin de 2030 ; coût complet par intervention inférieur au coût actuel (126 €) dans chaque bassin ; résiliations des abonnés éloignés ramenées au niveau des autres.</p>
+<p><em>Risques</em> : recrutement ou mutation de quatre techniciens (six mois) ; trop peu d'affiliés candidats, ou affiliés qui privilégient leurs clients ; baisse du volume du bassin 2 sous le seuil ; hausse de la commission de la plateforme utilisée en appoint ; rejet du réseau d'affiliés par les techniciens associés.</p>
+<p><em>Dispositifs de pilotage.</em></p>
+<ul>
+<li><strong>Indicateurs mensuels</strong> par bassin et par option : délai moyen et part des interventions en moins de trois jours (cible 95 %) ; taux de reprise (cible 5 % au plus pour les affiliés, 2 % pour les antennes) ; réclamations et résiliations ; coût complet par intervention comparé au coût prévu (98,00 à 123,00 €) ; volume comparé aux seuils de 1 750 et 1 250 ; taux d'occupation des antennes et volume confié en appoint à la plateforme.</li>
+<li><strong>Contrats des affiliés</strong> : une part du forfait liée au délai et au taux de reprise (condition à négocier, fait du cas), visites de contrôle ciblées sur les affiliés dont les indicateurs se dégradent, engagement de capacité minimale par affilié.</li>
+<li><strong>Révision annuelle</strong> du choix de chaque bassin dans le budget, au vu des volumes réels et des coûts constatés (la commission de la plateforme peut changer chaque année ; le contrat des affiliés dure trois ans).</li>
+<li><strong>Adhésion des associés</strong> : confier aux techniciens volontaires les antennes, la formation des affiliés et les visites de contrôle.</li>
+</ul>
+<p><strong>Conclusion</strong> : la politique combine hiérarchie là où la fréquence la justifie, forme hybride ailleurs et marché en appoint ; elle coûte 0,84 % de plus que la combinaison la moins coûteuse, prix de la promesse de délai.</p>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Plateforme retenue dans le bassin 6 (952 200 + 800 = 953 000 € si les affiliés sont retenus dans le bassin 5), si elle est assortie de conditions de délai et d'une bascule prévue vers les affiliés.</li>
+<li>Autres indicateurs cohérents (note de satisfaction après intervention, temps de trajet par intervention).</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T05</code> — Préconiser des antennes partout sans tenir compte de la taille de VERNÉLIA et du recrutement difficile des techniciens.</li>
+<li><code>JUR-T02</code> — Préconiser sans chiffres ni indicateurs.</li>
+<li><code>JUR-G02</code> — Oublier la révision annuelle du choix (boucle du pilotage).</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Guide pédagogique, p. 118 : « Chaque décision prise devra être argumentée » ; sujet 2023, q. 2.4 (arguments économiques, humains, opérationnels)</td>
+<td>argumentation de la décision</td>
+<td>[V]</td>
+<td>F03 § 0, § 3.3</td>
+</tr>
+<tr class="even">
+<td>Gabarit d'argumentation d'une option de périmètre</td>
+<td>préconisation</td>
+<td>[S]</td>
+<td>F03 § 3.3</td>
+</tr>
+</tbody>
+</table>
+<h3 id="25-note-à-m-pascal-druvenot-et-à-mme-sandrine-tormelay-20-lignes-au-maximum-1-pt">2.5 Note à M. Pascal DRUVENOT et à Mme Sandrine TORMELAY (20 lignes au maximum) (1 pt)</h3>
+<p><strong>Compétences visées :</strong></p>
+<ul>
+<li><code>1.4.i</code> — Produire une synthèse rédigée et structurée concernant les choix en matière de gestion du périmètre</li>
+</ul>
+<p><strong>Barème (1 pt)</strong> — grille de notation d'une réponse rédigée (six critères : concept défini et attribué ; mobilisation pertinente ; faits du cas ; analyse et non description ; préconisation faisable ; forme et longueur).</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Note</th>
+<th>Descripteur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td>Absence de réponse, hors sujet ou cours récité sans aucun fait du cas</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">0,5</td>
+<td>Note qui répète les calculs sans prendre position, ou qui prend position sans chiffres ni conditions, ou qui dépasse nettement les 20 lignes</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td>Six critères satisfaits : politique actuelle et options situées (internalisation, entreprise-réseau, marketplace) ; apport de la théorie des coûts de transaction ; chiffres clés (110,50 € contre 114,00 € et 118,00 € dans le bassin pilote ; seuil de 1 750 interventions) ; politique préconisée par bassin et son coût (960 200 €, 8 000 € de plus que le minimum) ; conditions et pilotage (recrutement, contrats, indicateurs de délai, de reprise et de coût, révision annuelle) ; lien avec le deuxième axe du plan « VERNÉLIA 2032 » ; 20 lignes au maximum</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Choix de l'outil et alternatives acceptées</strong></p>
+<ul>
+<li>Outil retenu : une note de <strong>synthèse et de décision</strong> (constat, politique préconisée, conditions et pilotage, lien avec le plan), qui reprend les résultats des questions 2.1 à 2.4 sans refaire les calculs.</li>
+<li>Alternative acceptée : une autre politique, si elle est cohérente avec la question 2.4 du candidat.</li>
+</ul>
+<p><strong>Réponse attendue</strong> (modèle de note, 20 lignes au maximum)</p>
+<blockquote>
+<p><strong>À M. Pascal DRUVENOT et à Mme Sandrine TORMELAY — Objet : couverture des six bassins ruraux (avril 2029)</strong></p>
+<p><strong>1. Constat.</strong> Nous réalisons toutes nos interventions en interne, au départ des agences. Dans les six bassins situés à plus de 50 km d'une agence, l'intervention coûte 126 € et attend 7 à 12 jours ouvrés, et les abonnés éloignés résilient deux fois plus souvent que les autres.</p>
+<p><strong>2. Analyse.</strong> Transaction fréquente, incertaine et assez spécifique (nos méthodes, la relation avec l'abonné) : la théorie des coûts de transaction écarte le marché. Dans le bassin pilote, le réseau d'affiliés coûte 110,50 € par intervention, la plateforme 114,00 € (dont 34,00 € de coûts de transaction) et l'antenne 118,00 €. L'antenne devient moins coûteuse que le réseau à partir de 1 750 interventions par an.</p>
+<p><strong>3. Préconisation.</strong> Ouvrir une antenne dans les bassins 1 et 2 (Manche, Orne), constituer un réseau de réparateurs affiliés dans les bassins 3 à 6, et recourir à la plateforme seulement pour les pointes des antennes. Coût, hors appoint : 960 200 € par an (107,89 € par intervention), 8 000 € de plus que la combinaison la moins coûteuse, prix de la promesse de délai, et 161 200 € de moins qu'aujourd'hui.</p>
+<p><strong>4. Conditions et pilotage.</strong> Confier les antennes à des techniciens volontaires et leur donner la formation et le contrôle des affiliés ; lier une part du forfait au délai et aux reprises ; suivre chaque mois, par bassin, le délai, les reprises, les résiliations et le coût par intervention ; réviser chaque année le choix de chaque bassin au vu des volumes.</p>
+<p><strong>5. Lien avec le plan.</strong> Cette politique permet de tenir, dès 2030, le deuxième axe de « VERNÉLIA 2032 » : intervenir en moins de trois jours ouvrés partout, y compris dans les zones rurales, avec les moyens d'une société de 1 180 salariés.</p>
+</blockquote>
+<p><strong>Réponses tolérées</strong></p>
+<ul>
+<li>Autre plan (décision d'abord), si le constat, la décision, les conditions et le pilotage y figurent.</li>
+<li>Note qui retient la plateforme dans le bassin 6, si elle reprend les conditions de la question 2.4 du candidat.</li>
+</ul>
+<p><strong>Erreurs fréquentes</strong></p>
+<ul>
+<li><code>JUR-T06</code> — Dépasser les 20 lignes ; note sans structure ni décision.</li>
+<li><code>JUR-T05</code> — Prendre position sans chiffres, ou répéter les coûts sans les relier à la promesse de délai.</li>
+<li><code>JUR-T13</code> — Oublier que la note prépare une décision du directeur des opérations et de la directrice administrative et financière, qui attendent une politique par bassin et son coût.</li>
+</ul>
+<p><strong>Références</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Référence</th>
+<th>Contenu mobilisé</th>
+<th>Statut</th>
+<th>Fiche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programme UE 3, partie 1.4 : synthèse rédigée et structurée sur les choix de gestion du périmètre</td>
+<td>périmètre de la note</td>
+<td>[V]</td>
+<td>F03 § 0</td>
+</tr>
+<tr class="even">
+<td>Sujets 2024 (q. 1.4) et 2025 (q. 1.5) : synthèse bornée à 20 lignes</td>
+<td>forme de la note</td>
+<td>[V]</td>
+<td>F01 § 0</td>
+</tr>
+<tr class="odd">
+<td>Grille à six critères des réponses rédigées</td>
+<td>notation</td>
+<td>[V]</td>
+<td>grille de notation du gabarit de corrigé</td>
+</tr>
+</tbody>
+</table>
+<hr />
+
+</main>
+</div>
+<footer>
+<p>Supports d'entraînement non officiels, sans lien avec le ministère ni avec les organisateurs de l'examen. Réglementation applicable au 31 décembre 2026. Les corrigés ont été contrôlés par un outil de vérification automatique ; ils peuvent néanmoins comporter des erreurs. La fréquentation du site est mesurée sans cookie.</p>
+</footer>
+</body>
+</html>
